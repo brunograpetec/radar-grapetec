@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-11-28",
+ "ultimo": "2026-11-29",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -1670,6 +1670,36 @@
    "desde": "2026-11-28",
    "posts": 2,
    "exemplo": "Processador Intel Core I7 14700 2 1Ghz 5 4.0Ghz Max Turbo Cache 33 MB 20 Nucleos 28 Threads Lga 1700 Com Video Integrado"
+  },
+  "Teclado Attack Shark X87": {
+   "cat": "Teclados",
+   "desde": "2026-11-29",
+   "posts": 4,
+   "exemplo": "Teclado Mecanico Gamer Attack Shark X87 Tkl Rgb Moonlight Cinza Branco As X87 Mn Lg"
+  },
+  "Placa-mãe Gigabyte PRO B840M": {
+   "cat": "Placas-mãe",
+   "desde": "2026-11-29",
+   "posts": 2,
+   "exemplo": "Placa-Mãe GIGABYTE B840M H 1.0, Soquete AM5, Chipset AMD B840 Para Processadores AMD"
+  },
+  "Air cooler Redragon CC-9104B": {
+   "cat": "Coolers",
+   "desde": "2026-11-29",
+   "posts": 2,
+   "exemplo": "Air Cooler Redragon Tyr Preto, Fan 120mm PWM, 4 Heatpipes, 22 dBA, LED Azul, CC-9104B"
+  },
+  "Water cooler Mach1 GK120W": {
+   "cat": "Coolers",
+   "desde": "2026-11-29",
+   "posts": 2,
+   "exemplo": "Water Cooler Mach1 Logic Gk120w Rgb 120mm Amd Intel Branco Branco"
+  },
+  "Mouse Logitech G309 Lightspeed": {
+   "cat": "Mouses",
+   "desde": "2026-11-29",
+   "posts": 2,
+   "exemplo": "Mouse Gamer Sem Fio Logitech G309 Lightspeed Com Switches Lightforce Sensor Hero 25K 6 Botoes Programaveis Branco 910"
   }
  }
 }

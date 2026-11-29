@@ -84,3 +84,9 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Monitores** (1): Monitor Philips 27M2N3200L
 - **Mouses** (1): Mouse Redragon HP-711R
 - **Processadores** (1): Intel Core i7-14700
+
+## 29/11/2026: 5 produtos novos
+- **Coolers** (2): Air cooler Redragon CC-9104B, Water cooler Mach1 GK120W
+- **Mouses** (1): Mouse Logitech G309 Lightspeed
+- **Placas-mãe** (1): Placa-mãe Gigabyte PRO B840M
+- **Teclados** (1): Teclado Attack Shark X87

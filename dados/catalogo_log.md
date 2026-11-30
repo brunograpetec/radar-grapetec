@@ -90,3 +90,7 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Mouses** (1): Mouse Logitech G309 Lightspeed
 - **Placas-mãe** (1): Placa-mãe Gigabyte PRO B840M
 - **Teclados** (1): Teclado Attack Shark X87
+
+## 30/11/2026: 2 produtos novos
+- **Gabinetes** (1): Gabinete Kalkan KLK00085
+- **Monitores** (1): Monitor LG 24U411B-B

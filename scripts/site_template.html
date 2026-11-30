@@ -289,6 +289,19 @@ MESES.forEach(function(m,j){if(j===0)return;var xb=m.a-.5,pv=MESES[j-1];if(r[0]<
 #gt1111.lt .count.ev .clock b{color:#c2410c;text-shadow:none}
 #gt1111.lt .count.ev h3,#gt1111.lt .count.ev .clock span{color:#c2410c}
 #gt1111.lt .count.ev p b{color:#9a3412}
+#gt1111 .evwrap{position:relative;display:flex;flex-direction:column;align-items:center}
+#gt1111 .evfoto{display:block;width:min(340px,86%);height:auto;margin:0 auto -4px;position:relative;z-index:1;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 14%,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 18%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 14%,#000 86%,transparent 100%),linear-gradient(180deg,transparent 0,#000 18%);mask-composite:intersect;pointer-events:none}
+#gt1111 .evwrap .count.ev{width:100%;border:0;box-shadow:0 0 0 1px rgba(255,122,0,.35),0 18px 60px rgba(255,90,0,.18)}
+#gt1111 .count.ev h3{font-size:clamp(21px,2.3vw,27px);font-weight:800;letter-spacing:.03em;line-height:1.1;margin:0 0 2px;background:linear-gradient(90deg,#ffd400,#ff7a00 45%,#ff2d95);-webkit-background-clip:text;background-clip:text;color:transparent}
+#gt1111 .evlojas{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,122,0,.2)}
+#gt1111 .evlojas span{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-right:2px}
+#gt1111 .lj{font-style:normal;font-weight:800;font-size:12.5px;line-height:1;padding:6px 9px;border-radius:8px;white-space:nowrap}
+#gt1111 .lj.ljs{background:#ee4d2d;color:#fff}
+#gt1111 .lj.ljk{background:#0060b1;color:#fff}
+#gt1111 .lj.lja{background:#131921;color:#fff;border:1px solid #3a4553;letter-spacing:-.01em}
+#gt1111 .lj.ljm{background:#ffe600;color:#2d3277}
+#gt1111.lt .count.ev h3{background:linear-gradient(90deg,#c2410c,#db2777);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (max-width:620px){#gt1111 .evfoto{width:min(280px,82%)}#gt1111 .lj{font-size:11.5px;padding:5px 7px}}
 #gt1111.lt .bgfx .scan{opacity:.5}
 </style>
 <div class="bgfx"><div class="grid"></div><div class="orb o1"></div><div class="orb o2"></div><div class="scan"></div></div>
@@ -313,10 +326,14 @@ MESES.forEach(function(m,j){if(j===0)return;var xb=m.a-.5,pv=MESES[j-1];if(r[0]<
     <a class="cta tg" href="https://t.me/grape_tec" target="_blank" rel="noopener" data-ev="Telegram_hero">__TG__<span><small>OFERTA SAI PRIMEIRO AQUI</small>Canal do Telegram</span></a>
    </div>
   </div>
+  <div class="evwrap">
+  <img class="evfoto" src="https://cdn.jsdelivr.net/gh/brunograpetec/radar-grapetec@main/scripts/bruno_aponta.webp" alt="Brunão apontando para o contador" width="560" height="368" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='https://raw.githubusercontent.com/brunograpetec/radar-grapetec/main/scripts/bruno_aponta.webp'}">
   <div class="count ev">
    <h3 id="gtCdT">O 12.12 COMEÇA EM</h3>
    <div class="clock mono"><div><b id="gtH">--</b><span>DIAS</span></div><div><b id="gtM">--</b><span>HORAS</span></div><div><b id="gtS">--</b><span>MIN</span></div><div><b id="gtCs">--</b><span>SEG</span></div></div>
    <p id="gtCdP">Sábado, <b>12/12</b>. Os cupons mais fortes caem <b>à meia-noite</b> e acabam em minutos. Quem está no grupo recebe <b>na hora</b>.</p>
+   <div class="evlojas"><span>Ofertas de</span><i class="lj ljs">Shopee</i><i class="lj ljk">KaBuM!</i><i class="lj lja">amazon</i><i class="lj ljm">Mercado Livre</i></div>
+  </div>
   </div>
  </div>
 </div>

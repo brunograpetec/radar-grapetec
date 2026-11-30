@@ -188,3 +188,30 @@ Observações tiradas das consultorias que contradizem ou não estão em regras_
 ### Observação sobre os dados
 - 55 veio vazio do Drive (contado como lido, sem peças). 76 é orçamento em euros só com lista de peças. 71 não tem preços. Vários docs vieram truncados no fim pelo conector.
 - Peças frequentes sem modelo no site: Kalkan Asgard (gabinete), Ryzen 7 8700G, Ryzen 9 7950X/7900, B850M, X670E, B650I ITX, DDR5 6400 2x16, WC 420mm e 240mm, RX 7800 XT, RTX 5080.
+
+
+## 30/11/2026 (consultorias 15 a 52, menos 34-2 e 53+; inclui "Lucas" e "Ronne" sem número — docs de mai-ago/2025)
+
+### Processador e plataforma
+- Mesmo nessas consultorias mais antigas, AM5 já aparece a partir de ~R$ 5 mil: Ryzen 5 7600 + RX 7600/RTX 5060 com ~R$ 5-5,7 mil (17, 21, 42, 43). Com ~R$ 7 mil pra edição, diz que AM4 "não vale mais a pena" e vai de 7700 + RX 7600 (40); com ~R$ 8 mil, AM5 direto (27).
+- AM4 nessa época: 5700X + RX 7600 em PC completo com monitor a ~R$ 5,7-6,2 mil (34, 50) e upgrades de quem já tem AM4 (52). Na consultoria "Lucas" (~R$ 8 mil, 32GB pra programação) escolheu AM4 por causa do preço da DDR5 — regra que as consultorias mais novas (27/11) já não seguem.
+- Entrada pura: Ryzen 5 5500 + A520 + RX 7600 + monitor 144Hz por ~R$ 4,6 mil no cartão (15).
+- Ryzen 7 7700 é o padrão de R$ 7 a 15 mil (37-40, 46, 48, 51...). Prefere o 7700 ao X3D quando o foco é qualidade gráfica/Quad HD ou o orçamento aperta (32, 39, 46, 47, 22). X3D só quando o cliente já quer e o orçamento sobra (19, 25, 30).
+- Ryzen 9 7900 (12 núcleos) quando o preço fica a ~R$ 300-400 do 7700 e o uso tem produtividade (41, 44, 45, 49). Pra uso só de trabalho multitarefa, Ryzen 9 sem X3D (35).
+- Evita Intel em todas (51: "esquece Intel").
+- B850 no lugar da B650 numa montagem de ~R$ 12 mil porque "a B650 foi descontinuada" (51).
+
+### Memória
+- 32GB DDR5 é padrão; 16GB DDR5 só em AM5 apertado (17, 26). 64GB pra produtividade pesada/VMs (18, 16, 35, 41). Orienta vender módulo único e comprar kit fechado 2x em vez de completar (43).
+
+### Fonte, refrigeração e gabinete
+- Fonte 700W Gold (Gamemax GX700) é o padrão até RTX 5070 Ti (30, 39); 850W Gold PCIe 5.0 com RTX 5070/5080 em orçamentos maiores (19, 44, 45, 51). 600W White/Bronze só no AM4/AM5 de entrada (34, 42).
+- Water cooler 360mm de entrada (DeepCool LE360, Kalkan Delta 360, Gamdias GL360) quase sempre a partir de ~R$ 6 mil; com orçamento apertado, deixa o cooler box e sugere o WC depois (26, 36, 43).
+- Gabinete Redragon Wideload Pro é o mais indicado; Mancer CV100 nas montagens mais baratas.
+
+### Placa de vídeo
+- Pede no mínimo 10-12GB de VRAM pra quem pensa em Quad HD (38, 43, 48); upgrade de GPU só se ganhar 40%+ (31). Pra trabalho com vários monitores, conta as saídas de vídeo (35, 37, 41).
+
+### Observação sobre os dados
+- Peças frequentes sem modelo no site: Gamemax GX750/GX850 Pro, Mancer CV500L, TeamGroup T-Force Delta DDR5 2x16 6000, Kingston NV2 1TB, ASUS TUF B650M-Plus, Corsair RM850e, RX 7700 XT, RX 7800 XT, Ryzen 9 9950, Kalkan Iota 360, Juhor DDR5.
+- Várias consultorias deram duas opções de GPU/CPU; contei só a recomendada (ou as duas quando ele não indicou preferência, como na 33). Vários docs vieram truncados no fim pelo conector.

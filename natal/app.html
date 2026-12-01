@@ -559,7 +559,8 @@ function pulosRest(j){const k=JOGO+":"+j;return (PULOS_MAX[JOGO]||1)-(PULOS[k]||
 document.getElementById("qav").outerHTML=av("Felipe",color("Felipe")).replace('class="av"','class="av" id="qav"');
 document.getElementById("pav").outerHTML=av("Felipe",color("Felipe")).replace('class="av"','class="av" id="pav"');
 const tvans=document.getElementById("tvans"),pb=document.getElementById("pbtns"),res=document.getElementById("result"),pmsg=document.getElementById("pmsg"),again=document.getElementById("again"),timerEl=document.getElementById("timer");
-let tick=null,done=false,ganhou=false;
+let tick=null,done=false,ganhou=false,respondeu=false,pendente=null,travaProx=0;
+function avancar(){if(!respondeu||Date.now()<travaProx)return;travaProx=Date.now()+2500;respondeu=false;document.getElementById("btnprox").hidden=true;chamar()}
 /* ===== VOZ DO APRESENTADOR (IA lê a pergunta) ===== */
 const TEMPO=45;
 let voz=null;
@@ -583,7 +584,7 @@ async function setupQ(manter){
   const me=++sessao;
   paraVoz();
   done=true;clearInterval(tick);res.hidden=true;again.hidden=true;
-  document.getElementById("btnprox").hidden=true;document.getElementById("var").hidden=true;ganhou=false;
+  document.getElementById("btnprox").hidden=true;document.getElementById("var").hidden=true;ganhou=false;respondeu=false;pendente=JOG;
   if(!manter&&JOGO==="familia"&&BANCO.length){const q=sorteiaPergunta(JOG);if(q)carregaPergunta(q)}
   tvans.innerHTML=A.map(([k,t,c],i)=>`<div class="ans hide" role="button" tabindex="0" data-i="${i}" style="--c:${c}"><span class="k">${k}</span>${t}</div>`).join("");
   tvans.querySelectorAll(".ans").forEach(el=>{const go=()=>{if(!done)answer(+el.dataset.i)};el.onclick=go;el.onkeydown=ev=>{if(ev.key==="Enter"||ev.key===" ")go()}});
@@ -617,7 +618,7 @@ function answer(i){
   SOM.suspense();
   setTimeout(()=>{
     tv.forEach((e,j)=>{e.classList.remove("pick");e.classList.toggle("dim",j!==CERTA);if(j===CERTA)e.classList.add("right")});
-    const ok=i===CERTA;RT.estado("resultado",{i,certa:CERTA,ok});res.hidden=false;res.className="result"+(ok?"":" bad");res.textContent=ok?(MODO==="campeonato"?"ACERTOU! +100":"ACERTOU!"):(i<0?"TEMPO ESGOTADO!":"ERROU!");
+    const ok=i===CERTA;respondeu=true;pendente=null;RT.estado("resultado",{i,certa:CERTA,ok});res.hidden=false;res.className="result"+(ok?"":" bad");res.textContent=ok?(MODO==="campeonato"?"ACERTOU! +100":"ACERTOU!"):(i<0?"TEMPO ESGOTADO!":"ERROU!");
     if(ok){SOM.acerto();confete();SOM.aplausos(2.5);setTimeout(()=>fala("Acertou! Cem pontos para "+artigo(JOG)+" "+JOG+"!","acerto_"+SLUG[JOG]),900);if(MODO==="campeonato"){pts[JOG]+=100;ganhou=true;renderPeople()}}
     else{SOM.erro();setTimeout(async()=>{if(Q){await fala("Que pena! A resposta certa era","resposta_certa_era");await fala("Letra "+A[CERTA][0]+".","letra_"+A[CERTA][0].toLowerCase());await fala(A[CERTA][1],audioAlt(CERTA))}else fala("Que pena! A resposta certa era letra "+A[CERTA][0]+", "+A[CERTA][1]+".","exemplo_erro")},1000)}
     document.getElementById("btnprox").hidden=false;
@@ -626,8 +627,8 @@ function answer(i){
     again.hidden=false;
   },1800);
 }
-again.onclick=()=>chamar();
-document.getElementById("btnprox").onclick=()=>chamar();
+again.onclick=avancar;
+document.getElementById("btnprox").onclick=avancar;
 /* ===== VAR ===== */
 const VARBOX=document.getElementById("var");
 document.getElementById("btnvar").onclick=()=>{paraVoz();clearInterval(tick);done=true;VARBOX.hidden=false;SOM.apito();fala("Atenção! O VAR está revisando o lance.","var")};
@@ -727,7 +728,7 @@ document.getElementById("chav").style.backgroundImage=`url(${FOTO[JOG]})`;docume
 const ART={"Daniela":"a","Fátima":"a","Juliana":"a","Amanda":"a","Ângela":"a"};
 const artigo=n=>ART[n]||"o";
 let filaJog=[],rodada=0,ultimo=null;
-let SNAP=null;const RODADAS={familia:4,milhao:3};
+let SNAP=null;const RODADAS={familia:3,milhao:3,mimica:1};
 function ordem(){return P.map(p=>p[0]).sort((a,b)=>pts[b]-pts[a]||P.findIndex(p=>p[0]===a)-P.findIndex(p=>p[0]===b))}
 function novaRodada(){SNAP={ord:ordem(),pts:{...pts}};let f=shuf(P.map(p=>p[0]));if(f[0]===ultimo){f.push(f.shift())}filaJog=f;rodada++}
 function proximoJogador(){if(!filaJog.length)novaRodada();JOG=filaJog.shift();ultimo=JOG;salvaJogo();return JOG}
@@ -741,8 +742,10 @@ function poeJogador(){
   const prox=filaJog.slice(0,3);document.getElementById("fila").innerHTML=prox.length?"Próximos:"+prox.map(x=>av(x,color(x))).join(""):"Última da rodada!";
 }
 async function chamar(forcar){
+  if(!RETOMAR&&pendente&&MODO==="campeonato"&&P.some(p=>p[0]===pendente)&&!filaJog.includes(pendente)){filaJog.unshift(pendente)}
+  pendente=null;respondeu=false;document.getElementById("btnprox").hidden=true;
   if(!RETOMAR&&!forcar&&!filaJog.length&&rodada>0&&MODO==="campeonato"){mostraClassif();return}
-  const me=++sessao;if(RETOMAR){RETOMAR=false}else proximoJogador();poeJogador();salvaJogo();RT.novaChamada();paraVoz();
+  const me=++sessao;if(RETOMAR){RETOMAR=false}else proximoJogador();pendente=JOG;poeJogador();salvaJogo();RT.novaChamada();paraVoz();
   clearInterval(tick);done=true;res.hidden=true;again.hidden=true;
   chamada.hidden=false;pscan.hidden=false;pok.hidden=true;
   chst.className="ch-status";chst.innerHTML='<span class="dot"></span>Aguardando o celular d'+artigo(JOG)+' '+JOG+'…';
@@ -807,7 +810,7 @@ const RT=(function(){
       if(m.t==="conectou"){if(!chamada.hidden)conectou();else if(ultimo)pub(sala,ultimo)}
       else if(m.t==="resp"&&!done)answer(m.i);
       else if(m.t==="pular")pular();
-      else if(m.t==="prox"&&done&&!document.getElementById("btnprox").hidden)chamar();
+      else if(m.t==="prox"&&done&&respondeu)avancar();
     })},
     novaChamada(){token=rnd(6);const u=PROD?urlControle():URL_CELULAR;desenhaQR("qrbig",u);desenhaQR("qr",u);this.estado("chamada");setTimeout(statusCtrl,50)},
     trocaControle(){CTRL_ID=null;vistoCtrl=0;try{localStorage.removeItem("natal26ctrl")}catch(x){}pub(sala,{fase:"recusado",alvo:"*"});statusCtrl()},

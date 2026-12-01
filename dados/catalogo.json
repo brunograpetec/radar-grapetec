@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-11-30",
+ "ultimo": "2026-12-01",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -1712,6 +1712,36 @@
    "desde": "2026-11-30",
    "posts": 2,
    "exemplo": "Gabinete Gamer Aquário Kalkan Midgard Digital Preto Micro-ATX Sem Fans Com Display de Monitoramento LCD Câmara Dupla KLK"
+  },
+  "Monitor Haiz R1500": {
+   "cat": "Monitores",
+   "desde": "2026-12-01",
+   "posts": 6,
+   "exemplo": "Monitor Gamer Curvo Haiz 32 Va 180hz Qhd 1ms Freesync R1500"
+  },
+  "Gabinete Geometric Future MODEL-5": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-01",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Geometric Future Model 5 Sem Fans Preto e Cinza GEO-M5-BG"
+  },
+  "Headset SuperFrame Wind V2": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-01",
+   "posts": 2,
+   "exemplo": "Headset SuperFrame Wind V2 Wireless 7.1 RGB Black"
+  },
+  "Teclado Attack Shark M86": {
+   "cat": "Teclados",
+   "desde": "2026-12-01",
+   "posts": 2,
+   "exemplo": "Teclado Mecanico Gamer Attack Shark M86 75 Compacto Rgb Cheese White Branco As M86 Ch Wt"
+  },
+  "SSD CUSU 3.0 256GB": {
+   "cat": "SSD",
+   "desde": "2026-12-01",
+   "posts": 2,
+   "exemplo": "Aliexpress - SSD CUSU M2 NVMe 256GB PCIe 3.0"
   }
  }
 }

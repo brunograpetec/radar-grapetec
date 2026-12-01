@@ -94,3 +94,10 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 ## 30/11/2026: 2 produtos novos
 - **Gabinetes** (1): Gabinete Kalkan KLK00085
 - **Monitores** (1): Monitor LG 24U411B-B
+
+## 01/12/2026: 5 produtos novos
+- **Gabinetes** (1): Gabinete Geometric Future MODEL-5
+- **Headsets e fones** (1): Headset SuperFrame Wind V2
+- **Monitores** (1): Monitor Haiz R1500
+- **SSD** (1): SSD CUSU 3.0 256GB
+- **Teclados** (1): Teclado Attack Shark M86

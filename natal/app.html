@@ -483,6 +483,7 @@ let BANCO=[];
 const LADO={"Bruno":"bruno","Fátima":"bruno","Júnior":"bruno","Felipe":"bruno","Juliana":"bruno","Daniela":"dani","Amanda":"dani","Léo":"dani","Ângela":"dani","Otto":"dani","Arthur":"todos","Lucca":"todos"};
 const APELIDO={"Daniela":["Dani","Daniela"],"Léo":["Léo"],"Júnior":["Júnior"],"Fátima":["Fátima"],"Ângela":["Ângela"]};
 const NIVEL_TXT={1:"fácil",2:"médio",3:"difícil"};
+const CASA={"Bruno":["Dani","Arthur","Lucca","Família do Bruno"],"Daniela":["Bruno","Arthur","Lucca","Família do Bruno"],"Arthur":["Bruno","Dani","Lucca","Família do Bruno"],"Lucca":["Bruno","Dani","Arthur","Família do Bruno"],"Felipe":["Juliana"],"Juliana":["Felipe"],"Amanda":["Léo"],"Léo":["Amanda"],"Ângela":["Otto"],"Otto":["Ângela"]};
 function lsGet(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
 function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 let USADAS=lsGet("natal26usadas",[]),CONTEST=lsGet("natal26contest",[]);
@@ -491,6 +492,7 @@ function nomes(j){return APELIDO[j]||[j]}
 function podePara(q,j){
   if(CONTEST.includes(q.id))return false;
   if(nomes(j).some(n=>q.sobre.includes(n)))return false;           // nada sobre a própria pessoa
+  if(CASA[j]&&CASA[j].some(n=>q.sobre.includes(n)))return false;    // nem sobre quem mora junto
   const l=LADO[j];
   if(l==="todos")return q.lado!=="todos";                           // meninos: perguntas dos dois lados
   if(q.lado==="todos")return !["Bruno","Daniela"].includes(j);     // dos meninos: não pros pais

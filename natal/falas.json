@@ -24,7 +24,7 @@
   },
   {
    "id": "chamada_bruno",
-   "texto": "Atenção! É a vez do Bruno! Pega o celular e lê o QR code na tela."
+   "texto": "Atenção! É a vez do Bruno! Passa o tablet!"
   },
   {
    "id": "pergunta_para_bruno",
@@ -36,7 +36,7 @@
   },
   {
    "id": "chamada_daniela",
-   "texto": "Atenção! É a vez da Dani! Pega o celular e lê o QR code na tela."
+   "texto": "Atenção! É a vez da Dani! Passa o tablet!"
   },
   {
    "id": "pergunta_para_daniela",
@@ -48,7 +48,7 @@
   },
   {
    "id": "chamada_arthur",
-   "texto": "Atenção! É a vez do Arthur! Pega o celular e lê o QR code na tela."
+   "texto": "Atenção! É a vez do Arthur! Passa o tablet!"
   },
   {
    "id": "pergunta_para_arthur",
@@ -60,7 +60,7 @@
   },
   {
    "id": "chamada_lucca",
-   "texto": "Atenção! É a vez do Lucca! Pega o celular e lê o QR code na tela."
+   "texto": "Atenção! É a vez do Lucca! Passa o tablet!"
   },
   {
    "id": "pergunta_para_lucca",
@@ -72,7 +72,7 @@
   },
   {
    "id": "chamada_fatima",
-   "texto": "Atenção! É a vez da Fátima! Pega o celular e lê o QR code na tela."
+   "texto": "Atenção! É a vez da Fátima! Passa o tablet!"
   },
   {
    "id": "pergunta_para_fatima",
@@ -84,7 +84,7 @@
   },
   {
    "id": "chamada_junior",
-   "texto": "Atenção! É a vez do Júnior! Pega o celular e lê o QR code na tela."
+   "texto": "Atenção! É a vez do Júnior! Passa o tablet!"
   },
   {
    "id": "pergunta_para_junior",
@@ -96,7 +96,7 @@
   },
   {
    "id": "chamada_felipe",
-   "texto": "Atenção! É a vez do Felipe! Pega o celular e lê o QR code na tela."
+   "texto": "Atenção! É a vez do Felipe! Passa o tablet!"
   },
   {
    "id": "pergunta_para_felipe",
@@ -108,7 +108,7 @@
   },
   {
    "id": "chamada_juliana",
-   "texto": "Atenção! É a vez da Juliana! Pega o celular e lê o QR code na tela."
+   "texto": "Atenção! É a vez da Juliana! Passa o tablet!"
   },
   {
    "id": "pergunta_para_juliana",
@@ -120,7 +120,7 @@
   },
   {
    "id": "chamada_amanda",
-   "texto": "Atenção! É a vez da Amanda! Pega o celular e lê o QR code na tela."
+   "texto": "Atenção! É a vez da Amanda! Passa o tablet!"
   },
   {
    "id": "pergunta_para_amanda",
@@ -132,7 +132,7 @@
   },
   {
    "id": "chamada_leo",
-   "texto": "Atenção! É a vez do Léo! Pega o celular e lê o QR code na tela."
+   "texto": "Atenção! É a vez do Léo! Passa o tablet!"
   },
   {
    "id": "pergunta_para_leo",
@@ -144,7 +144,7 @@
   },
   {
    "id": "chamada_angela",
-   "texto": "Atenção! É a vez da Ângela! Pega o celular e lê o QR code na tela."
+   "texto": "Atenção! É a vez da Ângela! Passa o tablet!"
   },
   {
    "id": "pergunta_para_angela",
@@ -156,7 +156,7 @@
   },
   {
    "id": "chamada_otto",
-   "texto": "Atenção! É a vez do Otto! Pega o celular e lê o QR code na tela."
+   "texto": "Atenção! É a vez do Otto! Passa o tablet!"
   },
   {
    "id": "pergunta_para_otto",
@@ -229,6 +229,1222 @@
   {
    "id": "em_breve",
    "texto": "Calma, família! Essa brincadeira ainda está sendo preparada. Em breve!"
+  },
+  {
+   "id": "letra_a",
+   "texto": "Letra A."
+  },
+  {
+   "id": "letra_b",
+   "texto": "Letra B."
+  },
+  {
+   "id": "letra_c",
+   "texto": "Letra C."
+  },
+  {
+   "id": "letra_d",
+   "texto": "Letra D."
+  },
+  {
+   "id": "resposta_certa_era",
+   "texto": "Que pena! A resposta certa era"
+  },
+  {
+   "id": "pulou",
+   "texto": "Pulou! Lá vem outra."
+  },
+  {
+   "id": "var",
+   "texto": "Atenção! O VAR está revisando o lance."
+  },
+  {
+   "id": "var_anulada",
+   "texto": "Pergunta anulada! Vem uma nova."
+  },
+  {
+   "id": "var_validada",
+   "texto": "Ponto validado pelo VAR!"
+  },
+  {
+   "id": "q_f01",
+   "texto": "Qual é o nome do canal de YouTube da Amanda?"
+  },
+  {
+   "id": "q_f01_0",
+   "texto": "Pedal & Braçadas."
+  },
+  {
+   "id": "q_f01_1",
+   "texto": "Bike & Mar."
+  },
+  {
+   "id": "q_f01_2",
+   "texto": "Pedala Rio."
+  },
+  {
+   "id": "q_f01_3",
+   "texto": "Braçadas da Dinda."
+  },
+  {
+   "id": "q_f02",
+   "texto": "A Amanda faz aniversário no mesmo dia de qual sobrinho?"
+  },
+  {
+   "id": "q_f02_0",
+   "texto": "Arthur."
+  },
+  {
+   "id": "q_f02_1",
+   "texto": "Lucca."
+  },
+  {
+   "id": "q_f02_2",
+   "texto": "Júlia."
+  },
+  {
+   "id": "q_f02_3",
+   "texto": "De nenhum deles."
+  },
+  {
+   "id": "q_f03",
+   "texto": "Que nome a Amanda deu para a sua bicicleta verde nova?"
+  },
+  {
+   "id": "q_f03_0",
+   "texto": "Fiona."
+  },
+  {
+   "id": "q_f03_1",
+   "texto": "Shrek."
+  },
+  {
+   "id": "q_f03_2",
+   "texto": "Hulk."
+  },
+  {
+   "id": "q_f03_3",
+   "texto": "Esmeralda."
+  },
+  {
+   "id": "q_f04",
+   "texto": "Num desafio solo, quantos quilômetros a Amanda pedalou de uma vez?"
+  },
+  {
+   "id": "q_f04_0",
+   "texto": "212 km."
+  },
+  {
+   "id": "q_f04_1",
+   "texto": "100 km."
+  },
+  {
+   "id": "q_f04_2",
+   "texto": "150 km."
+  },
+  {
+   "id": "q_f04_3",
+   "texto": "300 km."
+  },
+  {
+   "id": "q_f05",
+   "texto": "A Amanda nadou 8 km no mar saindo de Ipanema até onde?"
+  },
+  {
+   "id": "q_f05_0",
+   "texto": "Ilhas Cagarras."
+  },
+  {
+   "id": "q_f05_1",
+   "texto": "Niterói."
+  },
+  {
+   "id": "q_f05_2",
+   "texto": "Arpoador."
+  },
+  {
+   "id": "q_f05_3",
+   "texto": "Pedra do Arpoador."
+  },
+  {
+   "id": "q_f06",
+   "texto": "Além da bike, em que a Amanda adora andar pela cidade?"
+  },
+  {
+   "id": "q_f06_0",
+   "texto": "Scooter."
+  },
+  {
+   "id": "q_f06_1",
+   "texto": "Moto de trilha."
+  },
+  {
+   "id": "q_f06_2",
+   "texto": "Patinete elétrico."
+  },
+  {
+   "id": "q_f06_3",
+   "texto": "Skate."
+  },
+  {
+   "id": "q_f07",
+   "texto": "Num pedal de madrugada, a Amanda e o Léo saíram da Ilha do Governador e foram até onde?"
+  },
+  {
+   "id": "q_f07_0",
+   "texto": "Cristo Redentor."
+  },
+  {
+   "id": "q_f07_1",
+   "texto": "Pão de Açúcar."
+  },
+  {
+   "id": "q_f07_2",
+   "texto": "Petrópolis."
+  },
+  {
+   "id": "q_f07_3",
+   "texto": "Prainha."
+  },
+  {
+   "id": "q_f08",
+   "texto": "Em 2022, a Amanda e o Léo foram a qual festival de música?"
+  },
+  {
+   "id": "q_f08_0",
+   "texto": "Rock in Rio."
+  },
+  {
+   "id": "q_f08_1",
+   "texto": "Lollapalooza."
+  },
+  {
+   "id": "q_f08_2",
+   "texto": "The Town."
+  },
+  {
+   "id": "q_f08_3",
+   "texto": "Tomorrowland."
+  },
+  {
+   "id": "q_f09",
+   "texto": "Em 2022, a Amanda e o Léo viajaram para qual cidade mineira famosa pelas cachoeiras e cânions?"
+  },
+  {
+   "id": "q_f09_0",
+   "texto": "Capitólio."
+  },
+  {
+   "id": "q_f09_1",
+   "texto": "Ouro Preto."
+  },
+  {
+   "id": "q_f09_2",
+   "texto": "Monte Verde."
+  },
+  {
+   "id": "q_f09_3",
+   "texto": "Tiradentes."
+  },
+  {
+   "id": "q_f10",
+   "texto": "Qual é o time do coração do Léo?"
+  },
+  {
+   "id": "q_f10_0",
+   "texto": "Flamengo."
+  },
+  {
+   "id": "q_f10_1",
+   "texto": "Vasco."
+  },
+  {
+   "id": "q_f10_2",
+   "texto": "Fluminense."
+  },
+  {
+   "id": "q_f10_3",
+   "texto": "Botafogo."
+  },
+  {
+   "id": "q_f11",
+   "texto": "Qual é o esporte que o Léo treina com a equipe BR Cycling Team?"
+  },
+  {
+   "id": "q_f11_0",
+   "texto": "Ciclismo de estrada."
+  },
+  {
+   "id": "q_f11_1",
+   "texto": "Corrida de rua."
+  },
+  {
+   "id": "q_f11_2",
+   "texto": "Natação."
+  },
+  {
+   "id": "q_f11_3",
+   "texto": "Triatlo de praia."
+  },
+  {
+   "id": "q_f12",
+   "texto": "Qual esporte a Ângela joga com a turma na praia?"
+  },
+  {
+   "id": "q_f12_0",
+   "texto": "Vôlei."
+  },
+  {
+   "id": "q_f12_1",
+   "texto": "Futevôlei."
+  },
+  {
+   "id": "q_f12_2",
+   "texto": "Beach tennis."
+  },
+  {
+   "id": "q_f12_3",
+   "texto": "Frescobol."
+  },
+  {
+   "id": "q_f13",
+   "texto": "A Ângela tem um ateliê de toalhas de mesa bordadas. Qual é o tipo de bordado?"
+  },
+  {
+   "id": "q_f13_0",
+   "texto": "Richelieu."
+  },
+  {
+   "id": "q_f13_1",
+   "texto": "Ponto cruz."
+  },
+  {
+   "id": "q_f13_2",
+   "texto": "Vagonite."
+  },
+  {
+   "id": "q_f13_3",
+   "texto": "Crochê."
+  },
+  {
+   "id": "q_f14",
+   "texto": "Em julho de 2026, a Ângela conheceu qual cordilheira, encarando 5 graus negativos?"
+  },
+  {
+   "id": "q_f14_0",
+   "texto": "Cordilheira dos Andes."
+  },
+  {
+   "id": "q_f14_1",
+   "texto": "Alpes."
+  },
+  {
+   "id": "q_f14_2",
+   "texto": "Himalaia."
+  },
+  {
+   "id": "q_f14_3",
+   "texto": "Montanhas Rochosas."
+  },
+  {
+   "id": "q_f15",
+   "texto": "Qual cidade europeia a Ângela visitou, conhecendo a antiga parte Oriental e Ocidental?"
+  },
+  {
+   "id": "q_f15_0",
+   "texto": "Berlim."
+  },
+  {
+   "id": "q_f15_1",
+   "texto": "Viena."
+  },
+  {
+   "id": "q_f15_2",
+   "texto": "Praga."
+  },
+  {
+   "id": "q_f15_3",
+   "texto": "Budapeste."
+  },
+  {
+   "id": "q_f16",
+   "texto": "Por qual escola de samba a Ângela já desfilou na Sapucaí?"
+  },
+  {
+   "id": "q_f16_0",
+   "texto": "Paraíso do Tuiuti."
+  },
+  {
+   "id": "q_f16_1",
+   "texto": "Mangueira."
+  },
+  {
+   "id": "q_f16_2",
+   "texto": "Beija-Flor."
+  },
+  {
+   "id": "q_f16_3",
+   "texto": "União da Ilha do Governador."
+  },
+  {
+   "id": "q_f17",
+   "texto": "Qual é o time do coração do Otto?"
+  },
+  {
+   "id": "q_f17_0",
+   "texto": "Fluminense."
+  },
+  {
+   "id": "q_f17_1",
+   "texto": "Flamengo."
+  },
+  {
+   "id": "q_f17_2",
+   "texto": "Vasco."
+  },
+  {
+   "id": "q_f17_3",
+   "texto": "Botafogo."
+  },
+  {
+   "id": "q_f18",
+   "texto": "Qual é o nome de verdade do Otto?"
+  },
+  {
+   "id": "q_f18_0",
+   "texto": "Ottomar."
+  },
+  {
+   "id": "q_f18_1",
+   "texto": "Otávio."
+  },
+  {
+   "id": "q_f18_2",
+   "texto": "Otoniel."
+  },
+  {
+   "id": "q_f18_3",
+   "texto": "Otto mesmo."
+  },
+  {
+   "id": "q_f19",
+   "texto": "Qual é a profissão da Dani?"
+  },
+  {
+   "id": "q_f19_0",
+   "texto": "Comissária de bordo."
+  },
+  {
+   "id": "q_f19_1",
+   "texto": "Professora."
+  },
+  {
+   "id": "q_f19_2",
+   "texto": "Enfermeira."
+  },
+  {
+   "id": "q_f19_3",
+   "texto": "Advogada."
+  },
+  {
+   "id": "q_f21",
+   "texto": "A Dani contou que estava aprendendo o seu sexto idioma. Qual?"
+  },
+  {
+   "id": "q_f21_0",
+   "texto": "Libras."
+  },
+  {
+   "id": "q_f21_1",
+   "texto": "Japonês."
+  },
+  {
+   "id": "q_f21_2",
+   "texto": "Alemão."
+  },
+  {
+   "id": "q_f21_3",
+   "texto": "Italiano."
+  },
+  {
+   "id": "q_f22",
+   "texto": "O Bruno fez uma surpresa e renovou os votos de casamento com a Dani. Eles completavam quantos anos de casados?"
+  },
+  {
+   "id": "q_f22_0",
+   "texto": "15 anos."
+  },
+  {
+   "id": "q_f22_1",
+   "texto": "10 anos."
+  },
+  {
+   "id": "q_f22_2",
+   "texto": "20 anos."
+  },
+  {
+   "id": "q_f22_3",
+   "texto": "12 anos."
+  },
+  {
+   "id": "q_f23",
+   "texto": "Num cruzeiro de férias, a família da Dani passou por Montevidéu e qual outra capital?"
+  },
+  {
+   "id": "q_f23_0",
+   "texto": "Buenos Aires."
+  },
+  {
+   "id": "q_f23_1",
+   "texto": "Santiago."
+  },
+  {
+   "id": "q_f23_2",
+   "texto": "Assunção."
+  },
+  {
+   "id": "q_f23_3",
+   "texto": "Lima."
+  },
+  {
+   "id": "q_f24",
+   "texto": "O pai do Otto foi jogador de futebol. Em qual time ele fez sucesso?"
+  },
+  {
+   "id": "q_f24_0",
+   "texto": "Santa Cruz."
+  },
+  {
+   "id": "q_f24_1",
+   "texto": "Sport."
+  },
+  {
+   "id": "q_f24_2",
+   "texto": "Náutico."
+  },
+  {
+   "id": "q_f24_3",
+   "texto": "Fluminense."
+  },
+  {
+   "id": "q_f25",
+   "texto": "Na juventude, o Otto foi remador, até como bolsista. Por qual clube ele remava?"
+  },
+  {
+   "id": "q_f25_0",
+   "texto": "São Cristóvão."
+  },
+  {
+   "id": "q_f25_1",
+   "texto": "Flamengo."
+  },
+  {
+   "id": "q_f25_2",
+   "texto": "Vasco."
+  },
+  {
+   "id": "q_f25_3",
+   "texto": "Botafogo."
+  },
+  {
+   "id": "q_b01",
+   "texto": "Com o que a Juliana trabalha?"
+  },
+  {
+   "id": "q_b01_0",
+   "texto": "Produtora executiva de grandes eventos."
+  },
+  {
+   "id": "q_b01_1",
+   "texto": "Corretora de imóveis."
+  },
+  {
+   "id": "q_b01_2",
+   "texto": "Arquiteta."
+  },
+  {
+   "id": "q_b01_3",
+   "texto": "Professora de inglês."
+  },
+  {
+   "id": "q_b02",
+   "texto": "Em qual empresa o Felipe trabalha?"
+  },
+  {
+   "id": "q_b02_0",
+   "texto": "Joca Home Center."
+  },
+  {
+   "id": "q_b02_1",
+   "texto": "Rei de Mesquita."
+  },
+  {
+   "id": "q_b02_2",
+   "texto": "Leroy Merlin."
+  },
+  {
+   "id": "q_b02_3",
+   "texto": "Casa Show."
+  },
+  {
+   "id": "q_b03",
+   "texto": "Qual foi a primeira viagem internacional da pequena Júlia?"
+  },
+  {
+   "id": "q_b03_0",
+   "texto": "Cancún."
+  },
+  {
+   "id": "q_b03_1",
+   "texto": "Orlando."
+  },
+  {
+   "id": "q_b03_2",
+   "texto": "Buenos Aires."
+  },
+  {
+   "id": "q_b03_3",
+   "texto": "Lisboa."
+  },
+  {
+   "id": "q_b04",
+   "texto": "Em 2021, o Felipe e a Juliana fizeram safári no deserto em qual cidade?"
+  },
+  {
+   "id": "q_b04_0",
+   "texto": "Dubai."
+  },
+  {
+   "id": "q_b04_1",
+   "texto": "Marrakech."
+  },
+  {
+   "id": "q_b04_2",
+   "texto": "Cairo."
+  },
+  {
+   "id": "q_b04_3",
+   "texto": "Doha."
+  },
+  {
+   "id": "q_b05",
+   "texto": "Em fevereiro de 2024, o Felipe e a Juliana curtiram a neve em qual país?"
+  },
+  {
+   "id": "q_b05_0",
+   "texto": "Suíça."
+  },
+  {
+   "id": "q_b05_1",
+   "texto": "Canadá."
+  },
+  {
+   "id": "q_b05_2",
+   "texto": "Chile."
+  },
+  {
+   "id": "q_b05_3",
+   "texto": "Noruega."
+  },
+  {
+   "id": "q_b06",
+   "texto": "Em 2023, por qual estrada famosa dos Estados Unidos o Felipe e a Juliana passaram?"
+  },
+  {
+   "id": "q_b06_0",
+   "texto": "Rota 66."
+  },
+  {
+   "id": "q_b06_1",
+   "texto": "Highway 1."
+  },
+  {
+   "id": "q_b06_2",
+   "texto": "Overseas Highway."
+  },
+  {
+   "id": "q_b06_3",
+   "texto": "Las Vegas Strip."
+  },
+  {
+   "id": "q_b07",
+   "texto": "Em 2022, o Felipe e a Juliana visitaram o Estádio Centenário. Em qual país?"
+  },
+  {
+   "id": "q_b07_0",
+   "texto": "Uruguai."
+  },
+  {
+   "id": "q_b07_1",
+   "texto": "Argentina."
+  },
+  {
+   "id": "q_b07_2",
+   "texto": "Paraguai."
+  },
+  {
+   "id": "q_b07_3",
+   "texto": "Chile."
+  },
+  {
+   "id": "q_b08",
+   "texto": "Em 2024, o Felipe e a Juliana foram para qual ilha colombiana do Caribe?"
+  },
+  {
+   "id": "q_b08_0",
+   "texto": "San Andrés."
+  },
+  {
+   "id": "q_b08_1",
+   "texto": "Ilha Margarita."
+  },
+  {
+   "id": "q_b08_2",
+   "texto": "Aruba."
+  },
+  {
+   "id": "q_b08_3",
+   "texto": "Curaçao."
+  },
+  {
+   "id": "q_b09",
+   "texto": "Em 2025, numa viagem pela Europa, o Felipe e a Juliana passaram por qual dessas cidades?"
+  },
+  {
+   "id": "q_b09_0",
+   "texto": "Bruxelas."
+  },
+  {
+   "id": "q_b09_1",
+   "texto": "Roma."
+  },
+  {
+   "id": "q_b09_2",
+   "texto": "Atenas."
+  },
+  {
+   "id": "q_b09_3",
+   "texto": "Praga."
+  },
+  {
+   "id": "q_b10",
+   "texto": "A Fátima é famosa no Instagram por postar todo dia..."
+  },
+  {
+   "id": "q_b10_0",
+   "texto": "Bom diaaaá e boa noitinha."
+  },
+  {
+   "id": "q_b10_1",
+   "texto": "Receitas."
+  },
+  {
+   "id": "q_b10_2",
+   "texto": "Fotos de viagem."
+  },
+  {
+   "id": "q_b10_3",
+   "texto": "Piadas."
+  },
+  {
+   "id": "q_b11",
+   "texto": "Mais ou menos quantos posts a Fátima tem no Instagram?"
+  },
+  {
+   "id": "q_b11_0",
+   "texto": "Mais de 16 mil."
+  },
+  {
+   "id": "q_b11_1",
+   "texto": "Uns 3 mil."
+  },
+  {
+   "id": "q_b11_2",
+   "texto": "Uns 800."
+  },
+  {
+   "id": "q_b11_3",
+   "texto": "Mais de 50 mil."
+  },
+  {
+   "id": "q_b12",
+   "texto": "Em novembro de 2026, a Fátima foi ao show de qual cantora?"
+  },
+  {
+   "id": "q_b12_0",
+   "texto": "Simone Mendes."
+  },
+  {
+   "id": "q_b12_1",
+   "texto": "Ivete Sangalo."
+  },
+  {
+   "id": "q_b12_2",
+   "texto": "Marília Mendonça."
+  },
+  {
+   "id": "q_b12_3",
+   "texto": "Ludmilla."
+  },
+  {
+   "id": "q_b13",
+   "texto": "A Fátima foi ao show que comemorava 40 anos de carreira de qual cantor?"
+  },
+  {
+   "id": "q_b13_0",
+   "texto": "Elymar Santos."
+  },
+  {
+   "id": "q_b13_1",
+   "texto": "Zeca Pagodinho."
+  },
+  {
+   "id": "q_b13_2",
+   "texto": "Fagner."
+  },
+  {
+   "id": "q_b13_3",
+   "texto": "Roupa Nova."
+  },
+  {
+   "id": "q_b14",
+   "texto": "Qual é o nome do estúdio de treinamento do Júnior?"
+  },
+  {
+   "id": "q_b14_0",
+   "texto": "Interação."
+  },
+  {
+   "id": "q_b14_1",
+   "texto": "Movimento."
+  },
+  {
+   "id": "q_b14_2",
+   "texto": "Energia Fit."
+  },
+  {
+   "id": "q_b14_3",
+   "texto": "Corpo Livre."
+  },
+  {
+   "id": "q_b15",
+   "texto": "Em qual bairro do Rio fica o estúdio do Júnior?"
+  },
+  {
+   "id": "q_b15_0",
+   "texto": "Ilha do Governador."
+  },
+  {
+   "id": "q_b15_1",
+   "texto": "Tijuca."
+  },
+  {
+   "id": "q_b15_2",
+   "texto": "Méier."
+  },
+  {
+   "id": "q_b15_3",
+   "texto": "Campo Grande."
+  },
+  {
+   "id": "q_b16",
+   "texto": "Qual dessas aulas o estúdio do Júnior NÃO oferece?"
+  },
+  {
+   "id": "q_b16_0",
+   "texto": "Jiu-jitsu."
+  },
+  {
+   "id": "q_b16_1",
+   "texto": "Spinning."
+  },
+  {
+   "id": "q_b16_2",
+   "texto": "Treino funcional."
+  },
+  {
+   "id": "q_b16_3",
+   "texto": "Turma sênior."
+  },
+  {
+   "id": "q_b17",
+   "texto": "O Felipe jogou futsal em três dos quatro grandes do Rio. Em qual deles ele NÃO jogou?"
+  },
+  {
+   "id": "q_b17_0",
+   "texto": "Botafogo."
+  },
+  {
+   "id": "q_b17_1",
+   "texto": "Flamengo."
+  },
+  {
+   "id": "q_b17_2",
+   "texto": "Fluminense."
+  },
+  {
+   "id": "q_b17_3",
+   "texto": "Vasco."
+  },
+  {
+   "id": "q_b18",
+   "texto": "O Júnior já foi treinador nas categorias de base. Qual jogador da Seleção Brasileira na Copa de 2026 foi treinado por ele?"
+  },
+  {
+   "id": "q_b18_0",
+   "texto": "Rayan."
+  },
+  {
+   "id": "q_b18_1",
+   "texto": "Vinícius Júnior."
+  },
+  {
+   "id": "q_b18_2",
+   "texto": "Lucas Paquetá."
+  },
+  {
+   "id": "q_b18_3",
+   "texto": "João Pedro."
+  },
+  {
+   "id": "q_b19",
+   "texto": "A Fátima é portuguesa. Em qual cidade de Portugal ela nasceu?"
+  },
+  {
+   "id": "q_b19_0",
+   "texto": "Porto."
+  },
+  {
+   "id": "q_b19_1",
+   "texto": "Lisboa."
+  },
+  {
+   "id": "q_b19_2",
+   "texto": "Coimbra."
+  },
+  {
+   "id": "q_b19_3",
+   "texto": "Braga."
+  },
+  {
+   "id": "q_b20",
+   "texto": "Em 2007, o Bruno jogou futsal em Portugal. Em qual cidade portuguesa ele morou?"
+  },
+  {
+   "id": "q_b20_0",
+   "texto": "Mogadouro."
+  },
+  {
+   "id": "q_b20_1",
+   "texto": "Porto."
+  },
+  {
+   "id": "q_b20_2",
+   "texto": "Bragança."
+  },
+  {
+   "id": "q_b20_3",
+   "texto": "Lisboa."
+  },
+  {
+   "id": "q_n01",
+   "texto": "No musical Matilda, qual personagem o Arthur interpretou?"
+  },
+  {
+   "id": "q_n01_0",
+   "texto": "A diretora Trunchbull."
+  },
+  {
+   "id": "q_n01_1",
+   "texto": "O pai da Matilda."
+  },
+  {
+   "id": "q_n01_2",
+   "texto": "O Bruce."
+  },
+  {
+   "id": "q_n01_3",
+   "texto": "O professor."
+  },
+  {
+   "id": "q_n02",
+   "texto": "Em High School Musical, qual personagem o Arthur fez?"
+  },
+  {
+   "id": "q_n02_0",
+   "texto": "Ryan."
+  },
+  {
+   "id": "q_n02_1",
+   "texto": "Troy."
+  },
+  {
+   "id": "q_n02_2",
+   "texto": "Chad."
+  },
+  {
+   "id": "q_n02_3",
+   "texto": "Zeke."
+  },
+  {
+   "id": "q_n03",
+   "texto": "No futebol, o Lucca chuta melhor com qual perna?"
+  },
+  {
+   "id": "q_n03_0",
+   "texto": "Esquerda."
+  },
+  {
+   "id": "q_n03_1",
+   "texto": "Direita."
+  },
+  {
+   "id": "q_n03_2",
+   "texto": "As duas."
+  },
+  {
+   "id": "q_n03_3",
+   "texto": "Ele é goleiro e não chuta."
+  },
+  {
+   "id": "q_n04",
+   "texto": "Em 2022, o Bruno, a Dani e os meninos moraram em qual cidade?"
+  },
+  {
+   "id": "q_n04_0",
+   "texto": "Curitiba."
+  },
+  {
+   "id": "q_n04_1",
+   "texto": "Florianópolis."
+  },
+  {
+   "id": "q_n04_2",
+   "texto": "São Paulo."
+  },
+  {
+   "id": "q_n04_3",
+   "texto": "Porto Alegre."
+  },
+  {
+   "id": "q_s01",
+   "texto": "Qual é o signo do Otto?"
+  },
+  {
+   "id": "q_s01_0",
+   "texto": "Áries."
+  },
+  {
+   "id": "q_s01_1",
+   "texto": "Leão."
+  },
+  {
+   "id": "q_s01_2",
+   "texto": "Peixes."
+  },
+  {
+   "id": "q_s01_3",
+   "texto": "Escorpião."
+  },
+  {
+   "id": "q_s02",
+   "texto": "Qual é o signo da Ângela?"
+  },
+  {
+   "id": "q_s02_0",
+   "texto": "Aquário."
+  },
+  {
+   "id": "q_s02_1",
+   "texto": "Capricórnio."
+  },
+  {
+   "id": "q_s02_2",
+   "texto": "Sagitário."
+  },
+  {
+   "id": "q_s02_3",
+   "texto": "Áries."
+  },
+  {
+   "id": "q_f26",
+   "texto": "A Dani começou na aviação vendendo passagens, antes de virar comissária. Em qual companhia aérea foi isso?"
+  },
+  {
+   "id": "q_f26_0",
+   "texto": "Nordeste."
+  },
+  {
+   "id": "q_f26_1",
+   "texto": "Varig."
+  },
+  {
+   "id": "q_f26_2",
+   "texto": "Gol."
+  },
+  {
+   "id": "q_f26_3",
+   "texto": "VASP."
+  },
+  {
+   "id": "q_f27",
+   "texto": "O Otto e a Ângela tiveram uma confecção chamada Ranc, que era forte em roupas de lycra. Para qual esporte eles mais faziam roupas?"
+  },
+  {
+   "id": "q_f27_0",
+   "texto": "Natação."
+  },
+  {
+   "id": "q_f27_1",
+   "texto": "Ciclismo."
+  },
+  {
+   "id": "q_f27_2",
+   "texto": "Surfe."
+  },
+  {
+   "id": "q_f27_3",
+   "texto": "Ginástica."
+  },
+  {
+   "id": "q_f28",
+   "texto": "Além do time do coração, o pai do Léo tem um carinho especial por outro time do Rio. Qual?"
+  },
+  {
+   "id": "q_f28_0",
+   "texto": "Portuguesa."
+  },
+  {
+   "id": "q_f28_1",
+   "texto": "America."
+  },
+  {
+   "id": "q_f28_2",
+   "texto": "Bangu."
+  },
+  {
+   "id": "q_f28_3",
+   "texto": "Madureira."
+  },
+  {
+   "id": "q_s05",
+   "texto": "Qual é o signo do Bruno?"
+  },
+  {
+   "id": "q_s05_0",
+   "texto": "Câncer."
+  },
+  {
+   "id": "q_s05_1",
+   "texto": "Gêmeos."
+  },
+  {
+   "id": "q_s05_2",
+   "texto": "Escorpião."
+  },
+  {
+   "id": "q_s05_3",
+   "texto": "Leão."
+  },
+  {
+   "id": "q_b21",
+   "texto": "Em que curso a Fátima é formada?"
+  },
+  {
+   "id": "q_b21_0",
+   "texto": "Pedagogia."
+  },
+  {
+   "id": "q_b21_1",
+   "texto": "Enfermagem."
+  },
+  {
+   "id": "q_b21_2",
+   "texto": "Direito."
+  },
+  {
+   "id": "q_b21_3",
+   "texto": "Administração."
+  },
+  {
+   "id": "q_b22",
+   "texto": "Qual é a nacionalidade do pai da Juliana, e em qual país ele mora hoje?"
+  },
+  {
+   "id": "q_b22_0",
+   "texto": "Português, mora na Suíça."
+  },
+  {
+   "id": "q_b22_1",
+   "texto": "Português, mora em Portugal."
+  },
+  {
+   "id": "q_b22_2",
+   "texto": "Suíço, mora em Portugal."
+  },
+  {
+   "id": "q_b22_3",
+   "texto": "Italiano, mora na Suíça."
+  },
+  {
+   "id": "q_s09",
+   "texto": "Qual é o signo do Arthur?"
+  },
+  {
+   "id": "q_s09_0",
+   "texto": "Peixes."
+  },
+  {
+   "id": "q_s09_1",
+   "texto": "Libra."
+  },
+  {
+   "id": "q_s09_2",
+   "texto": "Virgem."
+  },
+  {
+   "id": "q_s09_3",
+   "texto": "Câncer."
+  },
+  {
+   "id": "q_s10",
+   "texto": "Qual é o signo do Lucca?"
+  },
+  {
+   "id": "q_s10_0",
+   "texto": "Áries."
+  },
+  {
+   "id": "q_s10_1",
+   "texto": "Aquário."
+  },
+  {
+   "id": "q_s10_2",
+   "texto": "Touro."
+  },
+  {
+   "id": "q_s10_3",
+   "texto": "Peixes."
+  },
+  {
+   "id": "q_n05",
+   "texto": "No jiu-jitsu, qual é a faixa do Lucca?"
+  },
+  {
+   "id": "q_n05_0",
+   "texto": "Cinza e branca."
+  },
+  {
+   "id": "q_n05_1",
+   "texto": "Branca."
+  },
+  {
+   "id": "q_n05_2",
+   "texto": "Cinza."
+  },
+  {
+   "id": "q_n05_3",
+   "texto": "Cinza e preta."
   }
  ],
  "tom": "+4Hz"

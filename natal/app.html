@@ -42,7 +42,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .logo{text-align:center}
 .logo small{display:block;font-size:1.3cqw;letter-spacing:.4em;color:var(--gold)}
 .logo b{display:block;font-family:var(--display);font-weight:400;font-size:5cqw;line-height:1;color:var(--snow);text-shadow:.3cqw .3cqw 0 var(--red)}
-.games{display:grid;grid-template-columns:repeat(5,1fr);gap:1.2cqw}
+.games{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2cqw}
 .game{background:var(--panel2);border:.2cqw solid var(--line);border-radius:1.2cqw;padding:1.4cqw 1.2cqw;text-align:left;color:var(--snow);cursor:pointer;display:flex;flex-direction:column;gap:.5cqw;font-family:var(--body)}
 .game:hover{border-color:var(--gold);transform:translateY(-.3cqw)}
 .game .ic{font-size:3cqw;line-height:1}
@@ -170,6 +170,27 @@ body.modo-celular{padding:0}
 body.modo-celular .phs{min-height:100vh;border-radius:0;padding:22px 16px}
 body.modo-celular .pbtns button{min-height:64px;font-size:1.15rem}
 body.modo-celular .phs .pq{font-size:1.15rem}
+
+.hostq{position:absolute;right:2cqw;bottom:2cqw;display:flex;gap:1cqw;z-index:6}
+.hb{font:400 1.3cqw var(--display);padding:.8cqw 1.8cqw;border-radius:999px;border:.2cqw solid var(--line);background:#0008;color:var(--snow);cursor:pointer}
+.hb.go{background:var(--gold);color:#1b1305;border-color:var(--gold)}
+.hb[hidden]{display:none!important}
+.var{position:absolute;inset:0;z-index:14;display:grid;place-items:center;background:repeating-linear-gradient(0deg,#0a3d1f 0 .4cqw,#0d4a26 .4cqw .8cqw)}
+.var[hidden]{display:none!important}
+.var-box{text-align:center;display:flex;flex-direction:column;gap:1.5cqw;align-items:center}
+.var-t{font:400 9cqw var(--display);color:#fff;letter-spacing:.1em;text-shadow:0 0 3cqw #7dffb0;animation:pulse 1.2s infinite}
+.var-box p{font-size:2.4cqw;margin:0}
+.var-b{display:flex;gap:1.5cqw;flex-wrap:wrap;justify-content:center}
+.modo{text-align:center;font:400 1.1cqw var(--display);color:var(--gold);letter-spacing:.1em}
+.modo.livre{color:#7dd3fc}
+.pareia{position:absolute;inset:0;z-index:13;display:flex;align-items:center;justify-content:center;gap:5cqw;padding:4cqw;background:radial-gradient(ellipse at 30% 40%,#1f5a3a,var(--panel) 70%)}
+.pareia[hidden]{display:none!important}
+.pareia b{font:400 3.4cqw var(--display);color:var(--gold)}
+.pareia p{font-size:1.6cqw;max-width:40cqw}
+.pularbtn{border:2px dashed var(--muted);background:transparent;color:var(--snow);font:600 .95rem var(--body);border-radius:14px;padding:12px;cursor:pointer}
+.pularbtn[hidden]{display:none!important}
+.pularbtn:disabled{opacity:.35}
+.game.off{opacity:.35}
 /* Celular */
 .phbox{flex:0 0 260px;margin:0 auto}
 .phone{width:260px;max-width:100%;aspect-ratio:9/19;background:#050b08;border-radius:36px;padding:12px;box-shadow:0 20px 50px #0008}
@@ -214,6 +235,10 @@ body.modo-celular .phs .pq{font-size:1.15rem}
         <canvas class="fx" id="fx" aria-hidden="true"></canvas>
         <div class="contagem" id="contagem" hidden></div>
         <div class="toast" id="toast" hidden></div>
+        <div class="pareia" id="pareia" hidden>
+          <div><b>📱 CONECTAR TABLETS</b><p>Leia este QR com cada tablet ou celular que vai ficar de controle. Ele fica conectado a noite toda e mostra de quem é a vez.</p><p id="pareia-n">Nenhum controle conectado ainda.</p><button class="big" id="pareia-ok">Pronto</button></div>
+          <div class="ch-qr"><canvas id="qrctrl" width="29" height="29"></canvas><span>CONTROLE FIXO</span></div>
+        </div>
         <div class="milhao" id="milhao" hidden>
           <div class="ml-raios" aria-hidden="true"></div>
           <small>EDIÇÃO DE NATAL</small>
@@ -226,7 +251,13 @@ body.modo-celular .phs .pq{font-size:1.15rem}
           <div class="logo"><small>EDIÇÃO 2026</small><b>NATAL EM FAMÍLIA</b></div>
           <div class="games" id="games"></div>
           <div class="rank"><h3>PLACAR DA NOITE</h3><div class="people" id="people"></div></div>
-          <div class="hostbar"><button class="big" id="abrir">▶ Começar a noite</button></div>
+          <div class="hostbar">
+            <button class="big" id="abrir">▶ Abertura</button>
+            <button class="big" id="btncamp">🏆 Campeonato</button>
+            <button class="big alt" id="btnlivre">🎉 Modo livre</button>
+            <button class="big alt" id="btnctrl">📱 Conectar tablets</button>
+          </div>
+          <div class="modo" id="modo">🏆 Campeonato · valendo pontos</div>
         </section>
 
         <section class="screen" id="v-times" hidden>
@@ -239,24 +270,39 @@ body.modo-celular .phs .pq{font-size:1.15rem}
           <div class="chamada" id="chamada">
             <div class="ch-left">
               <div class="ch-av" id="chav"></div>
-              <small>Show do Milhão · Futebol</small>
+              <small id="chjogo">Quiz da Família</small>
               <b class="nomevez">VEZ DO FELIPE!</b>
-              <p id="chmsg">Felipe, pega o celular e aponte a câmera pro QR code.</p>
+              <p id="chmsg">Passa o tablet pro Felipe!</p>
               <div class="fila" id="fila"></div>
               <div class="ch-status" id="chst"><span class="dot"></span>Aguardando o celular do Felipe…</div>
-              <button class="big alt" id="pular">Pular (sem celular)</button>
+              <button class="big alt" id="pular">Começar sem celular</button>
             </div>
-            <div class="ch-qr"><canvas id="qrbig" width="29" height="29"></canvas><span>APONTE A CÂMERA AQUI</span></div>
+            <div class="ch-qr"><canvas id="qrbig" width="29" height="29"></canvas><span>OU LEIA COM QUALQUER CELULAR</span></div>
           </div>
           <div class="qhead">
             <div class="av" id="qav"></div>
-            <div class="who"><small>Show do Milhão · Futebol · <span id="rodinfo">Rodada 1</span></small><b class="nomevez">VEZ DO FELIPE!</b></div>
+            <div class="who"><small><span id="qjogo">Quiz da Família</span> · <span id="rodinfo">Rodada 1</span> · <span id="qnivel"></span></small><b class="nomevez">VEZ DO FELIPE!</b></div>
             <div class="timer" id="timer">45</div>
             <div class="qr"><canvas id="qr" width="29" height="29"></canvas><span>LEIA AQUI</span></div>
           </div>
           <p class="question">Em que ano o Brasil conquistou a sua primeira Copa do Mundo?</p>
           <div class="answers" id="tvans"></div>
           <div class="result" id="result" hidden></div>
+          <div class="hostq" id="hostq">
+            <button class="hb" id="btnvar" title="Chamar o VAR">📺 VAR</button>
+            <button class="hb go" id="btnprox" hidden>▶ Próximo</button>
+          </div>
+          <div class="var" id="var" hidden>
+            <div class="var-box">
+              <div class="var-t">📺 VAR</div>
+              <p>O lance está sendo revisado…</p>
+              <div class="var-b">
+                <button class="big" id="var-anula">❌ Anular pergunta</button>
+                <button class="big" id="var-valida">✅ Validar o ponto</button>
+                <button class="big alt" id="var-volta">Voltar</button>
+              </div>
+            </div>
+          </div>
         </section>
       </div>
     </div>
@@ -273,11 +319,13 @@ body.modo-celular .phs .pq{font-size:1.15rem}
           <b>Conectado!</b>
           <p>Você é <strong class="nomejog">Felipe</strong>. Olha pra TV, a pergunta já vai começar.</p>
           <div class="cnt" id="cnt">3</div>
+          <button class="scanbtn" id="soueu" hidden>🙋 Sou eu, bora!</button>
         </div>
         <div class="hi"><div class="av" id="pav"></div><div>Sua vez,<b class="nomejog">FELIPE</b></div></div>
         <div class="pq">Em que ano o Brasil conquistou a sua primeira Copa do Mundo?</div>
         <div class="pbtns" id="pbtns"></div>
         <div class="pmsg" id="pmsg">Toque na resposta</div>
+        <button class="pularbtn" id="pularq" hidden>⏭ Pular pergunta</button>
       </div></div>
       <button class="again" id="again" hidden>Próxima rodada</button>
     </div>
@@ -315,6 +363,7 @@ const SOM={
   explosao(){const a=ctx();if(!a)return;const t=a.currentTime;const n=a.createBufferSource(),b=a.createBuffer(1,a.sampleRate*1.2,a.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/d.length,2.5);n.buffer=b;const f=a.createBiquadFilter();f.type="lowpass";f.frequency.value=900;const g=a.createGain();g.gain.value=.6;n.connect(f).connect(g).connect(a.destination);n.start(t);[523,659,784,1047,1319].forEach((fq,i)=>{nota(fq,t+.1+i*.08,.9,.14);sino(t+.1+i*.08,fq*2,.05)})},
   estouro(){const a=ctx();if(!a)return;const t=a.currentTime;const n=a.createBufferSource(),b=a.createBuffer(1,a.sampleRate*.5,a.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/d.length,5);n.buffer=b;const f=a.createBiquadFilter();f.type="lowpass";f.frequency.value=600+Math.random()*600;const g=a.createGain();g.gain.value=.35;n.connect(f).connect(g).connect(a.destination);n.start(t)},
   aplausos(d=3){const a=ctx();if(!a)return;const t0=a.currentTime;for(let k=0;k<d*90;k++){const t=t0+Math.random()*d;const env=Math.min(1,(t-t0)/.4)*Math.min(1,(t0+d-t)/1);const n=a.createBufferSource(),b=a.createBuffer(1,a.sampleRate*.03,a.sampleRate),dd=b.getChannelData(0);for(let i=0;i<dd.length;i++)dd[i]=(Math.random()*2-1)*Math.pow(1-i/dd.length,6);n.buffer=b;const f=a.createBiquadFilter();f.type="bandpass";f.frequency.value=1500+Math.random()*1500;const g=a.createGain();g.gain.value=.25*env;n.connect(f).connect(g).connect(a.destination);n.start(t)}},
+  apito(){const a=ctx();if(!a)return;const t=a.currentTime;[0,.35].forEach(d=>{const o=a.createOscillator(),g=a.createGain(),l=a.createOscillator(),lg=a.createGain();o.type="square";o.frequency.value=2900;l.frequency.value=30;lg.gain.value=180;l.connect(lg).connect(o.frequency);g.gain.setValueAtTime(.12,t+d);g.gain.setValueAtTime(0,t+d+(d?.6:.25));o.connect(g).connect(a.destination);o.start(t+d);l.start(t+d);o.stop(t+d+.7);l.stop(t+d+.7)})},
   sorteio(){const a=ctx();if(!a)return;guizos(1.4,.22);const t=a.currentTime;for(let i=0;i<14;i++)sino(t+i*.08,1046+((i*5)%7)*90,.05)}
 };
 /* Jingle Bells (domínio público) em loop baixinho */
@@ -327,7 +376,6 @@ const color=n=>P.find(p=>p[0]===n)[1];
 document.getElementById("bulbs").innerHTML="<i></i>".repeat(30);
 
 const G=[["❓","Quiz da Família","Curiosidades sobre a gente. Quem conhece mais a família?","Individual"],
-["👶","Quem é Esse Bebê?","Foto de infância na tela. De quem é?","Individual"],
 ["🎭","Mímica","A palavra aparece só no seu celular. 60 segundos.","Times"],
 ["💰","Show do Milhão","Escolha o tema e vá até a pergunta do milhão.","Individual"],
 ["🔁","Passa ou Repassa","Responde, passa ou repassa. Quem erra perde.","Times"]];
@@ -384,12 +432,65 @@ function desenhaQR(id,txt){try{const q=qrcode(0,"M");q.addData(txt);q.make();con
 desenhaQR("qr",URL_CELULAR);
 
 /* pergunta */
-let JOG="Felipe";const PERG="Em que ano o Brasil conquistou a sua primeira Copa do Mundo?";
-const A=[["A","1950","#e0323f"],["B","1958","#3b82e0"],["C","1962","#27b86a"],["D","1970","#d9a21b"]];const CERTA=1;
+let JOG="Felipe";let PERG="Em que ano o Brasil conquistou a sua primeira Copa do Mundo?";
+const CORES=["#e0323f","#3b82e0","#27b86a","#d9a21b"],LET=["A","B","C","D"];
+let A=[["A","1950",CORES[0]],["B","1958",CORES[1]],["C","1962",CORES[2]],["D","1970",CORES[3]]];let CERTA=1;
+let Q=null,ALTIDX=[0,1,2,3];
+/* ===== BANCO DO QUIZ DA FAMÍLIA ===== */
+let JOGO="familia";            // jogo atual
+let MODO="campeonato";         // "campeonato" (vale ponto) ou "livre"
+let BANCO=[];
+const LADO={"Bruno":"bruno","Fátima":"bruno","Júnior":"bruno","Felipe":"bruno","Juliana":"bruno","Daniela":"dani","Amanda":"dani","Léo":"dani","Ângela":"dani","Otto":"dani","Arthur":"todos","Lucca":"todos"};
+const APELIDO={"Daniela":["Dani","Daniela"],"Léo":["Léo"],"Júnior":["Júnior"],"Fátima":["Fátima"],"Ângela":["Ângela"]};
+const NIVEL_TXT={1:"fácil",2:"médio",3:"difícil"};
+function lsGet(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+let USADAS=lsGet("natal26usadas",[]),CONTEST=lsGet("natal26contest",[]);
+fetch(ASSET+"dados/familia.json?t="+Date.now()).then(r=>r.json()).then(d=>{BANCO=d.filter(q=>!q.fora&&!q.confirmar)}).catch(()=>{});
+function nomes(j){return APELIDO[j]||[j]}
+function podePara(q,j){
+  if(CONTEST.includes(q.id))return false;
+  if(nomes(j).some(n=>q.sobre.includes(n)))return false;           // nada sobre a própria pessoa
+  const l=LADO[j];
+  if(l==="todos")return q.lado!=="todos";                           // meninos: perguntas dos dois lados
+  if(q.lado==="todos")return !["Bruno","Daniela"].includes(j);     // dos meninos: não pros pais
+  return q.lado!==l;                                                // regra dos lados
+}
+function nivelAlvo(j){
+  const ord=[...P].map(p=>p[0]).sort((a,b)=>pts[b]-pts[a]);
+  const pos=ord.indexOf(j),fr=ord.length>1?pos/(ord.length-1):.5;
+  let alvo=fr<.34?3:fr<.67?2:1;
+  if(MODO==="livre")alvo=2;
+  if(j==="Lucca"&&pos!==0)alvo=Math.min(alvo,2);
+  return alvo;
+}
+function sorteiaPergunta(j){
+  let pool=BANCO.filter(q=>podePara(q,j));
+  let livres=pool.filter(q=>!USADAS.includes(q.id));
+  if(!livres.length&&pool.length){USADAS=USADAS.filter(id=>!pool.some(q=>q.id===id));lsSet("natal26usadas",USADAS);livres=pool}
+  if(!livres.length)return null;
+  const alvo=nivelAlvo(j);
+  for(const dist of [0,1,2]){const c=livres.filter(q=>Math.abs(q.nivel-alvo)===dist);if(c.length)return c[Math.random()*c.length|0]}
+  return livres[Math.random()*livres.length|0];
+}
+function carregaPergunta(q){
+  Q=q;PERG=q.p;ALTIDX=shuf([0,1,2,3]);
+  A=ALTIDX.map((orig,i)=>[LET[i],q.a[orig],CORES[i]]);
+  CERTA=ALTIDX.indexOf(q.c);
+  USADAS.push(q.id);lsSet("natal26usadas",USADAS);
+  document.querySelector(".question").textContent=PERG;
+  document.querySelector(".phs .pq").textContent=PERG;
+  const n=document.getElementById("qnivel");if(n)n.textContent=NIVEL_TXT[q.nivel]||"";
+}
+function audioPerg(){return Q?"q_"+Q.id:"exemplo_pergunta"}
+function audioAlt(i){return Q?"q_"+Q.id+"_"+ALTIDX[i]:"exemplo_"+LET[i].toLowerCase()}
+/* pulos por pessoa */
+const PULOS_MAX={familia:1,milhao:3};let PULOS=lsGet("natal26pulos",{});
+function pulosRest(j){const k=JOGO+":"+j;return (PULOS_MAX[JOGO]||1)-(PULOS[k]||0)}
 document.getElementById("qav").outerHTML=av("Felipe",color("Felipe")).replace('class="av"','class="av" id="qav"');
 document.getElementById("pav").outerHTML=av("Felipe",color("Felipe")).replace('class="av"','class="av" id="pav"');
 const tvans=document.getElementById("tvans"),pb=document.getElementById("pbtns"),res=document.getElementById("result"),pmsg=document.getElementById("pmsg"),again=document.getElementById("again"),timerEl=document.getElementById("timer");
-let tick=null,done=false;
+let tick=null,done=false,ganhou=false;
 /* ===== VOZ DO APRESENTADOR (IA lê a pergunta) ===== */
 const TEMPO=45;
 let voz=null;
@@ -408,10 +509,12 @@ function falaVoz(txt){return new Promise(ok=>{try{if(!window.speechSynthesis)ret
 /* fala(texto, id): toca o áudio gravado com voz neural; se não existir, usa a voz do navegador */
 function fala(txt,id){if(!id)return falaVoz(txt);return new Promise(ok=>{let fim=false;const f=()=>{if(!fim){fim=true;ok()}};try{const a=new Audio(AUDIO_BASE+id+".mp3");audioAtual=a;a.onended=f;a.onerror=()=>{if(!fim){fim=true;falaVoz(txt).then(ok)}};const pr=a.play();if(pr&&pr.catch)pr.catch(()=>{if(!fim){fim=true;falaVoz(txt).then(ok)}});setTimeout(f,30000)}catch(e){falaVoz(txt).then(ok)}})}
 let sessao=0;
-async function setupQ(){
+async function setupQ(manter){
   const me=++sessao;
   paraVoz();
   done=true;clearInterval(tick);res.hidden=true;again.hidden=true;
+  document.getElementById("btnprox").hidden=true;document.getElementById("var").hidden=true;ganhou=false;
+  if(!manter&&JOGO==="familia"&&BANCO.length){const q=sorteiaPergunta(JOG);if(q)carregaPergunta(q)}
   tvans.innerHTML=A.map(([k,t,c])=>`<div class="ans hide" style="--c:${c}"><span class="k">${k}</span>${t}</div>`).join("");
   pb.innerHTML=A.map(([k,t,c],i)=>`<button id="pa${i}" style="--c:${c}" data-i="${i}" disabled><span class="k">${k}</span>${t}</button>`).join("");
   pb.querySelectorAll("button").forEach(b=>b.onclick=()=>answer(+b.dataset.i));
@@ -420,13 +523,16 @@ async function setupQ(){
   document.querySelector(".question").classList.add("hide");
   await new Promise(r=>setTimeout(r,300));if(me!==sessao)return;
   document.querySelector(".question").classList.remove("hide");
-  await fala("Pergunta para "+artigo(JOG)+" "+JOG+".","pergunta_para_"+SLUG[JOG]);if(me!==sessao)return;await fala(PERG,"exemplo_pergunta");if(me!==sessao)return;
+  await fala("Pergunta para "+artigo(JOG)+" "+JOG+".","pergunta_para_"+SLUG[JOG]);if(me!==sessao)return;await fala(PERG,audioPerg());if(me!==sessao)return;
   const tv=[...tvans.children];
-  for(let i=0;i<A.length;i++){tv[i].classList.remove("hide");SOM.clique();await fala("Letra "+A[i][0]+": "+A[i][1]+".","exemplo_"+A[i][0].toLowerCase());if(me!==sessao)return}
+  for(let i=0;i<A.length;i++){tv[i].classList.remove("hide");SOM.clique();
+    if(Q){await fala("Letra "+A[i][0]+".","letra_"+A[i][0].toLowerCase());if(me!==sessao)return;await fala(A[i][1]+".",audioAlt(i))}
+    else await fala("Letra "+A[i][0]+": "+A[i][1]+".","exemplo_"+A[i][0].toLowerCase());
+    if(me!==sessao)return}
   await fala("Valendo!","valendo");if(me!==sessao)return;
   timerEl.classList.remove("lendo");done=false;
   pb.querySelectorAll("button").forEach(b=>b.disabled=false);pmsg.textContent="Toque na resposta";
-  RT.estado("valendo",{tempo:TEMPO});
+  RT.estado("valendo",{tempo:TEMPO,pulos:pulosRest(JOG)});atualizaPularDemo();
   let s=TEMPO;timerEl.textContent=s;
   tick=setInterval(()=>{if(done)return;s--;timerEl.textContent=s;if(s===10)fala("Dez segundos!","dez_segundos");if(s<=5&&s>0)SOM.tique(s<=3?1175:880);if(s<=0){clearInterval(tick);answer(-1)}},1000);
 }
@@ -439,14 +545,35 @@ function answer(i){
   SOM.suspense();
   setTimeout(()=>{
     tv.forEach((e,j)=>{e.classList.remove("pick");e.classList.toggle("dim",j!==CERTA);if(j===CERTA)e.classList.add("right")});
-    const ok=i===CERTA;RT.estado("resultado",{i,certa:CERTA,ok});res.hidden=false;res.className="result"+(ok?"":" bad");res.textContent=ok?"ACERTOU! +100":(i<0?"TEMPO ESGOTADO!":"ERROU!");
-    if(ok){SOM.acerto();confete();SOM.aplausos(2.5);setTimeout(()=>fala("Acertou! Cem pontos para "+artigo(JOG)+" "+JOG+"!","acerto_"+SLUG[JOG]),900);pts[JOG]+=100;renderPeople()}else{SOM.erro();setTimeout(()=>fala("Que pena! A resposta certa era letra "+A[CERTA][0]+", "+A[CERTA][1]+".","exemplo_erro"),1000)}
+    const ok=i===CERTA;RT.estado("resultado",{i,certa:CERTA,ok});res.hidden=false;res.className="result"+(ok?"":" bad");res.textContent=ok?(MODO==="campeonato"?"ACERTOU! +100":"ACERTOU!"):(i<0?"TEMPO ESGOTADO!":"ERROU!");
+    if(ok){SOM.acerto();confete();SOM.aplausos(2.5);setTimeout(()=>fala("Acertou! Cem pontos para "+artigo(JOG)+" "+JOG+"!","acerto_"+SLUG[JOG]),900);if(MODO==="campeonato"){pts[JOG]+=100;ganhou=true;renderPeople()}}
+    else{SOM.erro();setTimeout(async()=>{if(Q){await fala("Que pena! A resposta certa era","resposta_certa_era");await fala("Letra "+A[CERTA][0]+".","letra_"+A[CERTA][0].toLowerCase());await fala(A[CERTA][1],audioAlt(CERTA))}else fala("Que pena! A resposta certa era letra "+A[CERTA][0]+", "+A[CERTA][1]+".","exemplo_erro")},1000)}
+    document.getElementById("btnprox").hidden=false;
     if(navigator.vibrate)try{navigator.vibrate(ok?[80,40,80]:[300])}catch(e){}
     pmsg.textContent=ok?"Você acertou! +100 pontos":"Não foi dessa vez!";
     again.hidden=false;
   },1800);
 }
 again.onclick=()=>chamar();
+document.getElementById("btnprox").onclick=()=>chamar();
+/* ===== VAR ===== */
+const VARBOX=document.getElementById("var");
+document.getElementById("btnvar").onclick=()=>{paraVoz();clearInterval(tick);done=true;VARBOX.hidden=false;SOM.apito();fala("Atenção! O VAR está revisando o lance.","var")};
+document.getElementById("var-volta").onclick=()=>{VARBOX.hidden=true;document.getElementById("btnprox").hidden=false};
+function contesta(){if(Q&&!CONTEST.includes(Q.id)){CONTEST.push(Q.id);lsSet("natal26contest",CONTEST)}}
+document.getElementById("var-anula").onclick=async()=>{contesta();if(ganhou&&MODO==="campeonato"){pts[JOG]-=100;ganhou=false;renderPeople()}VARBOX.hidden=true;await fala("Pergunta anulada! Vem uma nova.","var_anulada");setupQ()};
+document.getElementById("var-valida").onclick=()=>{contesta();VARBOX.hidden=true;if(!ganhou&&MODO==="campeonato"){pts[JOG]+=100;ganhou=true;renderPeople()}res.hidden=false;res.className="result";res.textContent=MODO==="campeonato"?"PONTO VALIDADO! +100":"PONTO VALIDADO!";SOM.acerto();confete();fala("Ponto validado pelo VAR!","var_validada");document.getElementById("btnprox").hidden=false};
+/* ===== PULAR ===== */
+async function pular(){if(done||pulosRest(JOG)<=0)return;const k=JOGO+":"+JOG;PULOS[k]=(PULOS[k]||0)+1;lsSet("natal26pulos",PULOS);done=true;clearInterval(tick);paraVoz();await fala("Pulou! Lá vem outra.","pulou");setupQ()}
+const PULQ=document.getElementById("pularq");
+function atualizaPularDemo(){if(!document.body.classList.contains("modo-celular")){PULQ.hidden=false;PULQ.disabled=pulosRest(JOG)<=0;PULQ.textContent=pulosRest(JOG)>0?"⏭ Pular pergunta ("+pulosRest(JOG)+")":"⏭ Sem pulos"}}
+PULQ.onclick=()=>{if(!document.body.classList.contains("modo-celular"))pular()};
+/* ===== MODOS ===== */
+function poeModo(m){MODO=m;const el=document.getElementById("modo");el.textContent=m==="campeonato"?"🏆 Campeonato · valendo pontos":"🎉 Modo livre · não vale ponto";el.classList.toggle("livre",m==="livre")}
+document.getElementById("btnctrl").onclick=()=>{const pa=document.getElementById("pareia");pa.hidden=false;desenhaQR("qrctrl",PROD?RT.urlControle():URL_CELULAR)};
+document.getElementById("pareia-ok").onclick=()=>{document.getElementById("pareia").hidden=true};
+document.getElementById("btncamp").onclick=()=>{poeModo("campeonato");JOGO="familia";show("quiz")};
+document.getElementById("btnlivre").onclick=()=>{poeModo("livre");toast("🎉 Modo livre: escolha uma brincadeira!")};
 
 /* abas */
 const tabs=document.querySelectorAll(".tabs button");
@@ -455,9 +582,9 @@ const tabs=document.querySelectorAll(".tabs button");
 /* ===== FOGOS, CONFETE E NEVE ===== */
 const FX=document.getElementById("fx"),fxc=FX.getContext("2d");let parts=[],fxOn=false,fxAte=0;
 function tamFX(){const r=FX.getBoundingClientRect();FX.width=r.width*devicePixelRatio;FX.height=r.height*devicePixelRatio}
-const CORES=["#f4c24f","#e0323f","#27b86a","#ffffff","#3b82e0","#ff9ad5"];
-function explode(x,y){const c=CORES[Math.random()*CORES.length|0],n=70;for(let i=0;i<n;i++){const a=Math.PI*2*i/n,v=(2+Math.random()*4)*devicePixelRatio;parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,c,s:2.2*devicePixelRatio,tipo:"f"})}SOM.estouro()}
-function confete(n=160){tamFX();for(let i=0;i<n;i++)parts.push({x:Math.random()*FX.width,y:-20-Math.random()*FX.height*.5,vx:(Math.random()-.5)*2,vy:(2+Math.random()*3)*devicePixelRatio,l:1,c:CORES[Math.random()*CORES.length|0],s:(5+Math.random()*5)*devicePixelRatio,r:Math.random()*6,tipo:"c"});loopFX(4000)}
+const CORESFX=["#f4c24f","#e0323f","#27b86a","#ffffff","#3b82e0","#ff9ad5"];
+function explode(x,y){const c=CORESFX[Math.random()*CORESFX.length|0],n=70;for(let i=0;i<n;i++){const a=Math.PI*2*i/n,v=(2+Math.random()*4)*devicePixelRatio;parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,c,s:2.2*devicePixelRatio,tipo:"f"})}SOM.estouro()}
+function confete(n=160){tamFX();for(let i=0;i<n;i++)parts.push({x:Math.random()*FX.width,y:-20-Math.random()*FX.height*.5,vx:(Math.random()-.5)*2,vy:(2+Math.random()*3)*devicePixelRatio,l:1,c:CORESFX[Math.random()*CORESFX.length|0],s:(5+Math.random()*5)*devicePixelRatio,r:Math.random()*6,tipo:"c"});loopFX(4000)}
 function fogos(ms=3000){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;tamFX();const fim=performance.now()+ms;(function lanca(){if(performance.now()>fim)return;explode(FX.width*(.15+Math.random()*.7),FX.height*(.15+Math.random()*.45));setTimeout(lanca,260+Math.random()*300)})();loopFX(ms+2500)}
 function loopFX(ms){fxAte=Math.max(fxAte,performance.now()+ms);if(fxOn)return;fxOn=true;(function f(){fxc.clearRect(0,0,FX.width,FX.height);parts=parts.filter(p=>p.l>0&&p.y<FX.height+40);for(const p of parts){if(p.tipo==="f"){p.vx*=.97;p.vy=p.vy*.97+.06*devicePixelRatio;p.l-=.012;fxc.globalAlpha=Math.max(0,p.l);fxc.fillStyle=p.c;fxc.beginPath();fxc.arc(p.x,p.y,p.s,0,7);fxc.fill()}else{p.r+=.15;p.vx+=Math.sin(p.r)*.05;fxc.globalAlpha=1;fxc.save();fxc.translate(p.x,p.y);fxc.rotate(p.r);fxc.fillStyle=p.c;fxc.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);fxc.restore()}p.x+=p.vx;p.y+=p.vy}fxc.globalAlpha=1;if(performance.now()<fxAte||parts.length)requestAnimationFrame(f);else{fxOn=false;fxc.clearRect(0,0,FX.width,FX.height)}})()}
 (function(){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;const n=document.getElementById("neve");let h="";for(let i=0;i<28;i++){h+=`<i style="left:${Math.random()*100}%;font-size:${.6+Math.random()*1.2}cqw;animation-duration:${9+Math.random()*12}s;animation-delay:-${Math.random()*20}s">❄</i>`}n.innerHTML=h})();
@@ -497,9 +624,10 @@ async function chamar(){
   clearInterval(tick);done=true;res.hidden=true;again.hidden=true;
   chamada.hidden=false;pscan.hidden=false;pok.hidden=true;
   chst.className="ch-status";chst.innerHTML='<span class="dot"></span>Aguardando o celular d'+artigo(JOG)+' '+JOG+'…';
-  chmsg.textContent=JOG+", pega o celular e aponte a câmera pro QR code.";
+  chmsg.textContent="Passa o tablet pr"+(artigo(JOG)==="a"?"a ":"o ")+JOG+"!";
+  const nomeJogo={familia:"Quiz da Família",milhao:"Show do Milhão"}[JOGO]||"";document.getElementById("chjogo").textContent=nomeJogo+(MODO==="livre"?" · modo livre":"");document.getElementById("qjogo").textContent=nomeJogo;
   SOM.sorteio();
-  await fala("Atenção! É a vez d"+artigo(JOG)+" "+JOG+"! Pega o celular e lê o QR code na tela.","chamada_"+SLUG[JOG]);
+  await fala("Atenção! É a vez d"+artigo(JOG)+" "+JOG+"! Passa o tablet!","chamada_"+SLUG[JOG]);
 }
 async function conectou(){
   if(chamada.hidden)return;RT.estado("conectado");
@@ -516,7 +644,7 @@ async function conectou(){
 document.getElementById("scanbtn").onclick=conectou;
 document.getElementById("pular").onclick=conectou;
 document.getElementById("games").addEventListener("click",e=>{const b=e.target.closest(".game");if(!b)return;const g=+b.dataset.g;
-  if(g===3){abreMilhao()}else if(g===0){show("quiz")}else{paraVoz();toast("🎄 Em preparação! 🎄");fala("Calma, família! Essa brincadeira ainda está sendo preparada. Em breve!","em_breve")}});
+  if(g===2){abreMilhao()}else if(g===0){JOGO="familia";show("quiz")}else{paraVoz();toast("🎄 Em preparação! 🎄");fala("Calma, família! Essa brincadeira ainda está sendo preparada. Em breve!","em_breve")}});
 function show(v){if(v!=="home"){const m=document.getElementById("milhao");if(m&&!m.hidden){m.hidden=true;paraTema()}}
   tabs.forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));
   ["home","times","quiz"].forEach(x=>document.getElementById("v-"+x).hidden=x!==v);
@@ -536,53 +664,66 @@ const RT=(function(){
   const rnd=n=>Array.from(crypto.getRandomValues(new Uint8Array(n)),b=>"abcdefghijkmnpqrstuvwxyz23456789"[b%32]).join("");
   let sala=null;try{sala=localStorage.getItem("natal26sala")}catch(e){}
   if(!sala){sala="gtnatal26-"+rnd(14);try{localStorage.setItem("natal26sala",sala)}catch(e){}}
-  let token=null,ultimo=null,es=null;
+  let token=null,ultimo=null,es=null;const ctrls=new Set();
   const pub=(topico,obj)=>{if(!PROD)return Promise.resolve();return fetch(API+topico,{method:"POST",body:JSON.stringify(obj)}).catch(()=>{})};
   function escuta(topico,cb){const e=new EventSource(API+topico+"/sse");e.onmessage=ev=>{try{const m=JSON.parse(ev.data);if(m.event!=="message")return;cb(JSON.parse(m.message))}catch(x){}};return e}
   function urlCelular(){return location.origin+location.pathname+"?c="+sala+"."+token}
-  function base(){return{token,jog:JOG,art:artigo(JOG),foto:FOTO[JOG]?new URL(FOTO[JOG],location.href).href:"",perg:PERG,alts:A.map(x=>x[1])}}
+  function urlControle(){return location.origin+location.pathname+"?c="+sala+".ctrl"}
+  function base(){return{token,jog:JOG,art:artigo(JOG),foto:FOTO[JOG]?new URL(FOTO[JOG],location.href).href:"",perg:PERG,alts:A.map(x=>x[1]),pulos:pulosRest(JOG)}}
   return{
     sala,
     iniciaTV(){if(!PROD||es)return;es=escuta(sala+"-tv",m=>{
+      if(m.t==="oi"){ctrls.add(m.id);const pn=document.getElementById("pareia-n");if(pn)pn.textContent=ctrls.size+(ctrls.size===1?" controle conectado ✅":" controles conectados ✅");if(ultimo)pub(sala,ultimo);return}
       if(m.token!==token)return;
       if(m.t==="conectou"){if(!chamada.hidden)conectou();else if(ultimo)pub(sala,ultimo)}
       else if(m.t==="resp"&&!done)answer(m.i);
+      else if(m.t==="pular")pular();
     })},
     novaChamada(){token=rnd(6);const u=PROD?urlCelular():URL_CELULAR;desenhaQR("qrbig",u);desenhaQR("qr",u);this.estado("chamada")},
     estado(fase,extra){ultimo=Object.assign(base(),{fase},extra||{});pub(sala,ultimo)},
-    pub,escuta
+    pub,escuta,urlControle
   };
 })();
 if(PROD&&!/[?&]c=/.test(location.search)){document.body.classList.add("prod");RT.iniciaTV()}
 
-/* ===== TELA DO CELULAR (quem lê o QR cai aqui) ===== */
+/* ===== TELA DO CELULAR / TABLET (controle) ===== */
 (function(){
   const m=location.search.match(/[?&]c=([a-z0-9-]+)\.([a-z0-9]+)/);
   if(!m&&location.hash!=="#celular")return;
   document.body.classList.add("modo-celular");document.getElementById("phbox").hidden=false;
-  const pscanE=document.getElementById("pscan"),pokE=document.getElementById("pok"),cntE=document.getElementById("cnt"),pq=document.querySelector(".phs .pq");
+  const pscanE=document.getElementById("pscan"),pokE=document.getElementById("pok"),cntE=document.getElementById("cnt"),pq=document.querySelector(".phs .pq"),soueu=document.getElementById("soueu"),pul=document.getElementById("pularq");
   pscanE.hidden=true;pokE.hidden=false;
   const msgOk=document.querySelector(".pok p"),tit=document.querySelector(".pok b");
   if(!m){tit.textContent="QR lido!";cntE.textContent="✅";msgOk.innerHTML="Esta é só a prévia.<br>No site de verdade, aqui aparecem as respostas.";return}
-  const sala=m[1],tok=m[2];let meuToken=tok,fase="";
-  tit.textContent="Conectando…";cntE.textContent="📡";msgOk.textContent="Segura aí um segundinho.";
-  const enviar=o=>fetch("https://ntfy.sh/"+sala+"-tv",{method:"POST",body:JSON.stringify(Object.assign({token:meuToken},o))}).catch(()=>{});
-  function desenha(e){
-    if(e.token!==meuToken){if(fase){pokE.hidden=false;tit.textContent="Vez encerrada";cntE.textContent="🎄";msgOk.innerHTML="Essa vez já passou.<br>Quando for sua vez de novo, leia o novo QR code na TV."}return}
-    fase=e.fase;
+  const sala=m[1],tok=m[2],CTRL=tok==="ctrl";let meuToken=CTRL?"":tok,fase="",ultimoTok="";
+  const myId=Math.random().toString(36).slice(2,8);
+  tit.textContent=CTRL?"Controle conectado!":"Conectando…";cntE.textContent=CTRL?"🎮":"📡";msgOk.innerHTML=CTRL?"Deixe este tablet com a galera.<br>Na vez de cada um, a foto aparece aqui.":"Segura aí um segundinho.";
+  const enviar=o=>fetch("https://ntfy.sh/"+sala+"-tv",{method:"POST",body:JSON.stringify(Object.assign({token:meuToken,id:myId},o))}).catch(()=>{});
+  function topo(e){
     document.querySelectorAll(".nomejog").forEach(x=>x.textContent=x.tagName==="B"?e.jog.toUpperCase():e.jog);
-    ["pav"].forEach(id=>{const el=document.getElementById(id);el.style.background=e.foto?`center/cover url(${e.foto})`:"var(--gold)";el.textContent=""});
+    const el=document.getElementById("pav");el.style.background=e.foto?`center/cover url(${e.foto})`:"var(--gold)";el.textContent="";
     document.getElementById("okav").style.backgroundImage=e.foto?`url(${e.foto})`:"none";
-    if(e.fase==="chamada"||e.fase==="conectado"){pokE.hidden=false;tit.textContent=e.art==="a"?"Conectada!":"Conectado!";cntE.textContent="🎄";msgOk.innerHTML=`Você é ${e.art==="a"?"a":"o"} <strong>${e.jog}</strong>.<br>Olha pra TV, a pergunta já vai começar!`;if(navigator.vibrate)try{navigator.vibrate(120)}catch(x){}return}
+  }
+  soueu.onclick=()=>{soueu.hidden=true;tit.textContent="Bora!";msgOk.innerHTML="Olha pra TV, a pergunta já vai começar!";enviar({t:"conectou"});if(navigator.vibrate)try{navigator.vibrate(120)}catch(x){}};
+  pul.onclick=()=>{if(fase!=="valendo")return;fase="enviado";pul.hidden=true;pb.querySelectorAll("button").forEach(x=>x.disabled=true);pmsg.textContent="⏭ Pulou! Lá vem outra…";enviar({t:"pular"})};
+  function desenha(e){
+    if(CTRL&&e.fase==="chamada"&&e.token!==ultimoTok){ultimoTok=e.token;meuToken=e.token;fase="chamada";topo(e);pokE.hidden=false;pul.hidden=true;
+      tit.textContent=`Vez d${e.art} ${e.jog}!`;cntE.textContent="🎄";msgOk.innerHTML=`Passa o tablet pr${e.art==="a"?"a":"o"} <strong>${e.jog}</strong>.`;soueu.hidden=false;soueu.textContent=`🙋 Sou ${e.art==="a"?"eu":"eu"}, bora!`;if(navigator.vibrate)try{navigator.vibrate([100,80,100])}catch(x){}return}
+    if(e.token!==meuToken){if(!CTRL&&fase){pokE.hidden=false;soueu.hidden=true;pul.hidden=true;tit.textContent="Vez encerrada";cntE.textContent="🎄";msgOk.innerHTML="Essa vez já passou.<br>Quando for sua vez de novo, leia o novo QR code na TV."}return}
+    fase=e.fase;topo(e);
+    if(e.fase==="chamada"){if(CTRL)return;pokE.hidden=false;tit.textContent=e.art==="a"?"Conectada!":"Conectado!";cntE.textContent="🎄";msgOk.innerHTML=`Você é ${e.art==="a"?"a":"o"} <strong>${e.jog}</strong>.<br>Olha pra TV, a pergunta já vai começar!`;return}
+    if(e.fase==="conectado"){pokE.hidden=false;soueu.hidden=true;tit.textContent="Bora!";cntE.textContent="🎄";msgOk.innerHTML="Olha pra TV, a pergunta já vai começar!";if(navigator.vibrate)try{navigator.vibrate(120)}catch(x){}return}
     pokE.hidden=true;pq.textContent=e.perg;
-    pb.innerHTML=e.alts.map((t,i)=>`<button style="--c:${A[i][2]}" data-i="${i}" ${e.fase==="valendo"?"":"disabled"}><span class="k">${A[i][0]}</span>${t}</button>`).join("");
-    pb.querySelectorAll("button").forEach(b=>b.onclick=()=>{if(fase!=="valendo")return;fase="enviado";pb.querySelectorAll("button").forEach(x=>{x.disabled=true});b.classList.add("sel");pmsg.textContent="Resposta enviada! Olha a TV 👀";enviar({t:"resp",i:+b.dataset.i});if(navigator.vibrate)try{navigator.vibrate(60)}catch(x){}});
+    pb.innerHTML=e.alts.map((t,i)=>`<button style="--c:${CORES[i]}" data-i="${i}" ${e.fase==="valendo"?"":"disabled"}><span class="k">${LET[i]}</span>${t}</button>`).join("");
+    pb.querySelectorAll("button").forEach(b=>b.onclick=()=>{if(fase!=="valendo")return;fase="enviado";pul.hidden=true;pb.querySelectorAll("button").forEach(x=>{x.disabled=true});b.classList.add("sel");pmsg.textContent="Resposta enviada! Olha a TV 👀";enviar({t:"resp",i:+b.dataset.i});if(navigator.vibrate)try{navigator.vibrate(60)}catch(x){}});
+    pul.hidden=true;
     if(e.fase==="lendo")pmsg.textContent="🔊 Escuta a pergunta na TV…";
-    if(e.fase==="valendo"){pmsg.textContent="VALENDO! Toque na resposta";if(navigator.vibrate)try{navigator.vibrate([80,60,80])}catch(x){}}
-    if(e.fase==="resultado"){const bs=[...pb.children];bs.forEach((b,j)=>{b.disabled=true;b.style.opacity=j===e.certa?1:.3;if(j===e.i)b.classList.add("sel")});pmsg.textContent=e.ok?"🎉 ACERTOU! +100 pontos":(e.i<0?"⏰ Tempo esgotado!":"😬 Não foi dessa vez!");if(navigator.vibrate)try{navigator.vibrate(e.ok?[80,40,80,40,200]:[400])}catch(x){}}
+    if(e.fase==="valendo"){pmsg.textContent="VALENDO! Toque na resposta";if(e.pulos>0){pul.hidden=false;pul.disabled=false;pul.textContent="⏭ Pular pergunta ("+e.pulos+")"}if(navigator.vibrate)try{navigator.vibrate([80,60,80])}catch(x){}}
+    if(e.fase==="resultado"){const bs=[...pb.children];bs.forEach((b,j)=>{b.disabled=true;b.style.opacity=j===e.certa?1:.3;if(j===e.i)b.classList.add("sel")});pmsg.textContent=e.ok?"🎉 ACERTOU!":(e.i<0?"⏰ Tempo esgotado!":"😬 Não foi dessa vez!");if(navigator.vibrate)try{navigator.vibrate(e.ok?[80,40,80,40,200]:[400])}catch(x){}}
   }
   RT.escuta(sala,desenha);
-  setTimeout(()=>enviar({t:"conectou"}),600);setTimeout(()=>{if(!fase)enviar({t:"conectou"})},3500);
+  if(CTRL){setTimeout(()=>enviar({t:"oi"}),600);setInterval(()=>enviar({t:"oi"}),60000)}
+  else{setTimeout(()=>enviar({t:"conectou"}),600);setTimeout(()=>{if(!fase)enviar({t:"conectou"})},3500)}
 })();
 
 })();

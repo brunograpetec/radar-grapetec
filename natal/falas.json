@@ -1541,6 +1541,846 @@
   {
    "id": "campeao_familia_otto",
    "texto": "E o grande campeão do Quiz da Família é... Otto!"
+  },
+  {
+   "id": "rg_q1",
+   "texto": "Funciona assim: cada um joga na sua vez. Quando a sua foto aparecer na TV, pega o tablet e aperta: Sou eu!"
+  },
+  {
+   "id": "rg_q2",
+   "texto": "As perguntas são sempre sobre a família do outro lado. Quem é da família do Bruno responde sobre a família da Dani. E quem é da família da Dani responde sobre a família do Bruno!"
+  },
+  {
+   "id": "rg_q3",
+   "texto": "O narrador lê a pergunta e as respostas. Aí começa a valer: são quarenta e cinco segundos pra escolher. Acertou, ganha cem pontos!"
+  },
+  {
+   "id": "rg_q4",
+   "texto": "Não faz ideia da resposta? Você pode pular a pergunta. Mas é uma vez só no jogo inteiro, então guarda pra hora certa!"
+  },
+  {
+   "id": "rg_q5",
+   "texto": "E tem VAR! Achou que a pergunta foi injusta? Chama o VAR! O apresentador revisa o lance e pode anular a pergunta, ou validar o ponto."
+  },
+  {
+   "id": "rg_q6",
+   "texto": "São três rodadas, e todo mundo joga em cada uma. No fim de cada rodada aparece a classificação. E no final, vale troféu! Bora!"
+  },
+  {
+   "id": "rg_m1",
+   "texto": "Na mímica, cada um tem a sua vez. A palavra aparece só no tablet. Não deixa ninguém espiar!"
+  },
+  {
+   "id": "rg_m2",
+   "texto": "Você tem um minuto pra fazer a família adivinhar só com gestos. Não pode falar, não pode fazer som, e não pode apontar pras coisas!"
+  },
+  {
+   "id": "rg_m3",
+   "texto": "Todo mundo pode chutar, é só gritar a resposta! E a categoria aparece na TV pra dar uma ajudinha."
+  },
+  {
+   "id": "rg_m4",
+   "texto": "Acertaram? Aperta Acertaram no tablet e escolhe quem foi. Quem fez a mímica ganha cem pontos, e quem acertou ganha cinquenta!"
+  },
+  {
+   "id": "rg_m5",
+   "texto": "Palavra difícil demais? Dá pra trocar uma vez na sua vez. Mas atenção: o tempo continua correndo!"
+  },
+  {
+   "id": "rg_m6",
+   "texto": "Cada um faz uma mímica. Capricha nos gestos, e boa sorte!"
+  },
+  {
+   "id": "fim_mimica",
+   "texto": "Fim da Mímica! Que show de gestos!"
+  },
+  {
+   "id": "mim_palavra_tablet",
+   "texto": "A palavra está no tablet. Só quem vai fazer a mímica pode ver!"
+  },
+  {
+   "id": "mim_comeca",
+   "texto": "Valendo! Um minuto! Sem falar, hein!"
+  },
+  {
+   "id": "mim_trocou_tempo",
+   "texto": "Palavra trocada! O tempo continua correndo!"
+  },
+  {
+   "id": "mim_trocou",
+   "texto": "Palavra trocada!"
+  },
+  {
+   "id": "mim_acertou",
+   "texto": "Acertaram! Quem foi que acertou?"
+  },
+  {
+   "id": "mim_pontos",
+   "texto": "Cem pontos pro mímico e cinquenta pra quem acertou!"
+  },
+  {
+   "id": "mim_boa",
+   "texto": "Boa! Mandaram bem!"
+  },
+  {
+   "id": "mim_tempo",
+   "texto": "Acabou o tempo! Ninguém acertou."
+  },
+  {
+   "id": "rg_bora",
+   "texto": "Entenderam? Então bora jogar!"
+  },
+  {
+   "id": "trans_mimica",
+   "texto": "Fim do Quiz da Família! Agora prepara o corpo, porque chegou a hora da Mímica!"
+  },
+  {
+   "id": "m_fil_o_rei_leao",
+   "texto": "A palavra era: O Rei Leão."
+  },
+  {
+   "id": "m_fil_frozen",
+   "texto": "A palavra era: Frozen."
+  },
+  {
+   "id": "m_fil_homem_aranha",
+   "texto": "A palavra era: Homem-Aranha."
+  },
+  {
+   "id": "m_fil_shrek",
+   "texto": "A palavra era: Shrek."
+  },
+  {
+   "id": "m_fil_procurando_nemo",
+   "texto": "A palavra era: Procurando Nemo."
+  },
+  {
+   "id": "m_fil_toy_story",
+   "texto": "A palavra era: Toy Story."
+  },
+  {
+   "id": "m_fil_batman",
+   "texto": "A palavra era: Batman."
+  },
+  {
+   "id": "m_fil_carros",
+   "texto": "A palavra era: Carros."
+  },
+  {
+   "id": "m_fil_titanic",
+   "texto": "A palavra era: Titanic."
+  },
+  {
+   "id": "m_fil_harry_potter",
+   "texto": "A palavra era: Harry Potter."
+  },
+  {
+   "id": "m_fil_esqueceram_de_mim",
+   "texto": "A palavra era: Esqueceram de Mim."
+  },
+  {
+   "id": "m_fil_o_grinch",
+   "texto": "A palavra era: O Grinch."
+  },
+  {
+   "id": "m_fil_tubarao",
+   "texto": "A palavra era: Tubarão."
+  },
+  {
+   "id": "m_fil_star_wars",
+   "texto": "A palavra era: Star Wars."
+  },
+  {
+   "id": "m_fil_jurassic_park",
+   "texto": "A palavra era: Jurassic Park."
+  },
+  {
+   "id": "m_fil_karate_kid",
+   "texto": "A palavra era: Karatê Kid."
+  },
+  {
+   "id": "m_fil_piratas_do_caribe",
+   "texto": "A palavra era: Piratas do Caribe."
+  },
+  {
+   "id": "m_fil_divertida_mente",
+   "texto": "A palavra era: Divertida Mente."
+  },
+  {
+   "id": "m_fil_velozes_e_furiosos",
+   "texto": "A palavra era: Velozes e Furiosos."
+  },
+  {
+   "id": "m_fil_avatar",
+   "texto": "A palavra era: Avatar."
+  },
+  {
+   "id": "m_fil_matrix",
+   "texto": "A palavra era: Matrix."
+  },
+  {
+   "id": "m_fil_rocky_um_lutador",
+   "texto": "A palavra era: Rocky, um lutador."
+  },
+  {
+   "id": "m_fil_o_poderoso_chefao",
+   "texto": "A palavra era: O Poderoso Chefão."
+  },
+  {
+   "id": "m_fil_missao_impossivel",
+   "texto": "A palavra era: Missão Impossível."
+  },
+  {
+   "id": "m_fil_de_volta_para_o_futuro",
+   "texto": "A palavra era: De Volta para o Futuro."
+  },
+  {
+   "id": "m_fil_o_magico_de_oz",
+   "texto": "A palavra era: O Mágico de Oz."
+  },
+  {
+   "id": "m_ani_elefante",
+   "texto": "A palavra era: Elefante."
+  },
+  {
+   "id": "m_ani_macaco",
+   "texto": "A palavra era: Macaco."
+  },
+  {
+   "id": "m_ani_canguru",
+   "texto": "A palavra era: Canguru."
+  },
+  {
+   "id": "m_ani_girafa",
+   "texto": "A palavra era: Girafa."
+  },
+  {
+   "id": "m_ani_pinguim",
+   "texto": "A palavra era: Pinguim."
+  },
+  {
+   "id": "m_ani_cobra",
+   "texto": "A palavra era: Cobra."
+  },
+  {
+   "id": "m_ani_tartaruga",
+   "texto": "A palavra era: Tartaruga."
+  },
+  {
+   "id": "m_ani_caranguejo",
+   "texto": "A palavra era: Caranguejo."
+  },
+  {
+   "id": "m_ani_galinha",
+   "texto": "A palavra era: Galinha."
+  },
+  {
+   "id": "m_ani_jacare",
+   "texto": "A palavra era: Jacaré."
+  },
+  {
+   "id": "m_ani_cachorro",
+   "texto": "A palavra era: Cachorro."
+  },
+  {
+   "id": "m_ani_gato",
+   "texto": "A palavra era: Gato."
+  },
+  {
+   "id": "m_ani_polvo",
+   "texto": "A palavra era: Polvo."
+  },
+  {
+   "id": "m_ani_bicho_preguica",
+   "texto": "A palavra era: Bicho-preguiça."
+  },
+  {
+   "id": "m_ani_flamingo",
+   "texto": "A palavra era: Flamingo."
+  },
+  {
+   "id": "m_ani_coruja",
+   "texto": "A palavra era: Coruja."
+  },
+  {
+   "id": "m_ani_morcego",
+   "texto": "A palavra era: Morcego."
+  },
+  {
+   "id": "m_ani_pavao",
+   "texto": "A palavra era: Pavão."
+  },
+  {
+   "id": "m_ani_foca",
+   "texto": "A palavra era: Foca."
+  },
+  {
+   "id": "m_ani_camaleao",
+   "texto": "A palavra era: Camaleão."
+  },
+  {
+   "id": "m_ani_tamandua",
+   "texto": "A palavra era: Tamanduá."
+  },
+  {
+   "id": "m_ani_avestruz",
+   "texto": "A palavra era: Avestruz."
+  },
+  {
+   "id": "m_ani_cavalo_marinho",
+   "texto": "A palavra era: Cavalo-marinho."
+  },
+  {
+   "id": "m_pro_bombeiro",
+   "texto": "A palavra era: Bombeiro."
+  },
+  {
+   "id": "m_pro_dentista",
+   "texto": "A palavra era: Dentista."
+  },
+  {
+   "id": "m_pro_goleiro",
+   "texto": "A palavra era: Goleiro."
+  },
+  {
+   "id": "m_pro_cabeleireiro",
+   "texto": "A palavra era: Cabeleireiro."
+  },
+  {
+   "id": "m_pro_magico",
+   "texto": "A palavra era: Mágico."
+  },
+  {
+   "id": "m_pro_astronauta",
+   "texto": "A palavra era: Astronauta."
+  },
+  {
+   "id": "m_pro_garcom",
+   "texto": "A palavra era: Garçom."
+  },
+  {
+   "id": "m_pro_piloto_de_aviao",
+   "texto": "A palavra era: Piloto de avião."
+  },
+  {
+   "id": "m_pro_fotografo",
+   "texto": "A palavra era: Fotógrafo."
+  },
+  {
+   "id": "m_pro_pescador",
+   "texto": "A palavra era: Pescador."
+  },
+  {
+   "id": "m_pro_comissaria_de_bordo",
+   "texto": "A palavra era: Comissária de bordo."
+  },
+  {
+   "id": "m_pro_maestro",
+   "texto": "A palavra era: Maestro."
+  },
+  {
+   "id": "m_pro_salva_vidas",
+   "texto": "A palavra era: Salva-vidas."
+  },
+  {
+   "id": "m_pro_carteiro",
+   "texto": "A palavra era: Carteiro."
+  },
+  {
+   "id": "m_pro_dj",
+   "texto": "A palavra era: DJ."
+  },
+  {
+   "id": "m_pro_personal_trainer",
+   "texto": "A palavra era: Personal trainer."
+  },
+  {
+   "id": "m_pro_guarda_de_transito",
+   "texto": "A palavra era: Guarda de trânsito."
+  },
+  {
+   "id": "m_pro_padeiro",
+   "texto": "A palavra era: Padeiro."
+  },
+  {
+   "id": "m_pro_cirurgiao",
+   "texto": "A palavra era: Cirurgião."
+  },
+  {
+   "id": "m_pro_arbitro_de_futebol",
+   "texto": "A palavra era: Árbitro de futebol."
+  },
+  {
+   "id": "m_pro_jardineiro",
+   "texto": "A palavra era: Jardineiro."
+  },
+  {
+   "id": "m_pro_mimico",
+   "texto": "A palavra era: Mímico."
+  },
+  {
+   "id": "m_pro_escultor",
+   "texto": "A palavra era: Escultor."
+  },
+  {
+   "id": "m_pro_domador_de_leao",
+   "texto": "A palavra era: Domador de leão."
+  },
+  {
+   "id": "m_aca_escovar_os_dentes",
+   "texto": "A palavra era: Escovar os dentes."
+  },
+  {
+   "id": "m_aca_andar_de_bicicleta",
+   "texto": "A palavra era: Andar de bicicleta."
+  },
+  {
+   "id": "m_aca_nadar",
+   "texto": "A palavra era: Nadar."
+  },
+  {
+   "id": "m_aca_pescar",
+   "texto": "A palavra era: Pescar."
+  },
+  {
+   "id": "m_aca_tirar_selfie",
+   "texto": "A palavra era: Tirar selfie."
+  },
+  {
+   "id": "m_aca_fazer_churrasco",
+   "texto": "A palavra era: Fazer churrasco."
+  },
+  {
+   "id": "m_aca_surfar",
+   "texto": "A palavra era: Surfar."
+  },
+  {
+   "id": "m_aca_pular_corda",
+   "texto": "A palavra era: Pular corda."
+  },
+  {
+   "id": "m_aca_lavar_louca",
+   "texto": "A palavra era: Lavar louça."
+  },
+  {
+   "id": "m_aca_dirigir",
+   "texto": "A palavra era: Dirigir."
+  },
+  {
+   "id": "m_aca_jogar_videogame",
+   "texto": "A palavra era: Jogar videogame."
+  },
+  {
+   "id": "m_aca_andar_de_skate",
+   "texto": "A palavra era: Andar de skate."
+  },
+  {
+   "id": "m_aca_tocar_bateria",
+   "texto": "A palavra era: Tocar bateria."
+  },
+  {
+   "id": "m_aca_tocar_violao",
+   "texto": "A palavra era: Tocar violão."
+  },
+  {
+   "id": "m_aca_levantar_peso",
+   "texto": "A palavra era: Levantar peso."
+  },
+  {
+   "id": "m_aca_trocar_fralda",
+   "texto": "A palavra era: Trocar fralda."
+  },
+  {
+   "id": "m_aca_passar_roupa",
+   "texto": "A palavra era: Passar roupa."
+  },
+  {
+   "id": "m_aca_montar_a_arvore_de_natal",
+   "texto": "A palavra era: Montar a árvore de Natal."
+  },
+  {
+   "id": "m_aca_embrulhar_presente",
+   "texto": "A palavra era: Embrulhar presente."
+  },
+  {
+   "id": "m_aca_escalar_montanha",
+   "texto": "A palavra era: Escalar montanha."
+  },
+  {
+   "id": "m_aca_remar",
+   "texto": "A palavra era: Remar."
+  },
+  {
+   "id": "m_aca_fazer_jiu_jitsu",
+   "texto": "A palavra era: Fazer jiu-jitsu."
+  },
+  {
+   "id": "m_aca_dancar_funk",
+   "texto": "A palavra era: Dançar funk."
+  },
+  {
+   "id": "m_aca_fazer_bolo",
+   "texto": "A palavra era: Fazer bolo."
+  },
+  {
+   "id": "m_aca_pedalar_na_bicicleta_erg",
+   "texto": "A palavra era: Pedalar na bicicleta ergométrica."
+  },
+  {
+   "id": "m_aca_trocar_pneu",
+   "texto": "A palavra era: Trocar pneu."
+  },
+  {
+   "id": "m_aca_tricotar",
+   "texto": "A palavra era: Tricotar."
+  },
+  {
+   "id": "m_aca_ordenhar_uma_vaca",
+   "texto": "A palavra era: Ordenhar uma vaca."
+  },
+  {
+   "id": "m_aca_dormir_no_sofa_vendo_tv",
+   "texto": "A palavra era: Dormir no sofá vendo TV."
+  },
+  {
+   "id": "m_aca_pagar_uma_conta_no_caixa",
+   "texto": "A palavra era: Pagar uma conta no caixa."
+  },
+  {
+   "id": "m_nat_papai_noel",
+   "texto": "A palavra era: Papai Noel."
+  },
+  {
+   "id": "m_nat_boneco_de_neve",
+   "texto": "A palavra era: Boneco de neve."
+  },
+  {
+   "id": "m_nat_rena",
+   "texto": "A palavra era: Rena."
+  },
+  {
+   "id": "m_nat_presente",
+   "texto": "A palavra era: Presente."
+  },
+  {
+   "id": "m_nat_arvore_de_natal",
+   "texto": "A palavra era: Árvore de Natal."
+  },
+  {
+   "id": "m_nat_amigo_oculto",
+   "texto": "A palavra era: Amigo oculto."
+  },
+  {
+   "id": "m_nat_pisca_pisca",
+   "texto": "A palavra era: Pisca-pisca."
+  },
+  {
+   "id": "m_nat_ceia_de_natal",
+   "texto": "A palavra era: Ceia de Natal."
+  },
+  {
+   "id": "m_nat_rabanada",
+   "texto": "A palavra era: Rabanada."
+  },
+  {
+   "id": "m_nat_panetone",
+   "texto": "A palavra era: Panetone."
+  },
+  {
+   "id": "m_nat_peru_de_natal",
+   "texto": "A palavra era: Peru de Natal."
+  },
+  {
+   "id": "m_nat_treno",
+   "texto": "A palavra era: Trenó."
+  },
+  {
+   "id": "m_nat_chamine",
+   "texto": "A palavra era: Chaminé."
+  },
+  {
+   "id": "m_nat_duende",
+   "texto": "A palavra era: Duende."
+  },
+  {
+   "id": "m_nat_sino",
+   "texto": "A palavra era: Sino."
+  },
+  {
+   "id": "m_nat_meia_de_natal",
+   "texto": "A palavra era: Meia de Natal."
+  },
+  {
+   "id": "m_nat_guirlanda",
+   "texto": "A palavra era: Guirlanda."
+  },
+  {
+   "id": "m_nat_fogos_de_ano_novo",
+   "texto": "A palavra era: Fogos de Ano Novo."
+  },
+  {
+   "id": "m_nat_pular_sete_ondas",
+   "texto": "A palavra era: Pular sete ondas."
+  },
+  {
+   "id": "m_nat_comer_uva_no_ano_novo",
+   "texto": "A palavra era: Comer uva no Ano Novo."
+  },
+  {
+   "id": "m_esp_penalti",
+   "texto": "A palavra era: Pênalti."
+  },
+  {
+   "id": "m_esp_volei",
+   "texto": "A palavra era: Vôlei."
+  },
+  {
+   "id": "m_esp_tenis",
+   "texto": "A palavra era: Tênis."
+  },
+  {
+   "id": "m_esp_basquete",
+   "texto": "A palavra era: Basquete."
+  },
+  {
+   "id": "m_esp_boxe",
+   "texto": "A palavra era: Boxe."
+  },
+  {
+   "id": "m_esp_natacao",
+   "texto": "A palavra era: Natação."
+  },
+  {
+   "id": "m_esp_futebol",
+   "texto": "A palavra era: Futebol."
+  },
+  {
+   "id": "m_esp_golfe",
+   "texto": "A palavra era: Golfe."
+  },
+  {
+   "id": "m_esp_ciclismo",
+   "texto": "A palavra era: Ciclismo."
+  },
+  {
+   "id": "m_esp_maratona",
+   "texto": "A palavra era: Maratona."
+  },
+  {
+   "id": "m_esp_sinuca",
+   "texto": "A palavra era: Sinuca."
+  },
+  {
+   "id": "m_esp_boliche",
+   "texto": "A palavra era: Boliche."
+  },
+  {
+   "id": "m_esp_patinacao_no_gelo",
+   "texto": "A palavra era: Patinação no gelo."
+  },
+  {
+   "id": "m_esp_arco_e_flecha",
+   "texto": "A palavra era: Arco e flecha."
+  },
+  {
+   "id": "m_esp_futevolei",
+   "texto": "A palavra era: Futevôlei."
+  },
+  {
+   "id": "m_esp_beach_tennis",
+   "texto": "A palavra era: Beach tennis."
+  },
+  {
+   "id": "m_esp_ginastica_olimpica",
+   "texto": "A palavra era: Ginástica olímpica."
+  },
+  {
+   "id": "m_esp_esgrima",
+   "texto": "A palavra era: Esgrima."
+  },
+  {
+   "id": "m_esp_polo_aquatico",
+   "texto": "A palavra era: Polo aquático."
+  },
+  {
+   "id": "m_esp_remo",
+   "texto": "A palavra era: Remo."
+  },
+  {
+   "id": "m_obj_guarda_chuva",
+   "texto": "A palavra era: Guarda-chuva."
+  },
+  {
+   "id": "m_obj_secador_de_cabelo",
+   "texto": "A palavra era: Secador de cabelo."
+  },
+  {
+   "id": "m_obj_controle_remoto",
+   "texto": "A palavra era: Controle remoto."
+  },
+  {
+   "id": "m_obj_aspirador_de_po",
+   "texto": "A palavra era: Aspirador de pó."
+  },
+  {
+   "id": "m_obj_ventilador",
+   "texto": "A palavra era: Ventilador."
+  },
+  {
+   "id": "m_obj_tesoura",
+   "texto": "A palavra era: Tesoura."
+  },
+  {
+   "id": "m_obj_martelo",
+   "texto": "A palavra era: Martelo."
+  },
+  {
+   "id": "m_obj_celular",
+   "texto": "A palavra era: Celular."
+  },
+  {
+   "id": "m_obj_oculos",
+   "texto": "A palavra era: Óculos."
+  },
+  {
+   "id": "m_obj_aviao",
+   "texto": "A palavra era: Avião."
+  },
+  {
+   "id": "m_obj_helicoptero",
+   "texto": "A palavra era: Helicóptero."
+  },
+  {
+   "id": "m_obj_montanha_russa",
+   "texto": "A palavra era: Montanha-russa."
+  },
+  {
+   "id": "m_obj_liquidificador",
+   "texto": "A palavra era: Liquidificador."
+  },
+  {
+   "id": "m_obj_maquina_de_lavar_louca",
+   "texto": "A palavra era: Máquina de lavar louça."
+  },
+  {
+   "id": "m_obj_escada",
+   "texto": "A palavra era: Escada."
+  },
+  {
+   "id": "m_obj_mala_de_viagem",
+   "texto": "A palavra era: Mala de viagem."
+  },
+  {
+   "id": "m_obj_relogio",
+   "texto": "A palavra era: Relógio."
+  },
+  {
+   "id": "m_obj_geladeira",
+   "texto": "A palavra era: Geladeira."
+  },
+  {
+   "id": "m_obj_elevador",
+   "texto": "A palavra era: Elevador."
+  },
+  {
+   "id": "m_obj_cadeira_de_rodinhas",
+   "texto": "A palavra era: Cadeira de rodinhas."
+  },
+  {
+   "id": "m_obj_saca_rolhas",
+   "texto": "A palavra era: Saca-rolhas."
+  },
+  {
+   "id": "m_obj_ferro_de_passar",
+   "texto": "A palavra era: Ferro de passar."
+  },
+  {
+   "id": "m_obj_ar_condicionado",
+   "texto": "A palavra era: Ar-condicionado."
+  },
+  {
+   "id": "m_obj_bomba_de_encher_pneu",
+   "texto": "A palavra era: Bomba de encher pneu."
+  },
+  {
+   "id": "m_per_pinoquio",
+   "texto": "A palavra era: Pinóquio."
+  },
+  {
+   "id": "m_per_bob_esponja",
+   "texto": "A palavra era: Bob Esponja."
+  },
+  {
+   "id": "m_per_branca_de_neve",
+   "texto": "A palavra era: Branca de Neve."
+  },
+  {
+   "id": "m_per_cinderela",
+   "texto": "A palavra era: Cinderela."
+  },
+  {
+   "id": "m_per_mulher_maravilha",
+   "texto": "A palavra era: Mulher-Maravilha."
+  },
+  {
+   "id": "m_per_hulk",
+   "texto": "A palavra era: Hulk."
+  },
+  {
+   "id": "m_per_chapeuzinho_vermelho",
+   "texto": "A palavra era: Chapeuzinho Vermelho."
+  },
+  {
+   "id": "m_per_super_mario",
+   "texto": "A palavra era: Super Mario."
+  },
+  {
+   "id": "m_per_pequena_sereia",
+   "texto": "A palavra era: Pequena Sereia."
+  },
+  {
+   "id": "m_per_chaves",
+   "texto": "A palavra era: Chaves."
+  },
+  {
+   "id": "m_per_saci",
+   "texto": "A palavra era: Saci."
+  },
+  {
+   "id": "m_per_capitao_gancho",
+   "texto": "A palavra era: Capitão Gancho."
+  },
+  {
+   "id": "m_per_zorro",
+   "texto": "A palavra era: Zorro."
+  },
+  {
+   "id": "m_per_tarzan",
+   "texto": "A palavra era: Tarzan."
+  },
+  {
+   "id": "m_per_peter_pan",
+   "texto": "A palavra era: Peter Pan."
+  },
+  {
+   "id": "m_per_dracula",
+   "texto": "A palavra era: Drácula."
+  },
+  {
+   "id": "m_per_sherlock_holmes",
+   "texto": "A palavra era: Sherlock Holmes."
+  },
+  {
+   "id": "m_per_robin_hood",
+   "texto": "A palavra era: Robin Hood."
+  },
+  {
+   "id": "m_per_dom_quixote",
+   "texto": "A palavra era: Dom Quixote."
+  },
+  {
+   "id": "m_per_medusa",
+   "texto": "A palavra era: Medusa."
   }
  ],
  "tom": "+4Hz"

@@ -259,6 +259,129 @@ body.modo-celular .phs .pq{font-size:1.15rem}
 .note{color:var(--muted);font-size:.85rem;margin:0;max-width:70ch}
 .again{font:500 .9rem var(--body);color:var(--bg);background:var(--snow);border:none;border-radius:999px;padding:8px 16px;cursor:pointer;margin-top:10px}
 @media (max-width:720px){.phbox{flex-basis:100%}}
+
+/* ===== MÍMICA ===== */
+body.jogo-mimica #v-quiz>.qhead,body.jogo-mimica #v-quiz>.question,body.jogo-mimica #v-quiz>.answers,body.jogo-mimica #v-quiz>.hostq,body.jogo-mimica #v-quiz>#result{display:none!important}
+.mimbox{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;align-items:center;gap:1.2cqw;padding:1.5cqw 3cqw 2cqw;background:radial-gradient(ellipse at 50% 40%,#3a1530,var(--bg) 75%)}
+.mimbox[hidden]{display:none!important}
+.mm-top{display:flex;align-items:center;gap:1.4cqw;width:100%}
+.mm-top small{display:block;font-size:1.1cqw;color:var(--muted);letter-spacing:.2em;text-transform:uppercase}
+.mm-top b{font:400 3cqw var(--display);color:var(--gold)}
+.mm-timer{margin-left:auto;width:9cqw;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font:400 4cqw var(--display);border:.5cqw solid var(--gold);font-variant-numeric:tabular-nums}
+.mm-timer.urg{border-color:var(--red);color:var(--red);animation:pulse .5s infinite}
+.mm-cat{font:400 2.4cqw var(--display);padding:.8cqw 3cqw;border-radius:999px;background:var(--red);color:#fff;box-shadow:0 .6cqw 2cqw #0008;animation:pop .5s}
+.mm-centro{flex:1;display:grid;place-items:center;width:100%;min-height:0}
+.mm-msg{text-align:center}.mm-shh{display:block;font-size:9cqw;line-height:1;animation:pula .8s infinite alternate}
+.mm-msg b{display:block;font:400 3.2cqw var(--display);margin-top:1cqw}.mm-msg p{font-size:1.8cqw;color:var(--muted);margin:.6cqw 0 0}
+.mm-bts{display:flex;gap:1.2cqw;flex-wrap:wrap;justify-content:center}
+.mm-bts .hb{font-size:1.4cqw}.mm-bts .hb.go{background:var(--gold);color:#1b1305;border-color:var(--gold);font-size:1.8cqw;padding:1cqw 2.6cqw}
+.mm-quem>b{display:block;text-align:center;font:400 3cqw var(--display);color:var(--gold);margin-bottom:1.2cqw}
+.mm-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1cqw}
+.mm-p{display:flex;flex-direction:column;align-items:center;gap:.4cqw;background:#ffffff10;border:.2cqw solid var(--line);border-radius:1.2cqw;padding:.8cqw 1.2cqw;color:var(--snow);font:600 1.3cqw var(--body);cursor:pointer}
+.mm-p:hover{border-color:var(--gold);transform:translateY(-.3cqw)}
+.mm-rev{text-align:center;animation:pop .6s}.mm-rev small{font:400 1.8cqw var(--display);letter-spacing:.3em;color:var(--muted)}
+.mm-rev b{display:block;font:400 7cqw var(--display);color:var(--snow);line-height:1.05;text-shadow:0 .5cqw 0 #0008}
+.mm-rev.ok b{color:var(--gold)}
+.mm-rev p{display:flex;gap:2.4cqw;justify-content:center;font:400 2.4cqw var(--display);margin:1.4cqw 0 0;color:var(--muted)}
+.mm-rev p span{color:#4ade80}
+.mm-espia{position:absolute;inset:0;z-index:14;display:grid;place-items:center;background:#000e;text-align:center}
+.mm-espia[hidden]{display:none!important}.mm-espia small{display:block;font:400 2cqw var(--display);color:var(--red)}
+.mm-espia b{display:block;font:400 7cqw var(--display);color:var(--gold);margin:2cqw 0}
+/* controle: mímica */
+.pbtns.mim{display:flex;flex-direction:column;gap:10px}
+.pbtns.mim .mword{font:400 2.1rem var(--display);color:var(--gold);text-align:center;padding:26px 12px;border:3px dashed var(--gold);border-radius:18px;line-height:1.1}
+.pbtns.mim .mword.ok{color:#4ade80;border-color:#4ade80}.pbtns.mim .mword.nok{color:var(--muted);border-color:var(--muted)}
+.pbtns.mim .mbtn{display:block;width:100%;min-height:58px;border:none;border-radius:14px;padding:12px;font:700 1.1rem var(--body);background:var(--panel2);color:var(--snow);cursor:pointer;justify-content:center;text-align:center}
+.pbtns.mim .mbtn.go{background:var(--gold);color:#1b1305;font-size:1.3rem;min-height:76px}
+.pbtns.mim .mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pbtns.mim .mp{display:flex;flex-direction:column;align-items:center;gap:4px;background:var(--panel2);border:2px solid var(--line);border-radius:14px;padding:8px 4px;color:var(--snow);font:600 .9rem var(--body);cursor:pointer;min-height:0}
+.pbtns.mim .mp i{width:56px;aspect-ratio:1;border-radius:50%;background:center/cover #333}
+/* ===== REGRAS ANIMADAS ===== */
+.regras{position:absolute;inset:0;z-index:13;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1.4cqw 2cqw 1.4cqw;gap:1cqw;background:radial-gradient(ellipse at 50% 35%,#1f5a3a,#0b1d16 75%);overflow:hidden}
+.regras[hidden]{display:none!important}
+.rg-top{text-align:center;line-height:1}.rg-top small{display:block;font:400 1.3cqw var(--display);letter-spacing:.3em;color:var(--red)}
+.rg-top b{display:block;font:400 3.8cqw var(--display);color:var(--gold);text-shadow:0 .4cqw 0 #8a5a00;animation:pop .5s}
+.rg-palco{position:relative;width:76cqw;height:31cqw;flex:none;border-radius:2cqw;background:#ffffff08;border:.2cqw solid #ffffff14;overflow:hidden}
+.rg-leg{margin:0;font:600 2.3cqw var(--body);text-align:center;max-width:78cqw;min-height:5.6cqw;animation:pop .5s}
+.rg-dots{display:flex;gap:.8cqw}.rg-dots i{width:1cqw;height:1cqw;border-radius:50%;background:#ffffff30;transition:.3s}.rg-dots i.on{background:var(--gold);transform:scale(1.4)}.rg-dots i.ok{background:var(--green)}
+.rg-bts{display:flex;gap:1.4cqw;align-items:center}.rg-bts .big.alt{font-size:1.1cqw;padding:.7cqw 1.6cqw}
+.rg-palco .boneco .nm{font-size:.9cqw}
+.rg-palco .boneco.doido .be,.rg-palco .boneco.doido .bd{animation-duration:.14s}
+.rg-bub{position:absolute;z-index:5;background:#fff;color:#111;border-radius:1.2cqw;padding:.5cqw 1.1cqw;font:400 1.5cqw var(--display);white-space:nowrap;box-shadow:0 .4cqw 1cqw #0007;animation:rgbub .5s both,rgbob 1.2s ease-in-out .5s infinite alternate}
+.rg-bub::after{content:"";position:absolute;left:1.2cqw;bottom:-.8cqw;border:.5cqw solid transparent;border-top:.8cqw solid #fff}
+@keyframes rgbub{0%{transform:scale(0);opacity:0}100%{transform:none;opacity:1}}
+@keyframes rgbob{to{translate:0 -.6cqw}}
+.rg-tab{position:absolute;z-index:4;width:4.6cqw;height:6.2cqw;border-radius:.8cqw;background:#111;border:.35cqw solid var(--gold);box-shadow:0 0 2cqw #f4c24f88;display:grid;place-items:center;font:400 1cqw var(--display);color:var(--gold);animation:rgpassa 3.4s ease-in-out infinite}
+.rg-tab::before{content:"";position:absolute;inset:.4cqw;border-radius:.4cqw;background:linear-gradient(160deg,#2a6b45,#0b1d16)}
+.rg-tab span{position:relative}
+.rg-tab.fixo{animation:rgbob 1s ease-in-out infinite alternate;width:7cqw;height:9cqw;font-size:1.4cqw}
+@keyframes rgpassa{0%,12%{left:22%;top:55%;rotate:-10deg}50%{top:36%;rotate:180deg}88%,100%{left:70%;top:55%;rotate:350deg}}
+.rg-tv{position:absolute;left:50%;top:6%;translate:-50% 0;width:20cqw;padding:1cqw;border-radius:1cqw;background:#0b1d16;border:.4cqw solid #333;box-shadow:0 0 0 .2cqw #000,0 1cqw 2cqw #0008;display:flex;align-items:center;gap:1cqw;animation:rgbub .5s .3s both}
+.rg-tv .av{width:4.4cqw;flex:none}.rg-tv b{font:400 1.6cqw var(--display);color:var(--gold);line-height:1}
+.rg-lab{position:absolute;top:6%;font:400 1.5cqw var(--display);padding:.4cqw 1.2cqw;border-radius:999px;background:var(--red);color:#fff}
+.rg-lab.b{background:var(--blue)}
+.rg-setas{position:absolute;left:30%;top:20%;width:40%;height:62%;overflow:visible}
+.rg-setas path{fill:none;stroke-width:5;stroke-linecap:round;stroke-dasharray:300;stroke-dashoffset:300;animation:rgdesenha 1.6s ease-out forwards}
+.rg-setas path.b{animation-delay:1.2s}
+@keyframes rgdesenha{to{stroke-dashoffset:0}}
+.rg-q{position:absolute;left:50%;top:38%;translate:-50% 0;font:400 6cqw var(--display);color:var(--gold);animation:pula .5s infinite alternate}
+.rg-rel{position:absolute;width:10cqw;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font:400 3.6cqw var(--display);background:conic-gradient(var(--gold) var(--p,100%),#ffffff1a 0);font-variant-numeric:tabular-nums}
+.rg-rel::before{content:"";position:absolute;inset:.7cqw;border-radius:50%;background:#0b1d16}
+.rg-rel span{position:relative}
+.rg-cards{position:absolute;left:30%;right:4%;top:14%;display:grid;grid-template-columns:1fr 1fr;gap:1.2cqw}
+.rg-card{height:5cqw;border-radius:1cqw;background:var(--c);display:flex;align-items:center;gap:1cqw;padding:0 1.2cqw;font:600 1.5cqw var(--body);animation:rgbub .4s both}
+.rg-card i{font:400 1.6cqw var(--display);font-style:normal;width:3cqw;aspect-ratio:1;border-radius:50%;background:#0004;display:grid;place-items:center}
+.rg-card.certo{animation:rgbub .4s both,rgcerto .5s 3s forwards}
+@keyframes rgcerto{to{box-shadow:0 0 0 .5cqw #fff,0 0 3cqw #27b86a;transform:scale(1.06)}}
+.rg-card.dim{animation:rgbub .4s both,rgdim .5s 3s forwards}@keyframes rgdim{to{opacity:.3}}
+.rg-badge{position:absolute;z-index:6;font:400 3.4cqw var(--display);color:#4ade80;text-shadow:0 .3cqw 0 #000;opacity:0;animation:rgsobe 2.4s ease-out infinite}
+.rg-badge.b{color:var(--gold)}
+@keyframes rgsobe{0%{opacity:0;transform:translateY(3cqw) scale(.6)}25%{opacity:1;transform:none}80%{opacity:1}100%{opacity:0;transform:translateY(-3cqw)}}
+.rg-flip{position:absolute;left:50%;top:18%;translate:-50% 0;width:26cqw;height:9cqw;perspective:60cqw}
+.rg-flip>div{position:absolute;inset:0;border-radius:1.4cqw;display:grid;place-items:center;font:400 3cqw var(--display);backface-visibility:hidden;animation:rgvira 3.6s ease-in-out infinite}
+.rg-flip .f{background:#ffffff1a;border:.3cqw dashed var(--muted);color:var(--muted)}
+.rg-flip .v{background:var(--gold);color:#1b1305;animation-name:rgvira2}
+@keyframes rgvira{0%,35%{transform:rotateY(0)}50%,90%{transform:rotateY(180deg)}100%{transform:rotateY(360deg)}}
+@keyframes rgvira2{0%,35%{transform:rotateY(-180deg)}50%,90%{transform:rotateY(0)}100%{transform:rotateY(180deg)}}
+.rg-chip{position:absolute;left:50%;top:5%;translate:-50% 0;font:400 1.6cqw var(--display);padding:.5cqw 2cqw;border-radius:999px;background:var(--red);color:#fff;animation:rgbub .5s both}
+.rg-1x{position:absolute;right:8%;top:16%;font:400 5cqw var(--display);color:var(--gold);animation:pula .6s infinite alternate}
+.rg-var{position:absolute;left:50%;top:10%;translate:-50% 0;width:28cqw;height:15cqw;border-radius:1.4cqw;border:.5cqw solid #222;display:flex;flex-direction:column;align-items:center;justify-content:center;background:repeating-linear-gradient(0deg,#0a3d1f 0 .4cqw,#0d4a26 .4cqw .8cqw);animation:rgpisca 1s steps(2) infinite}
+.rg-var b{font:400 6cqw var(--display);color:#fff;line-height:1}.rg-var small{font:400 1.2cqw var(--display);color:var(--gold)}
+@keyframes rgpisca{50%{box-shadow:0 0 3cqw #4ade80}}
+.rg-stamp{position:absolute;right:5%;font:400 2cqw var(--display);padding:.6cqw 1.6cqw;border-radius:1cqw;border:.3cqw solid;opacity:0;animation:rgcarimbo 4s infinite}
+.rg-stamp.a{top:22%;color:#f87171;border-color:#f87171}.rg-stamp.b{top:56%;color:#4ade80;border-color:#4ade80;animation-delay:2s}
+@keyframes rgcarimbo{0%{opacity:0;transform:scale(2.4) rotate(-12deg)}10%,45%{opacity:1;transform:scale(1) rotate(-8deg)}55%,100%{opacity:0}}
+.rg-pod{position:absolute;left:50%;bottom:0;translate:-50% 0;display:flex;align-items:flex-end;gap:1cqw}
+.rg-pod .pd{width:10cqw;display:flex;flex-direction:column;align-items:center;gap:.4cqw}
+.rg-pod .pd i{display:grid;place-items:center;width:100%;border-radius:1cqw 1cqw 0 0;font:400 2.4cqw var(--display);font-style:normal;color:#1b1305;animation:rgcresce 1.2s cubic-bezier(.3,1.4,.5,1) both}
+.rg-pod .p1 i{height:13cqw;background:var(--gold)}.rg-pod .p2 i{height:9cqw;background:#cfd6dd;animation-delay:.3s}.rg-pod .p3 i{height:6cqw;background:#d08a4a;animation-delay:.6s}
+@keyframes rgcresce{from{transform:scaleY(0);transform-origin:bottom}to{transform:scaleY(1);transform-origin:bottom}}
+.rg-pod .av{width:4.6cqw}
+.rg-rods{position:absolute;left:5%;top:12%;display:flex;flex-direction:column;gap:.8cqw}
+.rg-rods span{font:400 1.6cqw var(--display);padding:.4cqw 1.4cqw;border-radius:999px;background:#ffffff18;animation:rgbub .4s both}
+.rg-proib{position:absolute;top:18%;font-size:4cqw;width:7cqw;aspect-ratio:1;display:grid;place-items:center;border-radius:50%;border:.5cqw solid var(--red);background:#0006;animation:rgbub .4s both}
+.rg-proib::after{content:"";position:absolute;width:120%;height:.5cqw;background:var(--red);rotate:-45deg}
+/* ===== CORTINA (transição entre jogos) ===== */
+.cortina{position:absolute;inset:0;z-index:18;pointer-events:none;overflow:hidden}
+.cortina[hidden]{display:none!important}
+.ct-e,.ct-d{position:absolute;top:0;bottom:0;width:51%;background:repeating-linear-gradient(90deg,#8e1020 0 2cqw,#b3172b 2cqw 3.4cqw,#6d0b18 3.4cqw 4.2cqw);box-shadow:inset 0 -4cqw 5cqw #0009;transition:transform 1.1s cubic-bezier(.6,0,.3,1)}
+.ct-e{left:0;transform:translateX(-102%)}.ct-d{right:0;transform:translateX(102%)}
+.cortina::before{content:"";position:absolute;left:0;right:0;top:0;height:4cqw;z-index:2;background:radial-gradient(circle at 50% 0,#f4c24f 60%,transparent 62%) 0 0/6cqw 4cqw repeat-x,linear-gradient(#b8860b,#f4c24f);transform:translateY(-100%);transition:transform .6s}
+.cortina.fechada::before{transform:none}
+.cortina.fechada .ct-e,.cortina.fechada .ct-d{transform:none}
+.ct-txt{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;transform:scale(.5);transition:opacity .5s,transform .7s cubic-bezier(.3,1.5,.5,1);text-align:center}
+.cortina.titulo .ct-txt{opacity:1;transform:none}
+.ct-txt small{font:400 2.4cqw var(--display);letter-spacing:.4em;color:var(--gold);text-shadow:0 .3cqw 0 #000}
+.ct-ic{font-size:12cqw;line-height:1.1;animation:pula .5s infinite alternate}
+.ct-txt b{font:400 8cqw var(--display);color:#fff;text-shadow:0 .6cqw 0 #5a0710,0 0 4cqw #f4c24f88}
+.fsbtn{position:fixed;right:max(12px,env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:61;font:600 .9rem var(--body);color:#1b1305;background:var(--gold);border:none;border-radius:999px;padding:10px 18px;cursor:pointer;box-shadow:0 4px 18px #0008;transition:opacity .3s}
+.wrap:fullscreen .fsbtn{background:#0b1d16cc;color:var(--snow);border:1px solid var(--line);opacity:.25}
+.wrap:fullscreen .fsbtn:hover{opacity:1}
+body.modo-celular .fsbtn{display:none}
+.wrap:fullscreen{background:var(--bg);overflow:auto;max-width:none;width:100vw;height:100vh;padding:0;margin:0;display:flex;flex-direction:column;justify-content:center}
+.wrap:fullscreen .top{display:none}
+.wrap:fullscreen .tv{width:min(100vw,calc(100vh*16/9));max-width:none;margin:0 auto;border-radius:0}
+.wrap:fullscreen .note,.wrap:fullscreen .phbox{display:none!important}
 </style>
 
 <div class="wrap">
@@ -279,6 +402,7 @@ body.modo-celular .phs .pq{font-size:1.15rem}
     </nav>
   </header>
   <button class="menubtn" id="menubtn" aria-label="Menu do apresentador">⚙️ Menu</button>
+  <button class="fsbtn" id="fsbtn">⛶ Tela cheia</button>
 
   <div class="stage">
     <div class="tvbox">
@@ -294,6 +418,14 @@ body.modo-celular .phs .pq{font-size:1.15rem}
           <div class="cl-lista" id="cl-lista"></div>
           <button class="big mega" id="cl-go">▶ PRÓXIMA RODADA</button>
         </div>
+        <div class="regras" id="regras" hidden>
+          <div class="rg-top"><small id="rg-jogo">QUIZ DA FAMÍLIA · COMO FUNCIONA</small><b id="rg-t">CADA UM NA SUA VEZ</b></div>
+          <div class="rg-palco" id="rg-palco"></div>
+          <p class="rg-leg" id="rg-leg"></p>
+          <div class="rg-dots" id="rg-dots"></div>
+          <div class="rg-bts"><button class="big alt" id="rg-pula">⏭ Pular explicação</button><button class="big mega" id="rg-go" hidden>▶ BORA!</button></div>
+        </div>
+        <div class="cortina" id="cortina" hidden><div class="ct-e"></div><div class="ct-d"></div><div class="ct-txt"><small id="ct-sub">PRÓXIMO JOGO</small><span class="ct-ic" id="ct-ic">🎭</span><b id="ct-nome">MÍMICA</b></div></div>
         <div class="festa" id="festa" hidden>
           <div class="festa-t"><small>ATENÇÃO, FAMÍLIA!</small><b>VAMOS COMEÇAR!</b></div>
           <div class="bonecos" id="bonecos"></div>
@@ -355,6 +487,13 @@ body.modo-celular .phs .pq{font-size:1.15rem}
             <button class="hb" id="btnvar" title="Chamar o VAR">📺 VAR</button>
             <button class="hb go" id="btnprox" hidden>▶ Próximo</button>
           </div>
+          <div class="mimbox" id="mimbox" hidden>
+            <div class="mm-top"><div class="av" id="mm-av"></div><div><small id="mm-rod">Mímica · Rodada 1</small><b class="nomevez">VEZ DO FELIPE!</b></div><div class="mm-timer" id="mm-timer">60</div></div>
+            <div class="mm-cat" id="mm-cat"></div>
+            <div class="mm-centro" id="mm-centro"></div>
+            <div class="mm-bts" id="mm-bts"></div>
+          </div>
+          <div class="mm-espia" id="mm-espia" hidden><div><small>SÓ QUEM VAI FAZER A MÍMICA OLHA! 🙈</small><b id="mm-espia-w"></b><button class="big" id="mm-espia-ok">Já vi! Esconder</button></div></div>
           <div class="var" id="var" hidden>
             <div class="var-box">
               <div class="var-t">📺 VAR</div>
@@ -443,7 +582,7 @@ const color=n=>P.find(p=>p[0]===n)[1];
 document.getElementById("bulbs").innerHTML="<i></i>".repeat(30);
 
 const G=[["❓","Quiz da Família","Curiosidades sobre a gente. Quem conhece mais a família?","Individual"],
-["🎭","Mímica","A palavra aparece só no seu celular. 60 segundos.","Times"],
+["🎭","Mímica","A palavra aparece só no tablet. 1 minuto, sem falar!","Individual"],
 ["💰","Show do Milhão","Escolha o tema e vá até a pergunta do milhão.","Individual"],
 ["🔁","Passa ou Repassa","Responde, passa ou repassa. Quem erra perde.","Times"]];
 document.getElementById("games").innerHTML=G.map((g,i)=>`<button class="game" data-g="${i}"><span class="tag">${g[3]}</span><span class="ic" aria-hidden="true">${g[0]}</span><b>${g[1]}</b><span>${g[2]}</span></button>`).join("");
@@ -697,15 +836,15 @@ async function aberturaCampeonato(){
   SOM.abertura();fogos(9000);setTimeout(()=>confete(220),900);setTimeout(()=>SOM.aplausos(3),2500);
   setTimeout(()=>fala("Atenção, família! Vamos começar!","abertura"),1600);
 }
-document.getElementById("festa-go").onclick=()=>{paraVoz();document.getElementById("festa").hidden=true;JOGO="familia";show("quiz")};
+document.getElementById("festa-go").onclick=()=>{paraVoz();document.getElementById("festa").hidden=true;JOGO="familia";regras("familia",()=>{JOGO="familia";show("quiz")})};
 
 /* ===== CLASSIFICAÇÃO ANIMADA AO FIM DE CADA RODADA ===== */
 function mostraClassif(){
   paraVoz();clearInterval(tick);done=true;
   const ov=document.getElementById("classif"),lista=document.getElementById("cl-lista"),fim=rodada>=(RODADAS[JOGO]||4);
   document.getElementById("cl-sub").textContent=fim?"RESULTADO FINAL":"CLASSIFICAÇÃO";
-  document.getElementById("cl-tit").textContent=fim?({familia:"QUIZ DA FAMÍLIA",milhao:"SHOW DO MILHÃO"}[JOGO]||"FIM"):"DEPOIS DA RODADA "+rodada;
-  const go=document.getElementById("cl-go");go.textContent=fim?"🏠 VOLTAR PRO INÍCIO":"▶ RODADA "+(rodada+1);
+  document.getElementById("cl-tit").textContent=fim?(NOMEJ[JOGO]||"FIM"):"DEPOIS DA RODADA "+rodada;const prox=fim?SEQ[SEQ.indexOf(JOGO)+1]:null;
+  const go=document.getElementById("cl-go");go.textContent=fim?(prox?"▶ PRÓXIMO JOGO: "+NOMEJ[prox]:"🏠 VOLTAR PRO INÍCIO"):"▶ RODADA "+(rodada+1);
   const antes=(SNAP&&SNAP.ord)||ordem(),depois=ordem(),pa=(SNAP&&SNAP.pts)||{},H=3.2;
   lista.innerHTML=antes.map(n=>`<div class="cl-row" data-n="${n}" style="top:${antes.indexOf(n)*H}cqw"><span class="pos">${antes.indexOf(n)+1}º</span>${av(n,color(n))}<span class="nm">${n}</span><span class="mv"></span><span class="pt">${pa[n]||0}</span></div>`).join("");
   ov.hidden=false;SOM.tambor(1.6);
@@ -715,9 +854,9 @@ function mostraClassif(){
       const mv=r.querySelector(".mv");mv.className="mv "+(d>0?"up":d<0?"down":"eq");mv.textContent=d>0?"▲"+d:d<0?"▼"+(-d):"=";r.classList.add("mexeu");
       const el=r.querySelector(".pt"),de=pa[n]||0,ate=pts[n];if(ate!==de){const t0=performance.now();(function f(){const k=Math.min(1,(performance.now()-t0)/1200);el.textContent=Math.round(de+(ate-de)*k);if(k<1)requestAnimationFrame(f)})()}});
     SOM.explosao();if(fim){fogos(6000);confete(260);SOM.aplausos(4)}
-    const lider=depois[0];setTimeout(()=>fim?fala("E o grande campeão do Quiz da Família é "+lider+"!","campeao_familia_"+SLUG[lider]):fala("Olha a classificação! Quem lidera agora é "+lider+"!","lider_"+SLUG[lider]),900);
+    const lider=depois[0];setTimeout(async()=>{if(fim&&JOGO==="familia")fala("E o grande campeão do Quiz da Família é "+lider+"!","campeao_familia_"+SLUG[lider]);else{if(fim&&JOGO==="mimica")await fala("Fim da Mímica! Que show de gestos!","fim_mimica");fala("Olha a classificação! Quem lidera agora é "+lider+"!","lider_"+SLUG[lider])}},900);
   },1500);
-  go.onclick=()=>{paraVoz();ov.hidden=true;if(fim){filaJog=[];rodada=0;SNAP=null;salvaJogo();show("home")}else chamar(true)};
+  go.onclick=()=>{paraVoz();ov.hidden=true;if(fim){filaJog=[];rodada=0;SNAP=null;if(prox){JOGO=prox;pendente=null;salvaJogo();transicao(prox)}else{salvaJogo();show("home")}}else chamar(true)};
 }
 /* ===== CHAMADA: escaneia o QR antes da leitura ===== */
 desenhaQR("qrbig",URL_CELULAR);
@@ -728,7 +867,7 @@ document.getElementById("chav").style.backgroundImage=`url(${FOTO[JOG]})`;docume
 const ART={"Daniela":"a","Fátima":"a","Juliana":"a","Amanda":"a","Ângela":"a"};
 const artigo=n=>ART[n]||"o";
 let filaJog=[],rodada=0,ultimo=null;
-let SNAP=null;const RODADAS={familia:3,milhao:3,mimica:1};
+let SNAP=null;const RODADAS={familia:3,milhao:3,mimica:1};const SEQ=["familia","mimica"];const NOMEJ={familia:"QUIZ DA FAMÍLIA",mimica:"MÍMICA",milhao:"SHOW DO MILHÃO",passa:"PASSA OU REPASSA"};
 function ordem(){return P.map(p=>p[0]).sort((a,b)=>pts[b]-pts[a]||P.findIndex(p=>p[0]===a)-P.findIndex(p=>p[0]===b))}
 function novaRodada(){SNAP={ord:ordem(),pts:{...pts}};let f=shuf(P.map(p=>p[0]));if(f[0]===ultimo){f.push(f.shift())}filaJog=f;rodada++}
 function proximoJogador(){if(!filaJog.length)novaRodada();JOG=filaJog.shift();ultimo=JOG;salvaJogo();return JOG}
@@ -750,7 +889,7 @@ async function chamar(forcar){
   chamada.hidden=false;pscan.hidden=false;pok.hidden=true;
   chst.className="ch-status";chst.innerHTML='<span class="dot"></span>Aguardando o celular d'+artigo(JOG)+' '+JOG+'…';
   chmsg.textContent="Passa o tablet pr"+(artigo(JOG)==="a"?"a ":"o ")+JOG+"!";
-  const nomeJogo={familia:"Quiz da Família",milhao:"Show do Milhão"}[JOGO]||"";document.getElementById("chjogo").textContent=nomeJogo+(MODO==="livre"?" · modo livre":"");document.getElementById("qjogo").textContent=nomeJogo;
+  document.body.classList.toggle("jogo-mimica",JOGO==="mimica");if(JOGO!=="mimica")mimbox.hidden=true;clearInterval(mimTick);const nomeJogo={familia:"Quiz da Família",milhao:"Show do Milhão",mimica:"Mímica"}[JOGO]||"";document.getElementById("chjogo").textContent=nomeJogo+(MODO==="livre"?" · modo livre":"");document.getElementById("qjogo").textContent=nomeJogo;
   SOM.sorteio();
   await fala("Atenção! É a vez d"+artigo(JOG)+" "+JOG+"! Passa o tablet!","chamada_"+SLUG[JOG]);
 }
@@ -764,17 +903,17 @@ async function conectou(){
   SOM.acerto();
   for(const n of [3,2,1]){if(me!==sessao)return;cnt.textContent=n;SOM.tique(n===1?1175:880);await new Promise(r=>setTimeout(r,800))}
   if(me!==sessao)return;
-  pok.hidden=true;chamada.hidden=true;setupQ();
+  pok.hidden=true;chamada.hidden=true;if(JOGO==="mimica")mimSetup();else setupQ();
 }
 document.getElementById("scanbtn").onclick=conectou;
 document.getElementById("pular").onclick=conectou;
 document.getElementById("games").addEventListener("click",e=>{const b=e.target.closest(".game");if(!b)return;const g=+b.dataset.g;
-  if(g===2){abreMilhao()}else if(g===0){JOGO="familia";show("quiz")}else{paraVoz();toast("🎄 Em preparação! 🎄");fala("Calma, família! Essa brincadeira ainda está sendo preparada. Em breve!","em_breve")}});
+  if(g===2){abreMilhao()}else if(g===0){JOGO="familia";show("quiz")}else if(g===1){regras("mimica",()=>{if(JOGO!=="mimica"){JOGO="mimica";filaJog=[];rodada=0;SNAP=null;pendente=null}show("quiz")})}else{paraVoz();toast("🎄 Em preparação! 🎄");fala("Calma, família! Essa brincadeira ainda está sendo preparada. Em breve!","em_breve")}});
 function show(v){if(v!=="home"){const m=document.getElementById("milhao");if(m&&!m.hidden){m.hidden=true;paraTema()}}
   tabs.forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));
   ["home","times","quiz"].forEach(x=>document.getElementById("v-"+x).hidden=x!==v);
   document.getElementById("phbox").hidden=v!=="quiz";if(v==="times"&&!sorteando){timesVazios();const b=document.getElementById("sortear");b.textContent="🎲 SORTEAR OS TIMES";b.classList.add("mega");b.hidden=false}
-  if(v==="quiz")chamar();else{clearInterval(tick);sessao++;paraVoz();};setTimeout(()=>{try{salvaJogo()}catch(e){}},0)
+  if(v==="quiz")chamar();else{clearInterval(tick);clearInterval(mimTick);sessao++;paraVoz();};setTimeout(()=>{try{salvaJogo()}catch(e){}},0)
 }
 tabs.forEach(b=>{if(b.dataset.v)b.onclick=()=>show(b.dataset.v)});
 document.getElementById("t-mus").onclick=e=>alternaMusica(e.currentTarget);
@@ -811,6 +950,7 @@ const RT=(function(){
       else if(m.t==="resp"&&!done)answer(m.i);
       else if(m.t==="pular")pular();
       else if(m.t==="prox"&&done&&respondeu)avancar();
+      else if(m.t==="m_comeca")mimComeca();else if(m.t==="m_troca")mimTroca();else if(m.t==="m_acertou")mimAcertou();else if(m.t==="m_quem")mimQuem(m.n);else if(m.t==="m_volta")mimVolta();
     })},
     novaChamada(){token=rnd(6);const u=PROD?urlControle():URL_CELULAR;desenhaQR("qrbig",u);desenhaQR("qr",u);this.estado("chamada");setTimeout(statusCtrl,50)},
     trocaControle(){CTRL_ID=null;vistoCtrl=0;try{localStorage.removeItem("natal26ctrl")}catch(x){}pub(sala,{fase:"recusado",alvo:"*"});statusCtrl()},
@@ -820,6 +960,147 @@ const RT=(function(){
 })();
 if(PROD&&!/[?&]c=/.test(location.search)){document.body.classList.add("prod");RT.iniciaTV()}
 
+
+/* ===== MÍMICA ===== */
+let MIMB=null,mimTick=null;const MIM={p:null,trocas:1,fase:"",s:60,premio:null,ultCat:""};const MIM_TEMPO=60;
+fetch(ASSET+"dados/mimica.json?t="+Date.now()).then(r=>r.json()).then(d=>{MIMB=d}).catch(()=>{});
+const mimbox=document.getElementById("mimbox"),mmC=document.getElementById("mm-centro"),mmB=document.getElementById("mm-bts"),mmT=document.getElementById("mm-timer");
+function mimNivel(j){if(j==="Lucca")return 1;if(j==="Arthur")return Math.random()<.5?1:2;const r=Math.random();return r<.55?2:r<.8?3:1}
+function mimSorteia(j,excl){
+  if(!MIMB||!MIMB.palavras)return{id:"x",w:"Papai Noel",cat:"natal",nivel:1};
+  const alvo=mimNivel(j);let livres=MIMB.palavras.filter(p=>USADAS.indexOf("m:"+p.id)<0&&p.id!==excl);
+  if(!livres.length)livres=MIMB.palavras.filter(p=>p.id!==excl);
+  let c=livres.filter(p=>p.nivel===alvo&&p.cat!==MIM.ultCat);if(!c.length)c=livres.filter(p=>p.nivel===alvo);
+  if(!c.length)c=livres.filter(p=>j==="Lucca"?p.nivel<=2:true);if(!c.length)c=livres;
+  const p=c[Math.random()*c.length|0];MIM.ultCat=p.cat;USADAS.push("m:"+p.id);lsSet("natal26usadas",USADAS);return p}
+function mimCat(){const c=MIMB&&MIM.p&&MIMB.categorias[MIM.p.cat];return c?c[0]+" "+c[1]:"🎭 MÍMICA"}
+function mimEstado(fase,extra){RT.estado(fase,Object.assign({palavra:MIM.p.w,cat:mimCat(),trocas:MIM.trocas},extra||{}))}
+function mimBotoes(){const f=MIM.fase,T=MIM.trocas>0?`<button class="hb" data-a="troca">🔄 Trocar palavra (${MIM.trocas})</button>`:"";let h="";
+  if(f==="palavra")h=`<button class="hb" data-a="ver">👁️ Ver palavra (sem tablet)</button>${T}<button class="hb go" data-a="comeca">▶ COMEÇAR</button>`;
+  else if(f==="valendo")h=`<button class="hb" data-a="ver">👁️ Ver palavra</button>${T}<button class="hb go" data-a="acertou">✅ ACERTARAM!</button>`;
+  else if(f==="quem")h=`<button class="hb" data-a="volta">↩️ Ninguém ainda, voltar</button>`;
+  else if(f==="fim")h=`<button class="hb" data-a="corrige">✏️ Corrigir quem acertou</button><button class="hb go" data-a="prox">▶ Próximo</button>`;
+  mmB.innerHTML=h}
+mmB.onclick=e=>{const b=e.target.closest("button");if(!b)return;const f={ver:mimVer,troca:mimTroca,comeca:mimComeca,acertou:mimAcertou,volta:mimVolta,corrige:mimCorrige,prox:avancar}[b.dataset.a];if(f)f()};
+function mimVer(){document.getElementById("mm-espia-w").textContent=MIM.p.w;document.getElementById("mm-espia").hidden=false}
+document.getElementById("mm-espia-ok").onclick=()=>{document.getElementById("mm-espia").hidden=true};
+const MSG_VALE='<div class="mm-msg"><span class="mm-shh">🤐</span><b>VALENDO! SEM FALAR!</b><p>Todo mundo chuta em voz alta!</p></div>';
+function mimSetup(){
+  ++sessao;paraVoz();clearInterval(tick);clearInterval(mimTick);done=true;respondeu=false;pendente=JOG;
+  MIM.p=mimSorteia(JOG);MIM.trocas=1;MIM.fase="palavra";MIM.s=MIM_TEMPO;MIM.premio=null;
+  mimbox.hidden=false;document.getElementById("mm-av").outerHTML=av(JOG,color(JOG)).replace('class="av"','class="av" id="mm-av"');
+  document.getElementById("mm-rod").textContent="Mímica · "+(MODO==="livre"?"modo livre":"Rodada "+rodada);
+  document.getElementById("mm-cat").textContent=mimCat();mmT.textContent=MIM_TEMPO;mmT.className="mm-timer";
+  const a=artigo(JOG);
+  mmC.innerHTML=`<div class="mm-msg"><span class="mm-shh">🤫</span><b>A PALAVRA ESTÁ NO TABLET!</b><p>Só ${a} ${JOG} pode ver. Quando estiver pront${a}, aperta <strong>Começar</strong>.</p></div>`;
+  mimBotoes();mimEstado("m_palavra");SOM.sorteio();
+  fala("A palavra está no tablet. Só quem vai fazer a mímica pode ver!","mim_palavra_tablet");
+}
+async function mimComeca(){if(MIM.fase!=="palavra")return;MIM.fase="valendo";document.getElementById("mm-espia").hidden=true;
+  const me=sessao;mmC.innerHTML=MSG_VALE;mimBotoes();mimEstado("m_valendo");paraVoz();SOM.acerto();
+  await fala("Valendo! Um minuto! Sem falar, hein!","mim_comeca");if(me!==sessao||MIM.fase!=="valendo")return;mimRoda()}
+function mimRoda(){clearInterval(mimTick);mimTick=setInterval(()=>{if(MIM.fase!=="valendo"){clearInterval(mimTick);return}MIM.s--;mmT.textContent=Math.max(0,MIM.s);mmT.classList.toggle("urg",MIM.s<=10);
+  if(MIM.s===10)fala("Dez segundos!","dez_segundos");if(MIM.s<=5&&MIM.s>0)SOM.tique(MIM.s<=3?1175:880);if(MIM.s<=0){clearInterval(mimTick);mimFim()}},1000)}
+function mimTroca(){if(MIM.trocas<=0||(MIM.fase!=="palavra"&&MIM.fase!=="valendo"))return;MIM.trocas--;MIM.p=mimSorteia(JOG,MIM.p.id);
+  document.getElementById("mm-cat").textContent=mimCat();document.getElementById("mm-espia-w").textContent=MIM.p.w;
+  SOM.clique();mimBotoes();mimEstado(MIM.fase==="palavra"?"m_palavra":"m_valendo");toast("🔄 Palavra trocada!");
+  if(MIM.fase==="valendo")fala("Palavra trocada! O tempo continua correndo!","mim_trocou_tempo");else fala("Palavra trocada!","mim_trocou")}
+function mimAcertou(){if(MIM.fase!=="valendo")return;MIM.fase="quem";clearInterval(mimTick);paraVoz();document.getElementById("mm-espia").hidden=true;SOM.acerto();
+  const outros=P.map(p=>p[0]).filter(n=>n!==JOG);
+  mmC.innerHTML=`<div class="mm-quem"><b>QUEM ACERTOU?</b><div class="mm-grid">${outros.map(n=>`<button class="mm-p" data-n="${n}">${av(n,color(n))}<span>${n}</span></button>`).join("")}</div></div>`;
+  mmC.querySelectorAll(".mm-p").forEach(b=>b.onclick=()=>mimQuem(b.dataset.n));
+  mimBotoes();mimEstado("m_quem",{lista:outros.map(n=>({n,foto:FOTO[n]?new URL(FOTO[n],location.href).href:""}))});
+  fala("Acertaram! Quem foi que acertou?","mim_acertou")}
+function mimVolta(){if(MIM.fase!=="quem")return;if(MIM.s<=0){MIM.fase="valendo";mimFim();return}MIM.fase="valendo";mmC.innerHTML=MSG_VALE;mimBotoes();mimEstado("m_valendo");mimRoda()}
+async function mimQuem(n){if(MIM.fase!=="quem"||n===JOG||!(n in pts))return;MIM.fase="fim";clearInterval(mimTick);
+  if(MODO==="campeonato"){pts[JOG]+=100;pts[n]+=50;MIM.premio={m:JOG,q:n};renderPeople()}
+  respondeu=true;pendente=null;salvaJogo();
+  mmC.innerHTML=`<div class="mm-rev ok"><small>A PALAVRA ERA</small><b>${MIM.p.w}</b><p>${MODO==="campeonato"?`<span>+100 ${JOG}</span><span>+50 ${n}</span>`:`🎉 ${n} acertou!`}</p></div>`;
+  mimBotoes();mimEstado("m_fim",{ok:true,quem:n});paraVoz();SOM.acerto();confete();SOM.aplausos(2.5);
+  const me=sessao;await fala("A palavra era: "+MIM.p.w+".","m_"+MIM.p.id);if(me!==sessao||MIM.fase!=="fim")return;
+  if(MODO==="campeonato")fala("Cem pontos pro mímico e cinquenta pra quem acertou!","mim_pontos");else fala("Boa! Mandaram bem!","mim_boa")}
+async function mimFim(){if(MIM.fase!=="valendo"&&MIM.fase!=="palavra")return;MIM.fase="fim";clearInterval(mimTick);respondeu=true;pendente=null;
+  mmC.innerHTML=`<div class="mm-rev"><small>A PALAVRA ERA</small><b>${MIM.p.w}</b><p>⏰ Ninguém acertou dessa vez!</p></div>`;
+  mimBotoes();mimEstado("m_fim",{ok:false});paraVoz();SOM.erro();
+  const me=sessao;await fala("Acabou o tempo! Ninguém acertou.","mim_tempo");if(me!==sessao||MIM.fase!=="fim")return;fala("A palavra era: "+MIM.p.w+".","m_"+MIM.p.id)}
+function mimCorrige(){if(MIM.fase!=="fim")return;if(MIM.premio){pts[MIM.premio.m]-=100;pts[MIM.premio.q]-=50;MIM.premio=null;renderPeople()}
+  respondeu=false;pendente=JOG;paraVoz();MIM.fase="valendo";const s=MIM.s;mimAcertou();MIM.s=s}
+
+/* ===== REGRAS ANIMADAS (explicação de cada jogo) ===== */
+function mini(n,l,b,w,cls){return `<div class="boneco ${cls||""}" style="left:${l}%;bottom:${b==null?4:b}%;top:auto;width:${w||7.5}cqw;animation-delay:-${(Math.random()*.5).toFixed(2)}s"><div class="cabw"><img class="cab" src="${ASSET}cabecas/${CABECA[n]}.png" alt="">${GORRO}</div>${corpo(color(n))}<span class="nm">${n==="Daniela"?"Dani":n}</span></div>`}
+const bub=(t,l,b,d)=>`<div class="rg-bub" style="left:${l}%;bottom:${b}%;animation-delay:${d||0}s,${(d||0)+.5}s">${t}</div>`;
+const avf=n=>`<div class="av" style="background:${color(n)} url(${FOTO[n]}) center/cover"></div>`;
+function relogio(el,de,me,passo){let s=de;const sp=el.querySelector("span");const h=setInterval(()=>{if(me!==sessao||!el.isConnected){clearInterval(h);return}s=s<=0?de:s-1;sp.textContent=s;el.style.setProperty("--p",(s/de*100)+"%")},passo||110)}
+const REGRAS={
+ familia:{nome:"QUIZ DA FAMÍLIA",go:"▶ COMEÇAR O QUIZ",cenas:[
+  {t:"CADA UM NA SUA VEZ",leg:"Apareceu a sua foto na TV? Pega o tablet e aperta “Sou eu”!",id:"rg_q1",txt:"Funciona assim: cada um joga na sua vez. Quando a sua foto aparecer na TV, pega o tablet e aperta: Sou eu!",
+   html:()=>mini("Bruno",10,4,8.5)+mini("Daniela",76,4,8.5)+'<div class="rg-tab"><span>🎮</span></div>'+`<div class="rg-tv">${avf("Daniela")}<b>VEZ DA DANI!</b></div>`+bub("🙋 Sou eu!",68,66,2.2)},
+  {t:"SEMPRE O OUTRO LADO",leg:"Quem é da família do Bruno responde sobre a família da Dani. E vice-versa!",id:"rg_q2",txt:"As perguntas são sempre sobre a família do outro lado. Quem é da família do Bruno responde sobre a família da Dani. E quem é da família da Dani responde sobre a família do Bruno!",
+   html:()=>'<div class="rg-lab" style="left:3%">FAMÍLIA DO BRUNO</div><div class="rg-lab b" style="right:3%">FAMÍLIA DA DANI</div>'+mini("Fátima",2,4,6.5)+mini("Júnior",11,4,6.5)+mini("Felipe",20,4,6.5)+mini("Otto",62,4,6.5)+mini("Ângela",71,4,6.5)+mini("Amanda",80,4,6.5)+
+   '<svg class="rg-setas" viewBox="0 0 200 100" aria-hidden="true"><defs><marker id="pv" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f4c24f"/></marker><marker id="pa" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b82e0"/></marker></defs><path d="M10 40 Q100 -20 190 40" stroke="#f4c24f" marker-end="url(#pv)"/><path class="b" d="M190 80 Q100 140 10 80" stroke="#3b82e0" marker-end="url(#pa)"/></svg><div class="rg-q">?</div>'},
+  {t:"45 SEGUNDOS",leg:"A voz lê a pergunta e as respostas. Aí vale: 45 segundos. Acertou? +100 pontos!",id:"rg_q3",txt:"O narrador lê a pergunta e as respostas. Aí começa a valer: são quarenta e cinco segundos pra escolher. Acertou, ganha cem pontos!",
+   html:()=>'<div class="rg-rel" style="left:6%;top:22%"><span>45</span></div><div class="rg-cards">'+["A","B","C","D"].map((k,i)=>`<div class="rg-card ${i===1?"certo":"dim"}" style="--c:${CORES[i]};animation-delay:${.3+i*.35}s${i===1?",3s":",3s"}"><i>${k}</i>${["Vasco","Flamengo","Fluminense","Botafogo"][i]}</div>`).join("")+'</div><div class="rg-badge" style="left:56%;top:58%;animation-delay:3.2s">+100</div>',
+   on:(pc,me)=>relogio(pc.querySelector(".rg-rel"),45,me,90)},
+  {t:"UM PULO SÓ",leg:"Não faz ideia? Dá pra pular a pergunta. Mas é uma vez só no jogo inteiro!",id:"rg_q4",txt:"Não faz ideia da resposta? Você pode pular a pergunta. Mas é uma vez só no jogo inteiro, então guarda pra hora certa!",
+   html:()=>mini("Arthur",8,4,9)+bub("🤔 Hmm…",14,70,.3)+'<div class="rg-flip"><div class="f">???</div><div class="v">⏭ PULOU!</div></div><div class="rg-1x">1x</div>'},
+  {t:"TEM VAR!",leg:"Achou injusto? Chama o VAR! O apresentador anula a pergunta ou valida o ponto.",id:"rg_q5",txt:"E tem VAR! Achou que a pergunta foi injusta? Chama o VAR! O apresentador revisa o lance e pode anular a pergunta, ou validar o ponto.",
+   html:()=>mini("Bruno",5,4,9)+bub("📢 Chama o VAR!",3,70,.4)+'<div class="rg-var"><b>VAR</b><small>REVISANDO O LANCE…</small></div><div class="rg-stamp a">❌ ANULA</div><div class="rg-stamp b">✅ VALIDA</div>',
+   on:()=>setTimeout(()=>SOM.apito(),400)},
+  {t:"3 RODADAS",leg:"Todo mundo joga em cada rodada. No fim de cada uma, a classificação. Vale troféu!",id:"rg_q6",txt:"São três rodadas, e todo mundo joga em cada uma. No fim de cada rodada aparece a classificação. E no final, vale troféu! Bora!",
+   html:()=>'<div class="rg-rods"><span style="animation-delay:.2s">RODADA 1</span><span style="animation-delay:.6s">RODADA 2</span><span style="animation-delay:1s">RODADA 3</span></div><div class="rg-pod"><div class="pd p2">'+avf("Ângela")+'<i>2</i></div><div class="pd p1">🏆'+avf("Lucca")+'<i>1</i></div><div class="pd p3">'+avf("Felipe")+'<i>3</i></div></div>',
+   on:()=>setTimeout(()=>{confete(120)},1500)}
+ ]},
+ mimica:{nome:"MÍMICA",go:"▶ COMEÇAR A MÍMICA",cenas:[
+  {t:"A PALAVRA É SECRETA",leg:"Na sua vez, a palavra aparece só no tablet. Não deixa ninguém espiar!",id:"rg_m1",txt:"Na mímica, cada um tem a sua vez. A palavra aparece só no tablet. Não deixa ninguém espiar!",
+   html:()=>mini("Amanda",14,4,8)+mini("Lucca",44,4,9)+mini("Léo",74,4,8)+'<div class="rg-tab fixo" style="left:55%;top:16%"><span>?????</span></div>'+bub("👀",20,68,.4)+bub("👀",80,68,.9)+bub("🤫",42,80,.2)},
+  {t:"SEM FALAR!",leg:"1 minuto pra família adivinhar só com gestos. Nada de falar, fazer som ou apontar!",id:"rg_m2",txt:"Você tem um minuto pra fazer a família adivinhar só com gestos. Não pode falar, não pode fazer som, e não pode apontar pras coisas!",
+   html:()=>mini("Júnior",44,4,10,"doido")+bub("🤐",56,78,.3)+'<div class="rg-proib" style="left:6%;animation-delay:.6s">🗣️</div><div class="rg-proib" style="left:20%;animation-delay:1s">🔊</div><div class="rg-proib" style="right:8%;animation-delay:1.4s">👉</div>'},
+  {t:"TODO MUNDO CHUTA",leg:"Sabe o que é? Grita! A categoria aparece na TV pra dar uma ajudinha.",id:"rg_m3",txt:"Todo mundo pode chutar, é só gritar a resposta! E a categoria aparece na TV pra dar uma ajudinha.",
+   html:()=>'<div class="rg-chip">🎬 FILME OU DESENHO</div>'+mini("Fátima",6,4,7.5)+mini("Otto",30,4,7.5)+mini("Juliana",54,4,7.5)+mini("Felipe",78,4,7.5)+bub("Shrek?!",9,64,.3)+bub("Frozen!",33,64,.9)+bub("Rei Leão?",57,64,1.5)+bub("TITANIC!!",80,64,2.1)},
+  {t:"PONTO PRA DOIS",leg:"Acertaram? Aperta “Acertaram!” e escolhe quem foi. Mímico +100, quem acertou +50!",id:"rg_m4",txt:"Acertaram? Aperta Acertaram no tablet e escolhe quem foi. Quem fez a mímica ganha cem pontos, e quem acertou ganha cinquenta!",
+   html:()=>'<div class="rg-lab" style="left:16%">MÍMICO</div><div class="rg-lab b" style="left:62%">ACERTOU</div>'+mini("Ângela",20,4,9)+mini("Arthur",64,4,9)+'<div class="rg-badge" style="left:30%;top:20%">+100</div><div class="rg-badge b" style="left:74%;top:20%;animation-delay:.6s">+50</div>'},
+  {t:"UMA TROCA",leg:"Palavra difícil demais? Dá pra trocar uma vez. Mas o tempo não para!",id:"rg_m5",txt:"Palavra difícil demais? Dá pra trocar uma vez na sua vez. Mas atenção: o tempo continua correndo!",
+   html:()=>'<div class="rg-rel" style="left:6%;top:22%"><span>60</span></div><div class="rg-flip"><div class="f">Matrix 😵</div><div class="v">🔄 Frozen</div></div>'+mini("Juliana",80,4,8),
+   on:(pc,me)=>relogio(pc.querySelector(".rg-rel"),60,me,140)},
+  {t:"UMA VOLTA!",leg:"Cada um faz uma mímica. Capricha nos gestos e boa sorte!",id:"rg_m6",txt:"Cada um faz uma mímica. Capricha nos gestos, e boa sorte!",
+   html:()=>["Bruno","Daniela","Arthur","Lucca","Fátima","Júnior","Felipe","Juliana","Amanda","Léo","Ângela","Otto"].map((n,i)=>mini(n,1+i*8.2,4,6.6)).join(""),
+   on:()=>setTimeout(()=>{fogos(2500)},300)}
+ ]}
+};
+let rgDepois=null;
+async function regras(jogo,depois){
+  const R=REGRAS[jogo];if(!R){depois&&depois();return}
+  const ov=document.getElementById("regras"),pc=document.getElementById("rg-palco"),go=document.getElementById("rg-go");rgDepois=depois;const me=++sessao;paraVoz();
+  document.getElementById("rg-jogo").textContent=R.nome+" · COMO FUNCIONA";go.hidden=true;go.textContent=R.go;document.getElementById("rg-pula").hidden=false;ov.hidden=false;
+  document.getElementById("rg-dots").innerHTML=R.cenas.map(()=>"<i></i>").join("");
+  for(let i=0;i<R.cenas.length;i++){if(me!==sessao)return;const c=R.cenas[i];
+    [...document.querySelectorAll("#rg-dots i")].forEach((d,j)=>d.className=j<i?"ok":j===i?"on":"");
+    const t=document.getElementById("rg-t"),lg=document.getElementById("rg-leg");
+    [t,lg].forEach(x=>{x.style.animation="none";void x.offsetWidth;x.style.animation=""});t.textContent=c.t;lg.textContent=c.leg;
+    pc.innerHTML=c.html();SOM.clique();if(c.on)c.on(pc,me);
+    await new Promise(r=>setTimeout(r,600));if(me!==sessao)return;
+    await fala(c.txt,c.id);if(me!==sessao)return;
+    await new Promise(r=>setTimeout(r,1100));
+  }
+  if(me!==sessao)return;[...document.querySelectorAll("#rg-dots i")].forEach(d=>d.className="ok");
+  document.getElementById("rg-pula").hidden=true;go.hidden=false;SOM.explosao();fala("Entenderam? Então bora jogar!","rg_bora");
+}
+function fechaRegras(){sessao++;paraVoz();document.getElementById("regras").hidden=true;document.getElementById("rg-palco").innerHTML="";const f=rgDepois;rgDepois=null;if(f)f()}
+document.getElementById("rg-go").onclick=fechaRegras;document.getElementById("rg-pula").onclick=fechaRegras;
+
+/* ===== TRANSIÇÃO ENTRE JOGOS: cortina de teatro ===== */
+const ICJ={familia:"❓",mimica:"🎭",milhao:"💰",passa:"🔁"};
+async function transicao(jogo){
+  const ct=document.getElementById("cortina");const me=++sessao;paraVoz();
+  document.getElementById("ct-ic").textContent=ICJ[jogo]||"🎄";document.getElementById("ct-nome").textContent=NOMEJ[jogo]||"";
+  ct.className="cortina";ct.hidden=false;void ct.offsetWidth;ct.classList.add("fechada");SOM.tambor(1.8);
+  await new Promise(r=>setTimeout(r,1300));ct.classList.add("titulo");SOM.explosao();fogos(3500);
+  await fala("Fim do Quiz da Família! Agora prepara o corpo, porque chegou a hora da Mímica!","trans_"+jogo);
+  await new Promise(r=>setTimeout(r,700));
+  JOGO=jogo;show("home");regras(jogo,()=>{JOGO=jogo;show("quiz")});
+  ct.classList.remove("titulo");await new Promise(r=>setTimeout(r,300));ct.classList.remove("fechada");
+  setTimeout(()=>{ct.hidden=true},1300);
+}
 /* ===== RETOMAR DE ONDE PAROU ===== */
 if(/[?&]zerar/.test(location.search)){["natal26jogo","natal26usadas","natal26pulos"].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});try{history.replaceState(null,"",location.pathname)}catch(e){}}
 let RETOMAR=false;
@@ -830,13 +1111,15 @@ let RETOMAR=false;
 /* ===== MENU DO APRESENTADOR ===== */
 document.getElementById("menubtn").onclick=()=>document.body.classList.toggle("menuaberto");
 document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{if(b.id!=="t-zera")document.body.classList.remove("menuaberto")}));
-document.getElementById("t-home").addEventListener("click",()=>{paraVoz();clearInterval(tick);done=true;["festa","milhao","pareia","var"].forEach(id=>{const e=document.getElementById(id);if(e)e.hidden=true})});
-document.getElementById("t-full").onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}catch(e){}};
+document.getElementById("t-home").addEventListener("click",()=>{paraVoz();clearInterval(tick);done=true;["festa","milhao","pareia","var","regras","cortina","mm-espia"].forEach(id=>{const e=document.getElementById(id);if(e)e.hidden=true});clearInterval(mimTick)});
+function telaCheia(){try{if(document.fullscreenElement)document.exitFullscreen();else{const w=document.querySelector(".wrap");(w.requestFullscreen?w.requestFullscreen():w.webkitRequestFullscreen())}}catch(e){}}
+function pintaFS(){const on=!!document.fullscreenElement;document.getElementById("fsbtn").textContent=on?"↩ Sair da tela cheia":"⛶ Tela cheia";document.getElementById("t-full").textContent=on?"↩ Sair da tela cheia":"⛶ Tela cheia";setTimeout(()=>{try{tamFX()}catch(e){}},300)}
+document.getElementById("t-full").onclick=telaCheia;document.getElementById("fsbtn").onclick=telaCheia;document.addEventListener("fullscreenchange",pintaFS);
 (function(){const b=document.getElementById("t-zera");let arm=null;b.onclick=()=>{
   if(!arm){b.classList.add("armado");b.textContent="⚠️ Clique de novo pra reiniciar";arm=setTimeout(()=>{arm=null;b.classList.remove("armado");b.textContent="♻️ Reiniciar campeonato"},3500);return}
   clearTimeout(arm);arm=null;["natal26jogo","natal26usadas","natal26pulos"].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});
   Object.keys(pts).forEach(k=>pts[k]=0);filaJog=[];rodada=0;ultimo=null;USADAS=[];PULOS={};poeModo("campeonato");renderPeople();
-  b.classList.remove("armado");b.textContent="♻️ Reiniciar campeonato";document.body.classList.remove("menuaberto");paraVoz();clearInterval(tick);["festa","milhao","pareia","var"].forEach(id=>{const e=document.getElementById(id);if(e)e.hidden=true});show("home");toast("♻️ Campeonato reiniciado! Placar zerado.")}})();
+  b.classList.remove("armado");b.textContent="♻️ Reiniciar campeonato";document.body.classList.remove("menuaberto");paraVoz();clearInterval(tick);["festa","milhao","pareia","var"].forEach(id=>{const e=document.getElementById(id);if(e)e.hidden=true});["regras","cortina","mm-espia"].forEach(id=>document.getElementById(id).hidden=true);JOGO="familia";show("home");toast("♻️ Campeonato reiniciado! Placar zerado.")}})();
 /* ===== TELA DO CELULAR / TABLET (controle) ===== */
 (function(){
   const m=location.search.match(/[?&]c=([a-z0-9-]+)\.([a-z0-9]+)/);
@@ -869,7 +1152,9 @@ document.getElementById("t-full").onclick=()=>{try{document.fullscreenElement?do
     if(e.token!==meuToken){if(!CTRL&&fase){pokE.hidden=false;soueu.hidden=true;pul.hidden=true;tit.textContent="Vez encerrada";cntE.textContent="🎄";msgOk.innerHTML="Essa vez já passou.<br>Quando for sua vez de novo, leia o novo QR code na TV."}return}
     fase=e.fase;topo(e);
     if(e.fase==="chamada"){if(CTRL)return;pokE.hidden=false;tit.textContent=e.art==="a"?"Conectada!":"Conectado!";cntE.textContent="🎄";msgOk.innerHTML=`Você é ${e.art==="a"?"a":"o"} <strong>${e.jog}</strong>.<br>Olha pra TV, a pergunta já vai começar!`;return}
-    if(e.fase==="conectado"){pokE.hidden=false;soueu.hidden=true;tit.textContent="Bora!";cntE.textContent="🎄";msgOk.innerHTML="Olha pra TV, a pergunta já vai começar!";if(navigator.vibrate)try{navigator.vibrate(120)}catch(x){}return}
+    if(e.fase==="conectado"){pokE.hidden=false;soueu.hidden=true;tit.textContent="Bora!";cntE.textContent="🎄";msgOk.innerHTML="Olha pra TV, já vai começar!";if(navigator.vibrate)try{navigator.vibrate(120)}catch(x){}return}
+    if(e.fase&&e.fase.indexOf("m_")===0){desenhaMim(e);return}
+    pb.classList.remove("mim");
     pokE.hidden=true;pq.textContent=e.perg;
     pb.innerHTML=e.alts.map((t,i)=>`<button style="--c:${CORES[i]}" data-i="${i}" ${e.fase==="valendo"?"":"disabled"}><span class="k">${LET[i]}</span>${t}</button>`).join("");
     pb.querySelectorAll("button").forEach(b=>b.onclick=()=>{if(fase!=="valendo")return;fase="enviado";pul.hidden=true;pb.querySelectorAll("button").forEach(x=>{x.disabled=true});b.classList.add("sel");pmsg.textContent="Resposta enviada! Olha a TV 👀";enviar({t:"resp",i:+b.dataset.i});if(navigator.vibrate)try{navigator.vibrate(60)}catch(x){}});
@@ -878,6 +1163,16 @@ document.getElementById("t-full").onclick=()=>{try{document.fullscreenElement?do
     if(e.fase==="valendo"){pmsg.textContent="VALENDO! Toque na resposta";if(e.pulos>0){pul.hidden=false;pul.disabled=false;pul.textContent="⏭ Pular pergunta ("+e.pulos+")"}if(navigator.vibrate)try{navigator.vibrate([80,60,80])}catch(x){}}
     document.getElementById("proxq").hidden=e.fase!=="resultado";
     if(e.fase==="resultado"){const bs=[...pb.children];bs.forEach((b,j)=>{b.disabled=true;b.style.opacity=j===e.certa?1:.3;if(j===e.i)b.classList.add("sel")});pmsg.textContent=e.ok?"🎉 ACERTOU!":(e.i<0?"⏰ Tempo esgotado!":"😬 Não foi dessa vez!");if(navigator.vibrate)try{navigator.vibrate(e.ok?[80,40,80,40,200]:[400])}catch(x){}}
+  }
+  function desenhaMim(e){
+    pokE.hidden=true;pul.hidden=true;const px=document.getElementById("proxq");px.hidden=e.fase!=="m_fim";pq.textContent=e.cat||"Mímica";pb.classList.add("mim");
+    const W='<div class="mword">'+e.palavra+'</div>',TR=e.trocas>0?'<button class="mbtn" data-a="m_troca">🔄 Trocar palavra ('+e.trocas+')</button>':"";let h="";
+    if(e.fase==="m_palavra"){h=W+'<button class="mbtn go" data-a="m_comeca">▶ COMEÇAR</button>'+TR;pmsg.textContent="🤫 Não deixa ninguém ver!";if(navigator.vibrate)try{navigator.vibrate([100,60,100])}catch(x){}}
+    else if(e.fase==="m_valendo"){h=W+'<button class="mbtn go" data-a="m_acertou">✅ ACERTARAM!</button>'+TR;pmsg.textContent="🤐 Valendo! Sem falar!"}
+    else if(e.fase==="m_quem"){h='<div class="mgrid">'+(e.lista||[]).map(x=>'<button class="mp" data-a="m_quem" data-n="'+x.n+'"><i style="background-image:url('+x.foto+')"></i>'+x.n+'</button>').join("")+'</div><button class="mbtn" data-a="m_volta">↩️ Ninguém ainda, voltar</button>';pmsg.textContent="Quem acertou?"}
+    else if(e.fase==="m_fim"){h='<div class="mword '+(e.ok?"ok":"nok")+'">'+e.palavra+'</div>';pmsg.textContent=e.ok?"🎉 "+e.quem+" acertou!":"⏰ Ninguém acertou!"}
+    pb.innerHTML=h;
+    pb.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{const bs=[...pb.querySelectorAll("button")];bs.forEach(x=>x.disabled=true);setTimeout(()=>bs.forEach(x=>x.disabled=false),4000);enviar(b.dataset.n?{t:b.dataset.a,n:b.dataset.n}:{t:b.dataset.a});if(navigator.vibrate)try{navigator.vibrate(60)}catch(x){}});
   }
   RT.escuta(sala,desenha);
   /* tela sempre ligada + reconexão ao voltar */

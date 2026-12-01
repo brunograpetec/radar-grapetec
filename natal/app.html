@@ -84,6 +84,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .answers{display:grid;grid-template-columns:1fr 1fr;gap:1.4cqw;flex:1}
 .ans{border-radius:1.2cqw;display:flex;align-items:center;gap:1.4cqw;padding:0 2cqw;font-size:2.2cqw;font-weight:700;background:var(--c);transition:opacity .3s,transform .3s,box-shadow .3s}
 .ans .k{font:400 2cqw var(--display);width:3.6cqw;aspect-ratio:1;border-radius:50%;background:#0004;display:grid;place-items:center}
+.ans{cursor:pointer}.ans:hover{filter:brightness(1.12)}
 .ans.dim{opacity:.25}
 .ans.hide,.question.hide{opacity:0;transform:translateY(1cqw)}
 .question{transition:opacity .4s,transform .4s}
@@ -561,7 +562,8 @@ async function setupQ(manter){
   done=true;clearInterval(tick);res.hidden=true;again.hidden=true;
   document.getElementById("btnprox").hidden=true;document.getElementById("var").hidden=true;ganhou=false;
   if(!manter&&JOGO==="familia"&&BANCO.length){const q=sorteiaPergunta(JOG);if(q)carregaPergunta(q)}
-  tvans.innerHTML=A.map(([k,t,c])=>`<div class="ans hide" style="--c:${c}"><span class="k">${k}</span>${t}</div>`).join("");
+  tvans.innerHTML=A.map(([k,t,c],i)=>`<div class="ans hide" role="button" tabindex="0" data-i="${i}" style="--c:${c}"><span class="k">${k}</span>${t}</div>`).join("");
+  tvans.querySelectorAll(".ans").forEach(el=>{const go=()=>{if(!done)answer(+el.dataset.i)};el.onclick=go;el.onkeydown=ev=>{if(ev.key==="Enter"||ev.key===" ")go()}});
   pb.innerHTML=A.map(([k,t,c],i)=>`<button id="pa${i}" style="--c:${c}" data-i="${i}" disabled><span class="k">${k}</span>${t}</button>`).join("");
   pb.querySelectorAll("button").forEach(b=>b.onclick=()=>answer(+b.dataset.i));
   RT.estado("lendo");

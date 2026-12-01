@@ -4,7 +4,7 @@
   var BASE="https://cdn.jsdelivr.net/gh/brunograpetec/radar-grapetec@main/natal/";
   var alvo=document.getElementById("natal26")||document.body;
   try{
-    var html=await (await fetch(BASE+"app.html",{cache:"no-store"})).text();
+    var html=await (await fetch("https://raw.githubusercontent.com/brunograpetec/radar-grapetec/main/natal/app.html?t="+Date.now(),{cache:"no-store"})).text();
     var doc=new DOMParser().parseFromString(html,"text/html");
     doc.querySelectorAll("style,link[rel=stylesheet],link[rel=preconnect],meta[name=viewport]").forEach(function(n){document.head.appendChild(n.cloneNode(true))});
     var t=doc.querySelector("title");if(t)document.title=t.textContent;

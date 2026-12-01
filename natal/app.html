@@ -223,6 +223,23 @@ body.modo-celular .phs .pq{font-size:1.15rem}
 @keyframes acenaE{0%{transform:rotate(-25deg)}100%{transform:rotate(20deg)}}
 @keyframes acenaD{0%{transform:rotate(25deg)}100%{transform:rotate(-20deg)}}
 @media (prefers-reduced-motion:reduce){.boneco,.boneco .be,.boneco .bd{animation:none}}
+
+.classif{position:absolute;inset:0;z-index:12;display:flex;flex-direction:column;align-items:center;gap:1cqw;padding:2cqw 2cqw 1.6cqw;background:radial-gradient(ellipse at 50% 0%,#24553a,#0b1d16 70%)}
+.classif[hidden]{display:none!important}
+.cl-t{text-align:center;line-height:1}
+.cl-t small{display:block;font:400 1.5cqw var(--display);letter-spacing:.3em;color:var(--muted)}
+.cl-t b{font:400 3.6cqw var(--display);color:var(--gold)}
+.cl-lista{position:relative;width:66cqw;flex:1}
+.cl-row{position:absolute;left:0;right:0;height:3.2cqw;display:flex;align-items:center;gap:1.2cqw;padding:0 1.4cqw;border-radius:1cqw;background:#ffffff10;transition:top 1.3s cubic-bezier(.5,0,.2,1),background .4s}
+.cl-row .pos{width:3cqw;font:400 1.6cqw var(--display);text-align:center;color:var(--muted);font-variant-numeric:tabular-nums}
+.cl-row .av{width:2.6cqw;border-width:.15cqw;font-size:.9cqw}
+.cl-row .nm{flex:1;font:600 1.5cqw var(--body)}
+.cl-row .mv{width:4cqw;font:700 1.2cqw var(--body);text-align:center;opacity:0;transition:opacity .4s}
+.cl-row .mv.up{color:#4ade80}.cl-row .mv.down{color:#f87171}.cl-row .mv.eq{color:var(--muted)}
+.cl-row .pt{width:8cqw;text-align:right;font:400 1.6cqw var(--display);color:var(--gold);font-variant-numeric:tabular-nums}
+.cl-row.p1{background:linear-gradient(90deg,#f4c24f55,#f4c24f15)}.cl-row.p1 .pos{color:var(--gold)}
+.cl-row.p2{background:linear-gradient(90deg,#d9dde355,#d9dde310)}.cl-row.p3{background:linear-gradient(90deg,#cd7f3255,#cd7f3210)}
+.cl-row.mexeu .mv{opacity:1}
 /* Celular */
 .phbox{flex:0 0 260px;margin:0 auto}
 .phone{width:260px;max-width:100%;aspect-ratio:9/19;background:#050b08;border-radius:36px;padding:12px;box-shadow:0 20px 50px #0008}
@@ -271,6 +288,11 @@ body.modo-celular .phs .pq{font-size:1.15rem}
         <canvas class="fx" id="fx" aria-hidden="true"></canvas>
         <div class="contagem" id="contagem" hidden></div>
         <div class="toast" id="toast" hidden></div>
+        <div class="classif" id="classif" hidden>
+          <div class="cl-t"><small id="cl-sub">CLASSIFICAÇÃO</small><b id="cl-tit">RODADA 1</b></div>
+          <div class="cl-lista" id="cl-lista"></div>
+          <button class="big mega" id="cl-go">▶ PRÓXIMA RODADA</button>
+        </div>
         <div class="festa" id="festa" hidden>
           <div class="festa-t"><small>ATENÇÃO, FAMÍLIA!</small><b>VAMOS COMEÇAR!</b></div>
           <div class="bonecos" id="bonecos"></div>
@@ -384,7 +406,7 @@ const P=[["Bruno","#e0323f"],["Daniela","#b0459a"],["Arthur","#3b82e0"],["Lucca"
 const pts={Bruno:300,Daniela:400,Arthur:200,Lucca:500,"Fátima":100,"Júnior":200,Felipe:300,Juliana:100,Amanda:200,"Léo":0,"Ângela":300,Otto:100};
 if(ASSET)Object.keys(pts).forEach(k=>pts[k]=0);
 /* ===== SALVAR O CAMPEONATO (sobrevive a atualizar a página) ===== */
-function salvaJogo(){try{localStorage.setItem("natal26jogo",JSON.stringify({pts,filaJog,rodada,ultimo,JOG,MODO,JOGO,emJogo:!document.getElementById("v-quiz").hidden,t:Date.now()}))}catch(e){}}
+function salvaJogo(){try{localStorage.setItem("natal26jogo",JSON.stringify({pts,filaJog,rodada,ultimo,JOG,MODO,JOGO,SNAP,emJogo:!document.getElementById("v-quiz").hidden,t:Date.now()}))}catch(e){}}
 function carregaJogo(){try{const g=JSON.parse(localStorage.getItem("natal26jogo")||"null");if(!g)return null;Object.assign(pts,g.pts||{});return g}catch(e){return null}}
 const FOTO={"Bruno":ASSET+"fotos/bruno-480.jpg","Daniela":ASSET+"fotos/daniella-480.jpg","Arthur":ASSET+"fotos/arthur-480.jpg","Lucca":ASSET+"fotos/lucca-480.jpg","Fátima":ASSET+"fotos/fatima-480.jpg","Júnior":ASSET+"fotos/junior-480.jpg","Felipe":ASSET+"fotos/felipe-480.jpg","Juliana":ASSET+"fotos/juliana-480.jpg","Amanda":ASSET+"fotos/amanda-480.jpg","Léo":ASSET+"fotos/leo-480.jpg","Ângela":ASSET+"fotos/angela-480.jpg","Otto":ASSET+"fotos/otto-480.jpg"};
 const ini=n=>n.normalize("NFD").replace(/[̀-ͯ]/g,"")[0];
@@ -674,6 +696,27 @@ async function aberturaCampeonato(){
   setTimeout(()=>fala("Atenção, família! Vamos começar!","abertura"),1600);
 }
 document.getElementById("festa-go").onclick=()=>{paraVoz();document.getElementById("festa").hidden=true;JOGO="familia";show("quiz")};
+
+/* ===== CLASSIFICAÇÃO ANIMADA AO FIM DE CADA RODADA ===== */
+function mostraClassif(){
+  paraVoz();clearInterval(tick);done=true;
+  const ov=document.getElementById("classif"),lista=document.getElementById("cl-lista"),fim=rodada>=(RODADAS[JOGO]||4);
+  document.getElementById("cl-sub").textContent=fim?"RESULTADO FINAL":"CLASSIFICAÇÃO";
+  document.getElementById("cl-tit").textContent=fim?({familia:"QUIZ DA FAMÍLIA",milhao:"SHOW DO MILHÃO"}[JOGO]||"FIM"):"DEPOIS DA RODADA "+rodada;
+  const go=document.getElementById("cl-go");go.textContent=fim?"🏠 VOLTAR PRO INÍCIO":"▶ RODADA "+(rodada+1);
+  const antes=(SNAP&&SNAP.ord)||ordem(),depois=ordem(),pa=(SNAP&&SNAP.pts)||{},H=3.6;
+  lista.innerHTML=antes.map(n=>`<div class="cl-row" data-n="${n}" style="top:${antes.indexOf(n)*H}cqw"><span class="pos">${antes.indexOf(n)+1}º</span>${av(n,color(n))}<span class="nm">${n}</span><span class="mv"></span><span class="pt">${pa[n]||0}</span></div>`).join("");
+  ov.hidden=false;SOM.tambor(1.6);
+  setTimeout(()=>{
+    lista.querySelectorAll(".cl-row").forEach(r=>{const n=r.dataset.n,i0=antes.indexOf(n),i1=depois.indexOf(n),d=i0-i1;
+      r.style.top=(i1*H)+"cqw";r.querySelector(".pos").textContent=(i1+1)+"º";r.classList.remove("p1","p2","p3");if(i1<3)r.classList.add("p"+(i1+1));
+      const mv=r.querySelector(".mv");mv.className="mv "+(d>0?"up":d<0?"down":"eq");mv.textContent=d>0?"▲"+d:d<0?"▼"+(-d):"=";r.classList.add("mexeu");
+      const el=r.querySelector(".pt"),de=pa[n]||0,ate=pts[n];if(ate!==de){const t0=performance.now();(function f(){const k=Math.min(1,(performance.now()-t0)/1200);el.textContent=Math.round(de+(ate-de)*k);if(k<1)requestAnimationFrame(f)})()}});
+    SOM.explosao();if(fim){fogos(6000);confete(260);SOM.aplausos(4)}
+    const lider=depois[0];setTimeout(()=>fim?fala("E o grande campeão do Quiz da Família é "+lider+"!","campeao_familia_"+SLUG[lider]):fala("Olha a classificação! Quem lidera agora é "+lider+"!","lider_"+SLUG[lider]),900);
+  },1500);
+  go.onclick=()=>{paraVoz();ov.hidden=true;if(fim){filaJog=[];rodada=0;SNAP=null;salvaJogo();show("home")}else chamar(true)};
+}
 /* ===== CHAMADA: escaneia o QR antes da leitura ===== */
 desenhaQR("qrbig",URL_CELULAR);
 const chamada=document.getElementById("chamada"),chst=document.getElementById("chst"),chmsg=document.getElementById("chmsg"),pscan=document.getElementById("pscan"),pok=document.getElementById("pok"),cnt=document.getElementById("cnt");
@@ -683,7 +726,9 @@ document.getElementById("chav").style.backgroundImage=`url(${FOTO[JOG]})`;docume
 const ART={"Daniela":"a","Fátima":"a","Juliana":"a","Amanda":"a","Ângela":"a"};
 const artigo=n=>ART[n]||"o";
 let filaJog=[],rodada=0,ultimo=null;
-function novaRodada(){let f=shuf(P.map(p=>p[0]));if(f[0]===ultimo){f.push(f.shift())}filaJog=f;rodada++}
+let SNAP=null;const RODADAS={familia:4,milhao:3};
+function ordem(){return P.map(p=>p[0]).sort((a,b)=>pts[b]-pts[a]||P.findIndex(p=>p[0]===a)-P.findIndex(p=>p[0]===b))}
+function novaRodada(){SNAP={ord:ordem(),pts:{...pts}};let f=shuf(P.map(p=>p[0]));if(f[0]===ultimo){f.push(f.shift())}filaJog=f;rodada++}
 function proximoJogador(){if(!filaJog.length)novaRodada();JOG=filaJog.shift();ultimo=JOG;salvaJogo();return JOG}
 function poeJogador(){
   const n=JOG,a=artigo(n);
@@ -694,7 +739,8 @@ function poeJogador(){
   const ri=document.getElementById("rodinfo");if(ri)ri.textContent=`Rodada ${rodada}`;
   const prox=filaJog.slice(0,3);document.getElementById("fila").innerHTML=prox.length?"Próximos:"+prox.map(x=>av(x,color(x))).join(""):"Última da rodada!";
 }
-async function chamar(){
+async function chamar(forcar){
+  if(!RETOMAR&&!forcar&&!filaJog.length&&rodada>0&&MODO==="campeonato"){mostraClassif();return}
   const me=++sessao;if(RETOMAR){RETOMAR=false}else proximoJogador();poeJogador();salvaJogo();RT.novaChamada();paraVoz();
   clearInterval(tick);done=true;res.hidden=true;again.hidden=true;
   chamada.hidden=false;pscan.hidden=false;pok.hidden=true;
@@ -774,7 +820,7 @@ if(PROD&&!/[?&]c=/.test(location.search)){document.body.classList.add("prod");RT
 if(/[?&]zerar/.test(location.search)){["natal26jogo","natal26usadas","natal26pulos"].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});try{history.replaceState(null,"",location.pathname)}catch(e){}}
 let RETOMAR=false;
 (function(){if(/[?&]c=/.test(location.search))return;const g=carregaJogo();if(!g)return;
-  filaJog=g.filaJog||[];rodada=g.rodada||0;ultimo=g.ultimo||null;MODO=g.MODO||"campeonato";JOGO=g.JOGO||"familia";poeModo(MODO);renderPeople();
+  filaJog=g.filaJog||[];rodada=g.rodada||0;SNAP=g.SNAP||null;ultimo=g.ultimo||null;MODO=g.MODO||"campeonato";JOGO=g.JOGO||"familia";poeModo(MODO);renderPeople();
   if(g.emJogo&&g.JOG){JOG=g.JOG;RETOMAR=true;toast("↩️ Voltando de onde parou…");setTimeout(()=>show("quiz"),600)}
 })();
 /* ===== MENU DO APRESENTADOR ===== */

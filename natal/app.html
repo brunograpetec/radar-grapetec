@@ -289,6 +289,7 @@ body.modo-celular .phs .pq{font-size:1.15rem}
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
 <script>
+(function(){"use strict";
 const ASSET=(/grapetec\.com\.br$/.test(location.hostname)||/[?&]prod/.test(location.search))?"https://cdn.jsdelivr.net/gh/brunograpetec/radar-grapetec@main/natal/":"";
 const P=[["Bruno","#e0323f"],["Daniela","#b0459a"],["Arthur","#3b82e0"],["Lucca","#27b86a"],["Fátima","#d9822b"],["Júnior","#7a5cd6"],["Felipe","#1aa3a3"],["Juliana","#c9478a"],["Amanda","#5d8f2f"],["Léo","#2f63b8"],["Ângela","#b8862f"],["Otto","#8a4b2f"]];
 const pts={Bruno:300,Daniela:400,Arthur:200,Lucca:500,"Fátima":100,"Júnior":200,Felipe:300,Juliana:100,Amanda:200,"Léo":0,"Ângela":300,Otto:100};
@@ -581,5 +582,7 @@ if(PROD&&!/[?&]c=/.test(location.search)){document.body.classList.add("prod");RT
   }
   RT.escuta(sala,desenha);
   setTimeout(()=>enviar({t:"conectou"}),600);setTimeout(()=>{if(!fase)enviar({t:"conectou"})},3500);
+})();
+
 })();
 </script>

@@ -1,6 +1,6 @@
 {
  "voz": "pt-BR-AntonioNeural",
- "velocidade": "+4%",
+ "velocidade": "+15%",
  "falas": [
   {
    "id": "abertura",
@@ -190,5 +190,6 @@
    "id": "exemplo_erro",
    "texto": "Que pena! A resposta certa era letra B, mil novecentos e cinquenta e oito."
   }
- ]
+ ],
+ "tom": "+4Hz"
 }

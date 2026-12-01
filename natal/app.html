@@ -167,6 +167,9 @@ body.prod .tabs{position:fixed;right:max(12px,env(safe-area-inset-right,0px));to
 body.prod .tabs:hover{opacity:1}
 body.prod .top{min-height:0}
 body.prod .tv{width:min(100%,calc((100vh - 24px)*16/9));margin:0 auto}
+body.prod:not(.modo-celular) .phbox{display:none!important}
+body.prod .stage{display:block}
+body.prod .tvbox{width:100%}
 body.modo-celular{padding:0}
 body.modo-celular .phs{min-height:100vh;border-radius:0;padding:22px 16px}
 body.modo-celular .pbtns button{min-height:64px;font-size:1.15rem}

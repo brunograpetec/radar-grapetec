@@ -172,8 +172,7 @@ body.prod .top{min-height:0}
 body.prod .tv{width:min(100%,calc((100vh - 24px)*16/9));margin:0 auto}
 body.prod:not(.modo-celular) .phbox{display:none!important}
 body.prod .soprevia{display:none!important}
-body.prod.temctrl .chamada .ch-qr{display:none}
-body.prod.temctrl .chamada .ch-left{max-width:70cqw}
+
 #t-zera.armado{background:var(--red);border-color:var(--red)}
 body.prod .stage{display:block}
 body.prod .tvbox{width:100%}
@@ -277,7 +276,7 @@ body.modo-celular .phs .pq{font-size:1.15rem}
           <button class="big mega" id="festa-go">▶ COMEÇAR O QUIZ DA FAMÍLIA</button>
         </div>
         <div class="pareia" id="pareia" hidden>
-          <div><b>📱 CONECTAR TABLETS</b><p>Leia este QR com o tablet que vai ser o controle. Só um aparelho comanda o jogo: depois de conectado, qualquer outro que ler o QR é bloqueado.</p><p id="pareia-n">Nenhum controle conectado ainda.</p><div style="display:flex;gap:1cqw;flex-wrap:wrap"><button class="big" id="pareia-ok">Pronto</button><button class="big alt" id="pareia-troca">🔄 Trocar de controle</button></div></div>
+          <div><b>📱 CONECTAR TABLETS</b><p>Leia este QR com o tablet ou celular que vai ser o controle. Pode conectar mais de um: todos mostram a vez de cada um e qualquer um pode responder.</p><p id="pareia-n">Nenhum controle conectado ainda.</p><div style="display:flex;gap:1cqw;flex-wrap:wrap"><button class="big" id="pareia-ok">Pronto</button></div></div>
           <div class="ch-qr"><canvas id="qrctrl" width="29" height="29"></canvas><span>CONTROLE FIXO</span></div>
         </div>
         <div class="milhao" id="milhao" hidden>
@@ -620,7 +619,7 @@ PULQ.onclick=()=>{if(!document.body.classList.contains("modo-celular"))pular()};
 function poeModo(m){MODO=m;const el=document.getElementById("modo");el.textContent=m==="campeonato"?"🏆 Campeonato · valendo pontos":"🎉 Modo livre · não vale ponto";el.classList.toggle("livre",m==="livre")}
 document.getElementById("btnctrl").onclick=()=>{const pa=document.getElementById("pareia");pa.hidden=false;desenhaQR("qrctrl",PROD?RT.urlControle():URL_CELULAR)};
 document.getElementById("pareia-ok").onclick=()=>{document.getElementById("pareia").hidden=true};
-document.getElementById("pareia-troca").onclick=()=>{RT.trocaControle();toast("🔄 Controle liberado. Leia o QR com o novo aparelho.")};
+
 document.getElementById("btncamp").onclick=()=>{poeModo("campeonato");aberturaCampeonato()};
 document.getElementById("btnlivre").onclick=()=>{poeModo("livre");toast("🎉 Modo livre: escolha uma brincadeira!")};
 
@@ -738,9 +737,9 @@ const RT=(function(){
   const rnd=n=>Array.from(crypto.getRandomValues(new Uint8Array(n)),b=>"abcdefghijkmnpqrstuvwxyz23456789"[b%32]).join("");
   let sala=null;try{sala=localStorage.getItem("natal26sala")}catch(e){}
   if(!sala){sala="gtnatal26-"+rnd(14);try{localStorage.setItem("natal26sala",sala)}catch(e){}}
-  let token=null,ultimo=null,es=null,vistoCtrl=0;let CTRL_ID=null;try{CTRL_ID=localStorage.getItem("natal26ctrl")}catch(x){}
+  let token=null,ultimo=null,es=null,vistoCtrl=0;let CTRL_ID=null;try{localStorage.removeItem("natal26ctrl")}catch(x){}
   function statusCtrl(){const on=CTRL_ID&&Date.now()-vistoCtrl<150000;document.body.classList.toggle("temctrl",!!CTRL_ID);
-    const pn=document.getElementById("pareia-n");if(pn)pn.textContent=CTRL_ID?(on?"📱 Controle conectado ✅ (só ele comanda o jogo)":"📱 Controle registrado, esperando ele voltar…"):"Nenhum controle conectado ainda.";
+    const pn=document.getElementById("pareia-n");if(pn)pn.textContent=CTRL_ID?(on?"📱 Controle conectado ✅":"📱 Controle registrado, esperando ele voltar…"):"Nenhum controle conectado ainda.";
     const cs=document.getElementById("chst");if(cs&&!chamada.hidden&&!cs.classList.contains("ok"))cs.innerHTML='<span class="dot"></span>'+(CTRL_ID?(on?"Tablet pronto, esperando o “Sou eu”":"Tablet sem sinal… acorde a tela dele"):"Leia o QR com o tablet que vai ser o controle")}
   setInterval(statusCtrl,15000);
   const pub=(topico,obj)=>{if(!PROD)return Promise.resolve();return fetch(API+topico,{method:"POST",body:JSON.stringify(obj)}).catch(()=>{})};
@@ -752,8 +751,7 @@ const RT=(function(){
     sala,
     iniciaTV(){if(!PROD||es)return;es=escuta(sala+"-tv",m=>{
       if(!m.id)return;
-      if(!CTRL_ID){CTRL_ID=m.id;try{localStorage.setItem("natal26ctrl",CTRL_ID)}catch(x){}SOM.clique();toast("📱 Controle conectado!")}
-      if(m.id!==CTRL_ID){pub(sala,{fase:"recusado",alvo:m.id});return}
+      if(!CTRL_ID){CTRL_ID=m.id;SOM.clique();toast("📱 Controle conectado!")}
       vistoCtrl=Date.now();statusCtrl();
       if(m.t==="oi"){if(ultimo)pub(sala,ultimo);return}
       if(m.token!==token){if(m.t==="conectou"&&ultimo)pub(sala,ultimo);return}
@@ -810,7 +808,7 @@ document.getElementById("t-full").onclick=()=>{try{document.fullscreenElement?do
   pul.onclick=()=>{if(fase!=="valendo")return;fase="enviado";pul.hidden=true;pb.querySelectorAll("button").forEach(x=>x.disabled=true);pmsg.textContent="⏭ Pulou! Lá vem outra…";enviar({t:"pular"})};
   let bloqueado=false;
   function desenha(e){
-    if(e.fase==="recusado"){if(e.alvo===myId||e.alvo==="*"){bloqueado=true;parado=true;pokE.hidden=false;soueu.hidden=true;pul.hidden=true;document.getElementById("proxq").hidden=true;
+    if(e.fase==="recusado"){return;if(e.alvo===myId||e.alvo==="*"){bloqueado=true;parado=true;pokE.hidden=false;soueu.hidden=true;pul.hidden=true;document.getElementById("proxq").hidden=true;
       tit.textContent=e.alvo==="*"?"Controle liberado":"Controle bloqueado 🔒";cntE.textContent="🔒";msgOk.innerHTML=e.alvo==="*"?"O apresentador trocou de controle.<br>Leia o QR na TV pra conectar de novo.":"Já tem um tablet comandando o jogo.<br>Só o apresentador pode liberar outro aparelho."}return}
     if(bloqueado)return;
     if(CTRL&&e.fase==="chamada"&&e.token!==ultimoTok){ultimoTok=e.token;meuToken=e.token;fase="chamada";topo(e);pokE.hidden=false;pul.hidden=true;

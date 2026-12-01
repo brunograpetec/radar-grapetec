@@ -224,13 +224,13 @@ body.modo-celular .phs .pq{font-size:1.15rem}
 @keyframes acenaD{0%{transform:rotate(25deg)}100%{transform:rotate(-20deg)}}
 @media (prefers-reduced-motion:reduce){.boneco,.boneco .be,.boneco .bd{animation:none}}
 
-.classif{position:absolute;inset:0;z-index:12;display:flex;flex-direction:column;align-items:center;gap:1cqw;padding:2cqw 2cqw 1.6cqw;background:radial-gradient(ellipse at 50% 0%,#24553a,#0b1d16 70%)}
+.classif{position:absolute;inset:0;z-index:12;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:.6cqw;padding:1.2cqw 2cqw 1.2cqw;background:radial-gradient(ellipse at 50% 0%,#24553a,#0b1d16 70%)}
 .classif[hidden]{display:none!important}
 .cl-t{text-align:center;line-height:1}
-.cl-t small{display:block;font:400 1.5cqw var(--display);letter-spacing:.3em;color:var(--muted)}
-.cl-t b{font:400 3.6cqw var(--display);color:var(--gold)}
-.cl-lista{position:relative;width:66cqw;flex:1}
-.cl-row{position:absolute;left:0;right:0;height:3.2cqw;display:flex;align-items:center;gap:1.2cqw;padding:0 1.4cqw;border-radius:1cqw;background:#ffffff10;transition:top 1.3s cubic-bezier(.5,0,.2,1),background .4s}
+.cl-t small{display:block;font:400 1.1cqw var(--display);letter-spacing:.3em;color:var(--muted)}
+.cl-t b{font:400 2.8cqw var(--display);color:var(--gold)}
+.cl-lista{position:relative;width:62cqw;height:38.4cqw;flex:none}
+.cl-row{position:absolute;left:0;right:0;height:2.9cqw;display:flex;align-items:center;gap:1.2cqw;padding:0 1.4cqw;border-radius:1cqw;background:#ffffff10;transition:top 1.3s cubic-bezier(.5,0,.2,1),background .4s}
 .cl-row .pos{width:3cqw;font:400 1.6cqw var(--display);text-align:center;color:var(--muted);font-variant-numeric:tabular-nums}
 .cl-row .av{width:2.6cqw;border-width:.15cqw;font-size:.9cqw}
 .cl-row .nm{flex:1;font:600 1.5cqw var(--body)}
@@ -240,6 +240,7 @@ body.modo-celular .phs .pq{font-size:1.15rem}
 .cl-row.p1{background:linear-gradient(90deg,#f4c24f55,#f4c24f15)}.cl-row.p1 .pos{color:var(--gold)}
 .cl-row.p2{background:linear-gradient(90deg,#d9dde355,#d9dde310)}.cl-row.p3{background:linear-gradient(90deg,#cd7f3255,#cd7f3210)}
 .cl-row.mexeu .mv{opacity:1}
+#cl-go{font-size:1.6cqw;padding:1cqw 3cqw}
 /* Celular */
 .phbox{flex:0 0 260px;margin:0 auto}
 .phone{width:260px;max-width:100%;aspect-ratio:9/19;background:#050b08;border-radius:36px;padding:12px;box-shadow:0 20px 50px #0008}
@@ -704,7 +705,7 @@ function mostraClassif(){
   document.getElementById("cl-sub").textContent=fim?"RESULTADO FINAL":"CLASSIFICAÇÃO";
   document.getElementById("cl-tit").textContent=fim?({familia:"QUIZ DA FAMÍLIA",milhao:"SHOW DO MILHÃO"}[JOGO]||"FIM"):"DEPOIS DA RODADA "+rodada;
   const go=document.getElementById("cl-go");go.textContent=fim?"🏠 VOLTAR PRO INÍCIO":"▶ RODADA "+(rodada+1);
-  const antes=(SNAP&&SNAP.ord)||ordem(),depois=ordem(),pa=(SNAP&&SNAP.pts)||{},H=3.6;
+  const antes=(SNAP&&SNAP.ord)||ordem(),depois=ordem(),pa=(SNAP&&SNAP.pts)||{},H=3.2;
   lista.innerHTML=antes.map(n=>`<div class="cl-row" data-n="${n}" style="top:${antes.indexOf(n)*H}cqw"><span class="pos">${antes.indexOf(n)+1}º</span>${av(n,color(n))}<span class="nm">${n}</span><span class="mv"></span><span class="pt">${pa[n]||0}</span></div>`).join("");
   ov.hidden=false;SOM.tambor(1.6);
   setTimeout(()=>{

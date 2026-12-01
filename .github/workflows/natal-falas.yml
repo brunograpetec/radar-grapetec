@@ -1,0 +1,35 @@
+name: Natal - gera falas
+on:
+  push:
+    branches: [main]
+    paths: ['natal/falas.json', 'natal/gerar_falas.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: natal-falas
+  cancel-in-progress: false
+jobs:
+  falas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install edge-tts==7.4.2
+      - run: python natal/gerar_falas.py
+      - name: Salva os áudios
+        run: |
+          git config user.name "natal-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add natal/audio
+          if git diff --cached --quiet; then echo "nada novo"; exit 0; fi
+          git commit -qm "Natal: falas geradas"
+          for i in 1 2 3 4 5; do
+            git push -q && exit 0
+            git fetch -q origin main && git rebase -q origin/main || git rebase --abort
+            sleep 5
+          done
+          exit 1

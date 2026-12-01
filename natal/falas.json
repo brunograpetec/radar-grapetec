@@ -1,0 +1,194 @@
+{
+ "voz": "pt-BR-AntonioNeural",
+ "velocidade": "+4%",
+ "falas": [
+  {
+   "id": "abertura",
+   "texto": "Boa noite, família! Sejam muito bem-vindos ao Natal em Família, edição dois mil e vinte e seis! Preparem os celulares, porque hoje vale troféu!"
+  },
+  {
+   "id": "valendo",
+   "texto": "Valendo!"
+  },
+  {
+   "id": "dez_segundos",
+   "texto": "Dez segundos!"
+  },
+  {
+   "id": "tempo_esgotado",
+   "texto": "Tempo esgotado!"
+  },
+  {
+   "id": "sorteio_times",
+   "texto": "Vamos sortear os times! Rufem os tambores!"
+  },
+  {
+   "id": "chamada_bruno",
+   "texto": "Atenção! É a vez do Bruno! Pega o celular e lê o QR code na tela."
+  },
+  {
+   "id": "pergunta_para_bruno",
+   "texto": "Pergunta para o Bruno."
+  },
+  {
+   "id": "acerto_bruno",
+   "texto": "Acertou! Cem pontos para o Bruno!"
+  },
+  {
+   "id": "chamada_daniela",
+   "texto": "Atenção! É a vez da Dani! Pega o celular e lê o QR code na tela."
+  },
+  {
+   "id": "pergunta_para_daniela",
+   "texto": "Pergunta para a Dani."
+  },
+  {
+   "id": "acerto_daniela",
+   "texto": "Acertou! Cem pontos para a Dani!"
+  },
+  {
+   "id": "chamada_arthur",
+   "texto": "Atenção! É a vez do Arthur! Pega o celular e lê o QR code na tela."
+  },
+  {
+   "id": "pergunta_para_arthur",
+   "texto": "Pergunta para o Arthur."
+  },
+  {
+   "id": "acerto_arthur",
+   "texto": "Acertou! Cem pontos para o Arthur!"
+  },
+  {
+   "id": "chamada_lucca",
+   "texto": "Atenção! É a vez do Lucca! Pega o celular e lê o QR code na tela."
+  },
+  {
+   "id": "pergunta_para_lucca",
+   "texto": "Pergunta para o Lucca."
+  },
+  {
+   "id": "acerto_lucca",
+   "texto": "Acertou! Cem pontos para o Lucca!"
+  },
+  {
+   "id": "chamada_fatima",
+   "texto": "Atenção! É a vez da Fátima! Pega o celular e lê o QR code na tela."
+  },
+  {
+   "id": "pergunta_para_fatima",
+   "texto": "Pergunta para a Fátima."
+  },
+  {
+   "id": "acerto_fatima",
+   "texto": "Acertou! Cem pontos para a Fátima!"
+  },
+  {
+   "id": "chamada_junior",
+   "texto": "Atenção! É a vez do Júnior! Pega o celular e lê o QR code na tela."
+  },
+  {
+   "id": "pergunta_para_junior",
+   "texto": "Pergunta para o Júnior."
+  },
+  {
+   "id": "acerto_junior",
+   "texto": "Acertou! Cem pontos para o Júnior!"
+  },
+  {
+   "id": "chamada_felipe",
+   "texto": "Atenção! É a vez do Felipe! Pega o celular e lê o QR code na tela."
+  },
+  {
+   "id": "pergunta_para_felipe",
+   "texto": "Pergunta para o Felipe."
+  },
+  {
+   "id": "acerto_felipe",
+   "texto": "Acertou! Cem pontos para o Felipe!"
+  },
+  {
+   "id": "chamada_juliana",
+   "texto": "Atenção! É a vez da Juliana! Pega o celular e lê o QR code na tela."
+  },
+  {
+   "id": "pergunta_para_juliana",
+   "texto": "Pergunta para a Juliana."
+  },
+  {
+   "id": "acerto_juliana",
+   "texto": "Acertou! Cem pontos para a Juliana!"
+  },
+  {
+   "id": "chamada_amanda",
+   "texto": "Atenção! É a vez da Amanda! Pega o celular e lê o QR code na tela."
+  },
+  {
+   "id": "pergunta_para_amanda",
+   "texto": "Pergunta para a Amanda."
+  },
+  {
+   "id": "acerto_amanda",
+   "texto": "Acertou! Cem pontos para a Amanda!"
+  },
+  {
+   "id": "chamada_leo",
+   "texto": "Atenção! É a vez do Léo! Pega o celular e lê o QR code na tela."
+  },
+  {
+   "id": "pergunta_para_leo",
+   "texto": "Pergunta para o Léo."
+  },
+  {
+   "id": "acerto_leo",
+   "texto": "Acertou! Cem pontos para o Léo!"
+  },
+  {
+   "id": "chamada_angela",
+   "texto": "Atenção! É a vez da Ângela! Pega o celular e lê o QR code na tela."
+  },
+  {
+   "id": "pergunta_para_angela",
+   "texto": "Pergunta para a Ângela."
+  },
+  {
+   "id": "acerto_angela",
+   "texto": "Acertou! Cem pontos para a Ângela!"
+  },
+  {
+   "id": "chamada_otto",
+   "texto": "Atenção! É a vez do Otto! Pega o celular e lê o QR code na tela."
+  },
+  {
+   "id": "pergunta_para_otto",
+   "texto": "Pergunta para o Otto."
+  },
+  {
+   "id": "acerto_otto",
+   "texto": "Acertou! Cem pontos para o Otto!"
+  },
+  {
+   "id": "exemplo_pergunta",
+   "texto": "Em que ano o Brasil conquistou a sua primeira Copa do Mundo?"
+  },
+  {
+   "id": "exemplo_a",
+   "texto": "Letra A: mil novecentos e cinquenta."
+  },
+  {
+   "id": "exemplo_b",
+   "texto": "Letra B: mil novecentos e cinquenta e oito."
+  },
+  {
+   "id": "exemplo_c",
+   "texto": "Letra C: mil novecentos e sessenta e dois."
+  },
+  {
+   "id": "exemplo_d",
+   "texto": "Letra D: mil novecentos e setenta."
+  },
+  {
+   "id": "exemplo_erro",
+   "texto": "Que pena! A resposta certa era letra B, mil novecentos e cinquenta e oito."
+  }
+ ]
+}

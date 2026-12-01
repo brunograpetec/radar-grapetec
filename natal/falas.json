@@ -20,7 +20,7 @@
   },
   {
    "id": "sorteio_times",
-   "texto": "Vamos sortear os times! Rufem os tambores!"
+   "texto": "Atenção, família! Chegou a hora do sorteio dos times! Rufem os tambores!"
   },
   {
    "id": "chamada_bruno",
@@ -189,6 +189,46 @@
   {
    "id": "exemplo_erro",
    "texto": "Que pena! A resposta certa era letra B, mil novecentos e cinquenta e oito."
+  },
+  {
+   "id": "conta_5",
+   "texto": "Cinco!"
+  },
+  {
+   "id": "conta_4",
+   "texto": "Quatro!"
+  },
+  {
+   "id": "conta_3",
+   "texto": "Três!"
+  },
+  {
+   "id": "conta_2",
+   "texto": "Dois!"
+  },
+  {
+   "id": "conta_1",
+   "texto": "Um!"
+  },
+  {
+   "id": "times_formados",
+   "texto": "Os times estão formados! Bora pra guerra!"
+  },
+  {
+   "id": "time_rena",
+   "texto": "Time Rena!"
+  },
+  {
+   "id": "time_duende",
+   "texto": "Time Duende!"
+  },
+  {
+   "id": "time_estrela",
+   "texto": "Time Estrela!"
+  },
+  {
+   "id": "em_breve",
+   "texto": "Calma, família! Essa brincadeira ainda está sendo preparada. Em breve!"
   }
  ],
  "tom": "+4Hz"

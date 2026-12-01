@@ -191,6 +191,25 @@ body.modo-celular .phs .pq{font-size:1.15rem}
 .pularbtn[hidden]{display:none!important}
 .pularbtn:disabled{opacity:.35}
 .game.off{opacity:.35}
+
+.festa{position:absolute;inset:0;z-index:12;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:2.5cqw 2cqw 2cqw;background:radial-gradient(ellipse at 50% 30%,#2a6b45,#0b1d16 75%);overflow:hidden}
+.festa[hidden]{display:none!important}
+.festa-t{text-align:center;line-height:1;animation:pop .7s ease both}
+.festa-t small{display:block;font:400 2.2cqw var(--display);color:var(--red);letter-spacing:.3em;text-shadow:0 .2cqw 0 #0008}
+.festa-t b{font:400 6.5cqw var(--display);color:var(--gold);text-shadow:0 .5cqw 0 #8a5a00,0 0 4cqw #f4c24f88}
+.bonecos{position:relative;width:100%;flex:1;margin:1cqw 0}
+.boneco{position:absolute;width:11cqw;transform-origin:50% 100%;animation:pula .55s cubic-bezier(.3,.6,.4,1) infinite alternate}
+.boneco.tras{width:9.5cqw}
+.boneco .cab{position:absolute;left:50%;top:0;width:74%;transform:translateX(-50%);z-index:2;filter:drop-shadow(0 .3cqw .4cqw #0007)}
+.boneco .gorro{position:absolute;left:58%;top:-18%;width:52%;z-index:3;transform:rotate(18deg)}
+.boneco svg.corpo{display:block;width:100%;margin-top:52%}
+.boneco .be{transform-origin:24px 46px;animation:acenaE .35s ease-in-out infinite alternate}
+.boneco .bd{transform-origin:76px 46px;animation:acenaD .35s ease-in-out infinite alternate}
+.boneco .nm{position:absolute;left:50%;bottom:-2.2cqw;transform:translateX(-50%);font:400 1.1cqw var(--display);color:var(--snow);white-space:nowrap;text-shadow:0 .2cqw .3cqw #000}
+@keyframes pula{0%{transform:translateY(0) scaleY(.96)}100%{transform:translateY(-2.6cqw) scaleY(1.02)}}
+@keyframes acenaE{0%{transform:rotate(-20deg)}100%{transform:rotate(-150deg)}}
+@keyframes acenaD{0%{transform:rotate(20deg)}100%{transform:rotate(150deg)}}
+@media (prefers-reduced-motion:reduce){.boneco,.boneco .be,.boneco .bd{animation:none}}
 /* Celular */
 .phbox{flex:0 0 260px;margin:0 auto}
 .phone{width:260px;max-width:100%;aspect-ratio:9/19;background:#050b08;border-radius:36px;padding:12px;box-shadow:0 20px 50px #0008}
@@ -236,6 +255,11 @@ body.modo-celular .phs .pq{font-size:1.15rem}
         <canvas class="fx" id="fx" aria-hidden="true"></canvas>
         <div class="contagem" id="contagem" hidden></div>
         <div class="toast" id="toast" hidden></div>
+        <div class="festa" id="festa" hidden>
+          <div class="festa-t"><small>ATENÇÃO, FAMÍLIA!</small><b>VAMOS COMEÇAR!</b></div>
+          <div class="bonecos" id="bonecos"></div>
+          <button class="big mega" id="festa-go">▶ COMEÇAR O QUIZ DA FAMÍLIA</button>
+        </div>
         <div class="pareia" id="pareia" hidden>
           <div><b>📱 CONECTAR TABLETS</b><p>Leia este QR com cada tablet ou celular que vai ficar de controle. Ele fica conectado a noite toda e mostra de quem é a vez.</p><p id="pareia-n">Nenhum controle conectado ainda.</p><button class="big" id="pareia-ok">Pronto</button></div>
           <div class="ch-qr"><canvas id="qrctrl" width="29" height="29"></canvas><span>CONTROLE FIXO</span></div>
@@ -253,8 +277,7 @@ body.modo-celular .phs .pq{font-size:1.15rem}
           <div class="games" id="games"></div>
           <div class="rank"><h3>PLACAR DA NOITE</h3><div class="people" id="people"></div></div>
           <div class="hostbar">
-            <button class="big" id="abrir">▶ Abertura</button>
-            <button class="big" id="btncamp">🏆 Campeonato</button>
+                        <button class="big" id="btncamp">🏆 Campeonato</button>
             <button class="big alt" id="btnlivre">🎉 Modo livre</button>
             <button class="big alt" id="btnctrl">📱 Conectar tablets</button>
           </div>
@@ -575,7 +598,7 @@ PULQ.onclick=()=>{if(!document.body.classList.contains("modo-celular"))pular()};
 function poeModo(m){MODO=m;const el=document.getElementById("modo");el.textContent=m==="campeonato"?"🏆 Campeonato · valendo pontos":"🎉 Modo livre · não vale ponto";el.classList.toggle("livre",m==="livre")}
 document.getElementById("btnctrl").onclick=()=>{const pa=document.getElementById("pareia");pa.hidden=false;desenhaQR("qrctrl",PROD?RT.urlControle():URL_CELULAR)};
 document.getElementById("pareia-ok").onclick=()=>{document.getElementById("pareia").hidden=true};
-document.getElementById("btncamp").onclick=()=>{poeModo("campeonato");JOGO="familia";show("quiz")};
+document.getElementById("btncamp").onclick=()=>{poeModo("campeonato");aberturaCampeonato()};
 document.getElementById("btnlivre").onclick=()=>{poeModo("livre");toast("🎉 Modo livre: escolha uma brincadeira!")};
 
 /* abas */
@@ -602,6 +625,31 @@ function abreMilhao(){
   setTimeout(()=>fogos(5000),1200);
 }
 document.getElementById("mlgo").onclick=()=>{paraTema();document.getElementById("milhao").hidden=true;show("quiz")};
+
+/* ===== ABERTURA DO CAMPEONATO: bonequinhos comemorando ===== */
+const CABECA={"Bruno":"bruno","Daniela":"daniella","Arthur":"arthur","Lucca":"lucca","Fátima":"fatima","Júnior":"junior","Felipe":"felipe","Juliana":"juliana","Amanda":"amanda","Léo":"leo","Ângela":"angela","Otto":"otto"};
+const GORRO='<svg class="gorro" viewBox="0 0 60 50" aria-hidden="true"><path d="M6 40 Q20 4 52 8 Q44 22 50 40 Z" fill="#d7263d"/><path d="M52 8 Q58 18 56 26" stroke="#d7263d" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="56" cy="28" r="6" fill="#fff"/><rect x="2" y="36" width="52" height="10" rx="5" fill="#fff"/></svg>';
+function corpo(c){return `<svg class="corpo" viewBox="0 0 100 110" aria-hidden="true">
+ <g class="be"><path d="M24 46 L8 70" stroke="${c}" stroke-width="11" stroke-linecap="round"/><circle cx="8" cy="70" r="6" fill="#f2c9a0"/></g>
+ <g class="bd"><path d="M76 46 L92 70" stroke="${c}" stroke-width="11" stroke-linecap="round"/><circle cx="92" cy="70" r="6" fill="#f2c9a0"/></g>
+ <rect x="30" y="84" width="14" height="22" rx="6" fill="#1b2430"/><rect x="56" y="84" width="14" height="22" rx="6" fill="#1b2430"/>
+ <ellipse cx="37" cy="106" rx="10" ry="4" fill="#0d0d0d"/><ellipse cx="63" cy="106" rx="10" ry="4" fill="#0d0d0d"/>
+ <path d="M24 46 Q50 30 76 46 L72 90 Q50 96 28 90 Z" fill="${c}"/>
+ <path d="M27 62 l6 -5 l6 5 l6 -5 l6 5 l6 -5 l6 5 l6 -5 l6 5" stroke="#fff" stroke-width="3" fill="none" opacity=".85"/>
+ <path d="M27 72 l6 -5 l6 5 l6 -5 l6 5 l6 -5 l6 5 l6 -5 l6 5" stroke="#f4c24f" stroke-width="3" fill="none" opacity=".85"/>
+</svg>`}
+function montaBonecos(){
+  const box=document.getElementById("bonecos");const ord=shuf(P.map(p=>p[0]));
+  box.innerHTML=ord.map((n,i)=>{const tras=i<6,col=tras?i:i-6,left=tras?(10+col*14.2):(3+col*16.2),top=tras?0:22;
+    return `<div class="boneco${tras?" tras":""}" style="left:${left}%;top:${top}%;z-index:${tras?1:2};animation-delay:-${(Math.random()*.55).toFixed(2)}s;animation-duration:${(.45+Math.random()*.25).toFixed(2)}s">
+      <img class="cab" src="${ASSET}cabecas/${CABECA[n]}.png" alt="">${GORRO}${corpo(color(n))}<span class="nm">${n}</span></div>`}).join("");
+}
+async function aberturaCampeonato(){
+  paraVoz();const f=document.getElementById("festa");montaBonecos();f.hidden=false;
+  SOM.abertura();fogos(9000);setTimeout(()=>confete(220),900);setTimeout(()=>SOM.aplausos(3),2500);
+  setTimeout(()=>fala("Atenção, família! Vamos começar!","abertura"),1600);
+}
+document.getElementById("festa-go").onclick=()=>{paraVoz();document.getElementById("festa").hidden=true;JOGO="familia";show("quiz")};
 /* ===== CHAMADA: escaneia o QR antes da leitura ===== */
 desenhaQR("qrbig",URL_CELULAR);
 const chamada=document.getElementById("chamada"),chst=document.getElementById("chst"),chmsg=document.getElementById("chmsg"),pscan=document.getElementById("pscan"),pok=document.getElementById("pok"),cnt=document.getElementById("cnt");
@@ -658,7 +706,6 @@ tabs.forEach(b=>{if(b.dataset.v)b.onclick=()=>show(b.dataset.v)});
 document.getElementById("t-mus").onclick=e=>alternaMusica(e.currentTarget);
 document.getElementById("t-voz").onclick=e=>trocaVoz(e.currentTarget);
 (function(){const b=document.getElementById("t-alts");const pinta=()=>{b.textContent=LER_ALTS?"🗣️ Lê alternativas":"🔇 Alternativas só na tela";b.setAttribute("aria-pressed",LER_ALTS)};pinta();b.onclick=()=>{LER_ALTS=!LER_ALTS;lsSet("natal26leralts",LER_ALTS);pinta()}})();
-document.getElementById("abrir").onclick=()=>{paraVoz();SOM.abertura();fogos(4500);setTimeout(()=>fala("Boa noite, família!","abertura"),3200)};
 
 
 /* ===== CONEXÃO TV ⇄ CELULAR (tempo real via ntfy.sh, sem cadastro) ===== */

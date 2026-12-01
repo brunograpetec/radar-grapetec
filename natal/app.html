@@ -788,7 +788,7 @@ document.getElementById("t-full").onclick=()=>{try{document.fullscreenElement?do
   pscanE.hidden=true;pokE.hidden=false;
   const msgOk=document.querySelector(".pok p"),tit=document.querySelector(".pok b");
   if(!m){tit.textContent="QR lido!";cntE.textContent="✅";msgOk.innerHTML="Esta é só a prévia.<br>No site de verdade, aqui aparecem as respostas.";return}
-  const sala=m[1],tok=m[2],CTRL=tok==="ctrl";let meuToken=CTRL?"":tok,fase="",ultimoTok="";
+  const sala=m[1],tok=m[2],CTRL=true;let meuToken="",fase="",ultimoTok="";   /* qualquer QR vira o controle fixo */
   let myId=null;try{myId=localStorage.getItem("natal26dev")}catch(x){}if(!myId){myId=Math.random().toString(36).slice(2,10);try{localStorage.setItem("natal26dev",myId)}catch(x){}}
   tit.textContent=CTRL?"Controle conectado!":"Conectando…";cntE.textContent=CTRL?"🎮":"📡";msgOk.innerHTML=CTRL?"Deixe este tablet com a galera.<br>Na vez de cada um, a foto aparece aqui.":"Segura aí um segundinho.";
   let parado=false;const enviar=o=>parado?Promise.resolve():fetch("https://ntfy.sh/"+sala+"-tv",{method:"POST",body:JSON.stringify(Object.assign({token:meuToken,id:myId},o))}).catch(()=>{});

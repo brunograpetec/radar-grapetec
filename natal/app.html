@@ -168,6 +168,8 @@ body.prod .tabs:hover{opacity:1}
 body.prod .top{min-height:0}
 body.prod .tv{width:min(100%,calc((100vh - 24px)*16/9));margin:0 auto}
 body.prod:not(.modo-celular) .phbox{display:none!important}
+body.prod .soprevia{display:none!important}
+#t-zera.armado{background:var(--red);border-color:var(--red)}
 body.prod .stage{display:block}
 body.prod .tvbox{width:100%}
 body.modo-celular{padding:0}
@@ -243,12 +245,14 @@ body.modo-celular .phs .pq{font-size:1.15rem}
       <p>Primeiro rascunho do visual da TV e do celular. Fotos e perguntas são provisórias.</p>
     </div>
     <nav class="tabs" aria-label="Telas">
-      <button id="t-home" aria-pressed="true" data-v="home">Tela inicial</button>
-      <button id="t-times" aria-pressed="false" data-v="times">Sorteio dos times</button>
-      <button id="t-quiz" aria-pressed="false" data-v="quiz">Pergunta + celular</button>
+      <button id="t-home" aria-pressed="true" data-v="home">🏠 Início</button>
+      <button id="t-times" aria-pressed="false" data-v="times">🎲 Times</button>
+      <button id="t-quiz" class="soprevia" aria-pressed="false" data-v="quiz">Pergunta + celular</button>
       <button id="t-mus" aria-pressed="false">🔕 Música: desligada</button>
-      <button id="t-voz" aria-pressed="false">🎙️ Voz: automática</button>
+      <button id="t-voz" class="soprevia" aria-pressed="false">🎙️ Voz: automática</button>
       <button id="t-alts" aria-pressed="true">🗣️ Lê alternativas</button>
+      <button id="t-full" aria-pressed="false">⛶ Tela cheia</button>
+      <button id="t-zera" aria-pressed="false">♻️ Zerar tudo</button>
     </nav>
   </header>
 
@@ -356,6 +360,7 @@ body.modo-celular .phs .pq{font-size:1.15rem}
         <div class="pbtns" id="pbtns"></div>
         <div class="pmsg" id="pmsg">Toque na resposta</div>
         <button class="pularbtn" id="pularq" hidden>⏭ Pular pergunta</button>
+        <button class="scanbtn" id="proxq" hidden>▶ Próxima vez</button>
       </div></div>
       <button class="again" id="again" hidden>Próxima rodada</button>
     </div>
@@ -372,6 +377,9 @@ const ASSET=(/grapetec\.com\.br$/.test(location.hostname)||/[?&]prod/.test(locat
 const P=[["Bruno","#e0323f"],["Daniela","#b0459a"],["Arthur","#3b82e0"],["Lucca","#27b86a"],["Fátima","#d9822b"],["Júnior","#7a5cd6"],["Felipe","#1aa3a3"],["Juliana","#c9478a"],["Amanda","#5d8f2f"],["Léo","#2f63b8"],["Ângela","#b8862f"],["Otto","#8a4b2f"]];
 const pts={Bruno:300,Daniela:400,Arthur:200,Lucca:500,"Fátima":100,"Júnior":200,Felipe:300,Juliana:100,Amanda:200,"Léo":0,"Ângela":300,Otto:100};
 if(ASSET)Object.keys(pts).forEach(k=>pts[k]=0);
+/* ===== SALVAR O CAMPEONATO (sobrevive a atualizar a página) ===== */
+function salvaJogo(){try{localStorage.setItem("natal26jogo",JSON.stringify({pts,filaJog,rodada,ultimo,JOG,MODO,JOGO,emJogo:!document.getElementById("v-quiz").hidden,t:Date.now()}))}catch(e){}}
+function carregaJogo(){try{const g=JSON.parse(localStorage.getItem("natal26jogo")||"null");if(!g)return null;Object.assign(pts,g.pts||{});return g}catch(e){return null}}
 const FOTO={"Bruno":ASSET+"fotos/bruno-480.jpg","Daniela":ASSET+"fotos/daniella-480.jpg","Arthur":ASSET+"fotos/arthur-480.jpg","Lucca":ASSET+"fotos/lucca-480.jpg","Fátima":ASSET+"fotos/fatima-480.jpg","Júnior":ASSET+"fotos/junior-480.jpg","Felipe":ASSET+"fotos/felipe-480.jpg","Juliana":ASSET+"fotos/juliana-480.jpg","Amanda":ASSET+"fotos/amanda-480.jpg","Léo":ASSET+"fotos/leo-480.jpg","Ângela":ASSET+"fotos/angela-480.jpg","Otto":ASSET+"fotos/otto-480.jpg"};
 const ini=n=>n.normalize("NFD").replace(/[̀-ͯ]/g,"")[0];
 const av=(n,c)=>FOTO[n]?`<div class="av" style="background:${c} url(${FOTO[n]}) center/cover"></div>`:`<div class="av" style="background:${c}">${ini(n)}</div>`;
@@ -411,7 +419,7 @@ const G=[["❓","Quiz da Família","Curiosidades sobre a gente. Quem conhece mai
 ["🔁","Passa ou Repassa","Responde, passa ou repassa. Quem erra perde.","Times"]];
 document.getElementById("games").innerHTML=G.map((g,i)=>`<button class="game" data-g="${i}"><span class="tag">${g[3]}</span><span class="ic" aria-hidden="true">${g[0]}</span><b>${g[1]}</b><span>${g[2]}</span></button>`).join("");
 
-function renderPeople(){
+function renderPeople(){try{salvaJogo()}catch(e){}
   const s=[...P].sort((a,b)=>pts[b[0]]-pts[a[0]]);
   document.getElementById("people").innerHTML=s.map(([n,c])=>`<div class="p">${av(n,c)}<span class="n">${n}</span><span class="pts">${pts[n]} pts</span></div>`).join("");
 }
@@ -666,7 +674,7 @@ const ART={"Daniela":"a","Fátima":"a","Juliana":"a","Amanda":"a","Ângela":"a"}
 const artigo=n=>ART[n]||"o";
 let filaJog=[],rodada=0,ultimo=null;
 function novaRodada(){let f=shuf(P.map(p=>p[0]));if(f[0]===ultimo){f.push(f.shift())}filaJog=f;rodada++}
-function proximoJogador(){if(!filaJog.length)novaRodada();JOG=filaJog.shift();ultimo=JOG;return JOG}
+function proximoJogador(){if(!filaJog.length)novaRodada();JOG=filaJog.shift();ultimo=JOG;salvaJogo();return JOG}
 function poeJogador(){
   const n=JOG,a=artigo(n);
   document.querySelectorAll(".nomevez").forEach(e=>e.textContent=`VEZ D${a.toUpperCase()} ${n.toUpperCase()}!`);
@@ -677,7 +685,7 @@ function poeJogador(){
   const prox=filaJog.slice(0,3);document.getElementById("fila").innerHTML=prox.length?"Próximos:"+prox.map(x=>av(x,color(x))).join(""):"Última da rodada!";
 }
 async function chamar(){
-  const me=++sessao;proximoJogador();poeJogador();RT.novaChamada();paraVoz();
+  const me=++sessao;if(RETOMAR){RETOMAR=false}else proximoJogador();poeJogador();salvaJogo();RT.novaChamada();paraVoz();
   clearInterval(tick);done=true;res.hidden=true;again.hidden=true;
   chamada.hidden=false;pscan.hidden=false;pok.hidden=true;
   chst.className="ch-status";chst.innerHTML='<span class="dot"></span>Aguardando o celular d'+artigo(JOG)+' '+JOG+'…';
@@ -735,6 +743,7 @@ const RT=(function(){
       if(m.t==="conectou"){if(!chamada.hidden)conectou();else if(ultimo)pub(sala,ultimo)}
       else if(m.t==="resp"&&!done)answer(m.i);
       else if(m.t==="pular")pular();
+      else if(m.t==="prox"&&done&&!document.getElementById("btnprox").hidden)chamar();
     })},
     novaChamada(){token=rnd(6);const u=PROD?urlCelular():URL_CELULAR;desenhaQR("qrbig",u);desenhaQR("qr",u);this.estado("chamada")},
     estado(fase,extra){ultimo=Object.assign(base(),{fase},extra||{});pub(sala,ultimo)},
@@ -743,6 +752,19 @@ const RT=(function(){
 })();
 if(PROD&&!/[?&]c=/.test(location.search)){document.body.classList.add("prod");RT.iniciaTV()}
 
+/* ===== RETOMAR DE ONDE PAROU ===== */
+let RETOMAR=false;
+(function(){if(/[?&]c=/.test(location.search))return;const g=carregaJogo();if(!g)return;
+  filaJog=g.filaJog||[];rodada=g.rodada||0;ultimo=g.ultimo||null;MODO=g.MODO||"campeonato";JOGO=g.JOGO||"familia";poeModo(MODO);renderPeople();
+  if(g.emJogo&&g.JOG){JOG=g.JOG;RETOMAR=true;toast("↩️ Voltando de onde parou…");setTimeout(()=>show("quiz"),600)}
+})();
+/* ===== MENU DO APRESENTADOR ===== */
+document.getElementById("t-full").onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}catch(e){}};
+(function(){const b=document.getElementById("t-zera");let arm=null;b.onclick=()=>{
+  if(!arm){b.classList.add("armado");b.textContent="⚠️ Clique de novo pra zerar";arm=setTimeout(()=>{arm=null;b.classList.remove("armado");b.textContent="♻️ Zerar tudo"},3500);return}
+  clearTimeout(arm);arm=null;["natal26jogo","natal26usadas","natal26pulos"].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});
+  Object.keys(pts).forEach(k=>pts[k]=0);filaJog=[];rodada=0;ultimo=null;USADAS=[];PULOS={};poeModo("campeonato");renderPeople();
+  b.classList.remove("armado");b.textContent="♻️ Zerar tudo";show("home");toast("♻️ Tudo zerado! Placar, perguntas e pulos.")}})();
 /* ===== TELA DO CELULAR / TABLET (controle) ===== */
 (function(){
   const m=location.search.match(/[?&]c=([a-z0-9-]+)\.([a-z0-9]+)/);
@@ -762,6 +784,7 @@ if(PROD&&!/[?&]c=/.test(location.search)){document.body.classList.add("prod");RT
     document.getElementById("okav").style.backgroundImage=e.foto?`url(${e.foto})`:"none";
   }
   soueu.onclick=()=>{soueu.hidden=true;tit.textContent="Bora!";msgOk.innerHTML="Olha pra TV, a pergunta já vai começar!";enviar({t:"conectou"});if(navigator.vibrate)try{navigator.vibrate(120)}catch(x){}};
+  document.getElementById("proxq").onclick=()=>{document.getElementById("proxq").hidden=true;enviar({t:"prox"})};
   pul.onclick=()=>{if(fase!=="valendo")return;fase="enviado";pul.hidden=true;pb.querySelectorAll("button").forEach(x=>x.disabled=true);pmsg.textContent="⏭ Pulou! Lá vem outra…";enviar({t:"pular"})};
   function desenha(e){
     if(CTRL&&e.fase==="chamada"&&e.token!==ultimoTok){ultimoTok=e.token;meuToken=e.token;fase="chamada";topo(e);pokE.hidden=false;pul.hidden=true;
@@ -777,6 +800,7 @@ if(PROD&&!/[?&]c=/.test(location.search)){document.body.classList.add("prod");RT
     pul.hidden=true;
     if(e.fase==="lendo")pmsg.textContent="🔊 Escuta a pergunta na TV…";
     if(e.fase==="valendo"){pmsg.textContent="VALENDO! Toque na resposta";if(e.pulos>0){pul.hidden=false;pul.disabled=false;pul.textContent="⏭ Pular pergunta ("+e.pulos+")"}if(navigator.vibrate)try{navigator.vibrate([80,60,80])}catch(x){}}
+    document.getElementById("proxq").hidden=e.fase!=="resultado";
     if(e.fase==="resultado"){const bs=[...pb.children];bs.forEach((b,j)=>{b.disabled=true;b.style.opacity=j===e.certa?1:.3;if(j===e.i)b.classList.add("sel")});pmsg.textContent=e.ok?"🎉 ACERTOU!":(e.i<0?"⏰ Tempo esgotado!":"😬 Não foi dessa vez!");if(navigator.vibrate)try{navigator.vibrate(e.ok?[80,40,80,40,200]:[400])}catch(x){}}
   }
   RT.escuta(sala,desenha);

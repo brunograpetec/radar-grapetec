@@ -163,8 +163,11 @@ body.modo-celular .pok,body.modo-celular .pscan{inset:0}
 body.prod .top h1,body.prod .top p,body.prod .note,body.prod .tvlabel{display:none!important}
 body.prod{padding-block:8px}
 body.prod .wrap{max-width:none}
-body.prod .tabs{position:fixed;right:max(12px,env(safe-area-inset-right,0px));top:8px;z-index:50;opacity:.25;transition:opacity .2s}
-body.prod .tabs:hover{opacity:1}
+body.prod .tabs{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:calc(64px + env(safe-area-inset-bottom,0px));z-index:60;flex-direction:column;align-items:stretch;background:#0b1d16f0;border:1px solid var(--line);border-radius:16px;padding:10px;box-shadow:0 10px 40px #000a;display:none}
+body.prod.menuaberto .tabs{display:flex}
+.menubtn{display:none}
+body.prod .menubtn{display:flex;position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:61;align-items:center;gap:6px;font:500 .85rem var(--body);color:var(--snow);background:#0b1d16cc;border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;opacity:.35;transition:opacity .2s}
+body.prod .menubtn:hover,body.prod.menuaberto .menubtn{opacity:1}
 body.prod .top{min-height:0}
 body.prod .tv{width:min(100%,calc((100vh - 24px)*16/9));margin:0 auto}
 body.prod:not(.modo-celular) .phbox{display:none!important}
@@ -254,9 +257,10 @@ body.modo-celular .phs .pq{font-size:1.15rem}
       <button id="t-voz" class="soprevia" aria-pressed="false">🎙️ Voz: automática</button>
       <button id="t-alts" aria-pressed="true">🗣️ Lê alternativas</button>
       <button id="t-full" aria-pressed="false">⛶ Tela cheia</button>
-      <button id="t-zera" aria-pressed="false">♻️ Zerar tudo</button>
+      <button id="t-zera" aria-pressed="false">♻️ Reiniciar campeonato</button>
     </nav>
   </header>
+  <button class="menubtn" id="menubtn" aria-label="Menu do apresentador">⚙️ Menu</button>
 
   <div class="stage">
     <div class="tvbox">
@@ -719,7 +723,7 @@ function show(v){if(v!=="home"){const m=document.getElementById("milhao");if(m&&
   tabs.forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));
   ["home","times","quiz"].forEach(x=>document.getElementById("v-"+x).hidden=x!==v);
   document.getElementById("phbox").hidden=v!=="quiz";if(v==="times"&&!sorteando){timesVazios();const b=document.getElementById("sortear");b.textContent="🎲 SORTEAR OS TIMES";b.classList.add("mega");b.hidden=false}
-  if(v==="quiz")chamar();else{clearInterval(tick);sessao++;paraVoz();}
+  if(v==="quiz")chamar();else{clearInterval(tick);sessao++;paraVoz();};setTimeout(()=>{try{salvaJogo()}catch(e){}},0)
 }
 tabs.forEach(b=>{if(b.dataset.v)b.onclick=()=>show(b.dataset.v)});
 document.getElementById("t-mus").onclick=e=>alternaMusica(e.currentTarget);
@@ -773,12 +777,15 @@ let RETOMAR=false;
   if(g.emJogo&&g.JOG){JOG=g.JOG;RETOMAR=true;toast("↩️ Voltando de onde parou…");setTimeout(()=>show("quiz"),600)}
 })();
 /* ===== MENU DO APRESENTADOR ===== */
+document.getElementById("menubtn").onclick=()=>document.body.classList.toggle("menuaberto");
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{if(b.id!=="t-zera")document.body.classList.remove("menuaberto")}));
+document.getElementById("t-home").addEventListener("click",()=>{paraVoz();clearInterval(tick);done=true;["festa","milhao","pareia","var"].forEach(id=>{const e=document.getElementById(id);if(e)e.hidden=true})});
 document.getElementById("t-full").onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}catch(e){}};
 (function(){const b=document.getElementById("t-zera");let arm=null;b.onclick=()=>{
-  if(!arm){b.classList.add("armado");b.textContent="⚠️ Clique de novo pra zerar";arm=setTimeout(()=>{arm=null;b.classList.remove("armado");b.textContent="♻️ Zerar tudo"},3500);return}
+  if(!arm){b.classList.add("armado");b.textContent="⚠️ Clique de novo pra reiniciar";arm=setTimeout(()=>{arm=null;b.classList.remove("armado");b.textContent="♻️ Reiniciar campeonato"},3500);return}
   clearTimeout(arm);arm=null;["natal26jogo","natal26usadas","natal26pulos"].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});
   Object.keys(pts).forEach(k=>pts[k]=0);filaJog=[];rodada=0;ultimo=null;USADAS=[];PULOS={};poeModo("campeonato");renderPeople();
-  b.classList.remove("armado");b.textContent="♻️ Zerar tudo";show("home");toast("♻️ Tudo zerado! Placar, perguntas e pulos.")}})();
+  b.classList.remove("armado");b.textContent="♻️ Reiniciar campeonato";document.body.classList.remove("menuaberto");paraVoz();clearInterval(tick);["festa","milhao","pareia","var"].forEach(id=>{const e=document.getElementById(id);if(e)e.hidden=true});show("home");toast("♻️ Campeonato reiniciado! Placar zerado.")}})();
 /* ===== TELA DO CELULAR / TABLET (controle) ===== */
 (function(){
   const m=location.search.match(/[?&]c=([a-z0-9-]+)\.([a-z0-9]+)/);

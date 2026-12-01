@@ -539,6 +539,7 @@ body.modo-celular .fsbtn{display:none}
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="https://unpkg.com/mqtt@5.10.1/dist/mqtt.min.js"></script>
 <script>
 (function(){"use strict";
 const ASSET=(/grapetec\.com\.br$/.test(location.hostname)||/[?&]prod/.test(location.search))?"https://raw.githubusercontent.com/brunograpetec/radar-grapetec/main/natal/":"";
@@ -921,7 +922,7 @@ document.getElementById("t-voz").onclick=e=>trocaVoz(e.currentTarget);
 (function(){const b=document.getElementById("t-alts");const pinta=()=>{b.textContent=LER_ALTS?"🗣️ Lê alternativas":"🔇 Alternativas só na tela";b.setAttribute("aria-pressed",LER_ALTS)};pinta();b.onclick=()=>{LER_ALTS=!LER_ALTS;lsSet("natal26leralts",LER_ALTS);pinta()}})();
 
 
-/* ===== CONEXÃO TV ⇄ CELULAR (tempo real via ntfy.sh, sem cadastro) ===== */
+/* ===== CONEXÃO TV ⇄ CELULAR (tempo real via MQTT, sem cadastro) ===== */
 const PROD=/grapetec\.com\.br$/.test(location.hostname)||/[?&]prod/.test(location.search);
 const RT=(function(){
   const API="https://ntfy.sh/";
@@ -933,8 +934,16 @@ const RT=(function(){
     const pn=document.getElementById("pareia-n");if(pn)pn.textContent=CTRL_ID?(on?"📱 Controle conectado ✅":"📱 Controle registrado, esperando ele voltar…"):"Nenhum controle conectado ainda.";
     const cs=document.getElementById("chst");if(cs&&!chamada.hidden&&!cs.classList.contains("ok"))cs.innerHTML='<span class="dot"></span>'+(CTRL_ID?(on?"Tablet pronto, esperando o “Sou eu”":"Tablet sem sinal… acorde a tela dele"):"Leia o QR com o tablet que vai ser o controle")}
   setInterval(statusCtrl,15000);
-  const pub=(topico,obj)=>{if(!PROD)return Promise.resolve();return fetch(API+topico,{method:"POST",body:JSON.stringify(obj)}).catch(()=>{})};
-  function escuta(topico,cb){const e=new EventSource(API+topico+"/sse");e.onmessage=ev=>{try{const m=JSON.parse(ev.data);if(m.event!=="message")return;cb(JSON.parse(m.message))}catch(x){}};return e}
+  /* tempo real via MQTT público (dois servidores ao mesmo tempo, sem limite diário) */
+  const BROKERS=["wss://broker.hivemq.com:8884/mqtt","wss://broker.emqx.io:8084/mqtt"];
+  const subs={},vistos=new Set();let clis=[];
+  function conecta(){if(clis.length||!window.mqtt)return;clis=BROKERS.map(u=>{try{const c=mqtt.connect(u,{clientId:"gt"+rnd(12),reconnectPeriod:2000,connectTimeout:8000,keepalive:30,clean:true});
+    c.on("connect",()=>{Object.keys(subs).forEach(t=>c.subscribe(t))});
+    c.on("message",(t,b)=>{try{const m=JSON.parse(b.toString());if(m._n){if(vistos.has(m._n))return;vistos.add(m._n);if(vistos.size>800)vistos.clear()}(subs[t]||[]).forEach(cb=>cb(m))}catch(x){}});
+    c.on("error",()=>{});return c}catch(x){return null}}).filter(Boolean)}
+  const pub=(topico,obj)=>{if(!PROD)return Promise.resolve();conecta();const msg=JSON.stringify(Object.assign({},obj,{_n:rnd(10)}));clis.forEach(c=>{try{c.publish(topico,msg,{qos:1})}catch(x){}});return Promise.resolve()};
+  function escuta(topico,cb){conecta();(subs[topico]=subs[topico]||[]).push(cb);clis.forEach(c=>{if(c.connected)c.subscribe(topico)});return{close(){}}}
+  function reconecta(){clis.forEach(c=>{try{if(!c.connected)c.reconnect()}catch(x){}})}
   function urlCelular(){return location.origin+location.pathname+"?c="+sala+"."+token}
   function urlControle(){return location.origin+location.pathname+"?c="+sala+".ctrl"}
   function base(){return{token,jog:JOG,art:artigo(JOG),foto:FOTO[JOG]?new URL(FOTO[JOG],location.href).href:"",perg:PERG,alts:A.map(x=>x[1]),pulos:pulosRest(JOG)}}
@@ -955,7 +964,7 @@ const RT=(function(){
     novaChamada(){token=rnd(6);const u=PROD?urlControle():URL_CELULAR;desenhaQR("qrbig",u);desenhaQR("qr",u);this.estado("chamada");setTimeout(statusCtrl,50)},
     trocaControle(){CTRL_ID=null;vistoCtrl=0;try{localStorage.removeItem("natal26ctrl")}catch(x){}pub(sala,{fase:"recusado",alvo:"*"});statusCtrl()},
     estado(fase,extra){ultimo=Object.assign(base(),{fase},extra||{});pub(sala,ultimo)},
-    pub,escuta,urlControle
+    pub,escuta,urlControle,reconecta
   };
 })();
 if(PROD&&!/[?&]c=/.test(location.search)){document.body.classList.add("prod");RT.iniciaTV()}
@@ -1133,7 +1142,7 @@ document.getElementById("t-full").onclick=telaCheia;document.getElementById("fsb
   const sala=m[1],tok=m[2],CTRL=true;let meuToken="",fase="",ultimoTok="";   /* qualquer QR vira o controle fixo */
   let myId=null;try{myId=localStorage.getItem("natal26dev")}catch(x){}if(!myId){myId=Math.random().toString(36).slice(2,10);try{localStorage.setItem("natal26dev",myId)}catch(x){}}
   tit.textContent=CTRL?"Controle conectado!":"Conectando…";cntE.textContent=CTRL?"🎮":"📡";msgOk.innerHTML=CTRL?"Deixe este tablet com a galera.<br>Na vez de cada um, a foto aparece aqui.":"Segura aí um segundinho.";
-  let parado=false;const enviar=o=>parado?Promise.resolve():fetch("https://ntfy.sh/"+sala+"-tv",{method:"POST",body:JSON.stringify(Object.assign({token:meuToken,id:myId},o))}).catch(()=>{});
+  let parado=false;const enviar=o=>parado?Promise.resolve():RT.pub(sala+"-tv",Object.assign({token:meuToken,id:myId},o));
   function topo(e){
     document.querySelectorAll(".nomejog").forEach(x=>x.textContent=x.tagName==="B"?e.jog.toUpperCase():e.jog);
     const el=document.getElementById("pav");el.style.background=e.foto?`center/cover url(${e.foto})`:"var(--gold)";el.textContent="";
@@ -1179,8 +1188,8 @@ document.getElementById("t-full").onclick=telaCheia;document.getElementById("fsb
   /* tela sempre ligada + reconexão ao voltar */
   let wl=null;async function acorda(){try{if("wakeLock" in navigator&&document.visibilityState==="visible"){wl=await navigator.wakeLock.request("screen")}}catch(x){}}
   acorda();document.addEventListener("click",acorda,{once:true});
-  document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"){acorda();enviar({t:"oi"})}});
-  window.addEventListener("online",()=>enviar({t:"oi"}));
+  document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"){acorda();RT.reconecta();setTimeout(()=>enviar({t:"oi"}),800)}});
+  window.addEventListener("online",()=>{RT.reconecta();setTimeout(()=>enviar({t:"oi"}),800)});
   if(CTRL){setTimeout(()=>enviar({t:"oi"}),600);setInterval(()=>enviar({t:"oi"}),60000)}
   else{setTimeout(()=>enviar({t:"conectou"}),600);setTimeout(()=>{if(!fase)enviar({t:"conectou"})},3500)}
 })();

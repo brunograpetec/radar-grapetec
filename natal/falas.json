@@ -2381,6 +2381,10 @@
   {
    "id": "m_per_medusa",
    "texto": "A palavra era: Medusa."
+  },
+  {
+   "id": "trans_familia",
+   "texto": "Primeiro jogo da noite: Quiz da Família! Vamos ver quem conhece mais a família!"
   }
  ],
  "tom": "+4Hz"

@@ -1,0 +1,12 @@
+[
+ {"id":"vermelho","cor":"Vermelha","hex":"#e0323f","premio":"Frigideira antiaderente"},
+ {"id":"amarelo","cor":"Amarela","hex":"#f4c24f","premio":"Kit de chocolates"},
+ {"id":"verde","cor":"Verde","hex":"#27b86a","premio":"Panetone trufado"},
+ {"id":"azul","cor":"Azul","hex":"#3b82e0","premio":"Garrafa térmica"},
+ {"id":"rosa","cor":"Rosa","hex":"#f472b6","premio":"Caneca de Natal"},
+ {"id":"roxo","cor":"Roxa","hex":"#8b5cf6","premio":"Vale-pizza"},
+ {"id":"laranja","cor":"Laranja","hex":"#f97316","premio":"Meias natalinas"},
+ {"id":"branco","cor":"Branca","hex":"#f6f2e6","premio":"Kit churrasco"},
+ {"id":"dourado","cor":"Dourada","hex":"#d4a017","premio":"Vale-cinema para dois"},
+ {"id":"prateado","cor":"Prateada","hex":"#b8c2cc","premio":"Bombom gigante"}
+]

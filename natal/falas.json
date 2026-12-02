@@ -16041,6 +16041,94 @@
   {
    "id": "maldad2_otto",
    "texto": "Pergunta da maldade! Quem escolhe o tema agora é Otto!"
+  },
+  {
+   "id": "cd_abre",
+   "texto": "Atenção, família! Hora do jogo das cordinhas! Cada fita tem um prêmio surpresa!"
+  },
+  {
+   "id": "cd_fim",
+   "texto": "Acabaram as cordinhas! Feliz Natal!"
+  },
+  {
+   "id": "cd_fita_vermelho",
+   "texto": "Fita vermelha! Qual será o prêmio?"
+  },
+  {
+   "id": "cd_prem_vermelho",
+   "texto": "É... Frigideira antiaderente!"
+  },
+  {
+   "id": "cd_fita_amarelo",
+   "texto": "Fita amarela! Qual será o prêmio?"
+  },
+  {
+   "id": "cd_prem_amarelo",
+   "texto": "É... Kit de chocolates!"
+  },
+  {
+   "id": "cd_fita_verde",
+   "texto": "Fita verde! Qual será o prêmio?"
+  },
+  {
+   "id": "cd_prem_verde",
+   "texto": "É... Panetone trufado!"
+  },
+  {
+   "id": "cd_fita_azul",
+   "texto": "Fita azul! Qual será o prêmio?"
+  },
+  {
+   "id": "cd_prem_azul",
+   "texto": "É... Garrafa térmica!"
+  },
+  {
+   "id": "cd_fita_rosa",
+   "texto": "Fita rosa! Qual será o prêmio?"
+  },
+  {
+   "id": "cd_prem_rosa",
+   "texto": "É... Caneca de Natal!"
+  },
+  {
+   "id": "cd_fita_roxo",
+   "texto": "Fita roxa! Qual será o prêmio?"
+  },
+  {
+   "id": "cd_prem_roxo",
+   "texto": "É... Vale-pizza!"
+  },
+  {
+   "id": "cd_fita_laranja",
+   "texto": "Fita laranja! Qual será o prêmio?"
+  },
+  {
+   "id": "cd_prem_laranja",
+   "texto": "É... Meias natalinas!"
+  },
+  {
+   "id": "cd_fita_branco",
+   "texto": "Fita branca! Qual será o prêmio?"
+  },
+  {
+   "id": "cd_prem_branco",
+   "texto": "É... Kit churrasco!"
+  },
+  {
+   "id": "cd_fita_dourado",
+   "texto": "Fita dourada! Qual será o prêmio?"
+  },
+  {
+   "id": "cd_prem_dourado",
+   "texto": "É... Vale-cinema para dois!"
+  },
+  {
+   "id": "cd_fita_prateado",
+   "texto": "Fita prateada! Qual será o prêmio?"
+  },
+  {
+   "id": "cd_prem_prateado",
+   "texto": "É... Bombom gigante!"
   }
  ],
  "tom": "+4Hz"

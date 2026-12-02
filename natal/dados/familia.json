@@ -309,20 +309,6 @@
   "c": 0
  },
  {
-  "id": "b02",
-  "sobre": "Felipe",
-  "lado": "bruno",
-  "nivel": 2,
-  "p": "Em qual empresa o Felipe trabalha?",
-  "a": [
-   "Joca Home Center",
-   "Rei de Mesquita",
-   "Leroy Merlin",
-   "Casa Show"
-  ],
-  "c": 0
- },
- {
   "id": "b03",
   "sobre": "Felipe e Juliana",
   "lado": "bruno",
@@ -852,6 +838,20 @@
    "2",
    "3",
    "5"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b27",
+  "sobre": "Felipe",
+  "lado": "bruno",
+  "nivel": 3,
+  "p": "A Joca Home Center, empresa onde o Felipe trabalha, completou quantos anos em 2026?",
+  "a": [
+   "38 anos",
+   "25 anos",
+   "32 anos",
+   "45 anos"
   ],
   "c": 0
  }

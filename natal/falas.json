@@ -15985,6 +15985,62 @@
   {
    "id": "ajudb_otto",
    "texto": "Ajuda da família! Quem vai ajudar é o Otto! Mais trinta segundos, e se acertar, os pontos são divididos!"
+  },
+  {
+   "id": "rg_s2b",
+   "texto": "Na sua vez, você joga três perguntas seguidas, sem repetir o tema. As duas primeiras valem cem pontos cada!"
+  },
+  {
+   "id": "rg_s3b",
+   "texto": "E agora, a pergunta da maldade: na sua terceira pergunta, o sorteio escolhe outra pessoa pra escolher o tema pra você! E essa vale cento e cinquenta pontos."
+  },
+  {
+   "id": "maldad2_bruno",
+   "texto": "Pergunta da maldade! Quem escolhe o tema agora é Bruno!"
+  },
+  {
+   "id": "maldad2_daniela",
+   "texto": "Pergunta da maldade! Quem escolhe o tema agora é Dani!"
+  },
+  {
+   "id": "maldad2_arthur",
+   "texto": "Pergunta da maldade! Quem escolhe o tema agora é Arthur!"
+  },
+  {
+   "id": "maldad2_lucca",
+   "texto": "Pergunta da maldade! Quem escolhe o tema agora é Lucca!"
+  },
+  {
+   "id": "maldad2_fatima",
+   "texto": "Pergunta da maldade! Quem escolhe o tema agora é Fátima!"
+  },
+  {
+   "id": "maldad2_junior",
+   "texto": "Pergunta da maldade! Quem escolhe o tema agora é Júnior!"
+  },
+  {
+   "id": "maldad2_felipe",
+   "texto": "Pergunta da maldade! Quem escolhe o tema agora é Felipe!"
+  },
+  {
+   "id": "maldad2_juliana",
+   "texto": "Pergunta da maldade! Quem escolhe o tema agora é Juliana!"
+  },
+  {
+   "id": "maldad2_amanda",
+   "texto": "Pergunta da maldade! Quem escolhe o tema agora é Amanda!"
+  },
+  {
+   "id": "maldad2_leo",
+   "texto": "Pergunta da maldade! Quem escolhe o tema agora é Léo!"
+  },
+  {
+   "id": "maldad2_angela",
+   "texto": "Pergunta da maldade! Quem escolhe o tema agora é Ângela!"
+  },
+  {
+   "id": "maldad2_otto",
+   "texto": "Pergunta da maldade! Quem escolhe o tema agora é Otto!"
   }
  ],
  "tom": "+4Hz"

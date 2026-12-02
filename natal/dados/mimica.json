@@ -1155,6 +1155,1566 @@
 "cat": "personagem",
 "w": "Medusa",
 "nivel": 3
+},
+{
+"id": "fil_mogli",
+"cat": "filme",
+"w": "Mogli",
+"nivel": 1
+},
+{
+"id": "fil_aladdin",
+"cat": "filme",
+"w": "Aladdin",
+"nivel": 1
+},
+{
+"id": "fil_a_bela_e_a_fera",
+"cat": "filme",
+"w": "A Bela e a Fera",
+"nivel": 1
+},
+{
+"id": "fil_moana",
+"cat": "filme",
+"w": "Moana",
+"nivel": 1
+},
+{
+"id": "fil_os_incriveis",
+"cat": "filme",
+"w": "Os Incríveis",
+"nivel": 1
+},
+{
+"id": "fil_minions",
+"cat": "filme",
+"w": "Minions",
+"nivel": 1
+},
+{
+"id": "fil_madagascar",
+"cat": "filme",
+"w": "Madagascar",
+"nivel": 1
+},
+{
+"id": "fil_a_era_do_gelo",
+"cat": "filme",
+"w": "A Era do Gelo",
+"nivel": 1
+},
+{
+"id": "fil_kung_fu_panda",
+"cat": "filme",
+"w": "Kung Fu Panda",
+"nivel": 1
+},
+{
+"id": "fil_encanto",
+"cat": "filme",
+"w": "Encanto",
+"nivel": 2
+},
+{
+"id": "fil_up",
+"cat": "filme",
+"w": "Up",
+"nivel": 2
+},
+{
+"id": "fil_ratatouille",
+"cat": "filme",
+"w": "Ratatouille",
+"nivel": 2
+},
+{
+"id": "fil_wall_e",
+"cat": "filme",
+"w": "Wall-E",
+"nivel": 2
+},
+{
+"id": "fil_detona_ralph",
+"cat": "filme",
+"w": "Detona Ralph",
+"nivel": 2
+},
+{
+"id": "fil_zootopia",
+"cat": "filme",
+"w": "Zootopia",
+"nivel": 2
+},
+{
+"id": "fil_mary_poppins",
+"cat": "filme",
+"w": "Mary Poppins",
+"nivel": 2
+},
+{
+"id": "fil_o_exterminador_do_futuro",
+"cat": "filme",
+"w": "O Exterminador do Futuro",
+"nivel": 2
+},
+{
+"id": "fil_homem_de_ferro",
+"cat": "filme",
+"w": "Homem de Ferro",
+"nivel": 2
+},
+{
+"id": "fil_vingadores",
+"cat": "filme",
+"w": "Vingadores",
+"nivel": 2
+},
+{
+"id": "fil_thor",
+"cat": "filme",
+"w": "Thor",
+"nivel": 2
+},
+{
+"id": "fil_pantera_negra",
+"cat": "filme",
+"w": "Pantera Negra",
+"nivel": 2
+},
+{
+"id": "fil_indiana_jones",
+"cat": "filme",
+"w": "Indiana Jones",
+"nivel": 2
+},
+{
+"id": "fil_king_kong",
+"cat": "filme",
+"w": "King Kong",
+"nivel": 2
+},
+{
+"id": "fil_godzilla",
+"cat": "filme",
+"w": "Godzilla",
+"nivel": 2
+},
+{
+"id": "fil_barbie",
+"cat": "filme",
+"w": "Barbie",
+"nivel": 2
+},
+{
+"id": "fil_mamma_mia",
+"cat": "filme",
+"w": "Mamma Mia",
+"nivel": 2
+},
+{
+"id": "fil_os_caca_fantasmas",
+"cat": "filme",
+"w": "Os Caça-Fantasmas",
+"nivel": 3
+},
+{
+"id": "fil_tropa_de_elite",
+"cat": "filme",
+"w": "Tropa de Elite",
+"nivel": 3
+},
+{
+"id": "fil_cidade_de_deus",
+"cat": "filme",
+"w": "Cidade de Deus",
+"nivel": 3
+},
+{
+"id": "fil_o_auto_da_compadecida",
+"cat": "filme",
+"w": "O Auto da Compadecida",
+"nivel": 3
+},
+{
+"id": "fil_uma_linda_mulher",
+"cat": "filme",
+"w": "Uma Linda Mulher",
+"nivel": 3
+},
+{
+"id": "fil_ghost_do_outro_lado_da_v",
+"cat": "filme",
+"w": "Ghost, do Outro Lado da Vida",
+"nivel": 3
+},
+{
+"id": "fil_o_senhor_dos_aneis",
+"cat": "filme",
+"w": "O Senhor dos Anéis",
+"nivel": 3
+},
+{
+"id": "fil_forrest_gump",
+"cat": "filme",
+"w": "Forrest Gump",
+"nivel": 3
+},
+{
+"id": "fil_o_naufrago",
+"cat": "filme",
+"w": "O Náufrago",
+"nivel": 3
+},
+{
+"id": "fil_top_gun",
+"cat": "filme",
+"w": "Top Gun",
+"nivel": 3
+},
+{
+"id": "fil_free_willy",
+"cat": "filme",
+"w": "Free Willy",
+"nivel": 2
+},
+{
+"id": "fil_pequena_miss_sunshine",
+"cat": "filme",
+"w": "Pequena Miss Sunshine",
+"nivel": 3
+},
+{
+"id": "ani_leao",
+"cat": "animal",
+"w": "Leão",
+"nivel": 1
+},
+{
+"id": "ani_tigre",
+"cat": "animal",
+"w": "Tigre",
+"nivel": 1
+},
+{
+"id": "ani_urso",
+"cat": "animal",
+"w": "Urso",
+"nivel": 1
+},
+{
+"id": "ani_coelho",
+"cat": "animal",
+"w": "Coelho",
+"nivel": 1
+},
+{
+"id": "ani_sapo",
+"cat": "animal",
+"w": "Sapo",
+"nivel": 1
+},
+{
+"id": "ani_pato",
+"cat": "animal",
+"w": "Pato",
+"nivel": 1
+},
+{
+"id": "ani_peixe",
+"cat": "animal",
+"w": "Peixe",
+"nivel": 1
+},
+{
+"id": "ani_borboleta",
+"cat": "animal",
+"w": "Borboleta",
+"nivel": 1
+},
+{
+"id": "ani_cavalo",
+"cat": "animal",
+"w": "Cavalo",
+"nivel": 1
+},
+{
+"id": "ani_porco",
+"cat": "animal",
+"w": "Porco",
+"nivel": 1
+},
+{
+"id": "ani_vaca",
+"cat": "animal",
+"w": "Vaca",
+"nivel": 1
+},
+{
+"id": "ani_ovelha",
+"cat": "animal",
+"w": "Ovelha",
+"nivel": 1
+},
+{
+"id": "ani_baleia",
+"cat": "animal",
+"w": "Baleia",
+"nivel": 1
+},
+{
+"id": "ani_golfinho",
+"cat": "animal",
+"w": "Golfinho",
+"nivel": 1
+},
+{
+"id": "ani_papagaio",
+"cat": "animal",
+"w": "Papagaio",
+"nivel": 2
+},
+{
+"id": "ani_gorila",
+"cat": "animal",
+"w": "Gorila",
+"nivel": 2
+},
+{
+"id": "ani_esquilo",
+"cat": "animal",
+"w": "Esquilo",
+"nivel": 2
+},
+{
+"id": "ani_minhoca",
+"cat": "animal",
+"w": "Minhoca",
+"nivel": 2
+},
+{
+"id": "ani_aranha",
+"cat": "animal",
+"w": "Aranha",
+"nivel": 2
+},
+{
+"id": "ani_abelha",
+"cat": "animal",
+"w": "Abelha",
+"nivel": 2
+},
+{
+"id": "ani_formiga",
+"cat": "animal",
+"w": "Formiga",
+"nivel": 2
+},
+{
+"id": "ani_lagosta",
+"cat": "animal",
+"w": "Lagosta",
+"nivel": 2
+},
+{
+"id": "ani_rinoceronte",
+"cat": "animal",
+"w": "Rinoceronte",
+"nivel": 2
+},
+{
+"id": "ani_hipopotamo",
+"cat": "animal",
+"w": "Hipopótamo",
+"nivel": 2
+},
+{
+"id": "ani_lula",
+"cat": "animal",
+"w": "Lula",
+"nivel": 3
+},
+{
+"id": "ani_ornitorrinco",
+"cat": "animal",
+"w": "Ornitorrinco",
+"nivel": 3
+},
+{
+"id": "ani_bicho_da_seda",
+"cat": "animal",
+"w": "Bicho-da-seda",
+"nivel": 3
+},
+{
+"id": "ani_joaninha",
+"cat": "animal",
+"w": "Joaninha",
+"nivel": 2
+},
+{
+"id": "ani_mosquito",
+"cat": "animal",
+"w": "Mosquito",
+"nivel": 2
+},
+{
+"id": "ani_escorpiao",
+"cat": "animal",
+"w": "Escorpião",
+"nivel": 3
+},
+{
+"id": "ani_peru",
+"cat": "animal",
+"w": "Peru",
+"nivel": 2
+},
+{
+"id": "ani_gaivota",
+"cat": "animal",
+"w": "Gaivota",
+"nivel": 3
+},
+{
+"id": "ani_tatu",
+"cat": "animal",
+"w": "Tatu",
+"nivel": 2
+},
+{
+"id": "ani_capivara",
+"cat": "animal",
+"w": "Capivara",
+"nivel": 2
+},
+{
+"id": "pro_medico",
+"cat": "profissao",
+"w": "Médico",
+"nivel": 1
+},
+{
+"id": "pro_professor",
+"cat": "profissao",
+"w": "Professor",
+"nivel": 1
+},
+{
+"id": "pro_policial",
+"cat": "profissao",
+"w": "Policial",
+"nivel": 1
+},
+{
+"id": "pro_cozinheiro",
+"cat": "profissao",
+"w": "Cozinheiro",
+"nivel": 1
+},
+{
+"id": "pro_palhaco",
+"cat": "profissao",
+"w": "Palhaço",
+"nivel": 1
+},
+{
+"id": "pro_pintor",
+"cat": "profissao",
+"w": "Pintor",
+"nivel": 1
+},
+{
+"id": "pro_motorista_de_onibus",
+"cat": "profissao",
+"w": "Motorista de ônibus",
+"nivel": 1
+},
+{
+"id": "pro_cantor",
+"cat": "profissao",
+"w": "Cantor",
+"nivel": 1
+},
+{
+"id": "pro_bailarina",
+"cat": "profissao",
+"w": "Bailarina",
+"nivel": 1
+},
+{
+"id": "pro_enfermeira",
+"cat": "profissao",
+"w": "Enfermeira",
+"nivel": 2
+},
+{
+"id": "pro_mecanico",
+"cat": "profissao",
+"w": "Mecânico",
+"nivel": 2
+},
+{
+"id": "pro_pedreiro",
+"cat": "profissao",
+"w": "Pedreiro",
+"nivel": 2
+},
+{
+"id": "pro_eletricista",
+"cat": "profissao",
+"w": "Eletricista",
+"nivel": 2
+},
+{
+"id": "pro_encanador",
+"cat": "profissao",
+"w": "Encanador",
+"nivel": 2
+},
+{
+"id": "pro_veterinario",
+"cat": "profissao",
+"w": "Veterinário",
+"nivel": 2
+},
+{
+"id": "pro_advogado",
+"cat": "profissao",
+"w": "Advogado",
+"nivel": 3
+},
+{
+"id": "pro_detetive",
+"cat": "profissao",
+"w": "Detetive",
+"nivel": 2
+},
+{
+"id": "pro_mergulhador",
+"cat": "profissao",
+"w": "Mergulhador",
+"nivel": 2
+},
+{
+"id": "pro_lenhador",
+"cat": "profissao",
+"w": "Lenhador",
+"nivel": 2
+},
+{
+"id": "pro_costureira",
+"cat": "profissao",
+"w": "Costureira",
+"nivel": 2
+},
+{
+"id": "pro_youtuber",
+"cat": "profissao",
+"w": "Youtuber",
+"nivel": 2
+},
+{
+"id": "pro_apresentador_de_tv",
+"cat": "profissao",
+"w": "Apresentador de TV",
+"nivel": 2
+},
+{
+"id": "pro_reporter",
+"cat": "profissao",
+"w": "Repórter",
+"nivel": 2
+},
+{
+"id": "pro_taxista",
+"cat": "profissao",
+"w": "Taxista",
+"nivel": 2
+},
+{
+"id": "pro_manicure",
+"cat": "profissao",
+"w": "Manicure",
+"nivel": 2
+},
+{
+"id": "pro_pizzaiolo",
+"cat": "profissao",
+"w": "Pizzaiolo",
+"nivel": 2
+},
+{
+"id": "pro_vendedor_de_loja",
+"cat": "profissao",
+"w": "Vendedor de loja",
+"nivel": 3
+},
+{
+"id": "pro_arquiteto",
+"cat": "profissao",
+"w": "Arquiteto",
+"nivel": 3
+},
+{
+"id": "pro_faxineira",
+"cat": "profissao",
+"w": "Faxineira",
+"nivel": 2
+},
+{
+"id": "pro_treinador_de_futebol",
+"cat": "profissao",
+"w": "Treinador de futebol",
+"nivel": 2
+},
+{
+"id": "pro_produtora_de_eventos",
+"cat": "profissao",
+"w": "Produtora de eventos",
+"nivel": 3
+},
+{
+"id": "pro_narrador_de_futebol",
+"cat": "profissao",
+"w": "Narrador de futebol",
+"nivel": 2
+},
+{
+"id": "aca_comer_pipoca_no_cinema",
+"cat": "acao",
+"w": "Comer pipoca no cinema",
+"nivel": 1
+},
+{
+"id": "aca_chutar_uma_bola",
+"cat": "acao",
+"w": "Chutar uma bola",
+"nivel": 1
+},
+{
+"id": "aca_dancar",
+"cat": "acao",
+"w": "Dançar",
+"nivel": 1
+},
+{
+"id": "aca_chorar",
+"cat": "acao",
+"w": "Chorar",
+"nivel": 1
+},
+{
+"id": "aca_dar_risada",
+"cat": "acao",
+"w": "Dar risada",
+"nivel": 1
+},
+{
+"id": "aca_espirrar",
+"cat": "acao",
+"w": "Espirrar",
+"nivel": 1
+},
+{
+"id": "aca_bocejar",
+"cat": "acao",
+"w": "Bocejar",
+"nivel": 1
+},
+{
+"id": "aca_pentear_o_cabelo",
+"cat": "acao",
+"w": "Pentear o cabelo",
+"nivel": 1
+},
+{
+"id": "aca_tomar_banho",
+"cat": "acao",
+"w": "Tomar banho",
+"nivel": 1
+},
+{
+"id": "aca_correr",
+"cat": "acao",
+"w": "Correr",
+"nivel": 1
+},
+{
+"id": "aca_pular",
+"cat": "acao",
+"w": "Pular",
+"nivel": 1
+},
+{
+"id": "aca_abracar",
+"cat": "acao",
+"w": "Abraçar",
+"nivel": 1
+},
+{
+"id": "aca_cantar_no_chuveiro",
+"cat": "acao",
+"w": "Cantar no chuveiro",
+"nivel": 2
+},
+{
+"id": "aca_assobiar",
+"cat": "acao",
+"w": "Assobiar",
+"nivel": 2
+},
+{
+"id": "aca_andar_de_patins",
+"cat": "acao",
+"w": "Andar de patins",
+"nivel": 2
+},
+{
+"id": "aca_jogar_boliche",
+"cat": "acao",
+"w": "Jogar boliche",
+"nivel": 2
+},
+{
+"id": "aca_fazer_flexao",
+"cat": "acao",
+"w": "Fazer flexão",
+"nivel": 2
+},
+{
+"id": "aca_pular_de_paraquedas",
+"cat": "acao",
+"w": "Pular de paraquedas",
+"nivel": 2
+},
+{
+"id": "aca_mergulhar",
+"cat": "acao",
+"w": "Mergulhar",
+"nivel": 2
+},
+{
+"id": "aca_lavar_o_carro",
+"cat": "acao",
+"w": "Lavar o carro",
+"nivel": 2
+},
+{
+"id": "aca_pintar_a_parede",
+"cat": "acao",
+"w": "Pintar a parede",
+"nivel": 2
+},
+{
+"id": "aca_cortar_cebola",
+"cat": "acao",
+"w": "Cortar cebola",
+"nivel": 2
+},
+{
+"id": "aca_fritar_um_ovo",
+"cat": "acao",
+"w": "Fritar um ovo",
+"nivel": 2
+},
+{
+"id": "aca_abrir_um_presente",
+"cat": "acao",
+"w": "Abrir um presente",
+"nivel": 1
+},
+{
+"id": "aca_acender_a_vela_do_bolo",
+"cat": "acao",
+"w": "Acender a vela do bolo",
+"nivel": 2
+},
+{
+"id": "aca_pegar_um_taxi",
+"cat": "acao",
+"w": "Pegar um táxi",
+"nivel": 2
+},
+{
+"id": "aca_andar_a_cavalo",
+"cat": "acao",
+"w": "Andar a cavalo",
+"nivel": 2
+},
+{
+"id": "aca_fazer_malabarismo",
+"cat": "acao",
+"w": "Fazer malabarismo",
+"nivel": 3
+},
+{
+"id": "aca_tirar_a_sorte_no_amigo_o",
+"cat": "acao",
+"w": "Tirar a sorte no amigo oculto",
+"nivel": 3
+},
+{
+"id": "aca_descascar_uma_banana",
+"cat": "acao",
+"w": "Descascar uma banana",
+"nivel": 1
+},
+{
+"id": "aca_andar_na_corda_bamba",
+"cat": "acao",
+"w": "Andar na corda bamba",
+"nivel": 3
+},
+{
+"id": "aca_fazer_cosquinha",
+"cat": "acao",
+"w": "Fazer cosquinha",
+"nivel": 1
+},
+{
+"id": "aca_estourar_plastico_bolha",
+"cat": "acao",
+"w": "Estourar plástico bolha",
+"nivel": 3
+},
+{
+"id": "aca_ligar_o_carro_sem_bateri",
+"cat": "acao",
+"w": "Ligar o carro sem bateria",
+"nivel": 3
+},
+{
+"id": "aca_fazer_pedalada_no_futebo",
+"cat": "acao",
+"w": "Fazer pedalada no futebol",
+"nivel": 3
+},
+{
+"id": "aca_torcer_no_maracana",
+"cat": "acao",
+"w": "Torcer no Maracanã",
+"nivel": 2
+},
+{
+"id": "aca_varrer_a_casa",
+"cat": "acao",
+"w": "Varrer a casa",
+"nivel": 1
+},
+{
+"id": "aca_regar_as_plantas",
+"cat": "acao",
+"w": "Regar as plantas",
+"nivel": 2
+},
+{
+"id": "aca_fazer_yoga",
+"cat": "acao",
+"w": "Fazer yoga",
+"nivel": 2
+},
+{
+"id": "aca_dar_uma_cambalhota",
+"cat": "acao",
+"w": "Dar uma cambalhota",
+"nivel": 2
+},
+{
+"id": "nat_estrela_de_natal",
+"cat": "natal",
+"w": "Estrela de Natal",
+"nivel": 1
+},
+{
+"id": "nat_bola_de_natal",
+"cat": "natal",
+"w": "Bola de Natal",
+"nivel": 1
+},
+{
+"id": "nat_biscoito",
+"cat": "natal",
+"w": "Biscoito",
+"nivel": 1
+},
+{
+"id": "nat_bengala_doce",
+"cat": "natal",
+"w": "Bengala doce",
+"nivel": 2
+},
+{
+"id": "nat_laco_de_presente",
+"cat": "natal",
+"w": "Laço de presente",
+"nivel": 1
+},
+{
+"id": "nat_carta_pro_papai_noel",
+"cat": "natal",
+"w": "Carta pro Papai Noel",
+"nivel": 2
+},
+{
+"id": "nat_vela",
+"cat": "natal",
+"w": "Vela",
+"nivel": 1
+},
+{
+"id": "nat_floco_de_neve",
+"cat": "natal",
+"w": "Floco de neve",
+"nivel": 2
+},
+{
+"id": "nat_neve",
+"cat": "natal",
+"w": "Neve",
+"nivel": 1
+},
+{
+"id": "nat_chocolate_quente",
+"cat": "natal",
+"w": "Chocolate quente",
+"nivel": 2
+},
+{
+"id": "nat_fogos_de_artificio",
+"cat": "natal",
+"w": "Fogos de artifício",
+"nivel": 1
+},
+{
+"id": "nat_champanhe",
+"cat": "natal",
+"w": "Champanhe",
+"nivel": 2
+},
+{
+"id": "nat_calendario",
+"cat": "natal",
+"w": "Calendário",
+"nivel": 2
+},
+{
+"id": "nat_abrir_os_presentes",
+"cat": "natal",
+"w": "Abrir os presentes",
+"nivel": 1
+},
+{
+"id": "nat_cantar_parabens",
+"cat": "natal",
+"w": "Cantar parabéns",
+"nivel": 1
+},
+{
+"id": "nat_tirar_foto_da_familia",
+"cat": "natal",
+"w": "Tirar foto da família",
+"nivel": 2
+},
+{
+"id": "nat_brinde_a_meia_noite",
+"cat": "natal",
+"w": "Brinde à meia-noite",
+"nivel": 2
+},
+{
+"id": "nat_roupa_branca_no_ano_novo",
+"cat": "natal",
+"w": "Roupa branca no Ano Novo",
+"nivel": 3
+},
+{
+"id": "nat_contagem_regressiva",
+"cat": "natal",
+"w": "Contagem regressiva",
+"nivel": 2
+},
+{
+"id": "nat_lentilha_do_ano_novo",
+"cat": "natal",
+"w": "Lentilha do Ano Novo",
+"nivel": 3
+},
+{
+"id": "nat_bacalhau",
+"cat": "natal",
+"w": "Bacalhau",
+"nivel": 2
+},
+{
+"id": "nat_farofa",
+"cat": "natal",
+"w": "Farofa",
+"nivel": 2
+},
+{
+"id": "nat_pave",
+"cat": "natal",
+"w": "Pavê",
+"nivel": 2
+},
+{
+"id": "nat_uva_passa",
+"cat": "natal",
+"w": "Uva-passa",
+"nivel": 3
+},
+{
+"id": "esp_corrida",
+"cat": "esporte",
+"w": "Corrida",
+"nivel": 1
+},
+{
+"id": "esp_judo",
+"cat": "esporte",
+"w": "Judô",
+"nivel": 1
+},
+{
+"id": "esp_karate",
+"cat": "esporte",
+"w": "Karatê",
+"nivel": 1
+},
+{
+"id": "esp_handebol",
+"cat": "esporte",
+"w": "Handebol",
+"nivel": 2
+},
+{
+"id": "esp_hoquei_no_gelo",
+"cat": "esporte",
+"w": "Hóquei no gelo",
+"nivel": 2
+},
+{
+"id": "esp_esqui",
+"cat": "esporte",
+"w": "Esqui",
+"nivel": 2
+},
+{
+"id": "esp_snowboard",
+"cat": "esporte",
+"w": "Snowboard",
+"nivel": 3
+},
+{
+"id": "esp_skate",
+"cat": "esporte",
+"w": "Skate",
+"nivel": 1
+},
+{
+"id": "esp_paraquedismo",
+"cat": "esporte",
+"w": "Paraquedismo",
+"nivel": 2
+},
+{
+"id": "esp_mergulho",
+"cat": "esporte",
+"w": "Mergulho",
+"nivel": 2
+},
+{
+"id": "esp_escalada",
+"cat": "esporte",
+"w": "Escalada",
+"nivel": 2
+},
+{
+"id": "esp_levantamento_de_peso",
+"cat": "esporte",
+"w": "Levantamento de peso",
+"nivel": 2
+},
+{
+"id": "esp_salto_com_vara",
+"cat": "esporte",
+"w": "Salto com vara",
+"nivel": 3
+},
+{
+"id": "esp_salto_em_altura",
+"cat": "esporte",
+"w": "Salto em altura",
+"nivel": 2
+},
+{
+"id": "esp_arremesso_de_peso",
+"cat": "esporte",
+"w": "Arremesso de peso",
+"nivel": 3
+},
+{
+"id": "esp_corrida_com_obstaculos",
+"cat": "esporte",
+"w": "Corrida com obstáculos",
+"nivel": 3
+},
+{
+"id": "esp_badminton",
+"cat": "esporte",
+"w": "Badminton",
+"nivel": 3
+},
+{
+"id": "esp_pingue_pongue",
+"cat": "esporte",
+"w": "Pingue-pongue",
+"nivel": 1
+},
+{
+"id": "esp_queimada",
+"cat": "esporte",
+"w": "Queimada",
+"nivel": 1
+},
+{
+"id": "esp_bolinha_de_gude",
+"cat": "esporte",
+"w": "Bolinha de gude",
+"nivel": 2
+},
+{
+"id": "esp_formula_1",
+"cat": "esporte",
+"w": "Fórmula 1",
+"nivel": 2
+},
+{
+"id": "esp_kart",
+"cat": "esporte",
+"w": "Kart",
+"nivel": 2
+},
+{
+"id": "esp_spinning",
+"cat": "esporte",
+"w": "Spinning",
+"nivel": 2
+},
+{
+"id": "esp_treino_funcional",
+"cat": "esporte",
+"w": "Treino funcional",
+"nivel": 3
+},
+{
+"id": "esp_capoeira",
+"cat": "esporte",
+"w": "Capoeira",
+"nivel": 2
+},
+{
+"id": "obj_bicicleta",
+"cat": "objeto",
+"w": "Bicicleta",
+"nivel": 1
+},
+{
+"id": "obj_televisao",
+"cat": "objeto",
+"w": "Televisão",
+"nivel": 1
+},
+{
+"id": "obj_computador",
+"cat": "objeto",
+"w": "Computador",
+"nivel": 1
+},
+{
+"id": "obj_cama",
+"cat": "objeto",
+"w": "Cama",
+"nivel": 1
+},
+{
+"id": "obj_escova_de_dentes",
+"cat": "objeto",
+"w": "Escova de dentes",
+"nivel": 1
+},
+{
+"id": "obj_chuveiro",
+"cat": "objeto",
+"w": "Chuveiro",
+"nivel": 1
+},
+{
+"id": "obj_microfone",
+"cat": "objeto",
+"w": "Microfone",
+"nivel": 1
+},
+{
+"id": "obj_camera_de_foto",
+"cat": "objeto",
+"w": "Câmera de foto",
+"nivel": 1
+},
+{
+"id": "obj_bola",
+"cat": "objeto",
+"w": "Bola",
+"nivel": 1
+},
+{
+"id": "obj_pipa",
+"cat": "objeto",
+"w": "Pipa",
+"nivel": 1
+},
+{
+"id": "obj_ioio",
+"cat": "objeto",
+"w": "Ioiô",
+"nivel": 2
+},
+{
+"id": "obj_binoculo",
+"cat": "objeto",
+"w": "Binóculo",
+"nivel": 2
+},
+{
+"id": "obj_telescopio",
+"cat": "objeto",
+"w": "Telescópio",
+"nivel": 3
+},
+{
+"id": "obj_lanterna",
+"cat": "objeto",
+"w": "Lanterna",
+"nivel": 2
+},
+{
+"id": "obj_vassoura",
+"cat": "objeto",
+"w": "Vassoura",
+"nivel": 1
+},
+{
+"id": "obj_balanca",
+"cat": "objeto",
+"w": "Balança",
+"nivel": 2
+},
+{
+"id": "obj_aspirador_robo",
+"cat": "objeto",
+"w": "Aspirador robô",
+"nivel": 3
+},
+{
+"id": "obj_maquina_de_costura",
+"cat": "objeto",
+"w": "Máquina de costura",
+"nivel": 3
+},
+{
+"id": "obj_patinete_eletrico",
+"cat": "objeto",
+"w": "Patinete elétrico",
+"nivel": 2
+},
+{
+"id": "obj_fone_de_ouvido",
+"cat": "objeto",
+"w": "Fone de ouvido",
+"nivel": 2
+},
+{
+"id": "obj_videogame",
+"cat": "objeto",
+"w": "Videogame",
+"nivel": 1
+},
+{
+"id": "obj_panela_de_pressao",
+"cat": "objeto",
+"w": "Panela de pressão",
+"nivel": 2
+},
+{
+"id": "obj_batedeira",
+"cat": "objeto",
+"w": "Batedeira",
+"nivel": 2
+},
+{
+"id": "obj_torradeira",
+"cat": "objeto",
+"w": "Torradeira",
+"nivel": 2
+},
+{
+"id": "obj_pa_de_lixo",
+"cat": "objeto",
+"w": "Pá de lixo",
+"nivel": 3
+},
+{
+"id": "obj_isqueiro",
+"cat": "objeto",
+"w": "Isqueiro",
+"nivel": 2
+},
+{
+"id": "obj_grampeador",
+"cat": "objeto",
+"w": "Grampeador",
+"nivel": 3
+},
+{
+"id": "obj_cofrinho",
+"cat": "objeto",
+"w": "Cofrinho",
+"nivel": 2
+},
+{
+"id": "obj_despertador",
+"cat": "objeto",
+"w": "Despertador",
+"nivel": 2
+},
+{
+"id": "obj_rede_de_dormir",
+"cat": "objeto",
+"w": "Rede de dormir",
+"nivel": 2
+},
+{
+"id": "obj_churrasqueira",
+"cat": "objeto",
+"w": "Churrasqueira",
+"nivel": 2
+},
+{
+"id": "obj_caixa_de_som",
+"cat": "objeto",
+"w": "Caixa de som",
+"nivel": 2
+},
+{
+"id": "per_superman",
+"cat": "personagem",
+"w": "Superman",
+"nivel": 1
+},
+{
+"id": "per_mickey",
+"cat": "personagem",
+"w": "Mickey",
+"nivel": 1
+},
+{
+"id": "per_pato_donald",
+"cat": "personagem",
+"w": "Pato Donald",
+"nivel": 1
+},
+{
+"id": "per_elsa_de_frozen",
+"cat": "personagem",
+"w": "Elsa de Frozen",
+"nivel": 1
+},
+{
+"id": "per_olaf",
+"cat": "personagem",
+"w": "Olaf",
+"nivel": 1
+},
+{
+"id": "per_buzz_lightyear",
+"cat": "personagem",
+"w": "Buzz Lightyear",
+"nivel": 1
+},
+{
+"id": "per_pikachu",
+"cat": "personagem",
+"w": "Pikachu",
+"nivel": 1
+},
+{
+"id": "per_sonic",
+"cat": "personagem",
+"w": "Sonic",
+"nivel": 2
+},
+{
+"id": "per_popeye",
+"cat": "personagem",
+"w": "Popeye",
+"nivel": 2
+},
+{
+"id": "per_scooby_doo",
+"cat": "personagem",
+"w": "Scooby-Doo",
+"nivel": 2
+},
+{
+"id": "per_pica_pau",
+"cat": "personagem",
+"w": "Pica-Pau",
+"nivel": 2
+},
+{
+"id": "per_monica",
+"cat": "personagem",
+"w": "Mônica",
+"nivel": 1
+},
+{
+"id": "per_cebolinha",
+"cat": "personagem",
+"w": "Cebolinha",
+"nivel": 2
+},
+{
+"id": "per_emilia",
+"cat": "personagem",
+"w": "Emília",
+"nivel": 2
+},
+{
+"id": "per_visconde_de_sabugosa",
+"cat": "personagem",
+"w": "Visconde de Sabugosa",
+"nivel": 3
+},
+{
+"id": "per_cuca",
+"cat": "personagem",
+"w": "Cuca",
+"nivel": 2
+},
+{
+"id": "per_seu_madruga",
+"cat": "personagem",
+"w": "Seu Madruga",
+"nivel": 2
+},
+{
+"id": "per_quico",
+"cat": "personagem",
+"w": "Quico",
+"nivel": 2
+},
+{
+"id": "per_chapolin",
+"cat": "personagem",
+"w": "Chapolin",
+"nivel": 2
+},
+{
+"id": "per_mulher_gato",
+"cat": "personagem",
+"w": "Mulher-Gato",
+"nivel": 2
+},
+{
+"id": "per_capitao_america",
+"cat": "personagem",
+"w": "Capitão América",
+"nivel": 2
+},
+{
+"id": "per_coringa",
+"cat": "personagem",
+"w": "Coringa",
+"nivel": 2
+},
+{
+"id": "per_darth_vader",
+"cat": "personagem",
+"w": "Darth Vader",
+"nivel": 2
+},
+{
+"id": "per_yoda",
+"cat": "personagem",
+"w": "Yoda",
+"nivel": 3
+},
+{
+"id": "per_gandalf",
+"cat": "personagem",
+"w": "Gandalf",
+"nivel": 3
+},
+{
+"id": "per_jack_sparrow",
+"cat": "personagem",
+"w": "Jack Sparrow",
+"nivel": 3
+},
+{
+"id": "per_ze_colmeia",
+"cat": "personagem",
+"w": "Zé Colmeia",
+"nivel": 3
+},
+{
+"id": "per_pantera_cor_de_rosa",
+"cat": "personagem",
+"w": "Pantera Cor-de-Rosa",
+"nivel": 3
+},
+{
+"id": "per_frankenstein",
+"cat": "personagem",
+"w": "Frankenstein",
+"nivel": 2
+},
+{
+"id": "per_mumia",
+"cat": "personagem",
+"w": "Múmia",
+"nivel": 2
+},
+{
+"id": "per_lobisomem",
+"cat": "personagem",
+"w": "Lobisomem",
+"nivel": 2
+},
+{
+"id": "per_fada_do_dente",
+"cat": "personagem",
+"w": "Fada do Dente",
+"nivel": 2
+},
+{
+"id": "per_coelhinho_da_pascoa",
+"cat": "personagem",
+"w": "Coelhinho da Páscoa",
+"nivel": 1
+},
+{
+"id": "per_mula_sem_cabeca",
+"cat": "personagem",
+"w": "Mula sem cabeça",
+"nivel": 3
+},
+{
+"id": "per_curupira",
+"cat": "personagem",
+"w": "Curupira",
+"nivel": 3
 }
 ]
 }

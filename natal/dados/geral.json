@@ -3286,6 +3286,2710 @@
 "Futevôlei"
 ],
 "c": 0
+},
+{
+"id": "g_fut25",
+"tema": "futebol",
+"nivel": 1,
+"p": "Qual é a cor da camisa principal da Seleção Brasileira?",
+"a": [
+"Amarela",
+"Azul",
+"Verde",
+"Branca"
+],
+"c": 0
+},
+{
+"id": "g_fut26",
+"tema": "futebol",
+"nivel": 1,
+"p": "Como se chama o jogador que defende o gol?",
+"a": [
+"Goleiro",
+"Zagueiro",
+"Atacante",
+"Lateral"
+],
+"c": 0
+},
+{
+"id": "g_fut27",
+"tema": "futebol",
+"nivel": 1,
+"p": "O que o juiz marca quando a falta acontece dentro da área?",
+"a": [
+"Pênalti",
+"Escanteio",
+"Lateral",
+"Tiro de meta"
+],
+"c": 0
+},
+{
+"id": "g_fut28",
+"tema": "futebol",
+"nivel": 1,
+"p": "Qual é o mascote do Vasco?",
+"a": [
+"Almirante",
+"Urubu",
+"Cartola",
+"Estrela"
+],
+"c": 0
+},
+{
+"id": "g_fut29",
+"tema": "futebol",
+"nivel": 1,
+"p": "Qual é o mascote do Flamengo?",
+"a": [
+"Urubu",
+"Leão",
+"Galo",
+"Porco"
+],
+"c": 0
+},
+{
+"id": "g_fut30",
+"tema": "futebol",
+"nivel": 2,
+"p": "Qual jogador brasileiro usava a camisa 10 e era chamado de Bruxo?",
+"a": [
+"Ronaldinho Gaúcho",
+"Rivaldo",
+"Zico",
+"Kaká"
+],
+"c": 0
+},
+{
+"id": "g_fut31",
+"tema": "futebol",
+"nivel": 2,
+"p": "Qual time de São Paulo tem o apelido de Timão?",
+"a": [
+"Corinthians",
+"Palmeiras",
+"São Paulo",
+"Santos"
+],
+"c": 0
+},
+{
+"id": "g_fut32",
+"tema": "futebol",
+"nivel": 2,
+"p": "Em que clube Pelé jogou quase toda a carreira no Brasil?",
+"a": [
+"Santos",
+"Corinthians",
+"Flamengo",
+"Botafogo"
+],
+"c": 0
+},
+{
+"id": "g_fut33",
+"tema": "futebol",
+"nivel": 2,
+"p": "Qual time brasileiro tem o apelido de Verdão?",
+"a": [
+"Palmeiras",
+"Goiás",
+"Coritiba",
+"Juventude"
+],
+"c": 0
+},
+{
+"id": "g_fut34",
+"tema": "futebol",
+"nivel": 2,
+"p": "Qual baixinho foi o craque do tetra em 1994?",
+"a": [
+"Romário",
+"Bebeto",
+"Dunga",
+"Zinho"
+],
+"c": 0
+},
+{
+"id": "g_fut35",
+"tema": "futebol",
+"nivel": 2,
+"p": "Quem é conhecido como Galinho de Quintino e ídolo do Flamengo?",
+"a": [
+"Zico",
+"Adílio",
+"Júnior",
+"Bebeto"
+],
+"c": 0
+},
+{
+"id": "g_fut36",
+"tema": "futebol",
+"nivel": 2,
+"p": "Como se chama o clássico entre Vasco e Flamengo?",
+"a": [
+"Clássico dos Milhões",
+"Fla-Flu",
+"Clássico Vovô",
+"Majestoso"
+],
+"c": 0
+},
+{
+"id": "g_fut37",
+"tema": "futebol",
+"nivel": 2,
+"p": "O Fla-Flu é o clássico entre quais times?",
+"a": [
+"Flamengo e Fluminense",
+"Flamengo e Vasco",
+"Fluminense e Botafogo",
+"Vasco e Botafogo"
+],
+"c": 0
+},
+{
+"id": "g_fut38",
+"tema": "futebol",
+"nivel": 2,
+"p": "Qual atacante brasileiro do Real Madrid tem o apelido de Vini Jr.?",
+"a": [
+"Vinícius Júnior",
+"Rodrygo",
+"Endrick",
+"Raphinha"
+],
+"c": 0
+},
+{
+"id": "g_fut39",
+"tema": "futebol",
+"nivel": 3,
+"p": "Qual é o nome do estádio do Vasco?",
+"a": [
+"São Januário",
+"Engenhão",
+"Laranjeiras",
+"Maracanã"
+],
+"c": 0
+},
+{
+"id": "g_fut40",
+"tema": "futebol",
+"nivel": 3,
+"p": "O Clássico Vovô é o jogo entre quais times?",
+"a": [
+"Fluminense e Botafogo",
+"Vasco e Botafogo",
+"Flamengo e Botafogo",
+"America e Bangu"
+],
+"c": 0
+},
+{
+"id": "g_fut41",
+"tema": "futebol",
+"nivel": 3,
+"p": "Quem foi o capitão do Brasil que levantou a taça do penta em 2002?",
+"a": [
+"Cafu",
+"Ronaldo",
+"Roberto Carlos",
+"Rivaldo"
+],
+"c": 0
+},
+{
+"id": "g_fut42",
+"tema": "futebol",
+"nivel": 3,
+"p": "Em qual país o Neymar jogou depois de sair do PSG?",
+"a": [
+"Arábia Saudita",
+"Espanha",
+"Inglaterra",
+"Estados Unidos"
+],
+"c": 0
+},
+{
+"id": "g_fut43",
+"tema": "futebol",
+"nivel": 3,
+"p": "Qual clube português é chamado de Dragões?",
+"a": [
+"FC Porto",
+"Benfica",
+"Sporting",
+"Vitória de Guimarães"
+],
+"c": 0
+},
+{
+"id": "g_fut44",
+"tema": "futebol",
+"nivel": 3,
+"p": "Quem venceu o Brasileirão de 1997 e a Libertadores de 1998?",
+"a": [
+"Vasco",
+"Palmeiras",
+"Cruzeiro",
+"Grêmio"
+],
+"c": 0
+},
+{
+"id": "g_fut45",
+"tema": "futebol",
+"nivel": 3,
+"p": "Qual time ganhou a Copa do Mundo de Clubes de 2025, nos Estados Unidos?",
+"a": [
+"Chelsea",
+"PSG",
+"Real Madrid",
+"Flamengo"
+],
+"c": 0
+},
+{
+"id": "g_tv21",
+"tema": "tv",
+"nivel": 1,
+"p": "Qual é o nome do papagaio que contava histórias com a Ana Maria Braga?",
+"a": [
+"Louro José",
+"Zé Carioca",
+"Blu",
+"Tico"
+],
+"c": 0
+},
+{
+"id": "g_tv22",
+"tema": "tv",
+"nivel": 1,
+"p": "Qual personagem do Chaves sempre diz 'Ninguém tem paciência comigo'?",
+"a": [
+"Chaves",
+"Kiko",
+"Nhonho",
+"Chiquinha"
+],
+"c": 0
+},
+{
+"id": "g_tv23",
+"tema": "tv",
+"nivel": 1,
+"p": "No desenho, qual é o nome do cachorro do Charlie Brown?",
+"a": [
+"Snoopy",
+"Scooby-Doo",
+"Pluto",
+"Bidu"
+],
+"c": 0
+},
+{
+"id": "g_tv24",
+"tema": "tv",
+"nivel": 1,
+"p": "Qual personagem da Turma da Mônica tem medo de água?",
+"a": [
+"Cascão",
+"Cebolinha",
+"Magali",
+"Chico Bento"
+],
+"c": 0
+},
+{
+"id": "g_tv25",
+"tema": "tv",
+"nivel": 1,
+"p": "Qual personagem da Turma da Mônica adora comer melancia?",
+"a": [
+"Magali",
+"Mônica",
+"Marina",
+"Rosinha"
+],
+"c": 0
+},
+{
+"id": "g_tv26",
+"tema": "tv",
+"nivel": 2,
+"p": "Qual é o nome do vizinho rabugento do Chaves que deve 14 meses de aluguel?",
+"a": [
+"Seu Madruga",
+"Seu Barriga",
+"Professor Girafales",
+"Godinez"
+],
+"c": 0
+},
+{
+"id": "g_tv27",
+"tema": "tv",
+"nivel": 2,
+"p": "Qual é o nome do dono da vila do Chaves?",
+"a": [
+"Seu Barriga",
+"Seu Madruga",
+"Jaiminho",
+"Senhor Furtado"
+],
+"c": 0
+},
+{
+"id": "g_tv28",
+"tema": "tv",
+"nivel": 2,
+"p": "Qual programa da Globo de sábado tinha o quadro 'Lata Velha'?",
+"a": [
+"Caldeirão do Huck",
+"Domingão",
+"Fantástico",
+"Esporte Espetacular"
+],
+"c": 0
+},
+{
+"id": "g_tv29",
+"tema": "tv",
+"nivel": 2,
+"p": "Qual é o nome do programa de domingo à noite da Globo, conhecido como 'show da vida'?",
+"a": [
+"Fantástico",
+"Domingão",
+"Altas Horas",
+"Profissão Repórter"
+],
+"c": 0
+},
+{
+"id": "g_tv30",
+"tema": "tv",
+"nivel": 2,
+"p": "Qual série americana tem os amigos Ross, Rachel, Monica, Chandler, Joey e Phoebe?",
+"a": [
+"Friends",
+"Seinfeld",
+"How I Met Your Mother",
+"The Office"
+],
+"c": 0
+},
+{
+"id": "g_tv31",
+"tema": "tv",
+"nivel": 2,
+"p": "Qual série coreana da Netflix tem jogos infantis mortais e virou fenômeno?",
+"a": [
+"Round 6",
+"Kingdom",
+"Alice in Borderland",
+"Sweet Home"
+],
+"c": 0
+},
+{
+"id": "g_tv32",
+"tema": "tv",
+"nivel": 2,
+"p": "Qual é o nome do personagem amarelo e careca, pai da família Simpson?",
+"a": [
+"Homer",
+"Bart",
+"Ned",
+"Moe"
+],
+"c": 0
+},
+{
+"id": "g_tv33",
+"tema": "tv",
+"nivel": 2,
+"p": "Em qual cidade se passa a novela 'Avenida Brasil', no bairro fictício do Divino?",
+"a": [
+"Rio de Janeiro",
+"São Paulo",
+"Salvador",
+"Belo Horizonte"
+],
+"c": 0
+},
+{
+"id": "g_tv34",
+"tema": "tv",
+"nivel": 3,
+"p": "Qual ator português fez sucesso como galã em novelas da Globo?",
+"a": [
+"Ricardo Pereira",
+"Diogo Morgado",
+"Joaquim de Almeida",
+"Nuno Lopes"
+],
+"c": 0
+},
+{
+"id": "g_tv35",
+"tema": "tv",
+"nivel": 3,
+"p": "Qual novela tinha o Sinhozinho Malta?",
+"a": [
+"Roque Santeiro",
+"Tieta",
+"Pantanal",
+"O Rei do Gado"
+],
+"c": 0
+},
+{
+"id": "g_tv36",
+"tema": "tv",
+"nivel": 3,
+"p": "Em 'Pantanal', qual personagem se transformava em onça?",
+"a": [
+"Juma Marruá",
+"Maria Marruá",
+"Guta",
+"Muda"
+],
+"c": 0
+},
+{
+"id": "g_tv37",
+"tema": "tv",
+"nivel": 3,
+"p": "Qual apresentador comandava o 'Programa do Ratinho'?",
+"a": [
+"Ratinho",
+"Gugu",
+"Datena",
+"Faustão"
+],
+"c": 0
+},
+{
+"id": "g_tv38",
+"tema": "tv",
+"nivel": 3,
+"p": "Qual apresentador assumiu o Caldeirão em 2021?",
+"a": [
+"Marcos Mion",
+"Rodrigo Faro",
+"Tiago Leifert",
+"Otaviano Costa"
+],
+"c": 0
+},
+{
+"id": "g_tv39",
+"tema": "tv",
+"nivel": 3,
+"p": "Qual programa infantil da TV Cultura tinha o Nino e o Doutor Victor?",
+"a": [
+"Castelo Rá-Tim-Bum",
+"Cocoricó",
+"X-Tudo",
+"Rá-Tim-Bum"
+],
+"c": 0
+},
+{
+"id": "g_tv40",
+"tema": "tv",
+"nivel": 3,
+"p": "Quem é o personagem principal do Cocoricó?",
+"a": [
+"Júlio",
+"Alípio",
+"Lilica",
+"Zazá"
+],
+"c": 0
+},
+{
+"id": "g_mus22",
+"tema": "musica",
+"nivel": 1,
+"p": "Qual música de Natal começa com 'Noite feliz, noite feliz'?",
+"a": [
+"Noite Feliz",
+"Jingle Bells",
+"Bate o Sino",
+"Então é Natal"
+],
+"c": 0
+},
+{
+"id": "g_mus23",
+"tema": "musica",
+"nivel": 1,
+"p": "Qual cantora gravou 'Então é Natal' em português?",
+"a": [
+"Simone",
+"Xuxa",
+"Ivete Sangalo",
+"Anitta"
+],
+"c": 0
+},
+{
+"id": "g_mus24",
+"tema": "musica",
+"nivel": 1,
+"p": "Quantas teclas tem um piano comum?",
+"a": [
+"88",
+"52",
+"100",
+"64"
+],
+"c": 0
+},
+{
+"id": "g_mus25",
+"tema": "musica",
+"nivel": 1,
+"p": "Qual instrumento a gente bate com baquetas?",
+"a": [
+"Bateria",
+"Violão",
+"Flauta",
+"Saxofone"
+],
+"c": 0
+},
+{
+"id": "g_mus26",
+"tema": "musica",
+"nivel": 2,
+"p": "Qual banda brasileira gravou 'Que País é Este'?",
+"a": [
+"Legião Urbana",
+"Titãs",
+"Paralamas do Sucesso",
+"Capital Inicial"
+],
+"c": 0
+},
+{
+"id": "g_mus27",
+"tema": "musica",
+"nivel": 2,
+"p": "Qual cantor é conhecido como 'Rei do Baião'?",
+"a": [
+"Luiz Gonzaga",
+"Dominguinhos",
+"Gilberto Gil",
+"Alceu Valença"
+],
+"c": 0
+},
+{
+"id": "g_mus28",
+"tema": "musica",
+"nivel": 2,
+"p": "Quem foi chamada de Rainha da Sofrência?",
+"a": [
+"Marília Mendonça",
+"Maiara",
+"Simone Mendes",
+"Naiara Azevedo"
+],
+"c": 0
+},
+{
+"id": "g_mus29",
+"tema": "musica",
+"nivel": 2,
+"p": "Qual banda gravou 'Bohemian Rhapsody'?",
+"a": [
+"Queen",
+"Beatles",
+"Led Zeppelin",
+"AC/DC"
+],
+"c": 0
+},
+{
+"id": "g_mus30",
+"tema": "musica",
+"nivel": 2,
+"p": "Qual cantora americana é dona dos sucessos 'Shake It Off' e 'Love Story'?",
+"a": [
+"Taylor Swift",
+"Beyoncé",
+"Katy Perry",
+"Lady Gaga"
+],
+"c": 0
+},
+{
+"id": "g_mus31",
+"tema": "musica",
+"nivel": 2,
+"p": "Qual cantor fez sucesso com 'País Tropical'?",
+"a": [
+"Jorge Ben Jor",
+"Tim Maia",
+"Wilson Simonal",
+"Caetano Veloso"
+],
+"c": 0
+},
+{
+"id": "g_mus32",
+"tema": "musica",
+"nivel": 2,
+"p": "Qual dupla sertaneja gravou 'É o Amor'?",
+"a": [
+"Zezé Di Camargo & Luciano",
+"Chitãozinho & Xororó",
+"Leonardo & Leandro",
+"Victor & Leo"
+],
+"c": 0
+},
+{
+"id": "g_mus33",
+"tema": "musica",
+"nivel": 2,
+"p": "Qual cantor gravou 'Ai Se Eu Te Pego', sucesso no mundo inteiro?",
+"a": [
+"Michel Teló",
+"Luan Santana",
+"Gusttavo Lima",
+"Wesley Safadão"
+],
+"c": 0
+},
+{
+"id": "g_mus34",
+"tema": "musica",
+"nivel": 3,
+"p": "'Me Dê Motivo' é de qual cantor?",
+"a": [
+"Tim Maia",
+"Djavan",
+"Roberto Carlos",
+"Ed Motta"
+],
+"c": 0
+},
+{
+"id": "g_mus35",
+"tema": "musica",
+"nivel": 3,
+"p": "Qual banda brasileira tinha o vocalista Chorão?",
+"a": [
+"Charlie Brown Jr.",
+"CPM 22",
+"Raimundos",
+"Detonautas"
+],
+"c": 0
+},
+{
+"id": "g_mus36",
+"tema": "musica",
+"nivel": 3,
+"p": "Qual cantor português ganhou o Eurovision em 2017 com 'Amar pelos Dois'?",
+"a": [
+"Salvador Sobral",
+"David Carreira",
+"Tony Carreira",
+"Diogo Piçarra"
+],
+"c": 0
+},
+{
+"id": "g_mus37",
+"tema": "musica",
+"nivel": 3,
+"p": "Quem gravou 'Aquarela'?",
+"a": [
+"Toquinho",
+"Vinicius de Moraes",
+"Chico Buarque",
+"Djavan"
+],
+"c": 0
+},
+{
+"id": "g_mus38",
+"tema": "musica",
+"nivel": 3,
+"p": "Qual compositor escreveu 'As Quatro Estações'?",
+"a": [
+"Vivaldi",
+"Bach",
+"Mozart",
+"Beethoven"
+],
+"c": 0
+},
+{
+"id": "g_mus39",
+"tema": "musica",
+"nivel": 3,
+"p": "Quem gravou 'Ovelha Negra'?",
+"a": [
+"Rita Lee",
+"Cazuza",
+"Raul Seixas",
+"Erasmo Carlos"
+],
+"c": 0
+},
+{
+"id": "g_geo23",
+"tema": "geografia",
+"nivel": 1,
+"p": "Qual é a capital de São Paulo?",
+"a": [
+"São Paulo",
+"Campinas",
+"Santos",
+"Guarulhos"
+],
+"c": 0
+},
+{
+"id": "g_geo24",
+"tema": "geografia",
+"nivel": 1,
+"p": "Qual é o nome do famoso morro em forma de pão no Rio?",
+"a": [
+"Pão de Açúcar",
+"Corcovado",
+"Pedra da Gávea",
+"Dois Irmãos"
+],
+"c": 0
+},
+{
+"id": "g_geo25",
+"tema": "geografia",
+"nivel": 1,
+"p": "Qual animal aparece mais na Austrália, pulando por aí?",
+"a": [
+"Canguru",
+"Leão",
+"Panda",
+"Urso polar"
+],
+"c": 0
+},
+{
+"id": "g_geo26",
+"tema": "geografia",
+"nivel": 1,
+"p": "Em qual continente fica Portugal?",
+"a": [
+"Europa",
+"África",
+"Ásia",
+"América"
+],
+"c": 0
+},
+{
+"id": "g_geo27",
+"tema": "geografia",
+"nivel": 2,
+"p": "Qual é a capital de Minas Gerais?",
+"a": [
+"Belo Horizonte",
+"Juiz de Fora",
+"Uberlândia",
+"Ouro Preto"
+],
+"c": 0
+},
+{
+"id": "g_geo28",
+"tema": "geografia",
+"nivel": 2,
+"p": "Qual é a capital da Itália?",
+"a": [
+"Roma",
+"Milão",
+"Veneza",
+"Nápoles"
+],
+"c": 0
+},
+{
+"id": "g_geo29",
+"tema": "geografia",
+"nivel": 2,
+"p": "Qual é a capital do Japão?",
+"a": [
+"Tóquio",
+"Osaka",
+"Kyoto",
+"Pequim"
+],
+"c": 0
+},
+{
+"id": "g_geo30",
+"tema": "geografia",
+"nivel": 2,
+"p": "Qual país tem o formato de uma bota?",
+"a": [
+"Itália",
+"Grécia",
+"Portugal",
+"Chile"
+],
+"c": 0
+},
+{
+"id": "g_geo31",
+"tema": "geografia",
+"nivel": 2,
+"p": "Qual é a maior floresta tropical do mundo?",
+"a": [
+"Amazônia",
+"Mata Atlântica",
+"Floresta do Congo",
+"Taiga"
+],
+"c": 0
+},
+{
+"id": "g_geo32",
+"tema": "geografia",
+"nivel": 2,
+"p": "Qual estado brasileiro é o maior em área?",
+"a": [
+"Amazonas",
+"Pará",
+"Mato Grosso",
+"Bahia"
+],
+"c": 0
+},
+{
+"id": "g_geo33",
+"tema": "geografia",
+"nivel": 2,
+"p": "Qual é a capital da Suíça?",
+"a": [
+"Berna",
+"Zurique",
+"Genebra",
+"Basileia"
+],
+"c": 0
+},
+{
+"id": "g_geo34",
+"tema": "geografia",
+"nivel": 2,
+"p": "Qual destes países faz fronteira com o Brasil?",
+"a": [
+"Uruguai",
+"Chile",
+"Equador",
+"Panamá"
+],
+"c": 0
+},
+{
+"id": "g_geo35",
+"tema": "geografia",
+"nivel": 3,
+"p": "Quantos países fazem fronteira com o Brasil?",
+"a": [
+"10",
+"8",
+"12",
+"7"
+],
+"c": 0
+},
+{
+"id": "g_geo36",
+"tema": "geografia",
+"nivel": 3,
+"p": "Qual é a capital do Egito?",
+"a": [
+"Cairo",
+"Alexandria",
+"Luxor",
+"Gizé"
+],
+"c": 0
+},
+{
+"id": "g_geo37",
+"tema": "geografia",
+"nivel": 3,
+"p": "Qual é o ponto mais alto do Brasil?",
+"a": [
+"Pico da Neblina",
+"Pico da Bandeira",
+"Monte Roraima",
+"Pedra da Mina"
+],
+"c": 0
+},
+{
+"id": "g_geo38",
+"tema": "geografia",
+"nivel": 3,
+"p": "Qual destes países NÃO fala português oficialmente?",
+"a": [
+"Venezuela",
+"Angola",
+"Moçambique",
+"Cabo Verde"
+],
+"c": 0
+},
+{
+"id": "g_geo39",
+"tema": "geografia",
+"nivel": 3,
+"p": "Em que país fica a cidade de Machu Picchu?",
+"a": [
+"Peru",
+"Bolívia",
+"Chile",
+"Equador"
+],
+"c": 0
+},
+{
+"id": "g_geo40",
+"tema": "geografia",
+"nivel": 3,
+"p": "Qual é a maior lagoa do Brasil?",
+"a": [
+"Lagoa dos Patos",
+"Lagoa Rodrigo de Freitas",
+"Lagoa Mirim",
+"Lagoa da Conceição"
+],
+"c": 0
+},
+{
+"id": "g_geo41",
+"tema": "geografia",
+"nivel": 3,
+"p": "A cidade de Mogadouro fica em qual região de Portugal?",
+"a": [
+"Trás-os-Montes",
+"Algarve",
+"Alentejo",
+"Madeira"
+],
+"c": 0
+},
+{
+"id": "g_his22",
+"tema": "historia",
+"nivel": 1,
+"p": "Quem foi o primeiro imperador do Brasil?",
+"a": [
+"Dom Pedro I",
+"Dom Pedro II",
+"Dom João VI",
+"Tiradentes"
+],
+"c": 0
+},
+{
+"id": "g_his23",
+"tema": "historia",
+"nivel": 1,
+"p": "Como se chamavam os primeiros habitantes do Brasil antes dos portugueses?",
+"a": [
+"Indígenas",
+"Vikings",
+"Romanos",
+"Egípcios"
+],
+"c": 0
+},
+{
+"id": "g_his24",
+"tema": "historia",
+"nivel": 2,
+"p": "Os navios de Cabral eram chamados de...",
+"a": [
+"Caravelas e naus",
+"Submarinos",
+"Jangadas",
+"Iates"
+],
+"c": 0
+},
+{
+"id": "g_his25",
+"tema": "historia",
+"nivel": 2,
+"p": "Qual cidade foi a primeira capital do Brasil?",
+"a": [
+"Salvador",
+"Rio de Janeiro",
+"Recife",
+"São Paulo"
+],
+"c": 0
+},
+{
+"id": "g_his26",
+"tema": "historia",
+"nivel": 2,
+"p": "Que dia é o feriado de Tiradentes?",
+"a": [
+"21 de abril",
+"7 de setembro",
+"15 de novembro",
+"12 de outubro"
+],
+"c": 0
+},
+{
+"id": "g_his27",
+"tema": "historia",
+"nivel": 2,
+"p": "O que se comemora em 15 de novembro no Brasil?",
+"a": [
+"Proclamação da República",
+"Independência",
+"Descobrimento",
+"Abolição"
+],
+"c": 0
+},
+{
+"id": "g_his28",
+"tema": "historia",
+"nivel": 2,
+"p": "Qual civilização antiga criou os Jogos Olímpicos?",
+"a": [
+"Gregos",
+"Romanos",
+"Egípcios",
+"Chineses"
+],
+"c": 0
+},
+{
+"id": "g_his29",
+"tema": "historia",
+"nivel": 2,
+"p": "Qual pintor italiano fez a Mona Lisa?",
+"a": [
+"Leonardo da Vinci",
+"Michelangelo",
+"Rafael",
+"Van Gogh"
+],
+"c": 0
+},
+{
+"id": "g_his30",
+"tema": "historia",
+"nivel": 2,
+"p": "Em que ano terminou a Segunda Guerra Mundial?",
+"a": [
+"1945",
+"1939",
+"1950",
+"1918"
+],
+"c": 0
+},
+{
+"id": "g_his31",
+"tema": "historia",
+"nivel": 3,
+"p": "Qual imperador do Brasil reinou por quase 50 anos?",
+"a": [
+"Dom Pedro II",
+"Dom Pedro I",
+"Dom João VI",
+"Dom Miguel"
+],
+"c": 0
+},
+{
+"id": "g_his32",
+"tema": "historia",
+"nivel": 3,
+"p": "Como se chamava o navegador que deu a primeira volta ao mundo, pelo mar?",
+"a": [
+"Fernão de Magalhães",
+"Vasco da Gama",
+"Cristóvão Colombo",
+"Américo Vespúcio"
+],
+"c": 0
+},
+{
+"id": "g_his33",
+"tema": "historia",
+"nivel": 3,
+"p": "O continente americano ganhou esse nome por causa de quem?",
+"a": [
+"Américo Vespúcio",
+"Cristóvão Colombo",
+"Pedro Álvares Cabral",
+"Fernão de Magalhães"
+],
+"c": 0
+},
+{
+"id": "g_his34",
+"tema": "historia",
+"nivel": 3,
+"p": "Qual presidente criou Brasília?",
+"a": [
+"Juscelino Kubitschek",
+"Getúlio Vargas",
+"Jânio Quadros",
+"Dutra"
+],
+"c": 0
+},
+{
+"id": "g_his35",
+"tema": "historia",
+"nivel": 3,
+"p": "Em que ano o Brasil sediou sua primeira Copa do Mundo?",
+"a": [
+"1950",
+"1958",
+"1962",
+"1970"
+],
+"c": 0
+},
+{
+"id": "g_his36",
+"tema": "historia",
+"nivel": 3,
+"p": "Qual era o nome do sistema de escrita dos antigos egípcios?",
+"a": [
+"Hieróglifos",
+"Cuneiforme",
+"Runas",
+"Alfabeto latino"
+],
+"c": 0
+},
+{
+"id": "g_his37",
+"tema": "historia",
+"nivel": 3,
+"p": "Que acontecimento de 1755 destruiu grande parte de Lisboa?",
+"a": [
+"Um terremoto",
+"Uma enchente",
+"Uma guerra",
+"Um incêndio de navio"
+],
+"c": 0
+},
+{
+"id": "g_his38",
+"tema": "historia",
+"nivel": 1,
+"p": "O que os piratas procuravam nos mapas de tesouro?",
+"a": [
+"Tesouro",
+"Comida",
+"Neve",
+"Dinossauros"
+],
+"c": 0
+},
+{
+"id": "g_cie23",
+"tema": "ciencia",
+"nivel": 1,
+"p": "Qual é a estrela mais próxima da Terra?",
+"a": [
+"Sol",
+"Lua",
+"Marte",
+"Estrela Dalva"
+],
+"c": 0
+},
+{
+"id": "g_cie24",
+"tema": "ciencia",
+"nivel": 1,
+"p": "Quantas pernas tem um inseto?",
+"a": [
+"6",
+"8",
+"4",
+"10"
+],
+"c": 0
+},
+{
+"id": "g_cie25",
+"tema": "ciencia",
+"nivel": 1,
+"p": "Que animal produz o mel?",
+"a": [
+"Abelha",
+"Formiga",
+"Borboleta",
+"Mosca"
+],
+"c": 0
+},
+{
+"id": "g_cie26",
+"tema": "ciencia",
+"nivel": 1,
+"p": "Qual é o animal mais rápido em terra?",
+"a": [
+"Guepardo",
+"Cavalo",
+"Leão",
+"Avestruz"
+],
+"c": 0
+},
+{
+"id": "g_cie27",
+"tema": "ciencia",
+"nivel": 1,
+"p": "Em que estado a água vira gelo?",
+"a": [
+"Sólido",
+"Líquido",
+"Gasoso",
+"Plasma"
+],
+"c": 0
+},
+{
+"id": "g_cie28",
+"tema": "ciencia",
+"nivel": 2,
+"p": "Qual é o órgão que bombeia o sangue no corpo?",
+"a": [
+"Coração",
+"Pulmão",
+"Fígado",
+"Rim"
+],
+"c": 0
+},
+{
+"id": "g_cie29",
+"tema": "ciencia",
+"nivel": 2,
+"p": "Qual é o maior osso do corpo humano?",
+"a": [
+"Fêmur",
+"Úmero",
+"Tíbia",
+"Costela"
+],
+"c": 0
+},
+{
+"id": "g_cie30",
+"tema": "ciencia",
+"nivel": 2,
+"p": "Que nome se dá ao animal que come só plantas?",
+"a": [
+"Herbívoro",
+"Carnívoro",
+"Onívoro",
+"Insetívoro"
+],
+"c": 0
+},
+{
+"id": "g_cie31",
+"tema": "ciencia",
+"nivel": 2,
+"p": "Qual é o único mamífero que voa de verdade?",
+"a": [
+"Morcego",
+"Esquilo-voador",
+"Pinguim",
+"Avestruz"
+],
+"c": 0
+},
+{
+"id": "g_cie32",
+"tema": "ciencia",
+"nivel": 2,
+"p": "Qual planeta tem anéis bem famosos?",
+"a": [
+"Saturno",
+"Marte",
+"Mercúrio",
+"Vênus"
+],
+"c": 0
+},
+{
+"id": "g_cie33",
+"tema": "ciencia",
+"nivel": 2,
+"p": "Qual é a cor que aparece quando misturamos azul e amarelo?",
+"a": [
+"Verde",
+"Roxo",
+"Laranja",
+"Marrom"
+],
+"c": 0
+},
+{
+"id": "g_cie34",
+"tema": "ciencia",
+"nivel": 2,
+"p": "O que mede um termômetro?",
+"a": [
+"Temperatura",
+"Peso",
+"Altura",
+"Velocidade"
+],
+"c": 0
+},
+{
+"id": "g_cie35",
+"tema": "ciencia",
+"nivel": 3,
+"p": "Quantos dentes tem um adulto, com os sisos?",
+"a": [
+"32",
+"28",
+"30",
+"36"
+],
+"c": 0
+},
+{
+"id": "g_cie36",
+"tema": "ciencia",
+"nivel": 3,
+"p": "Qual é o metal líquido em temperatura ambiente?",
+"a": [
+"Mercúrio",
+"Chumbo",
+"Alumínio",
+"Ferro"
+],
+"c": 0
+},
+{
+"id": "g_cie37",
+"tema": "ciencia",
+"nivel": 3,
+"p": "Qual é o animal terrestre mais pesado?",
+"a": [
+"Elefante-africano",
+"Rinoceronte",
+"Hipopótamo",
+"Girafa"
+],
+"c": 0
+},
+{
+"id": "g_cie38",
+"tema": "ciencia",
+"nivel": 3,
+"p": "Qual gás as plantas absorvem do ar para fazer fotossíntese?",
+"a": [
+"Gás carbônico",
+"Oxigênio",
+"Hélio",
+"Hidrogênio"
+],
+"c": 0
+},
+{
+"id": "g_cie39",
+"tema": "ciencia",
+"nivel": 3,
+"p": "Qual destes animais é um anfíbio?",
+"a": [
+"Sapo",
+"Lagarto",
+"Cobra",
+"Tartaruga"
+],
+"c": 0
+},
+{
+"id": "g_cie40",
+"tema": "ciencia",
+"nivel": 3,
+"p": "Quanto tempo a Terra leva para dar uma volta em torno do Sol?",
+"a": [
+"Um ano",
+"Um mês",
+"Um dia",
+"Uma semana"
+],
+"c": 0
+},
+{
+"id": "g_cie41",
+"tema": "ciencia",
+"nivel": 3,
+"p": "O tubarão é um...",
+"a": [
+"Peixe",
+"Mamífero",
+"Réptil",
+"Anfíbio"
+],
+"c": 0
+},
+{
+"id": "g_cin23",
+"tema": "cinema",
+"nivel": 1,
+"p": "Qual é o nome da princesa de 'Frozen' que tem poderes de gelo?",
+"a": [
+"Elsa",
+"Anna",
+"Moana",
+"Rapunzel"
+],
+"c": 0
+},
+{
+"id": "g_cin24",
+"tema": "cinema",
+"nivel": 1,
+"p": "Qual é o bordão do Buzz Lightyear, de 'Toy Story'?",
+"a": [
+"Ao infinito e além!",
+"Hakuna Matata!",
+"Yabba Dabba Doo!",
+"Até a vista, baby!"
+],
+"c": 0
+},
+{
+"id": "g_cin25",
+"tema": "cinema",
+"nivel": 1,
+"p": "Qual é o nome do elefante que voa com as orelhas?",
+"a": [
+"Dumbo",
+"Babar",
+"Horton",
+"Manny"
+],
+"c": 0
+},
+{
+"id": "g_cin26",
+"tema": "cinema",
+"nivel": 1,
+"p": "Qual princesa tem cabelo muito comprido e mora numa torre?",
+"a": [
+"Rapunzel",
+"Cinderela",
+"Ariel",
+"Bela"
+],
+"c": 0
+},
+{
+"id": "g_cin27",
+"tema": "cinema",
+"nivel": 2,
+"p": "Em 'Moana', qual é o nome do semideus vivido por The Rock?",
+"a": [
+"Maui",
+"Tamatoa",
+"Hei Hei",
+"Pua"
+],
+"c": 0
+},
+{
+"id": "g_cin28",
+"tema": "cinema",
+"nivel": 2,
+"p": "Qual filme tem uma casa que voa presa a balões?",
+"a": [
+"Up: Altas Aventuras",
+"Ratatouille",
+"Wall-E",
+"Carros"
+],
+"c": 0
+},
+{
+"id": "g_cin29",
+"tema": "cinema",
+"nivel": 2,
+"p": "Qual é o nome do rato cozinheiro de 'Ratatouille'?",
+"a": [
+"Remy",
+"Mickey",
+"Stuart",
+"Jerry"
+],
+"c": 0
+},
+{
+"id": "g_cin30",
+"tema": "cinema",
+"nivel": 2,
+"p": "Qual super-herói é o Bruce Wayne?",
+"a": [
+"Batman",
+"Superman",
+"Homem de Ferro",
+"Lanterna Verde"
+],
+"c": 0
+},
+{
+"id": "g_cin31",
+"tema": "cinema",
+"nivel": 2,
+"p": "Qual herói é o Tony Stark?",
+"a": [
+"Homem de Ferro",
+"Capitão América",
+"Thor",
+"Hulk"
+],
+"c": 0
+},
+{
+"id": "g_cin32",
+"tema": "cinema",
+"nivel": 2,
+"p": "Em 'Encanto', qual personagem 'não se fala'?",
+"a": [
+"Bruno",
+"Mirabel",
+"Luisa",
+"Isabela"
+],
+"c": 0
+},
+{
+"id": "g_cin33",
+"tema": "cinema",
+"nivel": 2,
+"p": "Qual filme brasileiro tem o personagem Zé Pequeno?",
+"a": [
+"Cidade de Deus",
+"Tropa de Elite",
+"Carandiru",
+"O Auto da Compadecida"
+],
+"c": 0
+},
+{
+"id": "g_cin34",
+"tema": "cinema",
+"nivel": 2,
+"p": "Em 'O Auto da Compadecida', quem é o amigo do João Grilo?",
+"a": [
+"Chicó",
+"Lampião",
+"Severino",
+"Padre João"
+],
+"c": 0
+},
+{
+"id": "g_cin35",
+"tema": "cinema",
+"nivel": 3,
+"p": "Qual ator interpreta o Capitão Nascimento em 'Tropa de Elite'?",
+"a": [
+"Wagner Moura",
+"Selton Mello",
+"Lázaro Ramos",
+"Rodrigo Santoro"
+],
+"c": 0
+},
+{
+"id": "g_cin36",
+"tema": "cinema",
+"nivel": 3,
+"p": "Em 'Harry Potter', qual é o nome da escola de magia?",
+"a": [
+"Hogwarts",
+"Beauxbatons",
+"Durmstrang",
+"Ilvermorny"
+],
+"c": 0
+},
+{
+"id": "g_cin37",
+"tema": "cinema",
+"nivel": 3,
+"p": "Qual é o nome do vilão de 'O Rei Leão'?",
+"a": [
+"Scar",
+"Jafar",
+"Hades",
+"Úrsula"
+],
+"c": 0
+},
+{
+"id": "g_cin38",
+"tema": "cinema",
+"nivel": 3,
+"p": "Em 'De Volta para o Futuro', qual é o carro que viaja no tempo?",
+"a": [
+"DeLorean",
+"Fusca",
+"Mustang",
+"Cadillac"
+],
+"c": 0
+},
+{
+"id": "g_cin39",
+"tema": "cinema",
+"nivel": 3,
+"p": "Qual filme da Pixar se passa no mundo dos mortos mexicano?",
+"a": [
+"Viva: A Vida é uma Festa",
+"Soul",
+"Luca",
+"Elementos"
+],
+"c": 0
+},
+{
+"id": "g_cin40",
+"tema": "cinema",
+"nivel": 3,
+"p": "Qual é o nome da boneca da Mattel que ganhou filme em 2023 com Margot Robbie?",
+"a": [
+"Barbie",
+"Polly",
+"Susi",
+"Bratz"
+],
+"c": 0
+},
+{
+"id": "g_nat21",
+"tema": "natal",
+"nivel": 1,
+"p": "Qual é a cor tradicional das bolas de Natal mais famosas?",
+"a": [
+"Vermelha",
+"Marrom",
+"Cinza",
+"Preta"
+],
+"c": 0
+},
+{
+"id": "g_nat22",
+"tema": "natal",
+"nivel": 1,
+"p": "O que a gente escreve para o Papai Noel pedindo presentes?",
+"a": [
+"Uma cartinha",
+"Um boleto",
+"Uma receita",
+"Uma prova"
+],
+"c": 0
+},
+{
+"id": "g_nat23",
+"tema": "natal",
+"nivel": 1,
+"p": "Que boneco a gente faz com neve, com nariz de cenoura?",
+"a": [
+"Boneco de neve",
+"Espantalho",
+"Pinóquio",
+"Robô"
+],
+"c": 0
+},
+{
+"id": "g_nat24",
+"tema": "natal",
+"nivel": 1,
+"p": "Quem ajuda o Papai Noel a fazer os brinquedos?",
+"a": [
+"Os duendes",
+"Os piratas",
+"Os dinossauros",
+"Os astronautas"
+],
+"c": 0
+},
+{
+"id": "g_nat25",
+"tema": "natal",
+"nivel": 2,
+"p": "Qual é o nome do filme em que o menino Kevin fica sozinho em casa no Natal?",
+"a": [
+"Esqueceram de Mim",
+"O Grinch",
+"Um Duende em Nova York",
+"Milagre na Rua 34"
+],
+"c": 0
+},
+{
+"id": "g_nat26",
+"tema": "natal",
+"nivel": 2,
+"p": "Qual é o nome em inglês do Papai Noel?",
+"a": [
+"Santa Claus",
+"Father Time",
+"Mister Christmas",
+"Snow King"
+],
+"c": 0
+},
+{
+"id": "g_nat27",
+"tema": "natal",
+"nivel": 2,
+"p": "Em Portugal, como se chama o Papai Noel?",
+"a": [
+"Pai Natal",
+"Papá Noel",
+"Avô Natal",
+"São Nicolau"
+],
+"c": 0
+},
+{
+"id": "g_nat28",
+"tema": "natal",
+"nivel": 2,
+"p": "Qual castanha é muito comida no Natal e vem de uma árvore da Amazônia?",
+"a": [
+"Castanha-do-pará",
+"Castanha de caju",
+"Avelã",
+"Nozes"
+],
+"c": 0
+},
+{
+"id": "g_nat29",
+"tema": "natal",
+"nivel": 2,
+"p": "Qual é a fruta seca bem comum na ceia, parecida com uva murcha?",
+"a": [
+"Uva-passa",
+"Ameixa fresca",
+"Tâmara verde",
+"Damasco cru"
+],
+"c": 0
+},
+{
+"id": "g_nat30",
+"tema": "natal",
+"nivel": 2,
+"p": "Em que mês começa o horário de férias escolares do fim de ano no Brasil?",
+"a": [
+"Dezembro",
+"Março",
+"Julho",
+"Setembro"
+],
+"c": 0
+},
+{
+"id": "g_nat31",
+"tema": "natal",
+"nivel": 3,
+"p": "Qual personagem de Charles Dickens odiava o Natal no livro 'Um Conto de Natal'?",
+"a": [
+"Ebenezer Scrooge",
+"Oliver Twist",
+"Grinch",
+"David Copperfield"
+],
+"c": 0
+},
+{
+"id": "g_nat32",
+"tema": "natal",
+"nivel": 3,
+"p": "Em 'O Estranho Mundo de Jack', Jack é o rei de qual cidade?",
+"a": [
+"Cidade do Halloween",
+"Cidade do Natal",
+"Cidade da Páscoa",
+"Cidade do Carnaval"
+],
+"c": 0
+},
+{
+"id": "g_nat33",
+"tema": "natal",
+"nivel": 3,
+"p": "Qual é o nome da cidade da Finlândia conhecida como terra do Papai Noel?",
+"a": [
+"Rovaniemi",
+"Helsinque",
+"Oslo",
+"Estocolmo"
+],
+"c": 0
+},
+{
+"id": "g_nat34",
+"tema": "natal",
+"nivel": 3,
+"p": "Em Portugal, a ceia da véspera de Natal se chama...",
+"a": [
+"Consoada",
+"Réveillon",
+"Ceia do Galo",
+"Natalada"
+],
+"c": 0
+},
+{
+"id": "g_nat35",
+"tema": "natal",
+"nivel": 3,
+"p": "Qual doce português feito com massa frita é típico do Natal?",
+"a": [
+"Filhós",
+"Pastel de nata",
+"Queijada",
+"Pão de ló"
+],
+"c": 0
+},
+{
+"id": "g_mat23",
+"tema": "matematica",
+"nivel": 1,
+"p": "Quanto é 5 + 5 + 5?",
+"a": [
+"15",
+"10",
+"20",
+"25"
+],
+"c": 0
+},
+{
+"id": "g_mat24",
+"tema": "matematica",
+"nivel": 1,
+"p": "Quantos ovos tem uma dúzia?",
+"a": [
+"12",
+"10",
+"6",
+"24"
+],
+"c": 0
+},
+{
+"id": "g_mat25",
+"tema": "matematica",
+"nivel": 1,
+"p": "Quanto é 9 x 3?",
+"a": [
+"27",
+"24",
+"21",
+"30"
+],
+"c": 0
+},
+{
+"id": "g_mat26",
+"tema": "matematica",
+"nivel": 1,
+"p": "Quantas horas tem um dia?",
+"a": [
+"24",
+"12",
+"48",
+"60"
+],
+"c": 0
+},
+{
+"id": "g_mat27",
+"tema": "matematica",
+"nivel": 2,
+"p": "Quanto é 25 x 4?",
+"a": [
+"100",
+"90",
+"125",
+"80"
+],
+"c": 0
+},
+{
+"id": "g_mat28",
+"tema": "matematica",
+"nivel": 2,
+"p": "Quantos centímetros tem um metro?",
+"a": [
+"100",
+"10",
+"1.000",
+"50"
+],
+"c": 0
+},
+{
+"id": "g_mat29",
+"tema": "matematica",
+"nivel": 2,
+"p": "Quanto é um quarto de 100?",
+"a": [
+"25",
+"40",
+"20",
+"50"
+],
+"c": 0
+},
+{
+"id": "g_mat30",
+"tema": "matematica",
+"nivel": 2,
+"p": "Qual número romano é o X?",
+"a": [
+"10",
+"5",
+"50",
+"100"
+],
+"c": 0
+},
+{
+"id": "g_mat31",
+"tema": "matematica",
+"nivel": 2,
+"p": "Quantos lados tem um quadrado?",
+"a": [
+"4",
+"3",
+"5",
+"6"
+],
+"c": 0
+},
+{
+"id": "g_mat32",
+"tema": "matematica",
+"nivel": 2,
+"p": "Se eu tenho 3 presentes e ganho mais 4, depois dou 2, com quantos fico?",
+"a": [
+"5",
+"7",
+"9",
+"4"
+],
+"c": 0
+},
+{
+"id": "g_mat33",
+"tema": "matematica",
+"nivel": 2,
+"p": "Quanto é 81 dividido por 9?",
+"a": [
+"9",
+"8",
+"7",
+"11"
+],
+"c": 0
+},
+{
+"id": "g_mat34",
+"tema": "matematica",
+"nivel": 3,
+"p": "Qual número romano é o L?",
+"a": [
+"50",
+"100",
+"500",
+"5"
+],
+"c": 0
+},
+{
+"id": "g_mat35",
+"tema": "matematica",
+"nivel": 3,
+"p": "Quanto é 13 x 13?",
+"a": [
+"169",
+"156",
+"144",
+"196"
+],
+"c": 0
+},
+{
+"id": "g_mat36",
+"tema": "matematica",
+"nivel": 3,
+"p": "Quantas arestas tem um cubo?",
+"a": [
+"12",
+"8",
+"6",
+"10"
+],
+"c": 0
+},
+{
+"id": "g_mat37",
+"tema": "matematica",
+"nivel": 3,
+"p": "Um ônibus sai com 20 pessoas. Descem 8, sobem 5. Quantas pessoas ficam?",
+"a": [
+"17",
+"13",
+"23",
+"15"
+],
+"c": 0
+},
+{
+"id": "g_mat38",
+"tema": "matematica",
+"nivel": 3,
+"p": "Quanto é 1/2 + 1/4?",
+"a": [
+"3/4",
+"2/6",
+"1/6",
+"2/4"
+],
+"c": 0
+},
+{
+"id": "g_mat39",
+"tema": "matematica",
+"nivel": 3,
+"p": "Quantos minutos há em 3 horas e meia?",
+"a": [
+"210",
+"180",
+"230",
+"200"
+],
+"c": 0
+},
+{
+"id": "g_mat40",
+"tema": "matematica",
+"nivel": 3,
+"p": "Qual é o menor número primo?",
+"a": [
+"2",
+"1",
+"3",
+"0"
+],
+"c": 0
+},
+{
+"id": "g_mat41",
+"tema": "matematica",
+"nivel": 3,
+"p": "Quanto é 7 x 8?",
+"a": [
+"56",
+"54",
+"63",
+"48"
+],
+"c": 0
+},
+{
+"id": "g_com20",
+"tema": "comida",
+"nivel": 1,
+"p": "Qual fruta é verde por fora e vermelha por dentro?",
+"a": [
+"Melancia",
+"Maçã",
+"Laranja",
+"Kiwi"
+],
+"c": 0
+},
+{
+"id": "g_com21",
+"tema": "comida",
+"nivel": 1,
+"p": "De que animal vem o leite que a gente mais toma?",
+"a": [
+"Vaca",
+"Galinha",
+"Porco",
+"Peixe"
+],
+"c": 0
+},
+{
+"id": "g_com22",
+"tema": "comida",
+"nivel": 1,
+"p": "Qual é o ingrediente principal do chocolate?",
+"a": [
+"Cacau",
+"Café",
+"Leite em pó",
+"Amendoim"
+],
+"c": 0
+},
+{
+"id": "g_com23",
+"tema": "comida",
+"nivel": 2,
+"p": "Qual é o macarrão em caldo japonês famoso?",
+"a": [
+"Lámen",
+"Lasanha",
+"Nhoque",
+"Talharim"
+],
+"c": 0
+},
+{
+"id": "g_com24",
+"tema": "comida",
+"nivel": 2,
+"p": "O brigadeiro ganhou esse nome por causa de quem?",
+"a": [
+"Um brigadeiro da Aeronáutica",
+"Um confeiteiro",
+"Uma cidade",
+"Um jogador"
+],
+"c": 0
+},
+{
+"id": "g_com25",
+"tema": "comida",
+"nivel": 2,
+"p": "Qual queijo mineiro é muito usado no pão de queijo?",
+"a": [
+"Queijo minas curado",
+"Gorgonzola",
+"Cheddar",
+"Brie"
+],
+"c": 0
+},
+{
+"id": "g_com26",
+"tema": "comida",
+"nivel": 2,
+"p": "O que é o caldo verde, típico de Portugal?",
+"a": [
+"Sopa de couve com batata e chouriço",
+"Suco de couve",
+"Sopa de ervilha",
+"Creme de abacate"
+],
+"c": 0
+},
+{
+"id": "g_com27",
+"tema": "comida",
+"nivel": 2,
+"p": "Qual comida típica de festa junina é feita de milho verde e embrulhada na palha?",
+"a": [
+"Pamonha",
+"Pé de moleque",
+"Canjica",
+"Quentão"
+],
+"c": 0
+},
+{
+"id": "g_com28",
+"tema": "comida",
+"nivel": 2,
+"p": "Que fruta dá o suco amarelinho preferido no café da manhã, rica em vitamina C?",
+"a": [
+"Laranja",
+"Banana",
+"Abacate",
+"Coco"
+],
+"c": 0
+},
+{
+"id": "g_com29",
+"tema": "comida",
+"nivel": 2,
+"p": "Qual país é famoso pelos croissants e pelas baguetes?",
+"a": [
+"França",
+"Inglaterra",
+"Alemanha",
+"Itália"
+],
+"c": 0
+},
+{
+"id": "g_com30",
+"tema": "comida",
+"nivel": 3,
+"p": "Qual é o ingrediente principal do tradicional cuscuz nordestino?",
+"a": [
+"Flocos de milho",
+"Farinha de trigo",
+"Arroz",
+"Mandioca"
+],
+"c": 0
+},
+{
+"id": "g_com31",
+"tema": "comida",
+"nivel": 3,
+"p": "O que é o 'tutu' na culinária mineira?",
+"a": [
+"Feijão engrossado com farinha",
+"Doce de leite",
+"Pão com ovo",
+"Carne seca"
+],
+"c": 0
+},
+{
+"id": "g_com32",
+"tema": "comida",
+"nivel": 3,
+"p": "Em qual cidade fica a fábrica dos Pastéis de Belém?",
+"a": [
+"Lisboa",
+"Porto",
+"Coimbra",
+"Braga"
+],
+"c": 0
+},
+{
+"id": "g_com33",
+"tema": "comida",
+"nivel": 3,
+"p": "Qual destes NÃO é um tipo de massa italiana?",
+"a": [
+"Tortilla",
+"Penne",
+"Fusilli",
+"Farfalle"
+],
+"c": 0
+},
+{
+"id": "g_com34",
+"tema": "comida",
+"nivel": 3,
+"p": "Qual tempero verde é a base do molho pesto?",
+"a": [
+"Manjericão",
+"Salsinha",
+"Coentro",
+"Hortelã"
+],
+"c": 0
+},
+{
+"id": "g_com35",
+"tema": "comida",
+"nivel": 3,
+"p": "Qual é a fruta usada para fazer o vinho?",
+"a": [
+"Uva",
+"Maçã",
+"Ameixa",
+"Figo"
+],
+"c": 0
+},
+{
+"id": "g_atu19",
+"tema": "atualidades",
+"nivel": 2,
+"p": "Qual jogador da Espanha foi eleito o melhor da Copa de 2026?",
+"a": [
+"Rodri",
+"Lamine Yamal",
+"Pedri",
+"Morata"
+],
+"c": 0
+},
+{
+"id": "g_atu20",
+"tema": "atualidades",
+"nivel": 3,
+"p": "Quem fez o gol do título da Espanha na final da Copa de 2026?",
+"a": [
+"Ferran Torres",
+"Lamine Yamal",
+"Pedri",
+"Rodri"
+],
+"c": 0
+},
+{
+"id": "g_atu21",
+"tema": "atualidades",
+"nivel": 3,
+"p": "Em qual estádio foi a final da Copa de 2026?",
+"a": [
+"Estádio de Nova York/Nova Jersey",
+"Estádio Azteca",
+"Rose Bowl",
+"SoFi Stadium"
+],
+"c": 0
+},
+{
+"id": "g_atu22",
+"tema": "atualidades",
+"nivel": 3,
+"p": "Qual seleção africana estreante na Copa de 2026 chegou ao mata-mata sem perder na fase de grupos?",
+"a": [
+"Cabo Verde",
+"Gana",
+"Angola",
+"Moçambique"
+],
+"c": 0
+},
+{
+"id": "g_atu23",
+"tema": "atualidades",
+"nivel": 3,
+"p": "Qual país europeu ficou em terceiro lugar na Copa de 2026, vencendo a França?",
+"a": [
+"Inglaterra",
+"Alemanha",
+"Portugal",
+"Holanda"
+],
+"c": 0
+},
+{
+"id": "g_atu24",
+"tema": "atualidades",
+"nivel": 2,
+"p": "Em que cidade foi a final da Libertadores de 2025?",
+"a": [
+"Lima",
+"Buenos Aires",
+"Montevidéu",
+"Santiago"
+],
+"c": 0
+},
+{
+"id": "g_atu25",
+"tema": "atualidades",
+"nivel": 2,
+"p": "O Flamengo chegou a quantos títulos da Libertadores em 2025?",
+"a": [
+"4",
+"3",
+"5",
+"2"
+],
+"c": 0
+},
+{
+"id": "g_atu26",
+"tema": "atualidades",
+"nivel": 2,
+"p": "Em qual mês foram os Jogos Olímpicos de Inverno de Milão-Cortina?",
+"a": [
+"Fevereiro de 2026",
+"Julho de 2026",
+"Dezembro de 2025",
+"Janeiro de 2025"
+],
+"c": 0
+},
+{
+"id": "g_atu27",
+"tema": "atualidades",
+"nivel": 3,
+"p": "Qual filme ganhou o Oscar de Filme Internacional em 2026, superando 'O Agente Secreto'?",
+"a": [
+"Valor Sentimental",
+"Ainda Estou Aqui",
+"Pecadores",
+"Anora"
+],
+"c": 0
+},
+{
+"id": "g_atu28",
+"tema": "atualidades",
+"nivel": 1,
+"p": "Qual destes é um carro elétrico que a gente carrega na tomada?",
+"a": [
+"Carro elétrico",
+"Carro a álcool",
+"Carro a diesel",
+"Carroça"
+],
+"c": 0
+},
+{
+"id": "g_esp19",
+"tema": "esportes",
+"nivel": 1,
+"p": "Em qual esporte o atleta usa luvas e sobe num ringue?",
+"a": [
+"Boxe",
+"Natação",
+"Golfe",
+"Xadrez"
+],
+"c": 0
+},
+{
+"id": "g_esp20",
+"tema": "esportes",
+"nivel": 1,
+"p": "Qual esporte é jogado com um tabuleiro e peças como rei e rainha?",
+"a": [
+"Xadrez",
+"Dama",
+"Ludo",
+"Futebol de botão"
+],
+"c": 0
+},
+{
+"id": "g_esp21",
+"tema": "esportes",
+"nivel": 1,
+"p": "Em qual esporte se usa uma prancha nas ondas?",
+"a": [
+"Surfe",
+"Esqui",
+"Remo",
+"Vela"
+],
+"c": 0
+},
+{
+"id": "g_esp22",
+"tema": "esportes",
+"nivel": 2,
+"p": "Quantos sets ganha quem vence uma partida de vôlei (melhor de 5)?",
+"a": [
+"3",
+"2",
+"4",
+"5"
+],
+"c": 0
+},
+{
+"id": "g_esp23",
+"tema": "esportes",
+"nivel": 2,
+"p": "Qual a cor da faixa de quem está começando no judô e no jiu-jitsu?",
+"a": [
+"Branca",
+"Preta",
+"Azul",
+"Amarela"
+],
+"c": 0
+},
+{
+"id": "g_esp24",
+"tema": "esportes",
+"nivel": 2,
+"p": "Qual esporte tem o Tour de France como competição famosa?",
+"a": [
+"Ciclismo",
+"Atletismo",
+"Automobilismo",
+"Remo"
+],
+"c": 0
+},
+{
+"id": "g_esp25",
+"tema": "esportes",
+"nivel": 2,
+"p": "Bernardinho foi técnico campeão de qual esporte?",
+"a": [
+"Vôlei",
+"Basquete",
+"Handebol",
+"Futsal"
+],
+"c": 0
+},
+{
+"id": "g_esp26",
+"tema": "esportes",
+"nivel": 2,
+"p": "Quantos pontos vale uma cesta de longe, atrás da linha, no basquete?",
+"a": [
+"3",
+"2",
+"1",
+"4"
+],
+"c": 0
+},
+{
+"id": "g_esp27",
+"tema": "esportes",
+"nivel": 2,
+"p": "Qual é o nome do atleta que corria muito e foi recordista dos 100 metros, o jamaicano?",
+"a": [
+"Usain Bolt",
+"Carl Lewis",
+"Michael Phelps",
+"Asafa Powell"
+],
+"c": 0
+},
+{
+"id": "g_esp28",
+"tema": "esportes",
+"nivel": 3,
+"p": "Qual nadador americano tem o recorde de medalhas de ouro olímpicas?",
+"a": [
+"Michael Phelps",
+"Mark Spitz",
+"Ryan Lochte",
+"Caeleb Dressel"
+],
+"c": 0
+},
+{
+"id": "g_esp29",
+"tema": "esportes",
+"nivel": 3,
+"p": "No tênis, como se chama quando o placar está empatado em 40 a 40?",
+"a": [
+"Iguais (deuce)",
+"Vantagem",
+"Love",
+"Tie-break"
+],
+"c": 0
+},
+{
+"id": "g_esp30",
+"tema": "esportes",
+"nivel": 3,
+"p": "Qual tenista brasileiro foi número 1 do mundo e era chamado de Guga?",
+"a": [
+"Gustavo Kuerten",
+"João Fonseca",
+"Fernando Meligeni",
+"Thomaz Bellucci"
+],
+"c": 0
+},
+{
+"id": "g_esp31",
+"tema": "esportes",
+"nivel": 3,
+"p": "Qual é o jovem tenista carioca que virou sensação em 2025?",
+"a": [
+"João Fonseca",
+"Thiago Monteiro",
+"Thiago Wild",
+"Felipe Meligeni"
+],
+"c": 0
+},
+{
+"id": "g_esp32",
+"tema": "esportes",
+"nivel": 3,
+"p": "Quantos jogadores tem um time de futsal em quadra?",
+"a": [
+"5",
+"6",
+"7",
+"4"
+],
+"c": 0
+},
+{
+"id": "g_esp33",
+"tema": "esportes",
+"nivel": 3,
+"p": "Em qual esporte se usa o termo 'strike'?",
+"a": [
+"Boliche",
+"Golfe",
+"Natação",
+"Remo"
+],
+"c": 0
+},
+{
+"id": "g_esp34",
+"tema": "esportes",
+"nivel": 3,
+"p": "Quanto tempo dura um round de boxe profissional?",
+"a": [
+"3 minutos",
+"5 minutos",
+"1 minuto",
+"10 minutos"
+],
+"c": 0
 }
 ]
 }

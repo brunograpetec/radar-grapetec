@@ -7889,6 +7889,5206 @@
   {
    "id": "q_g_esp18_3",
    "texto": "Futevôlei."
+  },
+  {
+   "id": "q_g_fut25",
+   "texto": "Qual é a cor da camisa principal da Seleção Brasileira?"
+  },
+  {
+   "id": "q_g_fut25_0",
+   "texto": "Amarela."
+  },
+  {
+   "id": "q_g_fut25_1",
+   "texto": "Azul."
+  },
+  {
+   "id": "q_g_fut25_2",
+   "texto": "Verde."
+  },
+  {
+   "id": "q_g_fut25_3",
+   "texto": "Branca."
+  },
+  {
+   "id": "q_g_fut26",
+   "texto": "Como se chama o jogador que defende o gol?"
+  },
+  {
+   "id": "q_g_fut26_0",
+   "texto": "Goleiro."
+  },
+  {
+   "id": "q_g_fut26_1",
+   "texto": "Zagueiro."
+  },
+  {
+   "id": "q_g_fut26_2",
+   "texto": "Atacante."
+  },
+  {
+   "id": "q_g_fut26_3",
+   "texto": "Lateral."
+  },
+  {
+   "id": "q_g_fut27",
+   "texto": "O que o juiz marca quando a falta acontece dentro da área?"
+  },
+  {
+   "id": "q_g_fut27_0",
+   "texto": "Pênalti."
+  },
+  {
+   "id": "q_g_fut27_1",
+   "texto": "Escanteio."
+  },
+  {
+   "id": "q_g_fut27_2",
+   "texto": "Lateral."
+  },
+  {
+   "id": "q_g_fut27_3",
+   "texto": "Tiro de meta."
+  },
+  {
+   "id": "q_g_fut28",
+   "texto": "Qual é o mascote do Vasco?"
+  },
+  {
+   "id": "q_g_fut28_0",
+   "texto": "Almirante."
+  },
+  {
+   "id": "q_g_fut28_1",
+   "texto": "Urubu."
+  },
+  {
+   "id": "q_g_fut28_2",
+   "texto": "Cartola."
+  },
+  {
+   "id": "q_g_fut28_3",
+   "texto": "Estrela."
+  },
+  {
+   "id": "q_g_fut29",
+   "texto": "Qual é o mascote do Flamengo?"
+  },
+  {
+   "id": "q_g_fut29_0",
+   "texto": "Urubu."
+  },
+  {
+   "id": "q_g_fut29_1",
+   "texto": "Leão."
+  },
+  {
+   "id": "q_g_fut29_2",
+   "texto": "Galo."
+  },
+  {
+   "id": "q_g_fut29_3",
+   "texto": "Porco."
+  },
+  {
+   "id": "q_g_fut30",
+   "texto": "Qual jogador brasileiro usava a camisa 10 e era chamado de Bruxo?"
+  },
+  {
+   "id": "q_g_fut30_0",
+   "texto": "Ronaldinho Gaúcho."
+  },
+  {
+   "id": "q_g_fut30_1",
+   "texto": "Rivaldo."
+  },
+  {
+   "id": "q_g_fut30_2",
+   "texto": "Zico."
+  },
+  {
+   "id": "q_g_fut30_3",
+   "texto": "Kaká."
+  },
+  {
+   "id": "q_g_fut31",
+   "texto": "Qual time de São Paulo tem o apelido de Timão?"
+  },
+  {
+   "id": "q_g_fut31_0",
+   "texto": "Corinthians."
+  },
+  {
+   "id": "q_g_fut31_1",
+   "texto": "Palmeiras."
+  },
+  {
+   "id": "q_g_fut31_2",
+   "texto": "São Paulo."
+  },
+  {
+   "id": "q_g_fut31_3",
+   "texto": "Santos."
+  },
+  {
+   "id": "q_g_fut32",
+   "texto": "Em que clube Pelé jogou quase toda a carreira no Brasil?"
+  },
+  {
+   "id": "q_g_fut32_0",
+   "texto": "Santos."
+  },
+  {
+   "id": "q_g_fut32_1",
+   "texto": "Corinthians."
+  },
+  {
+   "id": "q_g_fut32_2",
+   "texto": "Flamengo."
+  },
+  {
+   "id": "q_g_fut32_3",
+   "texto": "Botafogo."
+  },
+  {
+   "id": "q_g_fut33",
+   "texto": "Qual time brasileiro tem o apelido de Verdão?"
+  },
+  {
+   "id": "q_g_fut33_0",
+   "texto": "Palmeiras."
+  },
+  {
+   "id": "q_g_fut33_1",
+   "texto": "Goiás."
+  },
+  {
+   "id": "q_g_fut33_2",
+   "texto": "Coritiba."
+  },
+  {
+   "id": "q_g_fut33_3",
+   "texto": "Juventude."
+  },
+  {
+   "id": "q_g_fut34",
+   "texto": "Qual baixinho foi o craque do tetra em 1994?"
+  },
+  {
+   "id": "q_g_fut34_0",
+   "texto": "Romário."
+  },
+  {
+   "id": "q_g_fut34_1",
+   "texto": "Bebeto."
+  },
+  {
+   "id": "q_g_fut34_2",
+   "texto": "Dunga."
+  },
+  {
+   "id": "q_g_fut34_3",
+   "texto": "Zinho."
+  },
+  {
+   "id": "q_g_fut35",
+   "texto": "Quem é conhecido como Galinho de Quintino e ídolo do Flamengo?"
+  },
+  {
+   "id": "q_g_fut35_0",
+   "texto": "Zico."
+  },
+  {
+   "id": "q_g_fut35_1",
+   "texto": "Adílio."
+  },
+  {
+   "id": "q_g_fut35_2",
+   "texto": "Júnior."
+  },
+  {
+   "id": "q_g_fut35_3",
+   "texto": "Bebeto."
+  },
+  {
+   "id": "q_g_fut36",
+   "texto": "Como se chama o clássico entre Vasco e Flamengo?"
+  },
+  {
+   "id": "q_g_fut36_0",
+   "texto": "Clássico dos Milhões."
+  },
+  {
+   "id": "q_g_fut36_1",
+   "texto": "Fla-Flu."
+  },
+  {
+   "id": "q_g_fut36_2",
+   "texto": "Clássico Vovô."
+  },
+  {
+   "id": "q_g_fut36_3",
+   "texto": "Majestoso."
+  },
+  {
+   "id": "q_g_fut37",
+   "texto": "O Fla-Flu é o clássico entre quais times?"
+  },
+  {
+   "id": "q_g_fut37_0",
+   "texto": "Flamengo e Fluminense."
+  },
+  {
+   "id": "q_g_fut37_1",
+   "texto": "Flamengo e Vasco."
+  },
+  {
+   "id": "q_g_fut37_2",
+   "texto": "Fluminense e Botafogo."
+  },
+  {
+   "id": "q_g_fut37_3",
+   "texto": "Vasco e Botafogo."
+  },
+  {
+   "id": "q_g_fut38",
+   "texto": "Qual atacante brasileiro do Real Madrid tem o apelido de Vini Jr.?"
+  },
+  {
+   "id": "q_g_fut38_0",
+   "texto": "Vinícius Júnior."
+  },
+  {
+   "id": "q_g_fut38_1",
+   "texto": "Rodrygo."
+  },
+  {
+   "id": "q_g_fut38_2",
+   "texto": "Endrick."
+  },
+  {
+   "id": "q_g_fut38_3",
+   "texto": "Raphinha."
+  },
+  {
+   "id": "q_g_fut39",
+   "texto": "Qual é o nome do estádio do Vasco?"
+  },
+  {
+   "id": "q_g_fut39_0",
+   "texto": "São Januário."
+  },
+  {
+   "id": "q_g_fut39_1",
+   "texto": "Engenhão."
+  },
+  {
+   "id": "q_g_fut39_2",
+   "texto": "Laranjeiras."
+  },
+  {
+   "id": "q_g_fut39_3",
+   "texto": "Maracanã."
+  },
+  {
+   "id": "q_g_fut40",
+   "texto": "O Clássico Vovô é o jogo entre quais times?"
+  },
+  {
+   "id": "q_g_fut40_0",
+   "texto": "Fluminense e Botafogo."
+  },
+  {
+   "id": "q_g_fut40_1",
+   "texto": "Vasco e Botafogo."
+  },
+  {
+   "id": "q_g_fut40_2",
+   "texto": "Flamengo e Botafogo."
+  },
+  {
+   "id": "q_g_fut40_3",
+   "texto": "America e Bangu."
+  },
+  {
+   "id": "q_g_fut41",
+   "texto": "Quem foi o capitão do Brasil que levantou a taça do penta em 2002?"
+  },
+  {
+   "id": "q_g_fut41_0",
+   "texto": "Cafu."
+  },
+  {
+   "id": "q_g_fut41_1",
+   "texto": "Ronaldo."
+  },
+  {
+   "id": "q_g_fut41_2",
+   "texto": "Roberto Carlos."
+  },
+  {
+   "id": "q_g_fut41_3",
+   "texto": "Rivaldo."
+  },
+  {
+   "id": "q_g_fut42",
+   "texto": "Em qual país o Neymar jogou depois de sair do PSG?"
+  },
+  {
+   "id": "q_g_fut42_0",
+   "texto": "Arábia Saudita."
+  },
+  {
+   "id": "q_g_fut42_1",
+   "texto": "Espanha."
+  },
+  {
+   "id": "q_g_fut42_2",
+   "texto": "Inglaterra."
+  },
+  {
+   "id": "q_g_fut42_3",
+   "texto": "Estados Unidos."
+  },
+  {
+   "id": "q_g_fut43",
+   "texto": "Qual clube português é chamado de Dragões?"
+  },
+  {
+   "id": "q_g_fut43_0",
+   "texto": "FC Porto."
+  },
+  {
+   "id": "q_g_fut43_1",
+   "texto": "Benfica."
+  },
+  {
+   "id": "q_g_fut43_2",
+   "texto": "Sporting."
+  },
+  {
+   "id": "q_g_fut43_3",
+   "texto": "Vitória de Guimarães."
+  },
+  {
+   "id": "q_g_fut44",
+   "texto": "Quem venceu o Brasileirão de 1997 e a Libertadores de 1998?"
+  },
+  {
+   "id": "q_g_fut44_0",
+   "texto": "Vasco."
+  },
+  {
+   "id": "q_g_fut44_1",
+   "texto": "Palmeiras."
+  },
+  {
+   "id": "q_g_fut44_2",
+   "texto": "Cruzeiro."
+  },
+  {
+   "id": "q_g_fut44_3",
+   "texto": "Grêmio."
+  },
+  {
+   "id": "q_g_fut45",
+   "texto": "Qual time ganhou a Copa do Mundo de Clubes de 2025, nos Estados Unidos?"
+  },
+  {
+   "id": "q_g_fut45_0",
+   "texto": "Chelsea."
+  },
+  {
+   "id": "q_g_fut45_1",
+   "texto": "PSG."
+  },
+  {
+   "id": "q_g_fut45_2",
+   "texto": "Real Madrid."
+  },
+  {
+   "id": "q_g_fut45_3",
+   "texto": "Flamengo."
+  },
+  {
+   "id": "q_g_tv21",
+   "texto": "Qual é o nome do papagaio que contava histórias com a Ana Maria Braga?"
+  },
+  {
+   "id": "q_g_tv21_0",
+   "texto": "Louro José."
+  },
+  {
+   "id": "q_g_tv21_1",
+   "texto": "Zé Carioca."
+  },
+  {
+   "id": "q_g_tv21_2",
+   "texto": "Blu."
+  },
+  {
+   "id": "q_g_tv21_3",
+   "texto": "Tico."
+  },
+  {
+   "id": "q_g_tv22",
+   "texto": "Qual personagem do Chaves sempre diz 'Ninguém tem paciência comigo'?"
+  },
+  {
+   "id": "q_g_tv22_0",
+   "texto": "Chaves."
+  },
+  {
+   "id": "q_g_tv22_1",
+   "texto": "Kiko."
+  },
+  {
+   "id": "q_g_tv22_2",
+   "texto": "Nhonho."
+  },
+  {
+   "id": "q_g_tv22_3",
+   "texto": "Chiquinha."
+  },
+  {
+   "id": "q_g_tv23",
+   "texto": "No desenho, qual é o nome do cachorro do Charlie Brown?"
+  },
+  {
+   "id": "q_g_tv23_0",
+   "texto": "Snoopy."
+  },
+  {
+   "id": "q_g_tv23_1",
+   "texto": "Scooby-Doo."
+  },
+  {
+   "id": "q_g_tv23_2",
+   "texto": "Pluto."
+  },
+  {
+   "id": "q_g_tv23_3",
+   "texto": "Bidu."
+  },
+  {
+   "id": "q_g_tv24",
+   "texto": "Qual personagem da Turma da Mônica tem medo de água?"
+  },
+  {
+   "id": "q_g_tv24_0",
+   "texto": "Cascão."
+  },
+  {
+   "id": "q_g_tv24_1",
+   "texto": "Cebolinha."
+  },
+  {
+   "id": "q_g_tv24_2",
+   "texto": "Magali."
+  },
+  {
+   "id": "q_g_tv24_3",
+   "texto": "Chico Bento."
+  },
+  {
+   "id": "q_g_tv25",
+   "texto": "Qual personagem da Turma da Mônica adora comer melancia?"
+  },
+  {
+   "id": "q_g_tv25_0",
+   "texto": "Magali."
+  },
+  {
+   "id": "q_g_tv25_1",
+   "texto": "Mônica."
+  },
+  {
+   "id": "q_g_tv25_2",
+   "texto": "Marina."
+  },
+  {
+   "id": "q_g_tv25_3",
+   "texto": "Rosinha."
+  },
+  {
+   "id": "q_g_tv26",
+   "texto": "Qual é o nome do vizinho rabugento do Chaves que deve 14 meses de aluguel?"
+  },
+  {
+   "id": "q_g_tv26_0",
+   "texto": "Seu Madruga."
+  },
+  {
+   "id": "q_g_tv26_1",
+   "texto": "Seu Barriga."
+  },
+  {
+   "id": "q_g_tv26_2",
+   "texto": "Professor Girafales."
+  },
+  {
+   "id": "q_g_tv26_3",
+   "texto": "Godinez."
+  },
+  {
+   "id": "q_g_tv27",
+   "texto": "Qual é o nome do dono da vila do Chaves?"
+  },
+  {
+   "id": "q_g_tv27_0",
+   "texto": "Seu Barriga."
+  },
+  {
+   "id": "q_g_tv27_1",
+   "texto": "Seu Madruga."
+  },
+  {
+   "id": "q_g_tv27_2",
+   "texto": "Jaiminho."
+  },
+  {
+   "id": "q_g_tv27_3",
+   "texto": "Senhor Furtado."
+  },
+  {
+   "id": "q_g_tv28",
+   "texto": "Qual programa da Globo de sábado tinha o quadro 'Lata Velha'?"
+  },
+  {
+   "id": "q_g_tv28_0",
+   "texto": "Caldeirão do Huck."
+  },
+  {
+   "id": "q_g_tv28_1",
+   "texto": "Domingão."
+  },
+  {
+   "id": "q_g_tv28_2",
+   "texto": "Fantástico."
+  },
+  {
+   "id": "q_g_tv28_3",
+   "texto": "Esporte Espetacular."
+  },
+  {
+   "id": "q_g_tv29",
+   "texto": "Qual é o nome do programa de domingo à noite da Globo, conhecido como 'show da vida'?"
+  },
+  {
+   "id": "q_g_tv29_0",
+   "texto": "Fantástico."
+  },
+  {
+   "id": "q_g_tv29_1",
+   "texto": "Domingão."
+  },
+  {
+   "id": "q_g_tv29_2",
+   "texto": "Altas Horas."
+  },
+  {
+   "id": "q_g_tv29_3",
+   "texto": "Profissão Repórter."
+  },
+  {
+   "id": "q_g_tv30",
+   "texto": "Qual série americana tem os amigos Ross, Rachel, Monica, Chandler, Joey e Phoebe?"
+  },
+  {
+   "id": "q_g_tv30_0",
+   "texto": "Friends."
+  },
+  {
+   "id": "q_g_tv30_1",
+   "texto": "Seinfeld."
+  },
+  {
+   "id": "q_g_tv30_2",
+   "texto": "How I Met Your Mother."
+  },
+  {
+   "id": "q_g_tv30_3",
+   "texto": "The Office."
+  },
+  {
+   "id": "q_g_tv31",
+   "texto": "Qual série coreana da Netflix tem jogos infantis mortais e virou fenômeno?"
+  },
+  {
+   "id": "q_g_tv31_0",
+   "texto": "Round 6."
+  },
+  {
+   "id": "q_g_tv31_1",
+   "texto": "Kingdom."
+  },
+  {
+   "id": "q_g_tv31_2",
+   "texto": "Alice in Borderland."
+  },
+  {
+   "id": "q_g_tv31_3",
+   "texto": "Sweet Home."
+  },
+  {
+   "id": "q_g_tv32",
+   "texto": "Qual é o nome do personagem amarelo e careca, pai da família Simpson?"
+  },
+  {
+   "id": "q_g_tv32_0",
+   "texto": "Homer."
+  },
+  {
+   "id": "q_g_tv32_1",
+   "texto": "Bart."
+  },
+  {
+   "id": "q_g_tv32_2",
+   "texto": "Ned."
+  },
+  {
+   "id": "q_g_tv32_3",
+   "texto": "Moe."
+  },
+  {
+   "id": "q_g_tv33",
+   "texto": "Em qual cidade se passa a novela 'Avenida Brasil', no bairro fictício do Divino?"
+  },
+  {
+   "id": "q_g_tv33_0",
+   "texto": "Rio de Janeiro."
+  },
+  {
+   "id": "q_g_tv33_1",
+   "texto": "São Paulo."
+  },
+  {
+   "id": "q_g_tv33_2",
+   "texto": "Salvador."
+  },
+  {
+   "id": "q_g_tv33_3",
+   "texto": "Belo Horizonte."
+  },
+  {
+   "id": "q_g_tv34",
+   "texto": "Qual ator português fez sucesso como galã em novelas da Globo?"
+  },
+  {
+   "id": "q_g_tv34_0",
+   "texto": "Ricardo Pereira."
+  },
+  {
+   "id": "q_g_tv34_1",
+   "texto": "Diogo Morgado."
+  },
+  {
+   "id": "q_g_tv34_2",
+   "texto": "Joaquim de Almeida."
+  },
+  {
+   "id": "q_g_tv34_3",
+   "texto": "Nuno Lopes."
+  },
+  {
+   "id": "q_g_tv35",
+   "texto": "Qual novela tinha o Sinhozinho Malta?"
+  },
+  {
+   "id": "q_g_tv35_0",
+   "texto": "Roque Santeiro."
+  },
+  {
+   "id": "q_g_tv35_1",
+   "texto": "Tieta."
+  },
+  {
+   "id": "q_g_tv35_2",
+   "texto": "Pantanal."
+  },
+  {
+   "id": "q_g_tv35_3",
+   "texto": "O Rei do Gado."
+  },
+  {
+   "id": "q_g_tv36",
+   "texto": "Em 'Pantanal', qual personagem se transformava em onça?"
+  },
+  {
+   "id": "q_g_tv36_0",
+   "texto": "Juma Marruá."
+  },
+  {
+   "id": "q_g_tv36_1",
+   "texto": "Maria Marruá."
+  },
+  {
+   "id": "q_g_tv36_2",
+   "texto": "Guta."
+  },
+  {
+   "id": "q_g_tv36_3",
+   "texto": "Muda."
+  },
+  {
+   "id": "q_g_tv37",
+   "texto": "Qual apresentador comandava o 'Programa do Ratinho'?"
+  },
+  {
+   "id": "q_g_tv37_0",
+   "texto": "Ratinho."
+  },
+  {
+   "id": "q_g_tv37_1",
+   "texto": "Gugu."
+  },
+  {
+   "id": "q_g_tv37_2",
+   "texto": "Datena."
+  },
+  {
+   "id": "q_g_tv37_3",
+   "texto": "Faustão."
+  },
+  {
+   "id": "q_g_tv38",
+   "texto": "Qual apresentador assumiu o Caldeirão em 2021?"
+  },
+  {
+   "id": "q_g_tv38_0",
+   "texto": "Marcos Mion."
+  },
+  {
+   "id": "q_g_tv38_1",
+   "texto": "Rodrigo Faro."
+  },
+  {
+   "id": "q_g_tv38_2",
+   "texto": "Tiago Leifert."
+  },
+  {
+   "id": "q_g_tv38_3",
+   "texto": "Otaviano Costa."
+  },
+  {
+   "id": "q_g_tv39",
+   "texto": "Qual programa infantil da TV Cultura tinha o Nino e o Doutor Victor?"
+  },
+  {
+   "id": "q_g_tv39_0",
+   "texto": "Castelo Rá-Tim-Bum."
+  },
+  {
+   "id": "q_g_tv39_1",
+   "texto": "Cocoricó."
+  },
+  {
+   "id": "q_g_tv39_2",
+   "texto": "X-Tudo."
+  },
+  {
+   "id": "q_g_tv39_3",
+   "texto": "Rá-Tim-Bum."
+  },
+  {
+   "id": "q_g_tv40",
+   "texto": "Quem é o personagem principal do Cocoricó?"
+  },
+  {
+   "id": "q_g_tv40_0",
+   "texto": "Júlio."
+  },
+  {
+   "id": "q_g_tv40_1",
+   "texto": "Alípio."
+  },
+  {
+   "id": "q_g_tv40_2",
+   "texto": "Lilica."
+  },
+  {
+   "id": "q_g_tv40_3",
+   "texto": "Zazá."
+  },
+  {
+   "id": "q_g_mus22",
+   "texto": "Qual música de Natal começa com 'Noite feliz, noite feliz'?"
+  },
+  {
+   "id": "q_g_mus22_0",
+   "texto": "Noite Feliz."
+  },
+  {
+   "id": "q_g_mus22_1",
+   "texto": "Jingle Bells."
+  },
+  {
+   "id": "q_g_mus22_2",
+   "texto": "Bate o Sino."
+  },
+  {
+   "id": "q_g_mus22_3",
+   "texto": "Então é Natal."
+  },
+  {
+   "id": "q_g_mus23",
+   "texto": "Qual cantora gravou 'Então é Natal' em português?"
+  },
+  {
+   "id": "q_g_mus23_0",
+   "texto": "Simone."
+  },
+  {
+   "id": "q_g_mus23_1",
+   "texto": "Xuxa."
+  },
+  {
+   "id": "q_g_mus23_2",
+   "texto": "Ivete Sangalo."
+  },
+  {
+   "id": "q_g_mus23_3",
+   "texto": "Anitta."
+  },
+  {
+   "id": "q_g_mus24",
+   "texto": "Quantas teclas tem um piano comum?"
+  },
+  {
+   "id": "q_g_mus24_0",
+   "texto": "88."
+  },
+  {
+   "id": "q_g_mus24_1",
+   "texto": "52."
+  },
+  {
+   "id": "q_g_mus24_2",
+   "texto": "100."
+  },
+  {
+   "id": "q_g_mus24_3",
+   "texto": "64."
+  },
+  {
+   "id": "q_g_mus25",
+   "texto": "Qual instrumento a gente bate com baquetas?"
+  },
+  {
+   "id": "q_g_mus25_0",
+   "texto": "Bateria."
+  },
+  {
+   "id": "q_g_mus25_1",
+   "texto": "Violão."
+  },
+  {
+   "id": "q_g_mus25_2",
+   "texto": "Flauta."
+  },
+  {
+   "id": "q_g_mus25_3",
+   "texto": "Saxofone."
+  },
+  {
+   "id": "q_g_mus26",
+   "texto": "Qual banda brasileira gravou 'Que País é Este'?"
+  },
+  {
+   "id": "q_g_mus26_0",
+   "texto": "Legião Urbana."
+  },
+  {
+   "id": "q_g_mus26_1",
+   "texto": "Titãs."
+  },
+  {
+   "id": "q_g_mus26_2",
+   "texto": "Paralamas do Sucesso."
+  },
+  {
+   "id": "q_g_mus26_3",
+   "texto": "Capital Inicial."
+  },
+  {
+   "id": "q_g_mus27",
+   "texto": "Qual cantor é conhecido como 'Rei do Baião'?"
+  },
+  {
+   "id": "q_g_mus27_0",
+   "texto": "Luiz Gonzaga."
+  },
+  {
+   "id": "q_g_mus27_1",
+   "texto": "Dominguinhos."
+  },
+  {
+   "id": "q_g_mus27_2",
+   "texto": "Gilberto Gil."
+  },
+  {
+   "id": "q_g_mus27_3",
+   "texto": "Alceu Valença."
+  },
+  {
+   "id": "q_g_mus28",
+   "texto": "Quem foi chamada de Rainha da Sofrência?"
+  },
+  {
+   "id": "q_g_mus28_0",
+   "texto": "Marília Mendonça."
+  },
+  {
+   "id": "q_g_mus28_1",
+   "texto": "Maiara."
+  },
+  {
+   "id": "q_g_mus28_2",
+   "texto": "Simone Mendes."
+  },
+  {
+   "id": "q_g_mus28_3",
+   "texto": "Naiara Azevedo."
+  },
+  {
+   "id": "q_g_mus29",
+   "texto": "Qual banda gravou 'Bohemian Rhapsody'?"
+  },
+  {
+   "id": "q_g_mus29_0",
+   "texto": "Queen."
+  },
+  {
+   "id": "q_g_mus29_1",
+   "texto": "Beatles."
+  },
+  {
+   "id": "q_g_mus29_2",
+   "texto": "Led Zeppelin."
+  },
+  {
+   "id": "q_g_mus29_3",
+   "texto": "AC/DC."
+  },
+  {
+   "id": "q_g_mus30",
+   "texto": "Qual cantora americana é dona dos sucessos 'Shake It Off' e 'Love Story'?"
+  },
+  {
+   "id": "q_g_mus30_0",
+   "texto": "Taylor Swift."
+  },
+  {
+   "id": "q_g_mus30_1",
+   "texto": "Beyoncé."
+  },
+  {
+   "id": "q_g_mus30_2",
+   "texto": "Katy Perry."
+  },
+  {
+   "id": "q_g_mus30_3",
+   "texto": "Lady Gaga."
+  },
+  {
+   "id": "q_g_mus31",
+   "texto": "Qual cantor fez sucesso com 'País Tropical'?"
+  },
+  {
+   "id": "q_g_mus31_0",
+   "texto": "Jorge Ben Jor."
+  },
+  {
+   "id": "q_g_mus31_1",
+   "texto": "Tim Maia."
+  },
+  {
+   "id": "q_g_mus31_2",
+   "texto": "Wilson Simonal."
+  },
+  {
+   "id": "q_g_mus31_3",
+   "texto": "Caetano Veloso."
+  },
+  {
+   "id": "q_g_mus32",
+   "texto": "Qual dupla sertaneja gravou 'É o Amor'?"
+  },
+  {
+   "id": "q_g_mus32_0",
+   "texto": "Zezé Di Camargo & Luciano."
+  },
+  {
+   "id": "q_g_mus32_1",
+   "texto": "Chitãozinho & Xororó."
+  },
+  {
+   "id": "q_g_mus32_2",
+   "texto": "Leonardo & Leandro."
+  },
+  {
+   "id": "q_g_mus32_3",
+   "texto": "Victor & Leo."
+  },
+  {
+   "id": "q_g_mus33",
+   "texto": "Qual cantor gravou 'Ai Se Eu Te Pego', sucesso no mundo inteiro?"
+  },
+  {
+   "id": "q_g_mus33_0",
+   "texto": "Michel Teló."
+  },
+  {
+   "id": "q_g_mus33_1",
+   "texto": "Luan Santana."
+  },
+  {
+   "id": "q_g_mus33_2",
+   "texto": "Gusttavo Lima."
+  },
+  {
+   "id": "q_g_mus33_3",
+   "texto": "Wesley Safadão."
+  },
+  {
+   "id": "q_g_mus34",
+   "texto": "'Me Dê Motivo' é de qual cantor?"
+  },
+  {
+   "id": "q_g_mus34_0",
+   "texto": "Tim Maia."
+  },
+  {
+   "id": "q_g_mus34_1",
+   "texto": "Djavan."
+  },
+  {
+   "id": "q_g_mus34_2",
+   "texto": "Roberto Carlos."
+  },
+  {
+   "id": "q_g_mus34_3",
+   "texto": "Ed Motta."
+  },
+  {
+   "id": "q_g_mus35",
+   "texto": "Qual banda brasileira tinha o vocalista Chorão?"
+  },
+  {
+   "id": "q_g_mus35_0",
+   "texto": "Charlie Brown Jr."
+  },
+  {
+   "id": "q_g_mus35_1",
+   "texto": "CPM 22."
+  },
+  {
+   "id": "q_g_mus35_2",
+   "texto": "Raimundos."
+  },
+  {
+   "id": "q_g_mus35_3",
+   "texto": "Detonautas."
+  },
+  {
+   "id": "q_g_mus36",
+   "texto": "Qual cantor português ganhou o Eurovision em 2017 com 'Amar pelos Dois'?"
+  },
+  {
+   "id": "q_g_mus36_0",
+   "texto": "Salvador Sobral."
+  },
+  {
+   "id": "q_g_mus36_1",
+   "texto": "David Carreira."
+  },
+  {
+   "id": "q_g_mus36_2",
+   "texto": "Tony Carreira."
+  },
+  {
+   "id": "q_g_mus36_3",
+   "texto": "Diogo Piçarra."
+  },
+  {
+   "id": "q_g_mus37",
+   "texto": "Quem gravou 'Aquarela'?"
+  },
+  {
+   "id": "q_g_mus37_0",
+   "texto": "Toquinho."
+  },
+  {
+   "id": "q_g_mus37_1",
+   "texto": "Vinicius de Moraes."
+  },
+  {
+   "id": "q_g_mus37_2",
+   "texto": "Chico Buarque."
+  },
+  {
+   "id": "q_g_mus37_3",
+   "texto": "Djavan."
+  },
+  {
+   "id": "q_g_mus38",
+   "texto": "Qual compositor escreveu 'As Quatro Estações'?"
+  },
+  {
+   "id": "q_g_mus38_0",
+   "texto": "Vivaldi."
+  },
+  {
+   "id": "q_g_mus38_1",
+   "texto": "Bach."
+  },
+  {
+   "id": "q_g_mus38_2",
+   "texto": "Mozart."
+  },
+  {
+   "id": "q_g_mus38_3",
+   "texto": "Beethoven."
+  },
+  {
+   "id": "q_g_mus39",
+   "texto": "Quem gravou 'Ovelha Negra'?"
+  },
+  {
+   "id": "q_g_mus39_0",
+   "texto": "Rita Lee."
+  },
+  {
+   "id": "q_g_mus39_1",
+   "texto": "Cazuza."
+  },
+  {
+   "id": "q_g_mus39_2",
+   "texto": "Raul Seixas."
+  },
+  {
+   "id": "q_g_mus39_3",
+   "texto": "Erasmo Carlos."
+  },
+  {
+   "id": "q_g_geo23",
+   "texto": "Qual é a capital de São Paulo?"
+  },
+  {
+   "id": "q_g_geo23_0",
+   "texto": "São Paulo."
+  },
+  {
+   "id": "q_g_geo23_1",
+   "texto": "Campinas."
+  },
+  {
+   "id": "q_g_geo23_2",
+   "texto": "Santos."
+  },
+  {
+   "id": "q_g_geo23_3",
+   "texto": "Guarulhos."
+  },
+  {
+   "id": "q_g_geo24",
+   "texto": "Qual é o nome do famoso morro em forma de pão no Rio?"
+  },
+  {
+   "id": "q_g_geo24_0",
+   "texto": "Pão de Açúcar."
+  },
+  {
+   "id": "q_g_geo24_1",
+   "texto": "Corcovado."
+  },
+  {
+   "id": "q_g_geo24_2",
+   "texto": "Pedra da Gávea."
+  },
+  {
+   "id": "q_g_geo24_3",
+   "texto": "Dois Irmãos."
+  },
+  {
+   "id": "q_g_geo25",
+   "texto": "Qual animal aparece mais na Austrália, pulando por aí?"
+  },
+  {
+   "id": "q_g_geo25_0",
+   "texto": "Canguru."
+  },
+  {
+   "id": "q_g_geo25_1",
+   "texto": "Leão."
+  },
+  {
+   "id": "q_g_geo25_2",
+   "texto": "Panda."
+  },
+  {
+   "id": "q_g_geo25_3",
+   "texto": "Urso polar."
+  },
+  {
+   "id": "q_g_geo26",
+   "texto": "Em qual continente fica Portugal?"
+  },
+  {
+   "id": "q_g_geo26_0",
+   "texto": "Europa."
+  },
+  {
+   "id": "q_g_geo26_1",
+   "texto": "África."
+  },
+  {
+   "id": "q_g_geo26_2",
+   "texto": "Ásia."
+  },
+  {
+   "id": "q_g_geo26_3",
+   "texto": "América."
+  },
+  {
+   "id": "q_g_geo27",
+   "texto": "Qual é a capital de Minas Gerais?"
+  },
+  {
+   "id": "q_g_geo27_0",
+   "texto": "Belo Horizonte."
+  },
+  {
+   "id": "q_g_geo27_1",
+   "texto": "Juiz de Fora."
+  },
+  {
+   "id": "q_g_geo27_2",
+   "texto": "Uberlândia."
+  },
+  {
+   "id": "q_g_geo27_3",
+   "texto": "Ouro Preto."
+  },
+  {
+   "id": "q_g_geo28",
+   "texto": "Qual é a capital da Itália?"
+  },
+  {
+   "id": "q_g_geo28_0",
+   "texto": "Roma."
+  },
+  {
+   "id": "q_g_geo28_1",
+   "texto": "Milão."
+  },
+  {
+   "id": "q_g_geo28_2",
+   "texto": "Veneza."
+  },
+  {
+   "id": "q_g_geo28_3",
+   "texto": "Nápoles."
+  },
+  {
+   "id": "q_g_geo29",
+   "texto": "Qual é a capital do Japão?"
+  },
+  {
+   "id": "q_g_geo29_0",
+   "texto": "Tóquio."
+  },
+  {
+   "id": "q_g_geo29_1",
+   "texto": "Osaka."
+  },
+  {
+   "id": "q_g_geo29_2",
+   "texto": "Kyoto."
+  },
+  {
+   "id": "q_g_geo29_3",
+   "texto": "Pequim."
+  },
+  {
+   "id": "q_g_geo30",
+   "texto": "Qual país tem o formato de uma bota?"
+  },
+  {
+   "id": "q_g_geo30_0",
+   "texto": "Itália."
+  },
+  {
+   "id": "q_g_geo30_1",
+   "texto": "Grécia."
+  },
+  {
+   "id": "q_g_geo30_2",
+   "texto": "Portugal."
+  },
+  {
+   "id": "q_g_geo30_3",
+   "texto": "Chile."
+  },
+  {
+   "id": "q_g_geo31",
+   "texto": "Qual é a maior floresta tropical do mundo?"
+  },
+  {
+   "id": "q_g_geo31_0",
+   "texto": "Amazônia."
+  },
+  {
+   "id": "q_g_geo31_1",
+   "texto": "Mata Atlântica."
+  },
+  {
+   "id": "q_g_geo31_2",
+   "texto": "Floresta do Congo."
+  },
+  {
+   "id": "q_g_geo31_3",
+   "texto": "Taiga."
+  },
+  {
+   "id": "q_g_geo32",
+   "texto": "Qual estado brasileiro é o maior em área?"
+  },
+  {
+   "id": "q_g_geo32_0",
+   "texto": "Amazonas."
+  },
+  {
+   "id": "q_g_geo32_1",
+   "texto": "Pará."
+  },
+  {
+   "id": "q_g_geo32_2",
+   "texto": "Mato Grosso."
+  },
+  {
+   "id": "q_g_geo32_3",
+   "texto": "Bahia."
+  },
+  {
+   "id": "q_g_geo33",
+   "texto": "Qual é a capital da Suíça?"
+  },
+  {
+   "id": "q_g_geo33_0",
+   "texto": "Berna."
+  },
+  {
+   "id": "q_g_geo33_1",
+   "texto": "Zurique."
+  },
+  {
+   "id": "q_g_geo33_2",
+   "texto": "Genebra."
+  },
+  {
+   "id": "q_g_geo33_3",
+   "texto": "Basileia."
+  },
+  {
+   "id": "q_g_geo34",
+   "texto": "Qual destes países faz fronteira com o Brasil?"
+  },
+  {
+   "id": "q_g_geo34_0",
+   "texto": "Uruguai."
+  },
+  {
+   "id": "q_g_geo34_1",
+   "texto": "Chile."
+  },
+  {
+   "id": "q_g_geo34_2",
+   "texto": "Equador."
+  },
+  {
+   "id": "q_g_geo34_3",
+   "texto": "Panamá."
+  },
+  {
+   "id": "q_g_geo35",
+   "texto": "Quantos países fazem fronteira com o Brasil?"
+  },
+  {
+   "id": "q_g_geo35_0",
+   "texto": "10."
+  },
+  {
+   "id": "q_g_geo35_1",
+   "texto": "8."
+  },
+  {
+   "id": "q_g_geo35_2",
+   "texto": "12."
+  },
+  {
+   "id": "q_g_geo35_3",
+   "texto": "7."
+  },
+  {
+   "id": "q_g_geo36",
+   "texto": "Qual é a capital do Egito?"
+  },
+  {
+   "id": "q_g_geo36_0",
+   "texto": "Cairo."
+  },
+  {
+   "id": "q_g_geo36_1",
+   "texto": "Alexandria."
+  },
+  {
+   "id": "q_g_geo36_2",
+   "texto": "Luxor."
+  },
+  {
+   "id": "q_g_geo36_3",
+   "texto": "Gizé."
+  },
+  {
+   "id": "q_g_geo37",
+   "texto": "Qual é o ponto mais alto do Brasil?"
+  },
+  {
+   "id": "q_g_geo37_0",
+   "texto": "Pico da Neblina."
+  },
+  {
+   "id": "q_g_geo37_1",
+   "texto": "Pico da Bandeira."
+  },
+  {
+   "id": "q_g_geo37_2",
+   "texto": "Monte Roraima."
+  },
+  {
+   "id": "q_g_geo37_3",
+   "texto": "Pedra da Mina."
+  },
+  {
+   "id": "q_g_geo38",
+   "texto": "Qual destes países NÃO fala português oficialmente?"
+  },
+  {
+   "id": "q_g_geo38_0",
+   "texto": "Venezuela."
+  },
+  {
+   "id": "q_g_geo38_1",
+   "texto": "Angola."
+  },
+  {
+   "id": "q_g_geo38_2",
+   "texto": "Moçambique."
+  },
+  {
+   "id": "q_g_geo38_3",
+   "texto": "Cabo Verde."
+  },
+  {
+   "id": "q_g_geo39",
+   "texto": "Em que país fica a cidade de Machu Picchu?"
+  },
+  {
+   "id": "q_g_geo39_0",
+   "texto": "Peru."
+  },
+  {
+   "id": "q_g_geo39_1",
+   "texto": "Bolívia."
+  },
+  {
+   "id": "q_g_geo39_2",
+   "texto": "Chile."
+  },
+  {
+   "id": "q_g_geo39_3",
+   "texto": "Equador."
+  },
+  {
+   "id": "q_g_geo40",
+   "texto": "Qual é a maior lagoa do Brasil?"
+  },
+  {
+   "id": "q_g_geo40_0",
+   "texto": "Lagoa dos Patos."
+  },
+  {
+   "id": "q_g_geo40_1",
+   "texto": "Lagoa Rodrigo de Freitas."
+  },
+  {
+   "id": "q_g_geo40_2",
+   "texto": "Lagoa Mirim."
+  },
+  {
+   "id": "q_g_geo40_3",
+   "texto": "Lagoa da Conceição."
+  },
+  {
+   "id": "q_g_geo41",
+   "texto": "A cidade de Mogadouro fica em qual região de Portugal?"
+  },
+  {
+   "id": "q_g_geo41_0",
+   "texto": "Trás-os-Montes."
+  },
+  {
+   "id": "q_g_geo41_1",
+   "texto": "Algarve."
+  },
+  {
+   "id": "q_g_geo41_2",
+   "texto": "Alentejo."
+  },
+  {
+   "id": "q_g_geo41_3",
+   "texto": "Madeira."
+  },
+  {
+   "id": "q_g_his22",
+   "texto": "Quem foi o primeiro imperador do Brasil?"
+  },
+  {
+   "id": "q_g_his22_0",
+   "texto": "Dom Pedro I."
+  },
+  {
+   "id": "q_g_his22_1",
+   "texto": "Dom Pedro II."
+  },
+  {
+   "id": "q_g_his22_2",
+   "texto": "Dom João VI."
+  },
+  {
+   "id": "q_g_his22_3",
+   "texto": "Tiradentes."
+  },
+  {
+   "id": "q_g_his23",
+   "texto": "Como se chamavam os primeiros habitantes do Brasil antes dos portugueses?"
+  },
+  {
+   "id": "q_g_his23_0",
+   "texto": "Indígenas."
+  },
+  {
+   "id": "q_g_his23_1",
+   "texto": "Vikings."
+  },
+  {
+   "id": "q_g_his23_2",
+   "texto": "Romanos."
+  },
+  {
+   "id": "q_g_his23_3",
+   "texto": "Egípcios."
+  },
+  {
+   "id": "q_g_his24",
+   "texto": "Os navios de Cabral eram chamados de..."
+  },
+  {
+   "id": "q_g_his24_0",
+   "texto": "Caravelas e naus."
+  },
+  {
+   "id": "q_g_his24_1",
+   "texto": "Submarinos."
+  },
+  {
+   "id": "q_g_his24_2",
+   "texto": "Jangadas."
+  },
+  {
+   "id": "q_g_his24_3",
+   "texto": "Iates."
+  },
+  {
+   "id": "q_g_his25",
+   "texto": "Qual cidade foi a primeira capital do Brasil?"
+  },
+  {
+   "id": "q_g_his25_0",
+   "texto": "Salvador."
+  },
+  {
+   "id": "q_g_his25_1",
+   "texto": "Rio de Janeiro."
+  },
+  {
+   "id": "q_g_his25_2",
+   "texto": "Recife."
+  },
+  {
+   "id": "q_g_his25_3",
+   "texto": "São Paulo."
+  },
+  {
+   "id": "q_g_his26",
+   "texto": "Que dia é o feriado de Tiradentes?"
+  },
+  {
+   "id": "q_g_his26_0",
+   "texto": "21 de abril."
+  },
+  {
+   "id": "q_g_his26_1",
+   "texto": "7 de setembro."
+  },
+  {
+   "id": "q_g_his26_2",
+   "texto": "15 de novembro."
+  },
+  {
+   "id": "q_g_his26_3",
+   "texto": "12 de outubro."
+  },
+  {
+   "id": "q_g_his27",
+   "texto": "O que se comemora em 15 de novembro no Brasil?"
+  },
+  {
+   "id": "q_g_his27_0",
+   "texto": "Proclamação da República."
+  },
+  {
+   "id": "q_g_his27_1",
+   "texto": "Independência."
+  },
+  {
+   "id": "q_g_his27_2",
+   "texto": "Descobrimento."
+  },
+  {
+   "id": "q_g_his27_3",
+   "texto": "Abolição."
+  },
+  {
+   "id": "q_g_his28",
+   "texto": "Qual civilização antiga criou os Jogos Olímpicos?"
+  },
+  {
+   "id": "q_g_his28_0",
+   "texto": "Gregos."
+  },
+  {
+   "id": "q_g_his28_1",
+   "texto": "Romanos."
+  },
+  {
+   "id": "q_g_his28_2",
+   "texto": "Egípcios."
+  },
+  {
+   "id": "q_g_his28_3",
+   "texto": "Chineses."
+  },
+  {
+   "id": "q_g_his29",
+   "texto": "Qual pintor italiano fez a Mona Lisa?"
+  },
+  {
+   "id": "q_g_his29_0",
+   "texto": "Leonardo da Vinci."
+  },
+  {
+   "id": "q_g_his29_1",
+   "texto": "Michelangelo."
+  },
+  {
+   "id": "q_g_his29_2",
+   "texto": "Rafael."
+  },
+  {
+   "id": "q_g_his29_3",
+   "texto": "Van Gogh."
+  },
+  {
+   "id": "q_g_his30",
+   "texto": "Em que ano terminou a Segunda Guerra Mundial?"
+  },
+  {
+   "id": "q_g_his30_0",
+   "texto": "1945."
+  },
+  {
+   "id": "q_g_his30_1",
+   "texto": "1939."
+  },
+  {
+   "id": "q_g_his30_2",
+   "texto": "1950."
+  },
+  {
+   "id": "q_g_his30_3",
+   "texto": "1918."
+  },
+  {
+   "id": "q_g_his31",
+   "texto": "Qual imperador do Brasil reinou por quase 50 anos?"
+  },
+  {
+   "id": "q_g_his31_0",
+   "texto": "Dom Pedro II."
+  },
+  {
+   "id": "q_g_his31_1",
+   "texto": "Dom Pedro I."
+  },
+  {
+   "id": "q_g_his31_2",
+   "texto": "Dom João VI."
+  },
+  {
+   "id": "q_g_his31_3",
+   "texto": "Dom Miguel."
+  },
+  {
+   "id": "q_g_his32",
+   "texto": "Como se chamava o navegador que deu a primeira volta ao mundo, pelo mar?"
+  },
+  {
+   "id": "q_g_his32_0",
+   "texto": "Fernão de Magalhães."
+  },
+  {
+   "id": "q_g_his32_1",
+   "texto": "Vasco da Gama."
+  },
+  {
+   "id": "q_g_his32_2",
+   "texto": "Cristóvão Colombo."
+  },
+  {
+   "id": "q_g_his32_3",
+   "texto": "Américo Vespúcio."
+  },
+  {
+   "id": "q_g_his33",
+   "texto": "O continente americano ganhou esse nome por causa de quem?"
+  },
+  {
+   "id": "q_g_his33_0",
+   "texto": "Américo Vespúcio."
+  },
+  {
+   "id": "q_g_his33_1",
+   "texto": "Cristóvão Colombo."
+  },
+  {
+   "id": "q_g_his33_2",
+   "texto": "Pedro Álvares Cabral."
+  },
+  {
+   "id": "q_g_his33_3",
+   "texto": "Fernão de Magalhães."
+  },
+  {
+   "id": "q_g_his34",
+   "texto": "Qual presidente criou Brasília?"
+  },
+  {
+   "id": "q_g_his34_0",
+   "texto": "Juscelino Kubitschek."
+  },
+  {
+   "id": "q_g_his34_1",
+   "texto": "Getúlio Vargas."
+  },
+  {
+   "id": "q_g_his34_2",
+   "texto": "Jânio Quadros."
+  },
+  {
+   "id": "q_g_his34_3",
+   "texto": "Dutra."
+  },
+  {
+   "id": "q_g_his35",
+   "texto": "Em que ano o Brasil sediou sua primeira Copa do Mundo?"
+  },
+  {
+   "id": "q_g_his35_0",
+   "texto": "1950."
+  },
+  {
+   "id": "q_g_his35_1",
+   "texto": "1958."
+  },
+  {
+   "id": "q_g_his35_2",
+   "texto": "1962."
+  },
+  {
+   "id": "q_g_his35_3",
+   "texto": "1970."
+  },
+  {
+   "id": "q_g_his36",
+   "texto": "Qual era o nome do sistema de escrita dos antigos egípcios?"
+  },
+  {
+   "id": "q_g_his36_0",
+   "texto": "Hieróglifos."
+  },
+  {
+   "id": "q_g_his36_1",
+   "texto": "Cuneiforme."
+  },
+  {
+   "id": "q_g_his36_2",
+   "texto": "Runas."
+  },
+  {
+   "id": "q_g_his36_3",
+   "texto": "Alfabeto latino."
+  },
+  {
+   "id": "q_g_his37",
+   "texto": "Que acontecimento de 1755 destruiu grande parte de Lisboa?"
+  },
+  {
+   "id": "q_g_his37_0",
+   "texto": "Um terremoto."
+  },
+  {
+   "id": "q_g_his37_1",
+   "texto": "Uma enchente."
+  },
+  {
+   "id": "q_g_his37_2",
+   "texto": "Uma guerra."
+  },
+  {
+   "id": "q_g_his37_3",
+   "texto": "Um incêndio de navio."
+  },
+  {
+   "id": "q_g_his38",
+   "texto": "O que os piratas procuravam nos mapas de tesouro?"
+  },
+  {
+   "id": "q_g_his38_0",
+   "texto": "Tesouro."
+  },
+  {
+   "id": "q_g_his38_1",
+   "texto": "Comida."
+  },
+  {
+   "id": "q_g_his38_2",
+   "texto": "Neve."
+  },
+  {
+   "id": "q_g_his38_3",
+   "texto": "Dinossauros."
+  },
+  {
+   "id": "q_g_cie23",
+   "texto": "Qual é a estrela mais próxima da Terra?"
+  },
+  {
+   "id": "q_g_cie23_0",
+   "texto": "Sol."
+  },
+  {
+   "id": "q_g_cie23_1",
+   "texto": "Lua."
+  },
+  {
+   "id": "q_g_cie23_2",
+   "texto": "Marte."
+  },
+  {
+   "id": "q_g_cie23_3",
+   "texto": "Estrela Dalva."
+  },
+  {
+   "id": "q_g_cie24",
+   "texto": "Quantas pernas tem um inseto?"
+  },
+  {
+   "id": "q_g_cie24_0",
+   "texto": "6."
+  },
+  {
+   "id": "q_g_cie24_1",
+   "texto": "8."
+  },
+  {
+   "id": "q_g_cie24_2",
+   "texto": "4."
+  },
+  {
+   "id": "q_g_cie24_3",
+   "texto": "10."
+  },
+  {
+   "id": "q_g_cie25",
+   "texto": "Que animal produz o mel?"
+  },
+  {
+   "id": "q_g_cie25_0",
+   "texto": "Abelha."
+  },
+  {
+   "id": "q_g_cie25_1",
+   "texto": "Formiga."
+  },
+  {
+   "id": "q_g_cie25_2",
+   "texto": "Borboleta."
+  },
+  {
+   "id": "q_g_cie25_3",
+   "texto": "Mosca."
+  },
+  {
+   "id": "q_g_cie26",
+   "texto": "Qual é o animal mais rápido em terra?"
+  },
+  {
+   "id": "q_g_cie26_0",
+   "texto": "Guepardo."
+  },
+  {
+   "id": "q_g_cie26_1",
+   "texto": "Cavalo."
+  },
+  {
+   "id": "q_g_cie26_2",
+   "texto": "Leão."
+  },
+  {
+   "id": "q_g_cie26_3",
+   "texto": "Avestruz."
+  },
+  {
+   "id": "q_g_cie27",
+   "texto": "Em que estado a água vira gelo?"
+  },
+  {
+   "id": "q_g_cie27_0",
+   "texto": "Sólido."
+  },
+  {
+   "id": "q_g_cie27_1",
+   "texto": "Líquido."
+  },
+  {
+   "id": "q_g_cie27_2",
+   "texto": "Gasoso."
+  },
+  {
+   "id": "q_g_cie27_3",
+   "texto": "Plasma."
+  },
+  {
+   "id": "q_g_cie28",
+   "texto": "Qual é o órgão que bombeia o sangue no corpo?"
+  },
+  {
+   "id": "q_g_cie28_0",
+   "texto": "Coração."
+  },
+  {
+   "id": "q_g_cie28_1",
+   "texto": "Pulmão."
+  },
+  {
+   "id": "q_g_cie28_2",
+   "texto": "Fígado."
+  },
+  {
+   "id": "q_g_cie28_3",
+   "texto": "Rim."
+  },
+  {
+   "id": "q_g_cie29",
+   "texto": "Qual é o maior osso do corpo humano?"
+  },
+  {
+   "id": "q_g_cie29_0",
+   "texto": "Fêmur."
+  },
+  {
+   "id": "q_g_cie29_1",
+   "texto": "Úmero."
+  },
+  {
+   "id": "q_g_cie29_2",
+   "texto": "Tíbia."
+  },
+  {
+   "id": "q_g_cie29_3",
+   "texto": "Costela."
+  },
+  {
+   "id": "q_g_cie30",
+   "texto": "Que nome se dá ao animal que come só plantas?"
+  },
+  {
+   "id": "q_g_cie30_0",
+   "texto": "Herbívoro."
+  },
+  {
+   "id": "q_g_cie30_1",
+   "texto": "Carnívoro."
+  },
+  {
+   "id": "q_g_cie30_2",
+   "texto": "Onívoro."
+  },
+  {
+   "id": "q_g_cie30_3",
+   "texto": "Insetívoro."
+  },
+  {
+   "id": "q_g_cie31",
+   "texto": "Qual é o único mamífero que voa de verdade?"
+  },
+  {
+   "id": "q_g_cie31_0",
+   "texto": "Morcego."
+  },
+  {
+   "id": "q_g_cie31_1",
+   "texto": "Esquilo-voador."
+  },
+  {
+   "id": "q_g_cie31_2",
+   "texto": "Pinguim."
+  },
+  {
+   "id": "q_g_cie31_3",
+   "texto": "Avestruz."
+  },
+  {
+   "id": "q_g_cie32",
+   "texto": "Qual planeta tem anéis bem famosos?"
+  },
+  {
+   "id": "q_g_cie32_0",
+   "texto": "Saturno."
+  },
+  {
+   "id": "q_g_cie32_1",
+   "texto": "Marte."
+  },
+  {
+   "id": "q_g_cie32_2",
+   "texto": "Mercúrio."
+  },
+  {
+   "id": "q_g_cie32_3",
+   "texto": "Vênus."
+  },
+  {
+   "id": "q_g_cie33",
+   "texto": "Qual é a cor que aparece quando misturamos azul e amarelo?"
+  },
+  {
+   "id": "q_g_cie33_0",
+   "texto": "Verde."
+  },
+  {
+   "id": "q_g_cie33_1",
+   "texto": "Roxo."
+  },
+  {
+   "id": "q_g_cie33_2",
+   "texto": "Laranja."
+  },
+  {
+   "id": "q_g_cie33_3",
+   "texto": "Marrom."
+  },
+  {
+   "id": "q_g_cie34",
+   "texto": "O que mede um termômetro?"
+  },
+  {
+   "id": "q_g_cie34_0",
+   "texto": "Temperatura."
+  },
+  {
+   "id": "q_g_cie34_1",
+   "texto": "Peso."
+  },
+  {
+   "id": "q_g_cie34_2",
+   "texto": "Altura."
+  },
+  {
+   "id": "q_g_cie34_3",
+   "texto": "Velocidade."
+  },
+  {
+   "id": "q_g_cie35",
+   "texto": "Quantos dentes tem um adulto, com os sisos?"
+  },
+  {
+   "id": "q_g_cie35_0",
+   "texto": "32."
+  },
+  {
+   "id": "q_g_cie35_1",
+   "texto": "28."
+  },
+  {
+   "id": "q_g_cie35_2",
+   "texto": "30."
+  },
+  {
+   "id": "q_g_cie35_3",
+   "texto": "36."
+  },
+  {
+   "id": "q_g_cie36",
+   "texto": "Qual é o metal líquido em temperatura ambiente?"
+  },
+  {
+   "id": "q_g_cie36_0",
+   "texto": "Mercúrio."
+  },
+  {
+   "id": "q_g_cie36_1",
+   "texto": "Chumbo."
+  },
+  {
+   "id": "q_g_cie36_2",
+   "texto": "Alumínio."
+  },
+  {
+   "id": "q_g_cie36_3",
+   "texto": "Ferro."
+  },
+  {
+   "id": "q_g_cie37",
+   "texto": "Qual é o animal terrestre mais pesado?"
+  },
+  {
+   "id": "q_g_cie37_0",
+   "texto": "Elefante-africano."
+  },
+  {
+   "id": "q_g_cie37_1",
+   "texto": "Rinoceronte."
+  },
+  {
+   "id": "q_g_cie37_2",
+   "texto": "Hipopótamo."
+  },
+  {
+   "id": "q_g_cie37_3",
+   "texto": "Girafa."
+  },
+  {
+   "id": "q_g_cie38",
+   "texto": "Qual gás as plantas absorvem do ar para fazer fotossíntese?"
+  },
+  {
+   "id": "q_g_cie38_0",
+   "texto": "Gás carbônico."
+  },
+  {
+   "id": "q_g_cie38_1",
+   "texto": "Oxigênio."
+  },
+  {
+   "id": "q_g_cie38_2",
+   "texto": "Hélio."
+  },
+  {
+   "id": "q_g_cie38_3",
+   "texto": "Hidrogênio."
+  },
+  {
+   "id": "q_g_cie39",
+   "texto": "Qual destes animais é um anfíbio?"
+  },
+  {
+   "id": "q_g_cie39_0",
+   "texto": "Sapo."
+  },
+  {
+   "id": "q_g_cie39_1",
+   "texto": "Lagarto."
+  },
+  {
+   "id": "q_g_cie39_2",
+   "texto": "Cobra."
+  },
+  {
+   "id": "q_g_cie39_3",
+   "texto": "Tartaruga."
+  },
+  {
+   "id": "q_g_cie40",
+   "texto": "Quanto tempo a Terra leva para dar uma volta em torno do Sol?"
+  },
+  {
+   "id": "q_g_cie40_0",
+   "texto": "Um ano."
+  },
+  {
+   "id": "q_g_cie40_1",
+   "texto": "Um mês."
+  },
+  {
+   "id": "q_g_cie40_2",
+   "texto": "Um dia."
+  },
+  {
+   "id": "q_g_cie40_3",
+   "texto": "Uma semana."
+  },
+  {
+   "id": "q_g_cie41",
+   "texto": "O tubarão é um..."
+  },
+  {
+   "id": "q_g_cie41_0",
+   "texto": "Peixe."
+  },
+  {
+   "id": "q_g_cie41_1",
+   "texto": "Mamífero."
+  },
+  {
+   "id": "q_g_cie41_2",
+   "texto": "Réptil."
+  },
+  {
+   "id": "q_g_cie41_3",
+   "texto": "Anfíbio."
+  },
+  {
+   "id": "q_g_cin23",
+   "texto": "Qual é o nome da princesa de 'Frozen' que tem poderes de gelo?"
+  },
+  {
+   "id": "q_g_cin23_0",
+   "texto": "Elsa."
+  },
+  {
+   "id": "q_g_cin23_1",
+   "texto": "Anna."
+  },
+  {
+   "id": "q_g_cin23_2",
+   "texto": "Moana."
+  },
+  {
+   "id": "q_g_cin23_3",
+   "texto": "Rapunzel."
+  },
+  {
+   "id": "q_g_cin24",
+   "texto": "Qual é o bordão do Buzz Lightyear, de 'Toy Story'?"
+  },
+  {
+   "id": "q_g_cin24_0",
+   "texto": "Ao infinito e além!."
+  },
+  {
+   "id": "q_g_cin24_1",
+   "texto": "Hakuna Matata!."
+  },
+  {
+   "id": "q_g_cin24_2",
+   "texto": "Yabba Dabba Doo!."
+  },
+  {
+   "id": "q_g_cin24_3",
+   "texto": "Até a vista, baby!."
+  },
+  {
+   "id": "q_g_cin25",
+   "texto": "Qual é o nome do elefante que voa com as orelhas?"
+  },
+  {
+   "id": "q_g_cin25_0",
+   "texto": "Dumbo."
+  },
+  {
+   "id": "q_g_cin25_1",
+   "texto": "Babar."
+  },
+  {
+   "id": "q_g_cin25_2",
+   "texto": "Horton."
+  },
+  {
+   "id": "q_g_cin25_3",
+   "texto": "Manny."
+  },
+  {
+   "id": "q_g_cin26",
+   "texto": "Qual princesa tem cabelo muito comprido e mora numa torre?"
+  },
+  {
+   "id": "q_g_cin26_0",
+   "texto": "Rapunzel."
+  },
+  {
+   "id": "q_g_cin26_1",
+   "texto": "Cinderela."
+  },
+  {
+   "id": "q_g_cin26_2",
+   "texto": "Ariel."
+  },
+  {
+   "id": "q_g_cin26_3",
+   "texto": "Bela."
+  },
+  {
+   "id": "q_g_cin27",
+   "texto": "Em 'Moana', qual é o nome do semideus vivido por The Rock?"
+  },
+  {
+   "id": "q_g_cin27_0",
+   "texto": "Maui."
+  },
+  {
+   "id": "q_g_cin27_1",
+   "texto": "Tamatoa."
+  },
+  {
+   "id": "q_g_cin27_2",
+   "texto": "Hei Hei."
+  },
+  {
+   "id": "q_g_cin27_3",
+   "texto": "Pua."
+  },
+  {
+   "id": "q_g_cin28",
+   "texto": "Qual filme tem uma casa que voa presa a balões?"
+  },
+  {
+   "id": "q_g_cin28_0",
+   "texto": "Up: Altas Aventuras."
+  },
+  {
+   "id": "q_g_cin28_1",
+   "texto": "Ratatouille."
+  },
+  {
+   "id": "q_g_cin28_2",
+   "texto": "Wall-E."
+  },
+  {
+   "id": "q_g_cin28_3",
+   "texto": "Carros."
+  },
+  {
+   "id": "q_g_cin29",
+   "texto": "Qual é o nome do rato cozinheiro de 'Ratatouille'?"
+  },
+  {
+   "id": "q_g_cin29_0",
+   "texto": "Remy."
+  },
+  {
+   "id": "q_g_cin29_1",
+   "texto": "Mickey."
+  },
+  {
+   "id": "q_g_cin29_2",
+   "texto": "Stuart."
+  },
+  {
+   "id": "q_g_cin29_3",
+   "texto": "Jerry."
+  },
+  {
+   "id": "q_g_cin30",
+   "texto": "Qual super-herói é o Bruce Wayne?"
+  },
+  {
+   "id": "q_g_cin30_0",
+   "texto": "Batman."
+  },
+  {
+   "id": "q_g_cin30_1",
+   "texto": "Superman."
+  },
+  {
+   "id": "q_g_cin30_2",
+   "texto": "Homem de Ferro."
+  },
+  {
+   "id": "q_g_cin30_3",
+   "texto": "Lanterna Verde."
+  },
+  {
+   "id": "q_g_cin31",
+   "texto": "Qual herói é o Tony Stark?"
+  },
+  {
+   "id": "q_g_cin31_0",
+   "texto": "Homem de Ferro."
+  },
+  {
+   "id": "q_g_cin31_1",
+   "texto": "Capitão América."
+  },
+  {
+   "id": "q_g_cin31_2",
+   "texto": "Thor."
+  },
+  {
+   "id": "q_g_cin31_3",
+   "texto": "Hulk."
+  },
+  {
+   "id": "q_g_cin32",
+   "texto": "Em 'Encanto', qual personagem 'não se fala'?"
+  },
+  {
+   "id": "q_g_cin32_0",
+   "texto": "Bruno."
+  },
+  {
+   "id": "q_g_cin32_1",
+   "texto": "Mirabel."
+  },
+  {
+   "id": "q_g_cin32_2",
+   "texto": "Luisa."
+  },
+  {
+   "id": "q_g_cin32_3",
+   "texto": "Isabela."
+  },
+  {
+   "id": "q_g_cin33",
+   "texto": "Qual filme brasileiro tem o personagem Zé Pequeno?"
+  },
+  {
+   "id": "q_g_cin33_0",
+   "texto": "Cidade de Deus."
+  },
+  {
+   "id": "q_g_cin33_1",
+   "texto": "Tropa de Elite."
+  },
+  {
+   "id": "q_g_cin33_2",
+   "texto": "Carandiru."
+  },
+  {
+   "id": "q_g_cin33_3",
+   "texto": "O Auto da Compadecida."
+  },
+  {
+   "id": "q_g_cin34",
+   "texto": "Em 'O Auto da Compadecida', quem é o amigo do João Grilo?"
+  },
+  {
+   "id": "q_g_cin34_0",
+   "texto": "Chicó."
+  },
+  {
+   "id": "q_g_cin34_1",
+   "texto": "Lampião."
+  },
+  {
+   "id": "q_g_cin34_2",
+   "texto": "Severino."
+  },
+  {
+   "id": "q_g_cin34_3",
+   "texto": "Padre João."
+  },
+  {
+   "id": "q_g_cin35",
+   "texto": "Qual ator interpreta o Capitão Nascimento em 'Tropa de Elite'?"
+  },
+  {
+   "id": "q_g_cin35_0",
+   "texto": "Wagner Moura."
+  },
+  {
+   "id": "q_g_cin35_1",
+   "texto": "Selton Mello."
+  },
+  {
+   "id": "q_g_cin35_2",
+   "texto": "Lázaro Ramos."
+  },
+  {
+   "id": "q_g_cin35_3",
+   "texto": "Rodrigo Santoro."
+  },
+  {
+   "id": "q_g_cin36",
+   "texto": "Em 'Harry Potter', qual é o nome da escola de magia?"
+  },
+  {
+   "id": "q_g_cin36_0",
+   "texto": "Hogwarts."
+  },
+  {
+   "id": "q_g_cin36_1",
+   "texto": "Beauxbatons."
+  },
+  {
+   "id": "q_g_cin36_2",
+   "texto": "Durmstrang."
+  },
+  {
+   "id": "q_g_cin36_3",
+   "texto": "Ilvermorny."
+  },
+  {
+   "id": "q_g_cin37",
+   "texto": "Qual é o nome do vilão de 'O Rei Leão'?"
+  },
+  {
+   "id": "q_g_cin37_0",
+   "texto": "Scar."
+  },
+  {
+   "id": "q_g_cin37_1",
+   "texto": "Jafar."
+  },
+  {
+   "id": "q_g_cin37_2",
+   "texto": "Hades."
+  },
+  {
+   "id": "q_g_cin37_3",
+   "texto": "Úrsula."
+  },
+  {
+   "id": "q_g_cin38",
+   "texto": "Em 'De Volta para o Futuro', qual é o carro que viaja no tempo?"
+  },
+  {
+   "id": "q_g_cin38_0",
+   "texto": "DeLorean."
+  },
+  {
+   "id": "q_g_cin38_1",
+   "texto": "Fusca."
+  },
+  {
+   "id": "q_g_cin38_2",
+   "texto": "Mustang."
+  },
+  {
+   "id": "q_g_cin38_3",
+   "texto": "Cadillac."
+  },
+  {
+   "id": "q_g_cin39",
+   "texto": "Qual filme da Pixar se passa no mundo dos mortos mexicano?"
+  },
+  {
+   "id": "q_g_cin39_0",
+   "texto": "Viva: A Vida é uma Festa."
+  },
+  {
+   "id": "q_g_cin39_1",
+   "texto": "Soul."
+  },
+  {
+   "id": "q_g_cin39_2",
+   "texto": "Luca."
+  },
+  {
+   "id": "q_g_cin39_3",
+   "texto": "Elementos."
+  },
+  {
+   "id": "q_g_cin40",
+   "texto": "Qual é o nome da boneca da Mattel que ganhou filme em 2023 com Margot Robbie?"
+  },
+  {
+   "id": "q_g_cin40_0",
+   "texto": "Barbie."
+  },
+  {
+   "id": "q_g_cin40_1",
+   "texto": "Polly."
+  },
+  {
+   "id": "q_g_cin40_2",
+   "texto": "Susi."
+  },
+  {
+   "id": "q_g_cin40_3",
+   "texto": "Bratz."
+  },
+  {
+   "id": "q_g_nat21",
+   "texto": "Qual é a cor tradicional das bolas de Natal mais famosas?"
+  },
+  {
+   "id": "q_g_nat21_0",
+   "texto": "Vermelha."
+  },
+  {
+   "id": "q_g_nat21_1",
+   "texto": "Marrom."
+  },
+  {
+   "id": "q_g_nat21_2",
+   "texto": "Cinza."
+  },
+  {
+   "id": "q_g_nat21_3",
+   "texto": "Preta."
+  },
+  {
+   "id": "q_g_nat22",
+   "texto": "O que a gente escreve para o Papai Noel pedindo presentes?"
+  },
+  {
+   "id": "q_g_nat22_0",
+   "texto": "Uma cartinha."
+  },
+  {
+   "id": "q_g_nat22_1",
+   "texto": "Um boleto."
+  },
+  {
+   "id": "q_g_nat22_2",
+   "texto": "Uma receita."
+  },
+  {
+   "id": "q_g_nat22_3",
+   "texto": "Uma prova."
+  },
+  {
+   "id": "q_g_nat23",
+   "texto": "Que boneco a gente faz com neve, com nariz de cenoura?"
+  },
+  {
+   "id": "q_g_nat23_0",
+   "texto": "Boneco de neve."
+  },
+  {
+   "id": "q_g_nat23_1",
+   "texto": "Espantalho."
+  },
+  {
+   "id": "q_g_nat23_2",
+   "texto": "Pinóquio."
+  },
+  {
+   "id": "q_g_nat23_3",
+   "texto": "Robô."
+  },
+  {
+   "id": "q_g_nat24",
+   "texto": "Quem ajuda o Papai Noel a fazer os brinquedos?"
+  },
+  {
+   "id": "q_g_nat24_0",
+   "texto": "Os duendes."
+  },
+  {
+   "id": "q_g_nat24_1",
+   "texto": "Os piratas."
+  },
+  {
+   "id": "q_g_nat24_2",
+   "texto": "Os dinossauros."
+  },
+  {
+   "id": "q_g_nat24_3",
+   "texto": "Os astronautas."
+  },
+  {
+   "id": "q_g_nat25",
+   "texto": "Qual é o nome do filme em que o menino Kevin fica sozinho em casa no Natal?"
+  },
+  {
+   "id": "q_g_nat25_0",
+   "texto": "Esqueceram de Mim."
+  },
+  {
+   "id": "q_g_nat25_1",
+   "texto": "O Grinch."
+  },
+  {
+   "id": "q_g_nat25_2",
+   "texto": "Um Duende em Nova York."
+  },
+  {
+   "id": "q_g_nat25_3",
+   "texto": "Milagre na Rua 34."
+  },
+  {
+   "id": "q_g_nat26",
+   "texto": "Qual é o nome em inglês do Papai Noel?"
+  },
+  {
+   "id": "q_g_nat26_0",
+   "texto": "Santa Claus."
+  },
+  {
+   "id": "q_g_nat26_1",
+   "texto": "Father Time."
+  },
+  {
+   "id": "q_g_nat26_2",
+   "texto": "Mister Christmas."
+  },
+  {
+   "id": "q_g_nat26_3",
+   "texto": "Snow King."
+  },
+  {
+   "id": "q_g_nat27",
+   "texto": "Em Portugal, como se chama o Papai Noel?"
+  },
+  {
+   "id": "q_g_nat27_0",
+   "texto": "Pai Natal."
+  },
+  {
+   "id": "q_g_nat27_1",
+   "texto": "Papá Noel."
+  },
+  {
+   "id": "q_g_nat27_2",
+   "texto": "Avô Natal."
+  },
+  {
+   "id": "q_g_nat27_3",
+   "texto": "São Nicolau."
+  },
+  {
+   "id": "q_g_nat28",
+   "texto": "Qual castanha é muito comida no Natal e vem de uma árvore da Amazônia?"
+  },
+  {
+   "id": "q_g_nat28_0",
+   "texto": "Castanha-do-pará."
+  },
+  {
+   "id": "q_g_nat28_1",
+   "texto": "Castanha de caju."
+  },
+  {
+   "id": "q_g_nat28_2",
+   "texto": "Avelã."
+  },
+  {
+   "id": "q_g_nat28_3",
+   "texto": "Nozes."
+  },
+  {
+   "id": "q_g_nat29",
+   "texto": "Qual é a fruta seca bem comum na ceia, parecida com uva murcha?"
+  },
+  {
+   "id": "q_g_nat29_0",
+   "texto": "Uva-passa."
+  },
+  {
+   "id": "q_g_nat29_1",
+   "texto": "Ameixa fresca."
+  },
+  {
+   "id": "q_g_nat29_2",
+   "texto": "Tâmara verde."
+  },
+  {
+   "id": "q_g_nat29_3",
+   "texto": "Damasco cru."
+  },
+  {
+   "id": "q_g_nat30",
+   "texto": "Em que mês começa o horário de férias escolares do fim de ano no Brasil?"
+  },
+  {
+   "id": "q_g_nat30_0",
+   "texto": "Dezembro."
+  },
+  {
+   "id": "q_g_nat30_1",
+   "texto": "Março."
+  },
+  {
+   "id": "q_g_nat30_2",
+   "texto": "Julho."
+  },
+  {
+   "id": "q_g_nat30_3",
+   "texto": "Setembro."
+  },
+  {
+   "id": "q_g_nat31",
+   "texto": "Qual personagem de Charles Dickens odiava o Natal no livro 'Um Conto de Natal'?"
+  },
+  {
+   "id": "q_g_nat31_0",
+   "texto": "Ebenezer Scrooge."
+  },
+  {
+   "id": "q_g_nat31_1",
+   "texto": "Oliver Twist."
+  },
+  {
+   "id": "q_g_nat31_2",
+   "texto": "Grinch."
+  },
+  {
+   "id": "q_g_nat31_3",
+   "texto": "David Copperfield."
+  },
+  {
+   "id": "q_g_nat32",
+   "texto": "Em 'O Estranho Mundo de Jack', Jack é o rei de qual cidade?"
+  },
+  {
+   "id": "q_g_nat32_0",
+   "texto": "Cidade do Halloween."
+  },
+  {
+   "id": "q_g_nat32_1",
+   "texto": "Cidade do Natal."
+  },
+  {
+   "id": "q_g_nat32_2",
+   "texto": "Cidade da Páscoa."
+  },
+  {
+   "id": "q_g_nat32_3",
+   "texto": "Cidade do Carnaval."
+  },
+  {
+   "id": "q_g_nat33",
+   "texto": "Qual é o nome da cidade da Finlândia conhecida como terra do Papai Noel?"
+  },
+  {
+   "id": "q_g_nat33_0",
+   "texto": "Rovaniemi."
+  },
+  {
+   "id": "q_g_nat33_1",
+   "texto": "Helsinque."
+  },
+  {
+   "id": "q_g_nat33_2",
+   "texto": "Oslo."
+  },
+  {
+   "id": "q_g_nat33_3",
+   "texto": "Estocolmo."
+  },
+  {
+   "id": "q_g_nat34",
+   "texto": "Em Portugal, a ceia da véspera de Natal se chama..."
+  },
+  {
+   "id": "q_g_nat34_0",
+   "texto": "Consoada."
+  },
+  {
+   "id": "q_g_nat34_1",
+   "texto": "Réveillon."
+  },
+  {
+   "id": "q_g_nat34_2",
+   "texto": "Ceia do Galo."
+  },
+  {
+   "id": "q_g_nat34_3",
+   "texto": "Natalada."
+  },
+  {
+   "id": "q_g_nat35",
+   "texto": "Qual doce português feito com massa frita é típico do Natal?"
+  },
+  {
+   "id": "q_g_nat35_0",
+   "texto": "Filhós."
+  },
+  {
+   "id": "q_g_nat35_1",
+   "texto": "Pastel de nata."
+  },
+  {
+   "id": "q_g_nat35_2",
+   "texto": "Queijada."
+  },
+  {
+   "id": "q_g_nat35_3",
+   "texto": "Pão de ló."
+  },
+  {
+   "id": "q_g_mat23",
+   "texto": "Quanto é 5 + 5 + 5?"
+  },
+  {
+   "id": "q_g_mat23_0",
+   "texto": "15."
+  },
+  {
+   "id": "q_g_mat23_1",
+   "texto": "10."
+  },
+  {
+   "id": "q_g_mat23_2",
+   "texto": "20."
+  },
+  {
+   "id": "q_g_mat23_3",
+   "texto": "25."
+  },
+  {
+   "id": "q_g_mat24",
+   "texto": "Quantos ovos tem uma dúzia?"
+  },
+  {
+   "id": "q_g_mat24_0",
+   "texto": "12."
+  },
+  {
+   "id": "q_g_mat24_1",
+   "texto": "10."
+  },
+  {
+   "id": "q_g_mat24_2",
+   "texto": "6."
+  },
+  {
+   "id": "q_g_mat24_3",
+   "texto": "24."
+  },
+  {
+   "id": "q_g_mat25",
+   "texto": "Quanto é 9 x 3?"
+  },
+  {
+   "id": "q_g_mat25_0",
+   "texto": "27."
+  },
+  {
+   "id": "q_g_mat25_1",
+   "texto": "24."
+  },
+  {
+   "id": "q_g_mat25_2",
+   "texto": "21."
+  },
+  {
+   "id": "q_g_mat25_3",
+   "texto": "30."
+  },
+  {
+   "id": "q_g_mat26",
+   "texto": "Quantas horas tem um dia?"
+  },
+  {
+   "id": "q_g_mat26_0",
+   "texto": "24."
+  },
+  {
+   "id": "q_g_mat26_1",
+   "texto": "12."
+  },
+  {
+   "id": "q_g_mat26_2",
+   "texto": "48."
+  },
+  {
+   "id": "q_g_mat26_3",
+   "texto": "60."
+  },
+  {
+   "id": "q_g_mat27",
+   "texto": "Quanto é 25 x 4?"
+  },
+  {
+   "id": "q_g_mat27_0",
+   "texto": "100."
+  },
+  {
+   "id": "q_g_mat27_1",
+   "texto": "90."
+  },
+  {
+   "id": "q_g_mat27_2",
+   "texto": "125."
+  },
+  {
+   "id": "q_g_mat27_3",
+   "texto": "80."
+  },
+  {
+   "id": "q_g_mat28",
+   "texto": "Quantos centímetros tem um metro?"
+  },
+  {
+   "id": "q_g_mat28_0",
+   "texto": "100."
+  },
+  {
+   "id": "q_g_mat28_1",
+   "texto": "10."
+  },
+  {
+   "id": "q_g_mat28_2",
+   "texto": "1.000."
+  },
+  {
+   "id": "q_g_mat28_3",
+   "texto": "50."
+  },
+  {
+   "id": "q_g_mat29",
+   "texto": "Quanto é um quarto de 100?"
+  },
+  {
+   "id": "q_g_mat29_0",
+   "texto": "25."
+  },
+  {
+   "id": "q_g_mat29_1",
+   "texto": "40."
+  },
+  {
+   "id": "q_g_mat29_2",
+   "texto": "20."
+  },
+  {
+   "id": "q_g_mat29_3",
+   "texto": "50."
+  },
+  {
+   "id": "q_g_mat30",
+   "texto": "Qual número romano é o X?"
+  },
+  {
+   "id": "q_g_mat30_0",
+   "texto": "10."
+  },
+  {
+   "id": "q_g_mat30_1",
+   "texto": "5."
+  },
+  {
+   "id": "q_g_mat30_2",
+   "texto": "50."
+  },
+  {
+   "id": "q_g_mat30_3",
+   "texto": "100."
+  },
+  {
+   "id": "q_g_mat31",
+   "texto": "Quantos lados tem um quadrado?"
+  },
+  {
+   "id": "q_g_mat31_0",
+   "texto": "4."
+  },
+  {
+   "id": "q_g_mat31_1",
+   "texto": "3."
+  },
+  {
+   "id": "q_g_mat31_2",
+   "texto": "5."
+  },
+  {
+   "id": "q_g_mat31_3",
+   "texto": "6."
+  },
+  {
+   "id": "q_g_mat32",
+   "texto": "Se eu tenho 3 presentes e ganho mais 4, depois dou 2, com quantos fico?"
+  },
+  {
+   "id": "q_g_mat32_0",
+   "texto": "5."
+  },
+  {
+   "id": "q_g_mat32_1",
+   "texto": "7."
+  },
+  {
+   "id": "q_g_mat32_2",
+   "texto": "9."
+  },
+  {
+   "id": "q_g_mat32_3",
+   "texto": "4."
+  },
+  {
+   "id": "q_g_mat33",
+   "texto": "Quanto é 81 dividido por 9?"
+  },
+  {
+   "id": "q_g_mat33_0",
+   "texto": "9."
+  },
+  {
+   "id": "q_g_mat33_1",
+   "texto": "8."
+  },
+  {
+   "id": "q_g_mat33_2",
+   "texto": "7."
+  },
+  {
+   "id": "q_g_mat33_3",
+   "texto": "11."
+  },
+  {
+   "id": "q_g_mat34",
+   "texto": "Qual número romano é o L?"
+  },
+  {
+   "id": "q_g_mat34_0",
+   "texto": "50."
+  },
+  {
+   "id": "q_g_mat34_1",
+   "texto": "100."
+  },
+  {
+   "id": "q_g_mat34_2",
+   "texto": "500."
+  },
+  {
+   "id": "q_g_mat34_3",
+   "texto": "5."
+  },
+  {
+   "id": "q_g_mat35",
+   "texto": "Quanto é 13 x 13?"
+  },
+  {
+   "id": "q_g_mat35_0",
+   "texto": "169."
+  },
+  {
+   "id": "q_g_mat35_1",
+   "texto": "156."
+  },
+  {
+   "id": "q_g_mat35_2",
+   "texto": "144."
+  },
+  {
+   "id": "q_g_mat35_3",
+   "texto": "196."
+  },
+  {
+   "id": "q_g_mat36",
+   "texto": "Quantas arestas tem um cubo?"
+  },
+  {
+   "id": "q_g_mat36_0",
+   "texto": "12."
+  },
+  {
+   "id": "q_g_mat36_1",
+   "texto": "8."
+  },
+  {
+   "id": "q_g_mat36_2",
+   "texto": "6."
+  },
+  {
+   "id": "q_g_mat36_3",
+   "texto": "10."
+  },
+  {
+   "id": "q_g_mat37",
+   "texto": "Um ônibus sai com 20 pessoas. Descem 8, sobem 5. Quantas pessoas ficam?"
+  },
+  {
+   "id": "q_g_mat37_0",
+   "texto": "17."
+  },
+  {
+   "id": "q_g_mat37_1",
+   "texto": "13."
+  },
+  {
+   "id": "q_g_mat37_2",
+   "texto": "23."
+  },
+  {
+   "id": "q_g_mat37_3",
+   "texto": "15."
+  },
+  {
+   "id": "q_g_mat38",
+   "texto": "Quanto é 1/2 + 1/4?"
+  },
+  {
+   "id": "q_g_mat38_0",
+   "texto": "3/4."
+  },
+  {
+   "id": "q_g_mat38_1",
+   "texto": "2/6."
+  },
+  {
+   "id": "q_g_mat38_2",
+   "texto": "1/6."
+  },
+  {
+   "id": "q_g_mat38_3",
+   "texto": "2/4."
+  },
+  {
+   "id": "q_g_mat39",
+   "texto": "Quantos minutos há em 3 horas e meia?"
+  },
+  {
+   "id": "q_g_mat39_0",
+   "texto": "210."
+  },
+  {
+   "id": "q_g_mat39_1",
+   "texto": "180."
+  },
+  {
+   "id": "q_g_mat39_2",
+   "texto": "230."
+  },
+  {
+   "id": "q_g_mat39_3",
+   "texto": "200."
+  },
+  {
+   "id": "q_g_mat40",
+   "texto": "Qual é o menor número primo?"
+  },
+  {
+   "id": "q_g_mat40_0",
+   "texto": "2."
+  },
+  {
+   "id": "q_g_mat40_1",
+   "texto": "1."
+  },
+  {
+   "id": "q_g_mat40_2",
+   "texto": "3."
+  },
+  {
+   "id": "q_g_mat40_3",
+   "texto": "0."
+  },
+  {
+   "id": "q_g_mat41",
+   "texto": "Quanto é 7 x 8?"
+  },
+  {
+   "id": "q_g_mat41_0",
+   "texto": "56."
+  },
+  {
+   "id": "q_g_mat41_1",
+   "texto": "54."
+  },
+  {
+   "id": "q_g_mat41_2",
+   "texto": "63."
+  },
+  {
+   "id": "q_g_mat41_3",
+   "texto": "48."
+  },
+  {
+   "id": "q_g_com20",
+   "texto": "Qual fruta é verde por fora e vermelha por dentro?"
+  },
+  {
+   "id": "q_g_com20_0",
+   "texto": "Melancia."
+  },
+  {
+   "id": "q_g_com20_1",
+   "texto": "Maçã."
+  },
+  {
+   "id": "q_g_com20_2",
+   "texto": "Laranja."
+  },
+  {
+   "id": "q_g_com20_3",
+   "texto": "Kiwi."
+  },
+  {
+   "id": "q_g_com21",
+   "texto": "De que animal vem o leite que a gente mais toma?"
+  },
+  {
+   "id": "q_g_com21_0",
+   "texto": "Vaca."
+  },
+  {
+   "id": "q_g_com21_1",
+   "texto": "Galinha."
+  },
+  {
+   "id": "q_g_com21_2",
+   "texto": "Porco."
+  },
+  {
+   "id": "q_g_com21_3",
+   "texto": "Peixe."
+  },
+  {
+   "id": "q_g_com22",
+   "texto": "Qual é o ingrediente principal do chocolate?"
+  },
+  {
+   "id": "q_g_com22_0",
+   "texto": "Cacau."
+  },
+  {
+   "id": "q_g_com22_1",
+   "texto": "Café."
+  },
+  {
+   "id": "q_g_com22_2",
+   "texto": "Leite em pó."
+  },
+  {
+   "id": "q_g_com22_3",
+   "texto": "Amendoim."
+  },
+  {
+   "id": "q_g_com23",
+   "texto": "Qual é o macarrão em caldo japonês famoso?"
+  },
+  {
+   "id": "q_g_com23_0",
+   "texto": "Lámen."
+  },
+  {
+   "id": "q_g_com23_1",
+   "texto": "Lasanha."
+  },
+  {
+   "id": "q_g_com23_2",
+   "texto": "Nhoque."
+  },
+  {
+   "id": "q_g_com23_3",
+   "texto": "Talharim."
+  },
+  {
+   "id": "q_g_com24",
+   "texto": "O brigadeiro ganhou esse nome por causa de quem?"
+  },
+  {
+   "id": "q_g_com24_0",
+   "texto": "Um brigadeiro da Aeronáutica."
+  },
+  {
+   "id": "q_g_com24_1",
+   "texto": "Um confeiteiro."
+  },
+  {
+   "id": "q_g_com24_2",
+   "texto": "Uma cidade."
+  },
+  {
+   "id": "q_g_com24_3",
+   "texto": "Um jogador."
+  },
+  {
+   "id": "q_g_com25",
+   "texto": "Qual queijo mineiro é muito usado no pão de queijo?"
+  },
+  {
+   "id": "q_g_com25_0",
+   "texto": "Queijo minas curado."
+  },
+  {
+   "id": "q_g_com25_1",
+   "texto": "Gorgonzola."
+  },
+  {
+   "id": "q_g_com25_2",
+   "texto": "Cheddar."
+  },
+  {
+   "id": "q_g_com25_3",
+   "texto": "Brie."
+  },
+  {
+   "id": "q_g_com26",
+   "texto": "O que é o caldo verde, típico de Portugal?"
+  },
+  {
+   "id": "q_g_com26_0",
+   "texto": "Sopa de couve com batata e chouriço."
+  },
+  {
+   "id": "q_g_com26_1",
+   "texto": "Suco de couve."
+  },
+  {
+   "id": "q_g_com26_2",
+   "texto": "Sopa de ervilha."
+  },
+  {
+   "id": "q_g_com26_3",
+   "texto": "Creme de abacate."
+  },
+  {
+   "id": "q_g_com27",
+   "texto": "Qual comida típica de festa junina é feita de milho verde e embrulhada na palha?"
+  },
+  {
+   "id": "q_g_com27_0",
+   "texto": "Pamonha."
+  },
+  {
+   "id": "q_g_com27_1",
+   "texto": "Pé de moleque."
+  },
+  {
+   "id": "q_g_com27_2",
+   "texto": "Canjica."
+  },
+  {
+   "id": "q_g_com27_3",
+   "texto": "Quentão."
+  },
+  {
+   "id": "q_g_com28",
+   "texto": "Que fruta dá o suco amarelinho preferido no café da manhã, rica em vitamina C?"
+  },
+  {
+   "id": "q_g_com28_0",
+   "texto": "Laranja."
+  },
+  {
+   "id": "q_g_com28_1",
+   "texto": "Banana."
+  },
+  {
+   "id": "q_g_com28_2",
+   "texto": "Abacate."
+  },
+  {
+   "id": "q_g_com28_3",
+   "texto": "Coco."
+  },
+  {
+   "id": "q_g_com29",
+   "texto": "Qual país é famoso pelos croissants e pelas baguetes?"
+  },
+  {
+   "id": "q_g_com29_0",
+   "texto": "França."
+  },
+  {
+   "id": "q_g_com29_1",
+   "texto": "Inglaterra."
+  },
+  {
+   "id": "q_g_com29_2",
+   "texto": "Alemanha."
+  },
+  {
+   "id": "q_g_com29_3",
+   "texto": "Itália."
+  },
+  {
+   "id": "q_g_com30",
+   "texto": "Qual é o ingrediente principal do tradicional cuscuz nordestino?"
+  },
+  {
+   "id": "q_g_com30_0",
+   "texto": "Flocos de milho."
+  },
+  {
+   "id": "q_g_com30_1",
+   "texto": "Farinha de trigo."
+  },
+  {
+   "id": "q_g_com30_2",
+   "texto": "Arroz."
+  },
+  {
+   "id": "q_g_com30_3",
+   "texto": "Mandioca."
+  },
+  {
+   "id": "q_g_com31",
+   "texto": "O que é o 'tutu' na culinária mineira?"
+  },
+  {
+   "id": "q_g_com31_0",
+   "texto": "Feijão engrossado com farinha."
+  },
+  {
+   "id": "q_g_com31_1",
+   "texto": "Doce de leite."
+  },
+  {
+   "id": "q_g_com31_2",
+   "texto": "Pão com ovo."
+  },
+  {
+   "id": "q_g_com31_3",
+   "texto": "Carne seca."
+  },
+  {
+   "id": "q_g_com32",
+   "texto": "Em qual cidade fica a fábrica dos Pastéis de Belém?"
+  },
+  {
+   "id": "q_g_com32_0",
+   "texto": "Lisboa."
+  },
+  {
+   "id": "q_g_com32_1",
+   "texto": "Porto."
+  },
+  {
+   "id": "q_g_com32_2",
+   "texto": "Coimbra."
+  },
+  {
+   "id": "q_g_com32_3",
+   "texto": "Braga."
+  },
+  {
+   "id": "q_g_com33",
+   "texto": "Qual destes NÃO é um tipo de massa italiana?"
+  },
+  {
+   "id": "q_g_com33_0",
+   "texto": "Tortilla."
+  },
+  {
+   "id": "q_g_com33_1",
+   "texto": "Penne."
+  },
+  {
+   "id": "q_g_com33_2",
+   "texto": "Fusilli."
+  },
+  {
+   "id": "q_g_com33_3",
+   "texto": "Farfalle."
+  },
+  {
+   "id": "q_g_com34",
+   "texto": "Qual tempero verde é a base do molho pesto?"
+  },
+  {
+   "id": "q_g_com34_0",
+   "texto": "Manjericão."
+  },
+  {
+   "id": "q_g_com34_1",
+   "texto": "Salsinha."
+  },
+  {
+   "id": "q_g_com34_2",
+   "texto": "Coentro."
+  },
+  {
+   "id": "q_g_com34_3",
+   "texto": "Hortelã."
+  },
+  {
+   "id": "q_g_com35",
+   "texto": "Qual é a fruta usada para fazer o vinho?"
+  },
+  {
+   "id": "q_g_com35_0",
+   "texto": "Uva."
+  },
+  {
+   "id": "q_g_com35_1",
+   "texto": "Maçã."
+  },
+  {
+   "id": "q_g_com35_2",
+   "texto": "Ameixa."
+  },
+  {
+   "id": "q_g_com35_3",
+   "texto": "Figo."
+  },
+  {
+   "id": "q_g_atu19",
+   "texto": "Qual jogador da Espanha foi eleito o melhor da Copa de 2026?"
+  },
+  {
+   "id": "q_g_atu19_0",
+   "texto": "Rodri."
+  },
+  {
+   "id": "q_g_atu19_1",
+   "texto": "Lamine Yamal."
+  },
+  {
+   "id": "q_g_atu19_2",
+   "texto": "Pedri."
+  },
+  {
+   "id": "q_g_atu19_3",
+   "texto": "Morata."
+  },
+  {
+   "id": "q_g_atu20",
+   "texto": "Quem fez o gol do título da Espanha na final da Copa de 2026?"
+  },
+  {
+   "id": "q_g_atu20_0",
+   "texto": "Ferran Torres."
+  },
+  {
+   "id": "q_g_atu20_1",
+   "texto": "Lamine Yamal."
+  },
+  {
+   "id": "q_g_atu20_2",
+   "texto": "Pedri."
+  },
+  {
+   "id": "q_g_atu20_3",
+   "texto": "Rodri."
+  },
+  {
+   "id": "q_g_atu21",
+   "texto": "Em qual estádio foi a final da Copa de 2026?"
+  },
+  {
+   "id": "q_g_atu21_0",
+   "texto": "Estádio de Nova York/Nova Jersey."
+  },
+  {
+   "id": "q_g_atu21_1",
+   "texto": "Estádio Azteca."
+  },
+  {
+   "id": "q_g_atu21_2",
+   "texto": "Rose Bowl."
+  },
+  {
+   "id": "q_g_atu21_3",
+   "texto": "SoFi Stadium."
+  },
+  {
+   "id": "q_g_atu22",
+   "texto": "Qual seleção africana estreante na Copa de 2026 chegou ao mata-mata sem perder na fase de grupos?"
+  },
+  {
+   "id": "q_g_atu22_0",
+   "texto": "Cabo Verde."
+  },
+  {
+   "id": "q_g_atu22_1",
+   "texto": "Gana."
+  },
+  {
+   "id": "q_g_atu22_2",
+   "texto": "Angola."
+  },
+  {
+   "id": "q_g_atu22_3",
+   "texto": "Moçambique."
+  },
+  {
+   "id": "q_g_atu23",
+   "texto": "Qual país europeu ficou em terceiro lugar na Copa de 2026, vencendo a França?"
+  },
+  {
+   "id": "q_g_atu23_0",
+   "texto": "Inglaterra."
+  },
+  {
+   "id": "q_g_atu23_1",
+   "texto": "Alemanha."
+  },
+  {
+   "id": "q_g_atu23_2",
+   "texto": "Portugal."
+  },
+  {
+   "id": "q_g_atu23_3",
+   "texto": "Holanda."
+  },
+  {
+   "id": "q_g_atu24",
+   "texto": "Em que cidade foi a final da Libertadores de 2025?"
+  },
+  {
+   "id": "q_g_atu24_0",
+   "texto": "Lima."
+  },
+  {
+   "id": "q_g_atu24_1",
+   "texto": "Buenos Aires."
+  },
+  {
+   "id": "q_g_atu24_2",
+   "texto": "Montevidéu."
+  },
+  {
+   "id": "q_g_atu24_3",
+   "texto": "Santiago."
+  },
+  {
+   "id": "q_g_atu25",
+   "texto": "O Flamengo chegou a quantos títulos da Libertadores em 2025?"
+  },
+  {
+   "id": "q_g_atu25_0",
+   "texto": "4."
+  },
+  {
+   "id": "q_g_atu25_1",
+   "texto": "3."
+  },
+  {
+   "id": "q_g_atu25_2",
+   "texto": "5."
+  },
+  {
+   "id": "q_g_atu25_3",
+   "texto": "2."
+  },
+  {
+   "id": "q_g_atu26",
+   "texto": "Em qual mês foram os Jogos Olímpicos de Inverno de Milão-Cortina?"
+  },
+  {
+   "id": "q_g_atu26_0",
+   "texto": "Fevereiro de 2026."
+  },
+  {
+   "id": "q_g_atu26_1",
+   "texto": "Julho de 2026."
+  },
+  {
+   "id": "q_g_atu26_2",
+   "texto": "Dezembro de 2025."
+  },
+  {
+   "id": "q_g_atu26_3",
+   "texto": "Janeiro de 2025."
+  },
+  {
+   "id": "q_g_atu27",
+   "texto": "Qual filme ganhou o Oscar de Filme Internacional em 2026, superando 'O Agente Secreto'?"
+  },
+  {
+   "id": "q_g_atu27_0",
+   "texto": "Valor Sentimental."
+  },
+  {
+   "id": "q_g_atu27_1",
+   "texto": "Ainda Estou Aqui."
+  },
+  {
+   "id": "q_g_atu27_2",
+   "texto": "Pecadores."
+  },
+  {
+   "id": "q_g_atu27_3",
+   "texto": "Anora."
+  },
+  {
+   "id": "q_g_atu28",
+   "texto": "Qual destes é um carro elétrico que a gente carrega na tomada?"
+  },
+  {
+   "id": "q_g_atu28_0",
+   "texto": "Carro elétrico."
+  },
+  {
+   "id": "q_g_atu28_1",
+   "texto": "Carro a álcool."
+  },
+  {
+   "id": "q_g_atu28_2",
+   "texto": "Carro a diesel."
+  },
+  {
+   "id": "q_g_atu28_3",
+   "texto": "Carroça."
+  },
+  {
+   "id": "q_g_esp19",
+   "texto": "Em qual esporte o atleta usa luvas e sobe num ringue?"
+  },
+  {
+   "id": "q_g_esp19_0",
+   "texto": "Boxe."
+  },
+  {
+   "id": "q_g_esp19_1",
+   "texto": "Natação."
+  },
+  {
+   "id": "q_g_esp19_2",
+   "texto": "Golfe."
+  },
+  {
+   "id": "q_g_esp19_3",
+   "texto": "Xadrez."
+  },
+  {
+   "id": "q_g_esp20",
+   "texto": "Qual esporte é jogado com um tabuleiro e peças como rei e rainha?"
+  },
+  {
+   "id": "q_g_esp20_0",
+   "texto": "Xadrez."
+  },
+  {
+   "id": "q_g_esp20_1",
+   "texto": "Dama."
+  },
+  {
+   "id": "q_g_esp20_2",
+   "texto": "Ludo."
+  },
+  {
+   "id": "q_g_esp20_3",
+   "texto": "Futebol de botão."
+  },
+  {
+   "id": "q_g_esp21",
+   "texto": "Em qual esporte se usa uma prancha nas ondas?"
+  },
+  {
+   "id": "q_g_esp21_0",
+   "texto": "Surfe."
+  },
+  {
+   "id": "q_g_esp21_1",
+   "texto": "Esqui."
+  },
+  {
+   "id": "q_g_esp21_2",
+   "texto": "Remo."
+  },
+  {
+   "id": "q_g_esp21_3",
+   "texto": "Vela."
+  },
+  {
+   "id": "q_g_esp22",
+   "texto": "Quantos sets ganha quem vence uma partida de vôlei (melhor de 5)?"
+  },
+  {
+   "id": "q_g_esp22_0",
+   "texto": "3."
+  },
+  {
+   "id": "q_g_esp22_1",
+   "texto": "2."
+  },
+  {
+   "id": "q_g_esp22_2",
+   "texto": "4."
+  },
+  {
+   "id": "q_g_esp22_3",
+   "texto": "5."
+  },
+  {
+   "id": "q_g_esp23",
+   "texto": "Qual a cor da faixa de quem está começando no judô e no jiu-jitsu?"
+  },
+  {
+   "id": "q_g_esp23_0",
+   "texto": "Branca."
+  },
+  {
+   "id": "q_g_esp23_1",
+   "texto": "Preta."
+  },
+  {
+   "id": "q_g_esp23_2",
+   "texto": "Azul."
+  },
+  {
+   "id": "q_g_esp23_3",
+   "texto": "Amarela."
+  },
+  {
+   "id": "q_g_esp24",
+   "texto": "Qual esporte tem o Tour de France como competição famosa?"
+  },
+  {
+   "id": "q_g_esp24_0",
+   "texto": "Ciclismo."
+  },
+  {
+   "id": "q_g_esp24_1",
+   "texto": "Atletismo."
+  },
+  {
+   "id": "q_g_esp24_2",
+   "texto": "Automobilismo."
+  },
+  {
+   "id": "q_g_esp24_3",
+   "texto": "Remo."
+  },
+  {
+   "id": "q_g_esp25",
+   "texto": "Bernardinho foi técnico campeão de qual esporte?"
+  },
+  {
+   "id": "q_g_esp25_0",
+   "texto": "Vôlei."
+  },
+  {
+   "id": "q_g_esp25_1",
+   "texto": "Basquete."
+  },
+  {
+   "id": "q_g_esp25_2",
+   "texto": "Handebol."
+  },
+  {
+   "id": "q_g_esp25_3",
+   "texto": "Futsal."
+  },
+  {
+   "id": "q_g_esp26",
+   "texto": "Quantos pontos vale uma cesta de longe, atrás da linha, no basquete?"
+  },
+  {
+   "id": "q_g_esp26_0",
+   "texto": "3."
+  },
+  {
+   "id": "q_g_esp26_1",
+   "texto": "2."
+  },
+  {
+   "id": "q_g_esp26_2",
+   "texto": "1."
+  },
+  {
+   "id": "q_g_esp26_3",
+   "texto": "4."
+  },
+  {
+   "id": "q_g_esp27",
+   "texto": "Qual é o nome do atleta que corria muito e foi recordista dos 100 metros, o jamaicano?"
+  },
+  {
+   "id": "q_g_esp27_0",
+   "texto": "Usain Bolt."
+  },
+  {
+   "id": "q_g_esp27_1",
+   "texto": "Carl Lewis."
+  },
+  {
+   "id": "q_g_esp27_2",
+   "texto": "Michael Phelps."
+  },
+  {
+   "id": "q_g_esp27_3",
+   "texto": "Asafa Powell."
+  },
+  {
+   "id": "q_g_esp28",
+   "texto": "Qual nadador americano tem o recorde de medalhas de ouro olímpicas?"
+  },
+  {
+   "id": "q_g_esp28_0",
+   "texto": "Michael Phelps."
+  },
+  {
+   "id": "q_g_esp28_1",
+   "texto": "Mark Spitz."
+  },
+  {
+   "id": "q_g_esp28_2",
+   "texto": "Ryan Lochte."
+  },
+  {
+   "id": "q_g_esp28_3",
+   "texto": "Caeleb Dressel."
+  },
+  {
+   "id": "q_g_esp29",
+   "texto": "No tênis, como se chama quando o placar está empatado em 40 a 40?"
+  },
+  {
+   "id": "q_g_esp29_0",
+   "texto": "Iguais (deuce)."
+  },
+  {
+   "id": "q_g_esp29_1",
+   "texto": "Vantagem."
+  },
+  {
+   "id": "q_g_esp29_2",
+   "texto": "Love."
+  },
+  {
+   "id": "q_g_esp29_3",
+   "texto": "Tie-break."
+  },
+  {
+   "id": "q_g_esp30",
+   "texto": "Qual tenista brasileiro foi número 1 do mundo e era chamado de Guga?"
+  },
+  {
+   "id": "q_g_esp30_0",
+   "texto": "Gustavo Kuerten."
+  },
+  {
+   "id": "q_g_esp30_1",
+   "texto": "João Fonseca."
+  },
+  {
+   "id": "q_g_esp30_2",
+   "texto": "Fernando Meligeni."
+  },
+  {
+   "id": "q_g_esp30_3",
+   "texto": "Thomaz Bellucci."
+  },
+  {
+   "id": "q_g_esp31",
+   "texto": "Qual é o jovem tenista carioca que virou sensação em 2025?"
+  },
+  {
+   "id": "q_g_esp31_0",
+   "texto": "João Fonseca."
+  },
+  {
+   "id": "q_g_esp31_1",
+   "texto": "Thiago Monteiro."
+  },
+  {
+   "id": "q_g_esp31_2",
+   "texto": "Thiago Wild."
+  },
+  {
+   "id": "q_g_esp31_3",
+   "texto": "Felipe Meligeni."
+  },
+  {
+   "id": "q_g_esp32",
+   "texto": "Quantos jogadores tem um time de futsal em quadra?"
+  },
+  {
+   "id": "q_g_esp32_0",
+   "texto": "5."
+  },
+  {
+   "id": "q_g_esp32_1",
+   "texto": "6."
+  },
+  {
+   "id": "q_g_esp32_2",
+   "texto": "7."
+  },
+  {
+   "id": "q_g_esp32_3",
+   "texto": "4."
+  },
+  {
+   "id": "q_g_esp33",
+   "texto": "Em qual esporte se usa o termo 'strike'?"
+  },
+  {
+   "id": "q_g_esp33_0",
+   "texto": "Boliche."
+  },
+  {
+   "id": "q_g_esp33_1",
+   "texto": "Golfe."
+  },
+  {
+   "id": "q_g_esp33_2",
+   "texto": "Natação."
+  },
+  {
+   "id": "q_g_esp33_3",
+   "texto": "Remo."
+  },
+  {
+   "id": "q_g_esp34",
+   "texto": "Quanto tempo dura um round de boxe profissional?"
+  },
+  {
+   "id": "q_g_esp34_0",
+   "texto": "3 minutos."
+  },
+  {
+   "id": "q_g_esp34_1",
+   "texto": "5 minutos."
+  },
+  {
+   "id": "q_g_esp34_2",
+   "texto": "1 minuto."
+  },
+  {
+   "id": "q_g_esp34_3",
+   "texto": "10 minutos."
+  },
+  {
+   "id": "m_fil_mogli",
+   "texto": "A palavra era: Mogli."
+  },
+  {
+   "id": "m_fil_aladdin",
+   "texto": "A palavra era: Aladdin."
+  },
+  {
+   "id": "m_fil_a_bela_e_a_fera",
+   "texto": "A palavra era: A Bela e a Fera."
+  },
+  {
+   "id": "m_fil_moana",
+   "texto": "A palavra era: Moana."
+  },
+  {
+   "id": "m_fil_os_incriveis",
+   "texto": "A palavra era: Os Incríveis."
+  },
+  {
+   "id": "m_fil_minions",
+   "texto": "A palavra era: Minions."
+  },
+  {
+   "id": "m_fil_madagascar",
+   "texto": "A palavra era: Madagascar."
+  },
+  {
+   "id": "m_fil_a_era_do_gelo",
+   "texto": "A palavra era: A Era do Gelo."
+  },
+  {
+   "id": "m_fil_kung_fu_panda",
+   "texto": "A palavra era: Kung Fu Panda."
+  },
+  {
+   "id": "m_fil_encanto",
+   "texto": "A palavra era: Encanto."
+  },
+  {
+   "id": "m_fil_up",
+   "texto": "A palavra era: Up."
+  },
+  {
+   "id": "m_fil_ratatouille",
+   "texto": "A palavra era: Ratatouille."
+  },
+  {
+   "id": "m_fil_wall_e",
+   "texto": "A palavra era: Wall-E."
+  },
+  {
+   "id": "m_fil_detona_ralph",
+   "texto": "A palavra era: Detona Ralph."
+  },
+  {
+   "id": "m_fil_zootopia",
+   "texto": "A palavra era: Zootopia."
+  },
+  {
+   "id": "m_fil_mary_poppins",
+   "texto": "A palavra era: Mary Poppins."
+  },
+  {
+   "id": "m_fil_o_exterminador_do_futuro",
+   "texto": "A palavra era: O Exterminador do Futuro."
+  },
+  {
+   "id": "m_fil_homem_de_ferro",
+   "texto": "A palavra era: Homem de Ferro."
+  },
+  {
+   "id": "m_fil_vingadores",
+   "texto": "A palavra era: Vingadores."
+  },
+  {
+   "id": "m_fil_thor",
+   "texto": "A palavra era: Thor."
+  },
+  {
+   "id": "m_fil_pantera_negra",
+   "texto": "A palavra era: Pantera Negra."
+  },
+  {
+   "id": "m_fil_indiana_jones",
+   "texto": "A palavra era: Indiana Jones."
+  },
+  {
+   "id": "m_fil_king_kong",
+   "texto": "A palavra era: King Kong."
+  },
+  {
+   "id": "m_fil_godzilla",
+   "texto": "A palavra era: Godzilla."
+  },
+  {
+   "id": "m_fil_barbie",
+   "texto": "A palavra era: Barbie."
+  },
+  {
+   "id": "m_fil_mamma_mia",
+   "texto": "A palavra era: Mamma Mia."
+  },
+  {
+   "id": "m_fil_os_caca_fantasmas",
+   "texto": "A palavra era: Os Caça-Fantasmas."
+  },
+  {
+   "id": "m_fil_tropa_de_elite",
+   "texto": "A palavra era: Tropa de Elite."
+  },
+  {
+   "id": "m_fil_cidade_de_deus",
+   "texto": "A palavra era: Cidade de Deus."
+  },
+  {
+   "id": "m_fil_o_auto_da_compadecida",
+   "texto": "A palavra era: O Auto da Compadecida."
+  },
+  {
+   "id": "m_fil_uma_linda_mulher",
+   "texto": "A palavra era: Uma Linda Mulher."
+  },
+  {
+   "id": "m_fil_ghost_do_outro_lado_da_v",
+   "texto": "A palavra era: Ghost, do Outro Lado da Vida."
+  },
+  {
+   "id": "m_fil_o_senhor_dos_aneis",
+   "texto": "A palavra era: O Senhor dos Anéis."
+  },
+  {
+   "id": "m_fil_forrest_gump",
+   "texto": "A palavra era: Forrest Gump."
+  },
+  {
+   "id": "m_fil_o_naufrago",
+   "texto": "A palavra era: O Náufrago."
+  },
+  {
+   "id": "m_fil_top_gun",
+   "texto": "A palavra era: Top Gun."
+  },
+  {
+   "id": "m_fil_free_willy",
+   "texto": "A palavra era: Free Willy."
+  },
+  {
+   "id": "m_fil_pequena_miss_sunshine",
+   "texto": "A palavra era: Pequena Miss Sunshine."
+  },
+  {
+   "id": "m_ani_leao",
+   "texto": "A palavra era: Leão."
+  },
+  {
+   "id": "m_ani_tigre",
+   "texto": "A palavra era: Tigre."
+  },
+  {
+   "id": "m_ani_urso",
+   "texto": "A palavra era: Urso."
+  },
+  {
+   "id": "m_ani_coelho",
+   "texto": "A palavra era: Coelho."
+  },
+  {
+   "id": "m_ani_sapo",
+   "texto": "A palavra era: Sapo."
+  },
+  {
+   "id": "m_ani_pato",
+   "texto": "A palavra era: Pato."
+  },
+  {
+   "id": "m_ani_peixe",
+   "texto": "A palavra era: Peixe."
+  },
+  {
+   "id": "m_ani_borboleta",
+   "texto": "A palavra era: Borboleta."
+  },
+  {
+   "id": "m_ani_cavalo",
+   "texto": "A palavra era: Cavalo."
+  },
+  {
+   "id": "m_ani_porco",
+   "texto": "A palavra era: Porco."
+  },
+  {
+   "id": "m_ani_vaca",
+   "texto": "A palavra era: Vaca."
+  },
+  {
+   "id": "m_ani_ovelha",
+   "texto": "A palavra era: Ovelha."
+  },
+  {
+   "id": "m_ani_baleia",
+   "texto": "A palavra era: Baleia."
+  },
+  {
+   "id": "m_ani_golfinho",
+   "texto": "A palavra era: Golfinho."
+  },
+  {
+   "id": "m_ani_papagaio",
+   "texto": "A palavra era: Papagaio."
+  },
+  {
+   "id": "m_ani_gorila",
+   "texto": "A palavra era: Gorila."
+  },
+  {
+   "id": "m_ani_esquilo",
+   "texto": "A palavra era: Esquilo."
+  },
+  {
+   "id": "m_ani_minhoca",
+   "texto": "A palavra era: Minhoca."
+  },
+  {
+   "id": "m_ani_aranha",
+   "texto": "A palavra era: Aranha."
+  },
+  {
+   "id": "m_ani_abelha",
+   "texto": "A palavra era: Abelha."
+  },
+  {
+   "id": "m_ani_formiga",
+   "texto": "A palavra era: Formiga."
+  },
+  {
+   "id": "m_ani_lagosta",
+   "texto": "A palavra era: Lagosta."
+  },
+  {
+   "id": "m_ani_rinoceronte",
+   "texto": "A palavra era: Rinoceronte."
+  },
+  {
+   "id": "m_ani_hipopotamo",
+   "texto": "A palavra era: Hipopótamo."
+  },
+  {
+   "id": "m_ani_lula",
+   "texto": "A palavra era: Lula."
+  },
+  {
+   "id": "m_ani_ornitorrinco",
+   "texto": "A palavra era: Ornitorrinco."
+  },
+  {
+   "id": "m_ani_bicho_da_seda",
+   "texto": "A palavra era: Bicho-da-seda."
+  },
+  {
+   "id": "m_ani_joaninha",
+   "texto": "A palavra era: Joaninha."
+  },
+  {
+   "id": "m_ani_mosquito",
+   "texto": "A palavra era: Mosquito."
+  },
+  {
+   "id": "m_ani_escorpiao",
+   "texto": "A palavra era: Escorpião."
+  },
+  {
+   "id": "m_ani_peru",
+   "texto": "A palavra era: Peru."
+  },
+  {
+   "id": "m_ani_gaivota",
+   "texto": "A palavra era: Gaivota."
+  },
+  {
+   "id": "m_ani_tatu",
+   "texto": "A palavra era: Tatu."
+  },
+  {
+   "id": "m_ani_capivara",
+   "texto": "A palavra era: Capivara."
+  },
+  {
+   "id": "m_pro_medico",
+   "texto": "A palavra era: Médico."
+  },
+  {
+   "id": "m_pro_professor",
+   "texto": "A palavra era: Professor."
+  },
+  {
+   "id": "m_pro_policial",
+   "texto": "A palavra era: Policial."
+  },
+  {
+   "id": "m_pro_cozinheiro",
+   "texto": "A palavra era: Cozinheiro."
+  },
+  {
+   "id": "m_pro_palhaco",
+   "texto": "A palavra era: Palhaço."
+  },
+  {
+   "id": "m_pro_pintor",
+   "texto": "A palavra era: Pintor."
+  },
+  {
+   "id": "m_pro_motorista_de_onibus",
+   "texto": "A palavra era: Motorista de ônibus."
+  },
+  {
+   "id": "m_pro_cantor",
+   "texto": "A palavra era: Cantor."
+  },
+  {
+   "id": "m_pro_bailarina",
+   "texto": "A palavra era: Bailarina."
+  },
+  {
+   "id": "m_pro_enfermeira",
+   "texto": "A palavra era: Enfermeira."
+  },
+  {
+   "id": "m_pro_mecanico",
+   "texto": "A palavra era: Mecânico."
+  },
+  {
+   "id": "m_pro_pedreiro",
+   "texto": "A palavra era: Pedreiro."
+  },
+  {
+   "id": "m_pro_eletricista",
+   "texto": "A palavra era: Eletricista."
+  },
+  {
+   "id": "m_pro_encanador",
+   "texto": "A palavra era: Encanador."
+  },
+  {
+   "id": "m_pro_veterinario",
+   "texto": "A palavra era: Veterinário."
+  },
+  {
+   "id": "m_pro_advogado",
+   "texto": "A palavra era: Advogado."
+  },
+  {
+   "id": "m_pro_detetive",
+   "texto": "A palavra era: Detetive."
+  },
+  {
+   "id": "m_pro_mergulhador",
+   "texto": "A palavra era: Mergulhador."
+  },
+  {
+   "id": "m_pro_lenhador",
+   "texto": "A palavra era: Lenhador."
+  },
+  {
+   "id": "m_pro_costureira",
+   "texto": "A palavra era: Costureira."
+  },
+  {
+   "id": "m_pro_youtuber",
+   "texto": "A palavra era: Youtuber."
+  },
+  {
+   "id": "m_pro_apresentador_de_tv",
+   "texto": "A palavra era: Apresentador de TV."
+  },
+  {
+   "id": "m_pro_reporter",
+   "texto": "A palavra era: Repórter."
+  },
+  {
+   "id": "m_pro_taxista",
+   "texto": "A palavra era: Taxista."
+  },
+  {
+   "id": "m_pro_manicure",
+   "texto": "A palavra era: Manicure."
+  },
+  {
+   "id": "m_pro_pizzaiolo",
+   "texto": "A palavra era: Pizzaiolo."
+  },
+  {
+   "id": "m_pro_vendedor_de_loja",
+   "texto": "A palavra era: Vendedor de loja."
+  },
+  {
+   "id": "m_pro_arquiteto",
+   "texto": "A palavra era: Arquiteto."
+  },
+  {
+   "id": "m_pro_faxineira",
+   "texto": "A palavra era: Faxineira."
+  },
+  {
+   "id": "m_pro_treinador_de_futebol",
+   "texto": "A palavra era: Treinador de futebol."
+  },
+  {
+   "id": "m_pro_produtora_de_eventos",
+   "texto": "A palavra era: Produtora de eventos."
+  },
+  {
+   "id": "m_pro_narrador_de_futebol",
+   "texto": "A palavra era: Narrador de futebol."
+  },
+  {
+   "id": "m_aca_comer_pipoca_no_cinema",
+   "texto": "A palavra era: Comer pipoca no cinema."
+  },
+  {
+   "id": "m_aca_chutar_uma_bola",
+   "texto": "A palavra era: Chutar uma bola."
+  },
+  {
+   "id": "m_aca_dancar",
+   "texto": "A palavra era: Dançar."
+  },
+  {
+   "id": "m_aca_chorar",
+   "texto": "A palavra era: Chorar."
+  },
+  {
+   "id": "m_aca_dar_risada",
+   "texto": "A palavra era: Dar risada."
+  },
+  {
+   "id": "m_aca_espirrar",
+   "texto": "A palavra era: Espirrar."
+  },
+  {
+   "id": "m_aca_bocejar",
+   "texto": "A palavra era: Bocejar."
+  },
+  {
+   "id": "m_aca_pentear_o_cabelo",
+   "texto": "A palavra era: Pentear o cabelo."
+  },
+  {
+   "id": "m_aca_tomar_banho",
+   "texto": "A palavra era: Tomar banho."
+  },
+  {
+   "id": "m_aca_correr",
+   "texto": "A palavra era: Correr."
+  },
+  {
+   "id": "m_aca_pular",
+   "texto": "A palavra era: Pular."
+  },
+  {
+   "id": "m_aca_abracar",
+   "texto": "A palavra era: Abraçar."
+  },
+  {
+   "id": "m_aca_cantar_no_chuveiro",
+   "texto": "A palavra era: Cantar no chuveiro."
+  },
+  {
+   "id": "m_aca_assobiar",
+   "texto": "A palavra era: Assobiar."
+  },
+  {
+   "id": "m_aca_andar_de_patins",
+   "texto": "A palavra era: Andar de patins."
+  },
+  {
+   "id": "m_aca_jogar_boliche",
+   "texto": "A palavra era: Jogar boliche."
+  },
+  {
+   "id": "m_aca_fazer_flexao",
+   "texto": "A palavra era: Fazer flexão."
+  },
+  {
+   "id": "m_aca_pular_de_paraquedas",
+   "texto": "A palavra era: Pular de paraquedas."
+  },
+  {
+   "id": "m_aca_mergulhar",
+   "texto": "A palavra era: Mergulhar."
+  },
+  {
+   "id": "m_aca_lavar_o_carro",
+   "texto": "A palavra era: Lavar o carro."
+  },
+  {
+   "id": "m_aca_pintar_a_parede",
+   "texto": "A palavra era: Pintar a parede."
+  },
+  {
+   "id": "m_aca_cortar_cebola",
+   "texto": "A palavra era: Cortar cebola."
+  },
+  {
+   "id": "m_aca_fritar_um_ovo",
+   "texto": "A palavra era: Fritar um ovo."
+  },
+  {
+   "id": "m_aca_abrir_um_presente",
+   "texto": "A palavra era: Abrir um presente."
+  },
+  {
+   "id": "m_aca_acender_a_vela_do_bolo",
+   "texto": "A palavra era: Acender a vela do bolo."
+  },
+  {
+   "id": "m_aca_pegar_um_taxi",
+   "texto": "A palavra era: Pegar um táxi."
+  },
+  {
+   "id": "m_aca_andar_a_cavalo",
+   "texto": "A palavra era: Andar a cavalo."
+  },
+  {
+   "id": "m_aca_fazer_malabarismo",
+   "texto": "A palavra era: Fazer malabarismo."
+  },
+  {
+   "id": "m_aca_tirar_a_sorte_no_amigo_o",
+   "texto": "A palavra era: Tirar a sorte no amigo oculto."
+  },
+  {
+   "id": "m_aca_descascar_uma_banana",
+   "texto": "A palavra era: Descascar uma banana."
+  },
+  {
+   "id": "m_aca_andar_na_corda_bamba",
+   "texto": "A palavra era: Andar na corda bamba."
+  },
+  {
+   "id": "m_aca_fazer_cosquinha",
+   "texto": "A palavra era: Fazer cosquinha."
+  },
+  {
+   "id": "m_aca_estourar_plastico_bolha",
+   "texto": "A palavra era: Estourar plástico bolha."
+  },
+  {
+   "id": "m_aca_ligar_o_carro_sem_bateri",
+   "texto": "A palavra era: Ligar o carro sem bateria."
+  },
+  {
+   "id": "m_aca_fazer_pedalada_no_futebo",
+   "texto": "A palavra era: Fazer pedalada no futebol."
+  },
+  {
+   "id": "m_aca_torcer_no_maracana",
+   "texto": "A palavra era: Torcer no Maracanã."
+  },
+  {
+   "id": "m_aca_varrer_a_casa",
+   "texto": "A palavra era: Varrer a casa."
+  },
+  {
+   "id": "m_aca_regar_as_plantas",
+   "texto": "A palavra era: Regar as plantas."
+  },
+  {
+   "id": "m_aca_fazer_yoga",
+   "texto": "A palavra era: Fazer yoga."
+  },
+  {
+   "id": "m_aca_dar_uma_cambalhota",
+   "texto": "A palavra era: Dar uma cambalhota."
+  },
+  {
+   "id": "m_nat_estrela_de_natal",
+   "texto": "A palavra era: Estrela de Natal."
+  },
+  {
+   "id": "m_nat_bola_de_natal",
+   "texto": "A palavra era: Bola de Natal."
+  },
+  {
+   "id": "m_nat_biscoito",
+   "texto": "A palavra era: Biscoito."
+  },
+  {
+   "id": "m_nat_bengala_doce",
+   "texto": "A palavra era: Bengala doce."
+  },
+  {
+   "id": "m_nat_laco_de_presente",
+   "texto": "A palavra era: Laço de presente."
+  },
+  {
+   "id": "m_nat_carta_pro_papai_noel",
+   "texto": "A palavra era: Carta pro Papai Noel."
+  },
+  {
+   "id": "m_nat_vela",
+   "texto": "A palavra era: Vela."
+  },
+  {
+   "id": "m_nat_floco_de_neve",
+   "texto": "A palavra era: Floco de neve."
+  },
+  {
+   "id": "m_nat_neve",
+   "texto": "A palavra era: Neve."
+  },
+  {
+   "id": "m_nat_chocolate_quente",
+   "texto": "A palavra era: Chocolate quente."
+  },
+  {
+   "id": "m_nat_fogos_de_artificio",
+   "texto": "A palavra era: Fogos de artifício."
+  },
+  {
+   "id": "m_nat_champanhe",
+   "texto": "A palavra era: Champanhe."
+  },
+  {
+   "id": "m_nat_calendario",
+   "texto": "A palavra era: Calendário."
+  },
+  {
+   "id": "m_nat_abrir_os_presentes",
+   "texto": "A palavra era: Abrir os presentes."
+  },
+  {
+   "id": "m_nat_cantar_parabens",
+   "texto": "A palavra era: Cantar parabéns."
+  },
+  {
+   "id": "m_nat_tirar_foto_da_familia",
+   "texto": "A palavra era: Tirar foto da família."
+  },
+  {
+   "id": "m_nat_brinde_a_meia_noite",
+   "texto": "A palavra era: Brinde à meia-noite."
+  },
+  {
+   "id": "m_nat_roupa_branca_no_ano_novo",
+   "texto": "A palavra era: Roupa branca no Ano Novo."
+  },
+  {
+   "id": "m_nat_contagem_regressiva",
+   "texto": "A palavra era: Contagem regressiva."
+  },
+  {
+   "id": "m_nat_lentilha_do_ano_novo",
+   "texto": "A palavra era: Lentilha do Ano Novo."
+  },
+  {
+   "id": "m_nat_bacalhau",
+   "texto": "A palavra era: Bacalhau."
+  },
+  {
+   "id": "m_nat_farofa",
+   "texto": "A palavra era: Farofa."
+  },
+  {
+   "id": "m_nat_pave",
+   "texto": "A palavra era: Pavê."
+  },
+  {
+   "id": "m_nat_uva_passa",
+   "texto": "A palavra era: Uva-passa."
+  },
+  {
+   "id": "m_esp_corrida",
+   "texto": "A palavra era: Corrida."
+  },
+  {
+   "id": "m_esp_judo",
+   "texto": "A palavra era: Judô."
+  },
+  {
+   "id": "m_esp_karate",
+   "texto": "A palavra era: Karatê."
+  },
+  {
+   "id": "m_esp_handebol",
+   "texto": "A palavra era: Handebol."
+  },
+  {
+   "id": "m_esp_hoquei_no_gelo",
+   "texto": "A palavra era: Hóquei no gelo."
+  },
+  {
+   "id": "m_esp_esqui",
+   "texto": "A palavra era: Esqui."
+  },
+  {
+   "id": "m_esp_snowboard",
+   "texto": "A palavra era: Snowboard."
+  },
+  {
+   "id": "m_esp_skate",
+   "texto": "A palavra era: Skate."
+  },
+  {
+   "id": "m_esp_paraquedismo",
+   "texto": "A palavra era: Paraquedismo."
+  },
+  {
+   "id": "m_esp_mergulho",
+   "texto": "A palavra era: Mergulho."
+  },
+  {
+   "id": "m_esp_escalada",
+   "texto": "A palavra era: Escalada."
+  },
+  {
+   "id": "m_esp_levantamento_de_peso",
+   "texto": "A palavra era: Levantamento de peso."
+  },
+  {
+   "id": "m_esp_salto_com_vara",
+   "texto": "A palavra era: Salto com vara."
+  },
+  {
+   "id": "m_esp_salto_em_altura",
+   "texto": "A palavra era: Salto em altura."
+  },
+  {
+   "id": "m_esp_arremesso_de_peso",
+   "texto": "A palavra era: Arremesso de peso."
+  },
+  {
+   "id": "m_esp_corrida_com_obstaculos",
+   "texto": "A palavra era: Corrida com obstáculos."
+  },
+  {
+   "id": "m_esp_badminton",
+   "texto": "A palavra era: Badminton."
+  },
+  {
+   "id": "m_esp_pingue_pongue",
+   "texto": "A palavra era: Pingue-pongue."
+  },
+  {
+   "id": "m_esp_queimada",
+   "texto": "A palavra era: Queimada."
+  },
+  {
+   "id": "m_esp_bolinha_de_gude",
+   "texto": "A palavra era: Bolinha de gude."
+  },
+  {
+   "id": "m_esp_formula_1",
+   "texto": "A palavra era: Fórmula 1."
+  },
+  {
+   "id": "m_esp_kart",
+   "texto": "A palavra era: Kart."
+  },
+  {
+   "id": "m_esp_spinning",
+   "texto": "A palavra era: Spinning."
+  },
+  {
+   "id": "m_esp_treino_funcional",
+   "texto": "A palavra era: Treino funcional."
+  },
+  {
+   "id": "m_esp_capoeira",
+   "texto": "A palavra era: Capoeira."
+  },
+  {
+   "id": "m_obj_bicicleta",
+   "texto": "A palavra era: Bicicleta."
+  },
+  {
+   "id": "m_obj_televisao",
+   "texto": "A palavra era: Televisão."
+  },
+  {
+   "id": "m_obj_computador",
+   "texto": "A palavra era: Computador."
+  },
+  {
+   "id": "m_obj_cama",
+   "texto": "A palavra era: Cama."
+  },
+  {
+   "id": "m_obj_escova_de_dentes",
+   "texto": "A palavra era: Escova de dentes."
+  },
+  {
+   "id": "m_obj_chuveiro",
+   "texto": "A palavra era: Chuveiro."
+  },
+  {
+   "id": "m_obj_microfone",
+   "texto": "A palavra era: Microfone."
+  },
+  {
+   "id": "m_obj_camera_de_foto",
+   "texto": "A palavra era: Câmera de foto."
+  },
+  {
+   "id": "m_obj_bola",
+   "texto": "A palavra era: Bola."
+  },
+  {
+   "id": "m_obj_pipa",
+   "texto": "A palavra era: Pipa."
+  },
+  {
+   "id": "m_obj_ioio",
+   "texto": "A palavra era: Ioiô."
+  },
+  {
+   "id": "m_obj_binoculo",
+   "texto": "A palavra era: Binóculo."
+  },
+  {
+   "id": "m_obj_telescopio",
+   "texto": "A palavra era: Telescópio."
+  },
+  {
+   "id": "m_obj_lanterna",
+   "texto": "A palavra era: Lanterna."
+  },
+  {
+   "id": "m_obj_vassoura",
+   "texto": "A palavra era: Vassoura."
+  },
+  {
+   "id": "m_obj_balanca",
+   "texto": "A palavra era: Balança."
+  },
+  {
+   "id": "m_obj_aspirador_robo",
+   "texto": "A palavra era: Aspirador robô."
+  },
+  {
+   "id": "m_obj_maquina_de_costura",
+   "texto": "A palavra era: Máquina de costura."
+  },
+  {
+   "id": "m_obj_patinete_eletrico",
+   "texto": "A palavra era: Patinete elétrico."
+  },
+  {
+   "id": "m_obj_fone_de_ouvido",
+   "texto": "A palavra era: Fone de ouvido."
+  },
+  {
+   "id": "m_obj_videogame",
+   "texto": "A palavra era: Videogame."
+  },
+  {
+   "id": "m_obj_panela_de_pressao",
+   "texto": "A palavra era: Panela de pressão."
+  },
+  {
+   "id": "m_obj_batedeira",
+   "texto": "A palavra era: Batedeira."
+  },
+  {
+   "id": "m_obj_torradeira",
+   "texto": "A palavra era: Torradeira."
+  },
+  {
+   "id": "m_obj_pa_de_lixo",
+   "texto": "A palavra era: Pá de lixo."
+  },
+  {
+   "id": "m_obj_isqueiro",
+   "texto": "A palavra era: Isqueiro."
+  },
+  {
+   "id": "m_obj_grampeador",
+   "texto": "A palavra era: Grampeador."
+  },
+  {
+   "id": "m_obj_cofrinho",
+   "texto": "A palavra era: Cofrinho."
+  },
+  {
+   "id": "m_obj_despertador",
+   "texto": "A palavra era: Despertador."
+  },
+  {
+   "id": "m_obj_rede_de_dormir",
+   "texto": "A palavra era: Rede de dormir."
+  },
+  {
+   "id": "m_obj_churrasqueira",
+   "texto": "A palavra era: Churrasqueira."
+  },
+  {
+   "id": "m_obj_caixa_de_som",
+   "texto": "A palavra era: Caixa de som."
+  },
+  {
+   "id": "m_per_superman",
+   "texto": "A palavra era: Superman."
+  },
+  {
+   "id": "m_per_mickey",
+   "texto": "A palavra era: Mickey."
+  },
+  {
+   "id": "m_per_pato_donald",
+   "texto": "A palavra era: Pato Donald."
+  },
+  {
+   "id": "m_per_elsa_de_frozen",
+   "texto": "A palavra era: Elsa de Frozen."
+  },
+  {
+   "id": "m_per_olaf",
+   "texto": "A palavra era: Olaf."
+  },
+  {
+   "id": "m_per_buzz_lightyear",
+   "texto": "A palavra era: Buzz Lightyear."
+  },
+  {
+   "id": "m_per_pikachu",
+   "texto": "A palavra era: Pikachu."
+  },
+  {
+   "id": "m_per_sonic",
+   "texto": "A palavra era: Sonic."
+  },
+  {
+   "id": "m_per_popeye",
+   "texto": "A palavra era: Popeye."
+  },
+  {
+   "id": "m_per_scooby_doo",
+   "texto": "A palavra era: Scooby-Doo."
+  },
+  {
+   "id": "m_per_pica_pau",
+   "texto": "A palavra era: Pica-Pau."
+  },
+  {
+   "id": "m_per_monica",
+   "texto": "A palavra era: Mônica."
+  },
+  {
+   "id": "m_per_cebolinha",
+   "texto": "A palavra era: Cebolinha."
+  },
+  {
+   "id": "m_per_emilia",
+   "texto": "A palavra era: Emília."
+  },
+  {
+   "id": "m_per_visconde_de_sabugosa",
+   "texto": "A palavra era: Visconde de Sabugosa."
+  },
+  {
+   "id": "m_per_cuca",
+   "texto": "A palavra era: Cuca."
+  },
+  {
+   "id": "m_per_seu_madruga",
+   "texto": "A palavra era: Seu Madruga."
+  },
+  {
+   "id": "m_per_quico",
+   "texto": "A palavra era: Quico."
+  },
+  {
+   "id": "m_per_chapolin",
+   "texto": "A palavra era: Chapolin."
+  },
+  {
+   "id": "m_per_mulher_gato",
+   "texto": "A palavra era: Mulher-Gato."
+  },
+  {
+   "id": "m_per_capitao_america",
+   "texto": "A palavra era: Capitão América."
+  },
+  {
+   "id": "m_per_coringa",
+   "texto": "A palavra era: Coringa."
+  },
+  {
+   "id": "m_per_darth_vader",
+   "texto": "A palavra era: Darth Vader."
+  },
+  {
+   "id": "m_per_yoda",
+   "texto": "A palavra era: Yoda."
+  },
+  {
+   "id": "m_per_gandalf",
+   "texto": "A palavra era: Gandalf."
+  },
+  {
+   "id": "m_per_jack_sparrow",
+   "texto": "A palavra era: Jack Sparrow."
+  },
+  {
+   "id": "m_per_ze_colmeia",
+   "texto": "A palavra era: Zé Colmeia."
+  },
+  {
+   "id": "m_per_pantera_cor_de_rosa",
+   "texto": "A palavra era: Pantera Cor-de-Rosa."
+  },
+  {
+   "id": "m_per_frankenstein",
+   "texto": "A palavra era: Frankenstein."
+  },
+  {
+   "id": "m_per_mumia",
+   "texto": "A palavra era: Múmia."
+  },
+  {
+   "id": "m_per_lobisomem",
+   "texto": "A palavra era: Lobisomem."
+  },
+  {
+   "id": "m_per_fada_do_dente",
+   "texto": "A palavra era: Fada do Dente."
+  },
+  {
+   "id": "m_per_coelhinho_da_pascoa",
+   "texto": "A palavra era: Coelhinho da Páscoa."
+  },
+  {
+   "id": "m_per_mula_sem_cabeca",
+   "texto": "A palavra era: Mula sem cabeça."
+  },
+  {
+   "id": "m_per_curupira",
+   "texto": "A palavra era: Curupira."
   }
  ],
  "tom": "+4Hz"

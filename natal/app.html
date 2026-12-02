@@ -1261,7 +1261,7 @@ async function transicao(jogo){
   setTimeout(()=>{ct.hidden=true},1300);
 }
 /* ===== RETOMAR DE ONDE PAROU ===== */
-if(/[?&]zerar/.test(location.search)){["natal26jogo","natal26usadas","natal26pulos","natal26cartas"].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});try{history.replaceState(null,"",location.pathname)}catch(e){}}
+if(/[?&]zerar/.test(location.search)){["natal26jogo","natal26pulos","natal26cartas"].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});try{history.replaceState(null,"",location.pathname)}catch(e){}}
 let RETOMAR=false;
 (function(){if(/[?&]c=/.test(location.search))return;const g=carregaJogo();if(!g)return;
   filaJog=g.filaJog||[];rodada=g.rodada||0;SNAP=g.SNAP||null;PAR=g.PAR||null;PARES=g.PARES||[];MS.usados=g.TUS||{};ultimo=g.ultimo||null;MODO=g.MODO||"campeonato";JOGO=g.JOGO||"familia";poeModo(MODO);renderPeople();
@@ -1276,8 +1276,8 @@ function pintaFS(){const on=!!document.fullscreenElement;document.getElementById
 document.getElementById("t-full").onclick=telaCheia;document.getElementById("fsbtn").onclick=telaCheia;document.addEventListener("fullscreenchange",pintaFS);
 (function(){const b=document.getElementById("t-zera");let arm=null;b.onclick=()=>{
   if(!arm){b.classList.add("armado");b.textContent="⚠️ Clique de novo pra reiniciar";arm=setTimeout(()=>{arm=null;b.classList.remove("armado");b.textContent="♻️ Reiniciar campeonato"},3500);return}
-  clearTimeout(arm);arm=null;["natal26jogo","natal26usadas","natal26pulos","natal26cartas"].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});CARTAS={};MS.usados={};PAR=null;PARES=[];
-  Object.keys(pts).forEach(k=>pts[k]=0);filaJog=[];rodada=0;ultimo=null;USADAS=[];PULOS={};poeModo("campeonato");renderPeople();
+  clearTimeout(arm);arm=null;["natal26jogo","natal26pulos","natal26cartas"].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});CARTAS={};MS.usados={};PAR=null;PARES=[];
+  Object.keys(pts).forEach(k=>pts[k]=0);filaJog=[];rodada=0;ultimo=null;PULOS={};poeModo("campeonato");renderPeople();
   b.classList.remove("armado");b.textContent="♻️ Reiniciar campeonato";document.body.classList.remove("menuaberto");paraVoz();clearInterval(tick);["festa","milhao","pareia","var"].forEach(id=>{const e=document.getElementById(id);if(e)e.hidden=true});["regras","cortina","mm-espia"].forEach(id=>document.getElementById(id).hidden=true);JOGO="familia";show("home");toast("♻️ Campeonato reiniciado! Placar zerado.")}})();
 /* ===== TELA DO CELULAR / TABLET (controle) ===== */
 (function(){

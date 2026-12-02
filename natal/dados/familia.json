@@ -770,5 +770,33 @@
    "Cinza e preta"
   ],
   "c": 0
+ },
+ {
+  "id": "b23",
+  "sobre": "Bruno",
+  "lado": "bruno",
+  "nivel": 2,
+  "p": "Qual foi o primeiro carro do Bruno?",
+  "a": [
+   "Peugeot 206 preto",
+   "Peugeot 206 prata",
+   "Fiat Palio preto",
+   "Volkswagen Gol preto"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f29",
+  "sobre": "Dani",
+  "lado": "dani",
+  "nivel": 2,
+  "p": "Qual foi o primeiro carro da Dani?",
+  "a": [
+   "Fiat Palio verde",
+   "Fiat Uno verde",
+   "Fiat Palio vermelho",
+   "Volkswagen Gol verde"
+  ],
+  "c": 0
  }
 ]

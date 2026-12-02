@@ -15221,6 +15221,46 @@
   {
    "id": "premio2_otto",
    "texto": "Em segundo lugar, com o troféu de prata... Otto!"
+  },
+  {
+   "id": "q_b23",
+   "texto": "Qual foi o primeiro carro do Bruno?"
+  },
+  {
+   "id": "q_b23_0",
+   "texto": "Peugeot 206 preto."
+  },
+  {
+   "id": "q_b23_1",
+   "texto": "Peugeot 206 prata."
+  },
+  {
+   "id": "q_b23_2",
+   "texto": "Fiat Palio preto."
+  },
+  {
+   "id": "q_b23_3",
+   "texto": "Volkswagen Gol preto."
+  },
+  {
+   "id": "q_f29",
+   "texto": "Qual foi o primeiro carro da Dani?"
+  },
+  {
+   "id": "q_f29_0",
+   "texto": "Fiat Palio verde."
+  },
+  {
+   "id": "q_f29_1",
+   "texto": "Fiat Uno verde."
+  },
+  {
+   "id": "q_f29_2",
+   "texto": "Fiat Palio vermelho."
+  },
+  {
+   "id": "q_f29_3",
+   "texto": "Volkswagen Gol verde."
   }
  ],
  "tom": "+4Hz"

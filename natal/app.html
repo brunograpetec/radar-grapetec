@@ -460,6 +460,11 @@ body:not(.modo-livre) .games .game::after{content:"🔒";position:absolute;right
 body.modo-livre .games .game{box-shadow:0 0 0 .2cqw #38bdf855}
 .modotag{position:absolute;left:1cqw;bottom:.7cqw;z-index:20;font:400 .9cqw var(--display);letter-spacing:.08em;padding:.25cqw .9cqw;border-radius:999px;background:#000a;color:var(--gold);pointer-events:none;opacity:.85}
 body.modo-livre .modotag{color:#7dd3fc}
+
+.netdot{display:none}
+body.modo-celular .netdot{display:flex;position:fixed;top:8px;right:10px;z-index:99;align-items:center;gap:6px;font:600 .75rem var(--body);color:var(--muted);background:#0008;padding:4px 10px;border-radius:999px}
+.netdot i{width:10px;height:10px;border-radius:50%;background:#888}
+.netdot.ok i{background:#4ade80;box-shadow:0 0 8px #4ade80}.netdot.lento i{background:#facc15}.netdot.off i{background:#f87171;animation:blink 1s infinite}
 </style>
 
 <div class="wrap">
@@ -1151,7 +1156,10 @@ const RT=(function(){
     c.on("connect",()=>{Object.keys(subs).forEach(t=>c.subscribe(t))});
     c.on("message",(t,b)=>{try{const m=JSON.parse(b.toString());if(m._n){if(vistos.has(m._n))return;vistos.add(m._n);if(vistos.size>800)vistos.clear()}(subs[t]||[]).forEach(cb=>cb(m))}catch(x){}});
     c.on("error",()=>{});return c}catch(x){return null}}).filter(Boolean)}
-  const pub=(topico,obj)=>{if(!PROD)return Promise.resolve();conecta();const msg=JSON.stringify(Object.assign({},obj,{_n:rnd(10)}));clis.forEach(c=>{try{c.publish(topico,msg,{qos:1})}catch(x){}});return Promise.resolve()};
+  const SID=rnd(6);let SEQ=0;
+  const pub=(topico,obj,ret)=>{if(!PROD)return Promise.resolve();conecta();const msg=JSON.stringify(Object.assign({_n:rnd(10)},obj));clis.forEach(c=>{try{c.publish(topico,msg,{qos:1,retain:!!ret})}catch(x){}});return Promise.resolve()};
+  /* manda de novo a mesma mensagem (mesmo _n): se a primeira se perder, a segunda chega; se as duas chegarem, a TV ignora a repetida */
+  const pubFirme=(topico,obj)=>{const o=Object.assign({_n:rnd(10)},obj);pub(topico,o);setTimeout(()=>pub(topico,o),1500);setTimeout(()=>pub(topico,o),4000);return Promise.resolve()};
   function escuta(topico,cb){conecta();(subs[topico]=subs[topico]||[]).push(cb);clis.forEach(c=>{if(c.connected)c.subscribe(topico)});return{close(){}}}
   function reconecta(){clis.forEach(c=>{try{if(!c.connected)c.reconnect()}catch(x){}})}
   function urlCelular(){return location.origin+location.pathname+"?c="+sala+"."+token}
@@ -1159,7 +1167,10 @@ const RT=(function(){
   function base(){return{token,jog:JOG,art:artigo(JOG),foto:FOTO[JOG]?new URL(FOTO[JOG],location.href).href:"",perg:PERG,alts:A.map(x=>x[1]),pulos:pulosRest(JOG)}}
   return{
     sala,
-    iniciaTV(){if(!PROD||es)return;es=escuta(sala+"-tv",m=>{
+    iniciaTV(){if(!PROD||es)return;setInterval(()=>{if(ultimo)pub(sala,ultimo,true)},4000);
+      document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"){reconecta();if(ultimo)pub(sala,ultimo,true)}});
+      window.addEventListener("online",()=>{reconecta();if(ultimo)setTimeout(()=>pub(sala,ultimo,true),800)});
+      es=escuta(sala+"-tv",m=>{
       if(!m.id)return;
       if(!CTRL_ID){CTRL_ID=m.id;SOM.clique();toast("📱 Controle conectado!")}
       vistoCtrl=Date.now();statusCtrl();
@@ -1173,8 +1184,8 @@ const RT=(function(){
     })},
     novaChamada(){token=rnd(6);const u=PROD?urlControle():URL_CELULAR;desenhaQR("qrbig",u);desenhaQR("qr",u);this.estado("chamada");setTimeout(statusCtrl,50)},
     trocaControle(){CTRL_ID=null;vistoCtrl=0;try{localStorage.removeItem("natal26ctrl")}catch(x){}pub(sala,{fase:"recusado",alvo:"*"});statusCtrl()},
-    estado(fase,extra){ultimo=Object.assign(base(),{fase},extra||{});pub(sala,ultimo)},
-    pub,escuta,urlControle,reconecta
+    estado(fase,extra){ultimo=Object.assign(base(),{fase,_s:SID+":"+(++SEQ)},extra||{});pub(sala,ultimo,true)},
+    pub,pubFirme,escuta,urlControle,reconecta,online(){return clis.some(c=>c.connected)}
   };
 })();
 if(PROD&&!/[?&]c=/.test(location.search)){document.body.classList.add("prod");RT.iniciaTV()}
@@ -1482,7 +1493,7 @@ document.getElementById("t-full").onclick=telaCheia;document.getElementById("fsb
   const sala=m[1],tok=m[2],CTRL=true;let meuToken="",fase="",ultimoTok="";   /* qualquer QR vira o controle fixo */
   let myId=null;try{myId=localStorage.getItem("natal26dev")}catch(x){}if(!myId){myId=Math.random().toString(36).slice(2,10);try{localStorage.setItem("natal26dev",myId)}catch(x){}}
   tit.textContent=CTRL?"Controle conectado!":"Conectando…";cntE.textContent=CTRL?"🎮":"📡";msgOk.innerHTML=CTRL?"Deixe este tablet com a galera.<br>Na vez de cada um, a foto aparece aqui.":"Segura aí um segundinho.";
-  let parado=false;const enviar=o=>parado?Promise.resolve():RT.pub(sala+"-tv",Object.assign({token:meuToken,id:myId},o));
+  let parado=false;const enviar=o=>parado?Promise.resolve():(o.t==="oi"?RT.pub:RT.pubFirme)(sala+"-tv",Object.assign({token:meuToken,id:myId},o));
   function topo(e){
     document.querySelectorAll(".nomejog").forEach(x=>x.textContent=x.tagName==="B"?e.jog.toUpperCase():e.jog);
     const el=document.getElementById("pav");el.style.background=e.foto?`center/cover url(${e.foto})`:"var(--gold)";el.textContent="";
@@ -1539,13 +1550,19 @@ document.getElementById("t-full").onclick=telaCheia;document.getElementById("fsb
     pb.innerHTML=h;
     pb.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{const bs=[...pb.querySelectorAll("button")];bs.forEach(x=>x.disabled=true);setTimeout(()=>bs.forEach(x=>x.disabled=false),4000);enviar(b.dataset.n?{t:b.dataset.a,n:b.dataset.n}:{t:b.dataset.a});if(navigator.vibrate)try{navigator.vibrate(60)}catch(x){}});
   }
-  RT.escuta(sala,desenha);
+  /* sinal de conexão + vigia: se a TV some, reconecta sozinho */
+  let vivo=Date.now(),ultS=null;const dot=document.createElement("div");dot.className="netdot";dot.innerHTML="<i></i><span>conectado</span>";document.body.appendChild(dot);
+  RT.escuta(sala,e=>{vivo=Date.now();if(e._s&&e._s===ultS)return;ultS=e._s||null;desenha(e)});
+  setInterval(()=>{const dt=Date.now()-vivo,vis=document.visibilityState==="visible";
+    dot.className="netdot "+(dt<10000?"ok":dt<25000?"lento":"off");dot.querySelector("span").textContent=dt<10000?"conectado":dt<25000?"sinal fraco…":"reconectando…";
+    if(!vis)return;if(dt>20000&&dt%10000<2000){RT.reconecta();enviar({t:"oi"})}
+    if(dt>60000){location.reload()}},2000);
   /* tela sempre ligada + reconexão ao voltar */
   let wl=null;async function acorda(){try{if("wakeLock" in navigator&&document.visibilityState==="visible"){wl=await navigator.wakeLock.request("screen")}}catch(x){}}
   acorda();document.addEventListener("click",acorda,{once:true});
   document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"){acorda();RT.reconecta();setTimeout(()=>enviar({t:"oi"}),800)}});
   window.addEventListener("online",()=>{RT.reconecta();setTimeout(()=>enviar({t:"oi"}),800)});
-  if(CTRL){setTimeout(()=>enviar({t:"oi"}),600);setInterval(()=>enviar({t:"oi"}),60000)}
+  if(CTRL){setTimeout(()=>enviar({t:"oi"}),600);setInterval(()=>enviar({t:"oi"}),15000)}
   else{setTimeout(()=>enviar({t:"conectou"}),600);setTimeout(()=>{if(!fase)enviar({t:"conectou"})},3500)}
 })();
 

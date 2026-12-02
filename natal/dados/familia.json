@@ -840,5 +840,19 @@
    "Sansão"
   ],
   "c": 0
+ },
+ {
+  "id": "n06",
+  "sobre": "Lucca",
+  "lado": "todos",
+  "nivel": 2,
+  "p": "Quantas cirurgias o Lucca já fez?",
+  "a": [
+   "4",
+   "2",
+   "3",
+   "5"
+  ],
+  "c": 0
  }
 ]

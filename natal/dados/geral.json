@@ -5990,6 +5990,1163 @@
 "10 minutos"
 ],
 "c": 0
+},
+{
+"id": "g_fut46",
+"tema": "futebol",
+"nivel": 3,
+"p": "O Maracanã foi inaugurado para qual Copa do Mundo, que terminou com o famoso 'Maracanazo'?",
+"a": [
+"1950",
+"1938",
+"1954",
+"1962"
+],
+"c": 0
+},
+{
+"id": "g_fut47",
+"tema": "futebol",
+"nivel": 3,
+"p": "Quem marcou o gol do Uruguai que calou o Maracanã na final de 1950?",
+"a": [
+"Ghiggia",
+"Schiaffino",
+"Obdulio Varela",
+"Míguez"
+],
+"c": 0
+},
+{
+"id": "g_fut48",
+"tema": "futebol",
+"nivel": 3,
+"p": "Qual jogador brasileiro marcou na final da Copa de 1970 depois de uma jogada que passou por quase o time todo?",
+"a": [
+"Carlos Alberto Torres",
+"Jairzinho",
+"Rivellino",
+"Tostão"
+],
+"c": 0
+},
+{
+"id": "g_fut49",
+"tema": "futebol",
+"nivel": 3,
+"p": "Romário fez seu milésimo gol, em 2007, jogando por qual clube?",
+"a": [
+"Vasco",
+"Flamengo",
+"Fluminense",
+"America"
+],
+"c": 0
+},
+{
+"id": "g_fut50",
+"tema": "futebol",
+"nivel": 3,
+"p": "Qual seleção eliminou o Brasil nas quartas de final da Copa de 2022, nos pênaltis?",
+"a": [
+"Croácia",
+"Argentina",
+"França",
+"Holanda"
+],
+"c": 0
+},
+{
+"id": "g_fut51",
+"tema": "futebol",
+"nivel": 3,
+"p": "Qual destes jogadores NUNCA jogou no Vasco?",
+"a": [
+"Zico",
+"Romário",
+"Edmundo",
+"Bebeto"
+],
+"c": 0
+},
+{
+"id": "g_fut52",
+"tema": "futebol",
+"nivel": 3,
+"p": "Qual técnico comandou o Flamengo no título da Libertadores de 2019, contra o River Plate?",
+"a": [
+"Jorge Jesus",
+"Abel Ferreira",
+"Renato Gaúcho",
+"Dorival Júnior"
+],
+"c": 0
+},
+{
+"id": "g_fut53",
+"tema": "futebol",
+"nivel": 3,
+"p": "Qual técnico português ganhou duas Libertadores seguidas com o Palmeiras?",
+"a": [
+"Abel Ferreira",
+"Jorge Jesus",
+"Paulo Sousa",
+"Vítor Pereira"
+],
+"c": 0
+},
+{
+"id": "g_fut54",
+"tema": "futebol",
+"nivel": 3,
+"p": "Em qual país nasceu o atacante Deco, que jogou pela seleção de Portugal?",
+"a": [
+"Brasil",
+"Portugal",
+"Cabo Verde",
+"Angola"
+],
+"c": 0
+},
+{
+"id": "g_fut55",
+"tema": "futebol",
+"nivel": 3,
+"p": "Quantos títulos mundiais de clubes, contando o Mundial de 1981, o Flamengo tem?",
+"a": [
+"1",
+"2",
+"3",
+"0"
+],
+"c": 0
+},
+{
+"id": "g_tv41",
+"tema": "tv",
+"nivel": 3,
+"p": "Qual novela de Manoel Carlos teve a Helena vivida por Vera Fischer?",
+"a": [
+"Laços de Família",
+"Mulheres Apaixonadas",
+"Páginas da Vida",
+"Viver a Vida"
+],
+"c": 0
+},
+{
+"id": "g_tv42",
+"tema": "tv",
+"nivel": 3,
+"p": "Em 'Avenida Brasil', a vingativa Nina era interpretada por qual atriz?",
+"a": [
+"Débora Falabella",
+"Adriana Esteves",
+"Carolina Dieckmann",
+"Mariana Ximenes"
+],
+"c": 0
+},
+{
+"id": "g_tv43",
+"tema": "tv",
+"nivel": 3,
+"p": "Qual novela tinha a abertura com a música 'Pantanal', de Marcus Viana, e foi refeita em 2022?",
+"a": [
+"Pantanal",
+"Renascer",
+"O Rei do Gado",
+"Terra Nostra"
+],
+"c": 0
+},
+{
+"id": "g_tv44",
+"tema": "tv",
+"nivel": 3,
+"p": "Em 'O Clone', qual era o bordão da personagem Dona Jura?",
+"a": [
+"Não é brinquedo, não!",
+"Cada mergulho é um flash!",
+"Inshallah!",
+"Felomenal!"
+],
+"c": 0
+},
+{
+"id": "g_tv45",
+"tema": "tv",
+"nivel": 3,
+"p": "Qual destes programas foi apresentado por Fausto Silva antes do Domingão, nos anos 80?",
+"a": [
+"Perdidos na Noite",
+"Cassino do Chacrinha",
+"Viva a Noite",
+"Clube do Bolinha"
+],
+"c": 0
+},
+{
+"id": "g_tv46",
+"tema": "tv",
+"nivel": 3,
+"p": "Qual personagem de 'A Grande Família' era o genro folgado, vivido por Pedro Cardoso?",
+"a": [
+"Agostinho Carrara",
+"Lineu",
+"Tuco",
+"Beiçola"
+],
+"c": 0
+},
+{
+"id": "g_tv47",
+"tema": "tv",
+"nivel": 3,
+"p": "Quem interpretava o Professor Raimundo, que dizia 'E o salário, ó!'?",
+"a": [
+"Chico Anysio",
+"Jô Soares",
+"Renato Aragão",
+"Tom Cavalcante"
+],
+"c": 0
+},
+{
+"id": "g_mus40",
+"tema": "musica",
+"nivel": 3,
+"p": "Qual cantor gravou 'Detalhes', com o verso 'Não adianta nem tentar me esquecer'?",
+"a": [
+"Roberto Carlos",
+"Erasmo Carlos",
+"Fábio Jr.",
+"Nelson Gonçalves"
+],
+"c": 0
+},
+{
+"id": "g_mus41",
+"tema": "musica",
+"nivel": 3,
+"p": "Qual cantora gravou 'Como Nossos Pais', composta por Belchior?",
+"a": [
+"Elis Regina",
+"Gal Costa",
+"Maria Bethânia",
+"Simone"
+],
+"c": 0
+},
+{
+"id": "g_mus42",
+"tema": "musica",
+"nivel": 3,
+"p": "'Garota de Ipanema' foi composta em homenagem a uma moça que passava em qual rua?",
+"a": [
+"Rua Montenegro, hoje Vinicius de Moraes",
+"Rua Visconde de Pirajá",
+"Avenida Atlântica",
+"Rua Farme de Amoedo"
+],
+"c": 0
+},
+{
+"id": "g_mus43",
+"tema": "musica",
+"nivel": 3,
+"p": "Qual destes músicos baianos fundou o Tropicalismo ao lado de Caetano Veloso?",
+"a": [
+"Gilberto Gil",
+"Dorival Caymmi",
+"João Gilberto",
+"Moraes Moreira"
+],
+"c": 0
+},
+{
+"id": "g_mus44",
+"tema": "musica",
+"nivel": 3,
+"p": "Qual banda de rock brasileira gravou 'Mulher de Fases'?",
+"a": [
+"Raimundos",
+"Titãs",
+"Skank",
+"Jota Quest"
+],
+"c": 0
+},
+{
+"id": "g_mus45",
+"tema": "musica",
+"nivel": 3,
+"p": "Qual música dos Beatles tem o nome de uma rua de Liverpool com um 'campo de morangos'?",
+"a": [
+"Strawberry Fields Forever",
+"Penny Lane",
+"Abbey Road",
+"Yellow Submarine"
+],
+"c": 0
+},
+{
+"id": "g_mus46",
+"tema": "musica",
+"nivel": 3,
+"p": "Qual cantor gravou 'Brasil', com o verso 'Brasil, mostra tua cara'?",
+"a": [
+"Cazuza",
+"Renato Russo",
+"Lobão",
+"Ney Matogrosso"
+],
+"c": 0
+},
+{
+"id": "g_mus47",
+"tema": "musica",
+"nivel": 3,
+"p": "Qual destes NÃO é integrante dos Titãs na formação clássica?",
+"a": [
+"Herbert Vianna",
+"Arnaldo Antunes",
+"Branco Mello",
+"Paulo Miklos"
+],
+"c": 0
+},
+{
+"id": "g_geo42",
+"tema": "geografia",
+"nivel": 3,
+"p": "Qual destes países é atravessado pela Linha do Equador?",
+"a": [
+"Brasil",
+"Argentina",
+"México",
+"Chile"
+],
+"c": 0
+},
+{
+"id": "g_geo43",
+"tema": "geografia",
+"nivel": 3,
+"p": "Qual é o único estado brasileiro que faz fronteira com apenas um outro estado?",
+"a": [
+"Rio Grande do Sul",
+"Acre",
+"Roraima",
+"Amapá"
+],
+"c": 0
+},
+{
+"id": "g_geo44",
+"tema": "geografia",
+"nivel": 3,
+"p": "Qual é o nome do estreito que separa a Europa da África?",
+"a": [
+"Gibraltar",
+"Bósforo",
+"Magalhães",
+"Ormuz"
+],
+"c": 0
+},
+{
+"id": "g_geo45",
+"tema": "geografia",
+"nivel": 3,
+"p": "Em qual país fica a cidade de Marrakech?",
+"a": [
+"Marrocos",
+"Tunísia",
+"Egito",
+"Argélia"
+],
+"c": 0
+},
+{
+"id": "g_geo46",
+"tema": "geografia",
+"nivel": 3,
+"p": "Qual é o rio que passa por Paris?",
+"a": [
+"Sena",
+"Tâmisa",
+"Danúbio",
+"Reno"
+],
+"c": 0
+},
+{
+"id": "g_geo47",
+"tema": "geografia",
+"nivel": 3,
+"p": "Qual é o rio que passa por Londres?",
+"a": [
+"Tâmisa",
+"Sena",
+"Tejo",
+"Douro"
+],
+"c": 0
+},
+{
+"id": "g_geo48",
+"tema": "geografia",
+"nivel": 3,
+"p": "O Rio Tejo deságua no oceano em qual cidade?",
+"a": [
+"Lisboa",
+"Porto",
+"Faro",
+"Setúbal"
+],
+"c": 0
+},
+{
+"id": "g_geo49",
+"tema": "geografia",
+"nivel": 3,
+"p": "Qual destas ilhas pertence a Portugal?",
+"a": [
+"Madeira",
+"Canárias",
+"Baleares",
+"Córsega"
+],
+"c": 0
+},
+{
+"id": "g_geo50",
+"tema": "geografia",
+"nivel": 3,
+"p": "Qual destes países NÃO faz fronteira com o Brasil?",
+"a": [
+"Equador",
+"Peru",
+"Bolívia",
+"Colômbia"
+],
+"c": 0
+},
+{
+"id": "g_geo51",
+"tema": "geografia",
+"nivel": 3,
+"p": "Qual é a cidade mais populosa do mundo, contando a região metropolitana?",
+"a": [
+"Tóquio",
+"Nova York",
+"São Paulo",
+"Cidade do México"
+],
+"c": 0
+},
+{
+"id": "g_his39",
+"tema": "historia",
+"nivel": 3,
+"p": "Qual tratado de 1494 dividiu as terras do Novo Mundo entre Portugal e Espanha?",
+"a": [
+"Tordesilhas",
+"Madri",
+"Versalhes",
+"Utrecht"
+],
+"c": 0
+},
+{
+"id": "g_his40",
+"tema": "historia",
+"nivel": 3,
+"p": "Qual rei de Portugal fugiu para o Brasil com a corte, por causa de Napoleão?",
+"a": [
+"Dom João VI",
+"Dom Manuel I",
+"Dom Sebastião",
+"Dom Pedro I"
+],
+"c": 0
+},
+{
+"id": "g_his41",
+"tema": "historia",
+"nivel": 3,
+"p": "Como se chamou o período em que o Brasil foi governado por regentes, entre Pedro I e Pedro II?",
+"a": [
+"Período Regencial",
+"República Velha",
+"Estado Novo",
+"Período Joanino"
+],
+"c": 0
+},
+{
+"id": "g_his42",
+"tema": "historia",
+"nivel": 3,
+"p": "Qual destes foi o primeiro grande ciclo econômico do Brasil colônia?",
+"a": [
+"Pau-brasil",
+"Café",
+"Borracha",
+"Soja"
+],
+"c": 0
+},
+{
+"id": "g_his43",
+"tema": "historia",
+"nivel": 3,
+"p": "Qual cidade foi a capital do Império Romano do Oriente?",
+"a": [
+"Constantinopla",
+"Roma",
+"Atenas",
+"Alexandria"
+],
+"c": 0
+},
+{
+"id": "g_his44",
+"tema": "historia",
+"nivel": 3,
+"p": "Quem foi o primeiro presidente dos Estados Unidos?",
+"a": [
+"George Washington",
+"Abraham Lincoln",
+"Thomas Jefferson",
+"Benjamin Franklin"
+],
+"c": 0
+},
+{
+"id": "g_his45",
+"tema": "historia",
+"nivel": 3,
+"p": "Em que ano Cristóvão Colombo chegou à América?",
+"a": [
+"1492",
+"1500",
+"1488",
+"1510"
+],
+"c": 0
+},
+{
+"id": "g_his46",
+"tema": "historia",
+"nivel": 3,
+"p": "Qual revolução, iniciada em 1789, derrubou a monarquia na França?",
+"a": [
+"Revolução Francesa",
+"Revolução Industrial",
+"Revolução Gloriosa",
+"Revolução dos Cravos"
+],
+"c": 0
+},
+{
+"id": "g_his47",
+"tema": "historia",
+"nivel": 3,
+"p": "Como ficou conhecida a revolução de 1974 em Portugal, que acabou com a ditadura?",
+"a": [
+"Revolução dos Cravos",
+"Revolução das Rosas",
+"Revolução Liberal",
+"Primavera de Lisboa"
+],
+"c": 0
+},
+{
+"id": "g_cie42",
+"tema": "ciencia",
+"nivel": 3,
+"p": "Qual é o elemento químico mais abundante no universo?",
+"a": [
+"Hidrogênio",
+"Oxigênio",
+"Hélio",
+"Carbono"
+],
+"c": 0
+},
+{
+"id": "g_cie43",
+"tema": "ciencia",
+"nivel": 3,
+"p": "Qual planeta do Sistema Solar gira 'deitado', com o eixo quase de lado?",
+"a": [
+"Urano",
+"Netuno",
+"Saturno",
+"Vênus"
+],
+"c": 0
+},
+{
+"id": "g_cie44",
+"tema": "ciencia",
+"nivel": 3,
+"p": "Qual é o planeta mais quente do Sistema Solar?",
+"a": [
+"Vênus",
+"Mercúrio",
+"Marte",
+"Júpiter"
+],
+"c": 0
+},
+{
+"id": "g_cie45",
+"tema": "ciencia",
+"nivel": 3,
+"p": "Que parte do olho dá a cor dos nossos olhos?",
+"a": [
+"Íris",
+"Retina",
+"Córnea",
+"Pupila"
+],
+"c": 0
+},
+{
+"id": "g_cie46",
+"tema": "ciencia",
+"nivel": 3,
+"p": "Quantos cromossomos tem uma célula humana comum?",
+"a": [
+"46",
+"23",
+"48",
+"64"
+],
+"c": 0
+},
+{
+"id": "g_cie47",
+"tema": "ciencia",
+"nivel": 3,
+"p": "Qual cientista propôs a teoria da evolução pela seleção natural?",
+"a": [
+"Charles Darwin",
+"Gregor Mendel",
+"Isaac Newton",
+"Louis Pasteur"
+],
+"c": 0
+},
+{
+"id": "g_cie48",
+"tema": "ciencia",
+"nivel": 3,
+"p": "Qual destes animais NÃO é um mamífero?",
+"a": [
+"Pinguim",
+"Baleia",
+"Morcego",
+"Ornitorrinco"
+],
+"c": 0
+},
+{
+"id": "g_cie49",
+"tema": "ciencia",
+"nivel": 3,
+"p": "Quanto tempo, mais ou menos, a luz do Sol leva para chegar à Terra?",
+"a": [
+"8 minutos",
+"8 segundos",
+"1 hora",
+"1 dia"
+],
+"c": 0
+},
+{
+"id": "g_cie50",
+"tema": "ciencia",
+"nivel": 3,
+"p": "O diamante é feito de qual elemento?",
+"a": [
+"Carbono",
+"Silício",
+"Quartzo",
+"Ferro"
+],
+"c": 0
+},
+{
+"id": "g_cin41",
+"tema": "cinema",
+"nivel": 3,
+"p": "Qual filme brasileiro de 1998 deu à Fernanda Montenegro uma indicação ao Oscar?",
+"a": [
+"Central do Brasil",
+"O Quatrilho",
+"Cidade de Deus",
+"Carlota Joaquina"
+],
+"c": 0
+},
+{
+"id": "g_cin42",
+"tema": "cinema",
+"nivel": 3,
+"p": "Qual ator interpretou o Coringa no filme de 2019 e ganhou o Oscar?",
+"a": [
+"Joaquin Phoenix",
+"Heath Ledger",
+"Jared Leto",
+"Jack Nicholson"
+],
+"c": 0
+},
+{
+"id": "g_cin43",
+"tema": "cinema",
+"nivel": 3,
+"p": "Qual filme de James Cameron é a maior bilheteria da história do cinema?",
+"a": [
+"Avatar",
+"Titanic",
+"Vingadores: Ultimato",
+"Star Wars: O Despertar da Força"
+],
+"c": 0
+},
+{
+"id": "g_cin44",
+"tema": "cinema",
+"nivel": 3,
+"p": "Em 'Matrix', qual pílula o Neo toma para conhecer a verdade?",
+"a": [
+"Vermelha",
+"Azul",
+"Verde",
+"Amarela"
+],
+"c": 0
+},
+{
+"id": "g_cin45",
+"tema": "cinema",
+"nivel": 3,
+"p": "Quem dirigiu 'Pulp Fiction' e 'Bastardos Inglórios'?",
+"a": [
+"Quentin Tarantino",
+"Martin Scorsese",
+"Steven Spielberg",
+"David Fincher"
+],
+"c": 0
+},
+{
+"id": "g_cin46",
+"tema": "cinema",
+"nivel": 3,
+"p": "Qual filme ganhou o Oscar de Melhor Filme em 2020, sendo o primeiro em língua não inglesa?",
+"a": [
+"Parasita",
+"Roma",
+"Coringa",
+"1917"
+],
+"c": 0
+},
+{
+"id": "g_cin47",
+"tema": "cinema",
+"nivel": 3,
+"p": "Qual ator brasileiro fez o vilão Xerxes em '300'?",
+"a": [
+"Rodrigo Santoro",
+"Wagner Moura",
+"Selton Mello",
+"Cauã Reymond"
+],
+"c": 0
+},
+{
+"id": "g_cin48",
+"tema": "cinema",
+"nivel": 3,
+"p": "Em 'O Senhor dos Anéis', qual é o nome do hobbit que carrega o anel?",
+"a": [
+"Frodo",
+"Bilbo",
+"Sam",
+"Pippin"
+],
+"c": 0
+},
+{
+"id": "g_nat36",
+"tema": "natal",
+"nivel": 3,
+"p": "Qual país deu de presente a famosa árvore de Natal de Trafalgar Square, em Londres, todo ano?",
+"a": [
+"Noruega",
+"Suécia",
+"Alemanha",
+"Dinamarca"
+],
+"c": 0
+},
+{
+"id": "g_nat37",
+"tema": "natal",
+"nivel": 3,
+"p": "Em que cidade o Rio de Janeiro já teve a 'maior árvore de Natal flutuante do mundo'?",
+"a": [
+"Na Lagoa Rodrigo de Freitas",
+"Na Baía de Guanabara",
+"Na Barra",
+"Em Copacabana"
+],
+"c": 0
+},
+{
+"id": "g_nat38",
+"tema": "natal",
+"nivel": 3,
+"p": "Qual compositor escreveu o balé 'O Quebra-Nozes', muito apresentado no Natal?",
+"a": [
+"Tchaikovsky",
+"Mozart",
+"Beethoven",
+"Chopin"
+],
+"c": 0
+},
+{
+"id": "g_nat39",
+"tema": "natal",
+"nivel": 3,
+"p": "Qual destas é uma tradição de Ano Novo na Espanha?",
+"a": [
+"Comer 12 uvas nas 12 badaladas",
+"Pular 7 ondas",
+"Usar roupa branca",
+"Quebrar pratos"
+],
+"c": 0
+},
+{
+"id": "g_nat40",
+"tema": "natal",
+"nivel": 3,
+"p": "O panetone surgiu em qual cidade italiana?",
+"a": [
+"Milão",
+"Roma",
+"Nápoles",
+"Veneza"
+],
+"c": 0
+},
+{
+"id": "g_mat42",
+"tema": "matematica",
+"nivel": 3,
+"p": "Se um relógio atrasa 2 minutos por hora, quanto ele atrasa em um dia inteiro?",
+"a": [
+"48 minutos",
+"24 minutos",
+"1 hora",
+"2 horas"
+],
+"c": 0
+},
+{
+"id": "g_mat43",
+"tema": "matematica",
+"nivel": 3,
+"p": "Quantos apertos de mão acontecem se 12 pessoas se cumprimentarem, cada uma com todas as outras uma vez?",
+"a": [
+"66",
+"144",
+"132",
+"78"
+],
+"c": 0
+},
+{
+"id": "g_mat44",
+"tema": "matematica",
+"nivel": 3,
+"p": "Um panetone de 1 kg custa 40 reais. Quanto custa 250 gramas, no mesmo preço?",
+"a": [
+"10 reais",
+"12 reais",
+"8 reais",
+"15 reais"
+],
+"c": 0
+},
+{
+"id": "g_mat45",
+"tema": "matematica",
+"nivel": 3,
+"p": "Qual é o resultado de 2 + 2 x 2?",
+"a": [
+"6",
+"8",
+"4",
+"10"
+],
+"c": 0
+},
+{
+"id": "g_mat46",
+"tema": "matematica",
+"nivel": 3,
+"p": "Um carro faz 12 km por litro. Quantos litros gasta para andar 300 km?",
+"a": [
+"25",
+"30",
+"20",
+"36"
+],
+"c": 0
+},
+{
+"id": "g_mat47",
+"tema": "matematica",
+"nivel": 3,
+"p": "Qual é o próximo número: 3, 6, 12, 24, ...?",
+"a": [
+"48",
+"36",
+"30",
+"42"
+],
+"c": 0
+},
+{
+"id": "g_mat48",
+"tema": "matematica",
+"nivel": 3,
+"p": "Se hoje é sexta-feira, que dia da semana será daqui a 100 dias?",
+"a": [
+"Domingo",
+"Sábado",
+"Segunda-feira",
+"Sexta-feira"
+],
+"c": 0
+},
+{
+"id": "g_mat49",
+"tema": "matematica",
+"nivel": 3,
+"p": "Quantos meses tem 28 dias?",
+"a": [
+"Todos os 12",
+"1",
+"2",
+"Nenhum"
+],
+"c": 0
+},
+{
+"id": "g_com36",
+"tema": "comida",
+"nivel": 3,
+"p": "Qual é a origem da caipirinha, segundo a tradição?",
+"a": [
+"Interior de São Paulo",
+"Bahia",
+"Rio de Janeiro",
+"Minas Gerais"
+],
+"c": 0
+},
+{
+"id": "g_com37",
+"tema": "comida",
+"nivel": 3,
+"p": "O que é o 'arroz de pato', prato típico português?",
+"a": [
+"Arroz no forno com pato desfiado e chouriço",
+"Arroz doce com canela",
+"Risoto de cogumelos",
+"Arroz com feijão e pato frito"
+],
+"c": 0
+},
+{
+"id": "g_com38",
+"tema": "comida",
+"nivel": 3,
+"p": "Qual é o nome do queijo português mais famoso da Serra da Estrela?",
+"a": [
+"Queijo da Serra",
+"Queijo de Azeitão",
+"Queijo Flamengo",
+"Queijo de Nisa"
+],
+"c": 0
+},
+{
+"id": "g_com39",
+"tema": "comida",
+"nivel": 3,
+"p": "Qual é a pimenta mais usada na culinária baiana, em moquecas e acarajé?",
+"a": [
+"Malagueta",
+"Dedo-de-moça",
+"Biquinho",
+"Jalapeño"
+],
+"c": 0
+},
+{
+"id": "g_com40",
+"tema": "comida",
+"nivel": 3,
+"p": "O 'bacalhau à Gomes de Sá' é típico de qual cidade portuguesa?",
+"a": [
+"Porto",
+"Lisboa",
+"Braga",
+"Aveiro"
+],
+"c": 0
+},
+{
+"id": "g_com41",
+"tema": "comida",
+"nivel": 3,
+"p": "Qual país inventou o croissant, apesar da fama francesa?",
+"a": [
+"Áustria",
+"Itália",
+"Bélgica",
+"Suíça"
+],
+"c": 0
+},
+{
+"id": "g_atu29",
+"tema": "atualidades",
+"nivel": 3,
+"p": "Qual seleção, com Haaland, chegou às quartas de final da Copa de 2026, sua melhor campanha?",
+"a": [
+"Noruega",
+"Suécia",
+"Dinamarca",
+"Islândia"
+],
+"c": 0
+},
+{
+"id": "g_atu30",
+"tema": "atualidades",
+"nivel": 3,
+"p": "Qual jogador português marcou em seis Copas do Mundo diferentes, um recorde, em 2026?",
+"a": [
+"Cristiano Ronaldo",
+"Pepe",
+"Bruno Fernandes",
+"Bernardo Silva"
+],
+"c": 0
+},
+{
+"id": "g_atu31",
+"tema": "atualidades",
+"nivel": 3,
+"p": "Qual país menor da história a disputar uma Copa empatou com o Equador por 0 a 0 em 2026?",
+"a": [
+"Curaçao",
+"Cabo Verde",
+"Islândia",
+"Panamá"
+],
+"c": 0
+},
+{
+"id": "g_esp35",
+"tema": "esportes",
+"nivel": 3,
+"p": "Qual brasileira é a maior medalhista olímpica do país, com 6 medalhas até 2024?",
+"a": [
+"Rebeca Andrade",
+"Mayra Aguiar",
+"Martine Grael",
+"Ana Marcela Cunha"
+],
+"c": 0
+},
+{
+"id": "g_esp36",
+"tema": "esportes",
+"nivel": 3,
+"p": "Em qual esporte competiam os campeões olímpicos brasileiros Robert Scheidt e Torben Grael?",
+"a": [
+"Vela",
+"Remo",
+"Canoagem",
+"Natação"
+],
+"c": 0
+},
+{
+"id": "g_esp37",
+"tema": "esportes",
+"nivel": 3,
+"p": "Qual piloto brasileiro foi o primeiro campeão mundial de Fórmula 1 do país?",
+"a": [
+"Emerson Fittipaldi",
+"Nelson Piquet",
+"Ayrton Senna",
+"Rubens Barrichello"
+],
+"c": 0
+},
+{
+"id": "g_esp38",
+"tema": "esportes",
+"nivel": 3,
+"p": "Quantos títulos mundiais de Fórmula 1 o Ayrton Senna conquistou?",
+"a": [
+"3",
+"2",
+"4",
+"5"
+],
+"c": 0
+},
+{
+"id": "g_esp39",
+"tema": "esportes",
+"nivel": 3,
+"p": "Em qual cidade foram as Olimpíadas de 2016?",
+"a": [
+"Rio de Janeiro",
+"Londres",
+"Pequim",
+"Tóquio"
+],
+"c": 0
+},
+{
+"id": "g_esp40",
+"tema": "esportes",
+"nivel": 3,
+"p": "Qual judoca brasileira ganhou ouro em Paris 2024?",
+"a": [
+"Beatriz Souza",
+"Mayra Aguiar",
+"Sarah Menezes",
+"Rafaela Silva"
+],
+"c": 0
 }
 ]
 }

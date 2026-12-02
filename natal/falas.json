@@ -13089,6 +13089,1842 @@
   {
    "id": "m_per_curupira",
    "texto": "A palavra era: Curupira."
+  },
+  {
+   "id": "q_g_fut46",
+   "texto": "O Maracanã foi inaugurado para qual Copa do Mundo, que terminou com o famoso 'Maracanazo'?"
+  },
+  {
+   "id": "q_g_fut46_0",
+   "texto": "1950."
+  },
+  {
+   "id": "q_g_fut46_1",
+   "texto": "1938."
+  },
+  {
+   "id": "q_g_fut46_2",
+   "texto": "1954."
+  },
+  {
+   "id": "q_g_fut46_3",
+   "texto": "1962."
+  },
+  {
+   "id": "q_g_fut47",
+   "texto": "Quem marcou o gol do Uruguai que calou o Maracanã na final de 1950?"
+  },
+  {
+   "id": "q_g_fut47_0",
+   "texto": "Ghiggia."
+  },
+  {
+   "id": "q_g_fut47_1",
+   "texto": "Schiaffino."
+  },
+  {
+   "id": "q_g_fut47_2",
+   "texto": "Obdulio Varela."
+  },
+  {
+   "id": "q_g_fut47_3",
+   "texto": "Míguez."
+  },
+  {
+   "id": "q_g_fut48",
+   "texto": "Qual jogador brasileiro marcou na final da Copa de 1970 depois de uma jogada que passou por quase o time todo?"
+  },
+  {
+   "id": "q_g_fut48_0",
+   "texto": "Carlos Alberto Torres."
+  },
+  {
+   "id": "q_g_fut48_1",
+   "texto": "Jairzinho."
+  },
+  {
+   "id": "q_g_fut48_2",
+   "texto": "Rivellino."
+  },
+  {
+   "id": "q_g_fut48_3",
+   "texto": "Tostão."
+  },
+  {
+   "id": "q_g_fut49",
+   "texto": "Romário fez seu milésimo gol, em 2007, jogando por qual clube?"
+  },
+  {
+   "id": "q_g_fut49_0",
+   "texto": "Vasco."
+  },
+  {
+   "id": "q_g_fut49_1",
+   "texto": "Flamengo."
+  },
+  {
+   "id": "q_g_fut49_2",
+   "texto": "Fluminense."
+  },
+  {
+   "id": "q_g_fut49_3",
+   "texto": "America."
+  },
+  {
+   "id": "q_g_fut50",
+   "texto": "Qual seleção eliminou o Brasil nas quartas de final da Copa de 2022, nos pênaltis?"
+  },
+  {
+   "id": "q_g_fut50_0",
+   "texto": "Croácia."
+  },
+  {
+   "id": "q_g_fut50_1",
+   "texto": "Argentina."
+  },
+  {
+   "id": "q_g_fut50_2",
+   "texto": "França."
+  },
+  {
+   "id": "q_g_fut50_3",
+   "texto": "Holanda."
+  },
+  {
+   "id": "q_g_fut51",
+   "texto": "Qual destes jogadores NUNCA jogou no Vasco?"
+  },
+  {
+   "id": "q_g_fut51_0",
+   "texto": "Zico."
+  },
+  {
+   "id": "q_g_fut51_1",
+   "texto": "Romário."
+  },
+  {
+   "id": "q_g_fut51_2",
+   "texto": "Edmundo."
+  },
+  {
+   "id": "q_g_fut51_3",
+   "texto": "Bebeto."
+  },
+  {
+   "id": "q_g_fut52",
+   "texto": "Qual técnico comandou o Flamengo no título da Libertadores de 2019, contra o River Plate?"
+  },
+  {
+   "id": "q_g_fut52_0",
+   "texto": "Jorge Jesus."
+  },
+  {
+   "id": "q_g_fut52_1",
+   "texto": "Abel Ferreira."
+  },
+  {
+   "id": "q_g_fut52_2",
+   "texto": "Renato Gaúcho."
+  },
+  {
+   "id": "q_g_fut52_3",
+   "texto": "Dorival Júnior."
+  },
+  {
+   "id": "q_g_fut53",
+   "texto": "Qual técnico português ganhou duas Libertadores seguidas com o Palmeiras?"
+  },
+  {
+   "id": "q_g_fut53_0",
+   "texto": "Abel Ferreira."
+  },
+  {
+   "id": "q_g_fut53_1",
+   "texto": "Jorge Jesus."
+  },
+  {
+   "id": "q_g_fut53_2",
+   "texto": "Paulo Sousa."
+  },
+  {
+   "id": "q_g_fut53_3",
+   "texto": "Vítor Pereira."
+  },
+  {
+   "id": "q_g_fut54",
+   "texto": "Em qual país nasceu o atacante Deco, que jogou pela seleção de Portugal?"
+  },
+  {
+   "id": "q_g_fut54_0",
+   "texto": "Brasil."
+  },
+  {
+   "id": "q_g_fut54_1",
+   "texto": "Portugal."
+  },
+  {
+   "id": "q_g_fut54_2",
+   "texto": "Cabo Verde."
+  },
+  {
+   "id": "q_g_fut54_3",
+   "texto": "Angola."
+  },
+  {
+   "id": "q_g_fut55",
+   "texto": "Quantos títulos mundiais de clubes, contando o Mundial de 1981, o Flamengo tem?"
+  },
+  {
+   "id": "q_g_fut55_0",
+   "texto": "1."
+  },
+  {
+   "id": "q_g_fut55_1",
+   "texto": "2."
+  },
+  {
+   "id": "q_g_fut55_2",
+   "texto": "3."
+  },
+  {
+   "id": "q_g_fut55_3",
+   "texto": "0."
+  },
+  {
+   "id": "q_g_tv41",
+   "texto": "Qual novela de Manoel Carlos teve a Helena vivida por Vera Fischer?"
+  },
+  {
+   "id": "q_g_tv41_0",
+   "texto": "Laços de Família."
+  },
+  {
+   "id": "q_g_tv41_1",
+   "texto": "Mulheres Apaixonadas."
+  },
+  {
+   "id": "q_g_tv41_2",
+   "texto": "Páginas da Vida."
+  },
+  {
+   "id": "q_g_tv41_3",
+   "texto": "Viver a Vida."
+  },
+  {
+   "id": "q_g_tv42",
+   "texto": "Em 'Avenida Brasil', a vingativa Nina era interpretada por qual atriz?"
+  },
+  {
+   "id": "q_g_tv42_0",
+   "texto": "Débora Falabella."
+  },
+  {
+   "id": "q_g_tv42_1",
+   "texto": "Adriana Esteves."
+  },
+  {
+   "id": "q_g_tv42_2",
+   "texto": "Carolina Dieckmann."
+  },
+  {
+   "id": "q_g_tv42_3",
+   "texto": "Mariana Ximenes."
+  },
+  {
+   "id": "q_g_tv43",
+   "texto": "Qual novela tinha a abertura com a música 'Pantanal', de Marcus Viana, e foi refeita em 2022?"
+  },
+  {
+   "id": "q_g_tv43_0",
+   "texto": "Pantanal."
+  },
+  {
+   "id": "q_g_tv43_1",
+   "texto": "Renascer."
+  },
+  {
+   "id": "q_g_tv43_2",
+   "texto": "O Rei do Gado."
+  },
+  {
+   "id": "q_g_tv43_3",
+   "texto": "Terra Nostra."
+  },
+  {
+   "id": "q_g_tv44",
+   "texto": "Em 'O Clone', qual era o bordão da personagem Dona Jura?"
+  },
+  {
+   "id": "q_g_tv44_0",
+   "texto": "Não é brinquedo, não!."
+  },
+  {
+   "id": "q_g_tv44_1",
+   "texto": "Cada mergulho é um flash!."
+  },
+  {
+   "id": "q_g_tv44_2",
+   "texto": "Inshallah!."
+  },
+  {
+   "id": "q_g_tv44_3",
+   "texto": "Felomenal!."
+  },
+  {
+   "id": "q_g_tv45",
+   "texto": "Qual destes programas foi apresentado por Fausto Silva antes do Domingão, nos anos 80?"
+  },
+  {
+   "id": "q_g_tv45_0",
+   "texto": "Perdidos na Noite."
+  },
+  {
+   "id": "q_g_tv45_1",
+   "texto": "Cassino do Chacrinha."
+  },
+  {
+   "id": "q_g_tv45_2",
+   "texto": "Viva a Noite."
+  },
+  {
+   "id": "q_g_tv45_3",
+   "texto": "Clube do Bolinha."
+  },
+  {
+   "id": "q_g_tv46",
+   "texto": "Qual personagem de 'A Grande Família' era o genro folgado, vivido por Pedro Cardoso?"
+  },
+  {
+   "id": "q_g_tv46_0",
+   "texto": "Agostinho Carrara."
+  },
+  {
+   "id": "q_g_tv46_1",
+   "texto": "Lineu."
+  },
+  {
+   "id": "q_g_tv46_2",
+   "texto": "Tuco."
+  },
+  {
+   "id": "q_g_tv46_3",
+   "texto": "Beiçola."
+  },
+  {
+   "id": "q_g_tv47",
+   "texto": "Quem interpretava o Professor Raimundo, que dizia 'E o salário, ó!'?"
+  },
+  {
+   "id": "q_g_tv47_0",
+   "texto": "Chico Anysio."
+  },
+  {
+   "id": "q_g_tv47_1",
+   "texto": "Jô Soares."
+  },
+  {
+   "id": "q_g_tv47_2",
+   "texto": "Renato Aragão."
+  },
+  {
+   "id": "q_g_tv47_3",
+   "texto": "Tom Cavalcante."
+  },
+  {
+   "id": "q_g_mus40",
+   "texto": "Qual cantor gravou 'Detalhes', com o verso 'Não adianta nem tentar me esquecer'?"
+  },
+  {
+   "id": "q_g_mus40_0",
+   "texto": "Roberto Carlos."
+  },
+  {
+   "id": "q_g_mus40_1",
+   "texto": "Erasmo Carlos."
+  },
+  {
+   "id": "q_g_mus40_2",
+   "texto": "Fábio Jr."
+  },
+  {
+   "id": "q_g_mus40_3",
+   "texto": "Nelson Gonçalves."
+  },
+  {
+   "id": "q_g_mus41",
+   "texto": "Qual cantora gravou 'Como Nossos Pais', composta por Belchior?"
+  },
+  {
+   "id": "q_g_mus41_0",
+   "texto": "Elis Regina."
+  },
+  {
+   "id": "q_g_mus41_1",
+   "texto": "Gal Costa."
+  },
+  {
+   "id": "q_g_mus41_2",
+   "texto": "Maria Bethânia."
+  },
+  {
+   "id": "q_g_mus41_3",
+   "texto": "Simone."
+  },
+  {
+   "id": "q_g_mus42",
+   "texto": "'Garota de Ipanema' foi composta em homenagem a uma moça que passava em qual rua?"
+  },
+  {
+   "id": "q_g_mus42_0",
+   "texto": "Rua Montenegro, hoje Vinicius de Moraes."
+  },
+  {
+   "id": "q_g_mus42_1",
+   "texto": "Rua Visconde de Pirajá."
+  },
+  {
+   "id": "q_g_mus42_2",
+   "texto": "Avenida Atlântica."
+  },
+  {
+   "id": "q_g_mus42_3",
+   "texto": "Rua Farme de Amoedo."
+  },
+  {
+   "id": "q_g_mus43",
+   "texto": "Qual destes músicos baianos fundou o Tropicalismo ao lado de Caetano Veloso?"
+  },
+  {
+   "id": "q_g_mus43_0",
+   "texto": "Gilberto Gil."
+  },
+  {
+   "id": "q_g_mus43_1",
+   "texto": "Dorival Caymmi."
+  },
+  {
+   "id": "q_g_mus43_2",
+   "texto": "João Gilberto."
+  },
+  {
+   "id": "q_g_mus43_3",
+   "texto": "Moraes Moreira."
+  },
+  {
+   "id": "q_g_mus44",
+   "texto": "Qual banda de rock brasileira gravou 'Mulher de Fases'?"
+  },
+  {
+   "id": "q_g_mus44_0",
+   "texto": "Raimundos."
+  },
+  {
+   "id": "q_g_mus44_1",
+   "texto": "Titãs."
+  },
+  {
+   "id": "q_g_mus44_2",
+   "texto": "Skank."
+  },
+  {
+   "id": "q_g_mus44_3",
+   "texto": "Jota Quest."
+  },
+  {
+   "id": "q_g_mus45",
+   "texto": "Qual música dos Beatles tem o nome de uma rua de Liverpool com um 'campo de morangos'?"
+  },
+  {
+   "id": "q_g_mus45_0",
+   "texto": "Strawberry Fields Forever."
+  },
+  {
+   "id": "q_g_mus45_1",
+   "texto": "Penny Lane."
+  },
+  {
+   "id": "q_g_mus45_2",
+   "texto": "Abbey Road."
+  },
+  {
+   "id": "q_g_mus45_3",
+   "texto": "Yellow Submarine."
+  },
+  {
+   "id": "q_g_mus46",
+   "texto": "Qual cantor gravou 'Brasil', com o verso 'Brasil, mostra tua cara'?"
+  },
+  {
+   "id": "q_g_mus46_0",
+   "texto": "Cazuza."
+  },
+  {
+   "id": "q_g_mus46_1",
+   "texto": "Renato Russo."
+  },
+  {
+   "id": "q_g_mus46_2",
+   "texto": "Lobão."
+  },
+  {
+   "id": "q_g_mus46_3",
+   "texto": "Ney Matogrosso."
+  },
+  {
+   "id": "q_g_mus47",
+   "texto": "Qual destes NÃO é integrante dos Titãs na formação clássica?"
+  },
+  {
+   "id": "q_g_mus47_0",
+   "texto": "Herbert Vianna."
+  },
+  {
+   "id": "q_g_mus47_1",
+   "texto": "Arnaldo Antunes."
+  },
+  {
+   "id": "q_g_mus47_2",
+   "texto": "Branco Mello."
+  },
+  {
+   "id": "q_g_mus47_3",
+   "texto": "Paulo Miklos."
+  },
+  {
+   "id": "q_g_geo42",
+   "texto": "Qual destes países é atravessado pela Linha do Equador?"
+  },
+  {
+   "id": "q_g_geo42_0",
+   "texto": "Brasil."
+  },
+  {
+   "id": "q_g_geo42_1",
+   "texto": "Argentina."
+  },
+  {
+   "id": "q_g_geo42_2",
+   "texto": "México."
+  },
+  {
+   "id": "q_g_geo42_3",
+   "texto": "Chile."
+  },
+  {
+   "id": "q_g_geo43",
+   "texto": "Qual é o único estado brasileiro que faz fronteira com apenas um outro estado?"
+  },
+  {
+   "id": "q_g_geo43_0",
+   "texto": "Rio Grande do Sul."
+  },
+  {
+   "id": "q_g_geo43_1",
+   "texto": "Acre."
+  },
+  {
+   "id": "q_g_geo43_2",
+   "texto": "Roraima."
+  },
+  {
+   "id": "q_g_geo43_3",
+   "texto": "Amapá."
+  },
+  {
+   "id": "q_g_geo44",
+   "texto": "Qual é o nome do estreito que separa a Europa da África?"
+  },
+  {
+   "id": "q_g_geo44_0",
+   "texto": "Gibraltar."
+  },
+  {
+   "id": "q_g_geo44_1",
+   "texto": "Bósforo."
+  },
+  {
+   "id": "q_g_geo44_2",
+   "texto": "Magalhães."
+  },
+  {
+   "id": "q_g_geo44_3",
+   "texto": "Ormuz."
+  },
+  {
+   "id": "q_g_geo45",
+   "texto": "Em qual país fica a cidade de Marrakech?"
+  },
+  {
+   "id": "q_g_geo45_0",
+   "texto": "Marrocos."
+  },
+  {
+   "id": "q_g_geo45_1",
+   "texto": "Tunísia."
+  },
+  {
+   "id": "q_g_geo45_2",
+   "texto": "Egito."
+  },
+  {
+   "id": "q_g_geo45_3",
+   "texto": "Argélia."
+  },
+  {
+   "id": "q_g_geo46",
+   "texto": "Qual é o rio que passa por Paris?"
+  },
+  {
+   "id": "q_g_geo46_0",
+   "texto": "Sena."
+  },
+  {
+   "id": "q_g_geo46_1",
+   "texto": "Tâmisa."
+  },
+  {
+   "id": "q_g_geo46_2",
+   "texto": "Danúbio."
+  },
+  {
+   "id": "q_g_geo46_3",
+   "texto": "Reno."
+  },
+  {
+   "id": "q_g_geo47",
+   "texto": "Qual é o rio que passa por Londres?"
+  },
+  {
+   "id": "q_g_geo47_0",
+   "texto": "Tâmisa."
+  },
+  {
+   "id": "q_g_geo47_1",
+   "texto": "Sena."
+  },
+  {
+   "id": "q_g_geo47_2",
+   "texto": "Tejo."
+  },
+  {
+   "id": "q_g_geo47_3",
+   "texto": "Douro."
+  },
+  {
+   "id": "q_g_geo48",
+   "texto": "O Rio Tejo deságua no oceano em qual cidade?"
+  },
+  {
+   "id": "q_g_geo48_0",
+   "texto": "Lisboa."
+  },
+  {
+   "id": "q_g_geo48_1",
+   "texto": "Porto."
+  },
+  {
+   "id": "q_g_geo48_2",
+   "texto": "Faro."
+  },
+  {
+   "id": "q_g_geo48_3",
+   "texto": "Setúbal."
+  },
+  {
+   "id": "q_g_geo49",
+   "texto": "Qual destas ilhas pertence a Portugal?"
+  },
+  {
+   "id": "q_g_geo49_0",
+   "texto": "Madeira."
+  },
+  {
+   "id": "q_g_geo49_1",
+   "texto": "Canárias."
+  },
+  {
+   "id": "q_g_geo49_2",
+   "texto": "Baleares."
+  },
+  {
+   "id": "q_g_geo49_3",
+   "texto": "Córsega."
+  },
+  {
+   "id": "q_g_geo50",
+   "texto": "Qual destes países NÃO faz fronteira com o Brasil?"
+  },
+  {
+   "id": "q_g_geo50_0",
+   "texto": "Equador."
+  },
+  {
+   "id": "q_g_geo50_1",
+   "texto": "Peru."
+  },
+  {
+   "id": "q_g_geo50_2",
+   "texto": "Bolívia."
+  },
+  {
+   "id": "q_g_geo50_3",
+   "texto": "Colômbia."
+  },
+  {
+   "id": "q_g_geo51",
+   "texto": "Qual é a cidade mais populosa do mundo, contando a região metropolitana?"
+  },
+  {
+   "id": "q_g_geo51_0",
+   "texto": "Tóquio."
+  },
+  {
+   "id": "q_g_geo51_1",
+   "texto": "Nova York."
+  },
+  {
+   "id": "q_g_geo51_2",
+   "texto": "São Paulo."
+  },
+  {
+   "id": "q_g_geo51_3",
+   "texto": "Cidade do México."
+  },
+  {
+   "id": "q_g_his39",
+   "texto": "Qual tratado de 1494 dividiu as terras do Novo Mundo entre Portugal e Espanha?"
+  },
+  {
+   "id": "q_g_his39_0",
+   "texto": "Tordesilhas."
+  },
+  {
+   "id": "q_g_his39_1",
+   "texto": "Madri."
+  },
+  {
+   "id": "q_g_his39_2",
+   "texto": "Versalhes."
+  },
+  {
+   "id": "q_g_his39_3",
+   "texto": "Utrecht."
+  },
+  {
+   "id": "q_g_his40",
+   "texto": "Qual rei de Portugal fugiu para o Brasil com a corte, por causa de Napoleão?"
+  },
+  {
+   "id": "q_g_his40_0",
+   "texto": "Dom João VI."
+  },
+  {
+   "id": "q_g_his40_1",
+   "texto": "Dom Manuel I."
+  },
+  {
+   "id": "q_g_his40_2",
+   "texto": "Dom Sebastião."
+  },
+  {
+   "id": "q_g_his40_3",
+   "texto": "Dom Pedro I."
+  },
+  {
+   "id": "q_g_his41",
+   "texto": "Como se chamou o período em que o Brasil foi governado por regentes, entre Pedro I e Pedro II?"
+  },
+  {
+   "id": "q_g_his41_0",
+   "texto": "Período Regencial."
+  },
+  {
+   "id": "q_g_his41_1",
+   "texto": "República Velha."
+  },
+  {
+   "id": "q_g_his41_2",
+   "texto": "Estado Novo."
+  },
+  {
+   "id": "q_g_his41_3",
+   "texto": "Período Joanino."
+  },
+  {
+   "id": "q_g_his42",
+   "texto": "Qual destes foi o primeiro grande ciclo econômico do Brasil colônia?"
+  },
+  {
+   "id": "q_g_his42_0",
+   "texto": "Pau-brasil."
+  },
+  {
+   "id": "q_g_his42_1",
+   "texto": "Café."
+  },
+  {
+   "id": "q_g_his42_2",
+   "texto": "Borracha."
+  },
+  {
+   "id": "q_g_his42_3",
+   "texto": "Soja."
+  },
+  {
+   "id": "q_g_his43",
+   "texto": "Qual cidade foi a capital do Império Romano do Oriente?"
+  },
+  {
+   "id": "q_g_his43_0",
+   "texto": "Constantinopla."
+  },
+  {
+   "id": "q_g_his43_1",
+   "texto": "Roma."
+  },
+  {
+   "id": "q_g_his43_2",
+   "texto": "Atenas."
+  },
+  {
+   "id": "q_g_his43_3",
+   "texto": "Alexandria."
+  },
+  {
+   "id": "q_g_his44",
+   "texto": "Quem foi o primeiro presidente dos Estados Unidos?"
+  },
+  {
+   "id": "q_g_his44_0",
+   "texto": "George Washington."
+  },
+  {
+   "id": "q_g_his44_1",
+   "texto": "Abraham Lincoln."
+  },
+  {
+   "id": "q_g_his44_2",
+   "texto": "Thomas Jefferson."
+  },
+  {
+   "id": "q_g_his44_3",
+   "texto": "Benjamin Franklin."
+  },
+  {
+   "id": "q_g_his45",
+   "texto": "Em que ano Cristóvão Colombo chegou à América?"
+  },
+  {
+   "id": "q_g_his45_0",
+   "texto": "1492."
+  },
+  {
+   "id": "q_g_his45_1",
+   "texto": "1500."
+  },
+  {
+   "id": "q_g_his45_2",
+   "texto": "1488."
+  },
+  {
+   "id": "q_g_his45_3",
+   "texto": "1510."
+  },
+  {
+   "id": "q_g_his46",
+   "texto": "Qual revolução, iniciada em 1789, derrubou a monarquia na França?"
+  },
+  {
+   "id": "q_g_his46_0",
+   "texto": "Revolução Francesa."
+  },
+  {
+   "id": "q_g_his46_1",
+   "texto": "Revolução Industrial."
+  },
+  {
+   "id": "q_g_his46_2",
+   "texto": "Revolução Gloriosa."
+  },
+  {
+   "id": "q_g_his46_3",
+   "texto": "Revolução dos Cravos."
+  },
+  {
+   "id": "q_g_his47",
+   "texto": "Como ficou conhecida a revolução de 1974 em Portugal, que acabou com a ditadura?"
+  },
+  {
+   "id": "q_g_his47_0",
+   "texto": "Revolução dos Cravos."
+  },
+  {
+   "id": "q_g_his47_1",
+   "texto": "Revolução das Rosas."
+  },
+  {
+   "id": "q_g_his47_2",
+   "texto": "Revolução Liberal."
+  },
+  {
+   "id": "q_g_his47_3",
+   "texto": "Primavera de Lisboa."
+  },
+  {
+   "id": "q_g_cie42",
+   "texto": "Qual é o elemento químico mais abundante no universo?"
+  },
+  {
+   "id": "q_g_cie42_0",
+   "texto": "Hidrogênio."
+  },
+  {
+   "id": "q_g_cie42_1",
+   "texto": "Oxigênio."
+  },
+  {
+   "id": "q_g_cie42_2",
+   "texto": "Hélio."
+  },
+  {
+   "id": "q_g_cie42_3",
+   "texto": "Carbono."
+  },
+  {
+   "id": "q_g_cie43",
+   "texto": "Qual planeta do Sistema Solar gira 'deitado', com o eixo quase de lado?"
+  },
+  {
+   "id": "q_g_cie43_0",
+   "texto": "Urano."
+  },
+  {
+   "id": "q_g_cie43_1",
+   "texto": "Netuno."
+  },
+  {
+   "id": "q_g_cie43_2",
+   "texto": "Saturno."
+  },
+  {
+   "id": "q_g_cie43_3",
+   "texto": "Vênus."
+  },
+  {
+   "id": "q_g_cie44",
+   "texto": "Qual é o planeta mais quente do Sistema Solar?"
+  },
+  {
+   "id": "q_g_cie44_0",
+   "texto": "Vênus."
+  },
+  {
+   "id": "q_g_cie44_1",
+   "texto": "Mercúrio."
+  },
+  {
+   "id": "q_g_cie44_2",
+   "texto": "Marte."
+  },
+  {
+   "id": "q_g_cie44_3",
+   "texto": "Júpiter."
+  },
+  {
+   "id": "q_g_cie45",
+   "texto": "Que parte do olho dá a cor dos nossos olhos?"
+  },
+  {
+   "id": "q_g_cie45_0",
+   "texto": "Íris."
+  },
+  {
+   "id": "q_g_cie45_1",
+   "texto": "Retina."
+  },
+  {
+   "id": "q_g_cie45_2",
+   "texto": "Córnea."
+  },
+  {
+   "id": "q_g_cie45_3",
+   "texto": "Pupila."
+  },
+  {
+   "id": "q_g_cie46",
+   "texto": "Quantos cromossomos tem uma célula humana comum?"
+  },
+  {
+   "id": "q_g_cie46_0",
+   "texto": "46."
+  },
+  {
+   "id": "q_g_cie46_1",
+   "texto": "23."
+  },
+  {
+   "id": "q_g_cie46_2",
+   "texto": "48."
+  },
+  {
+   "id": "q_g_cie46_3",
+   "texto": "64."
+  },
+  {
+   "id": "q_g_cie47",
+   "texto": "Qual cientista propôs a teoria da evolução pela seleção natural?"
+  },
+  {
+   "id": "q_g_cie47_0",
+   "texto": "Charles Darwin."
+  },
+  {
+   "id": "q_g_cie47_1",
+   "texto": "Gregor Mendel."
+  },
+  {
+   "id": "q_g_cie47_2",
+   "texto": "Isaac Newton."
+  },
+  {
+   "id": "q_g_cie47_3",
+   "texto": "Louis Pasteur."
+  },
+  {
+   "id": "q_g_cie48",
+   "texto": "Qual destes animais NÃO é um mamífero?"
+  },
+  {
+   "id": "q_g_cie48_0",
+   "texto": "Pinguim."
+  },
+  {
+   "id": "q_g_cie48_1",
+   "texto": "Baleia."
+  },
+  {
+   "id": "q_g_cie48_2",
+   "texto": "Morcego."
+  },
+  {
+   "id": "q_g_cie48_3",
+   "texto": "Ornitorrinco."
+  },
+  {
+   "id": "q_g_cie49",
+   "texto": "Quanto tempo, mais ou menos, a luz do Sol leva para chegar à Terra?"
+  },
+  {
+   "id": "q_g_cie49_0",
+   "texto": "8 minutos."
+  },
+  {
+   "id": "q_g_cie49_1",
+   "texto": "8 segundos."
+  },
+  {
+   "id": "q_g_cie49_2",
+   "texto": "1 hora."
+  },
+  {
+   "id": "q_g_cie49_3",
+   "texto": "1 dia."
+  },
+  {
+   "id": "q_g_cie50",
+   "texto": "O diamante é feito de qual elemento?"
+  },
+  {
+   "id": "q_g_cie50_0",
+   "texto": "Carbono."
+  },
+  {
+   "id": "q_g_cie50_1",
+   "texto": "Silício."
+  },
+  {
+   "id": "q_g_cie50_2",
+   "texto": "Quartzo."
+  },
+  {
+   "id": "q_g_cie50_3",
+   "texto": "Ferro."
+  },
+  {
+   "id": "q_g_cin41",
+   "texto": "Qual filme brasileiro de 1998 deu à Fernanda Montenegro uma indicação ao Oscar?"
+  },
+  {
+   "id": "q_g_cin41_0",
+   "texto": "Central do Brasil."
+  },
+  {
+   "id": "q_g_cin41_1",
+   "texto": "O Quatrilho."
+  },
+  {
+   "id": "q_g_cin41_2",
+   "texto": "Cidade de Deus."
+  },
+  {
+   "id": "q_g_cin41_3",
+   "texto": "Carlota Joaquina."
+  },
+  {
+   "id": "q_g_cin42",
+   "texto": "Qual ator interpretou o Coringa no filme de 2019 e ganhou o Oscar?"
+  },
+  {
+   "id": "q_g_cin42_0",
+   "texto": "Joaquin Phoenix."
+  },
+  {
+   "id": "q_g_cin42_1",
+   "texto": "Heath Ledger."
+  },
+  {
+   "id": "q_g_cin42_2",
+   "texto": "Jared Leto."
+  },
+  {
+   "id": "q_g_cin42_3",
+   "texto": "Jack Nicholson."
+  },
+  {
+   "id": "q_g_cin43",
+   "texto": "Qual filme de James Cameron é a maior bilheteria da história do cinema?"
+  },
+  {
+   "id": "q_g_cin43_0",
+   "texto": "Avatar."
+  },
+  {
+   "id": "q_g_cin43_1",
+   "texto": "Titanic."
+  },
+  {
+   "id": "q_g_cin43_2",
+   "texto": "Vingadores: Ultimato."
+  },
+  {
+   "id": "q_g_cin43_3",
+   "texto": "Star Wars: O Despertar da Força."
+  },
+  {
+   "id": "q_g_cin44",
+   "texto": "Em 'Matrix', qual pílula o Neo toma para conhecer a verdade?"
+  },
+  {
+   "id": "q_g_cin44_0",
+   "texto": "Vermelha."
+  },
+  {
+   "id": "q_g_cin44_1",
+   "texto": "Azul."
+  },
+  {
+   "id": "q_g_cin44_2",
+   "texto": "Verde."
+  },
+  {
+   "id": "q_g_cin44_3",
+   "texto": "Amarela."
+  },
+  {
+   "id": "q_g_cin45",
+   "texto": "Quem dirigiu 'Pulp Fiction' e 'Bastardos Inglórios'?"
+  },
+  {
+   "id": "q_g_cin45_0",
+   "texto": "Quentin Tarantino."
+  },
+  {
+   "id": "q_g_cin45_1",
+   "texto": "Martin Scorsese."
+  },
+  {
+   "id": "q_g_cin45_2",
+   "texto": "Steven Spielberg."
+  },
+  {
+   "id": "q_g_cin45_3",
+   "texto": "David Fincher."
+  },
+  {
+   "id": "q_g_cin46",
+   "texto": "Qual filme ganhou o Oscar de Melhor Filme em 2020, sendo o primeiro em língua não inglesa?"
+  },
+  {
+   "id": "q_g_cin46_0",
+   "texto": "Parasita."
+  },
+  {
+   "id": "q_g_cin46_1",
+   "texto": "Roma."
+  },
+  {
+   "id": "q_g_cin46_2",
+   "texto": "Coringa."
+  },
+  {
+   "id": "q_g_cin46_3",
+   "texto": "1917."
+  },
+  {
+   "id": "q_g_cin47",
+   "texto": "Qual ator brasileiro fez o vilão Xerxes em '300'?"
+  },
+  {
+   "id": "q_g_cin47_0",
+   "texto": "Rodrigo Santoro."
+  },
+  {
+   "id": "q_g_cin47_1",
+   "texto": "Wagner Moura."
+  },
+  {
+   "id": "q_g_cin47_2",
+   "texto": "Selton Mello."
+  },
+  {
+   "id": "q_g_cin47_3",
+   "texto": "Cauã Reymond."
+  },
+  {
+   "id": "q_g_cin48",
+   "texto": "Em 'O Senhor dos Anéis', qual é o nome do hobbit que carrega o anel?"
+  },
+  {
+   "id": "q_g_cin48_0",
+   "texto": "Frodo."
+  },
+  {
+   "id": "q_g_cin48_1",
+   "texto": "Bilbo."
+  },
+  {
+   "id": "q_g_cin48_2",
+   "texto": "Sam."
+  },
+  {
+   "id": "q_g_cin48_3",
+   "texto": "Pippin."
+  },
+  {
+   "id": "q_g_nat36",
+   "texto": "Qual país deu de presente a famosa árvore de Natal de Trafalgar Square, em Londres, todo ano?"
+  },
+  {
+   "id": "q_g_nat36_0",
+   "texto": "Noruega."
+  },
+  {
+   "id": "q_g_nat36_1",
+   "texto": "Suécia."
+  },
+  {
+   "id": "q_g_nat36_2",
+   "texto": "Alemanha."
+  },
+  {
+   "id": "q_g_nat36_3",
+   "texto": "Dinamarca."
+  },
+  {
+   "id": "q_g_nat37",
+   "texto": "Em que cidade o Rio de Janeiro já teve a 'maior árvore de Natal flutuante do mundo'?"
+  },
+  {
+   "id": "q_g_nat37_0",
+   "texto": "Na Lagoa Rodrigo de Freitas."
+  },
+  {
+   "id": "q_g_nat37_1",
+   "texto": "Na Baía de Guanabara."
+  },
+  {
+   "id": "q_g_nat37_2",
+   "texto": "Na Barra."
+  },
+  {
+   "id": "q_g_nat37_3",
+   "texto": "Em Copacabana."
+  },
+  {
+   "id": "q_g_nat38",
+   "texto": "Qual compositor escreveu o balé 'O Quebra-Nozes', muito apresentado no Natal?"
+  },
+  {
+   "id": "q_g_nat38_0",
+   "texto": "Tchaikovsky."
+  },
+  {
+   "id": "q_g_nat38_1",
+   "texto": "Mozart."
+  },
+  {
+   "id": "q_g_nat38_2",
+   "texto": "Beethoven."
+  },
+  {
+   "id": "q_g_nat38_3",
+   "texto": "Chopin."
+  },
+  {
+   "id": "q_g_nat39",
+   "texto": "Qual destas é uma tradição de Ano Novo na Espanha?"
+  },
+  {
+   "id": "q_g_nat39_0",
+   "texto": "Comer 12 uvas nas 12 badaladas."
+  },
+  {
+   "id": "q_g_nat39_1",
+   "texto": "Pular 7 ondas."
+  },
+  {
+   "id": "q_g_nat39_2",
+   "texto": "Usar roupa branca."
+  },
+  {
+   "id": "q_g_nat39_3",
+   "texto": "Quebrar pratos."
+  },
+  {
+   "id": "q_g_nat40",
+   "texto": "O panetone surgiu em qual cidade italiana?"
+  },
+  {
+   "id": "q_g_nat40_0",
+   "texto": "Milão."
+  },
+  {
+   "id": "q_g_nat40_1",
+   "texto": "Roma."
+  },
+  {
+   "id": "q_g_nat40_2",
+   "texto": "Nápoles."
+  },
+  {
+   "id": "q_g_nat40_3",
+   "texto": "Veneza."
+  },
+  {
+   "id": "q_g_mat42",
+   "texto": "Se um relógio atrasa 2 minutos por hora, quanto ele atrasa em um dia inteiro?"
+  },
+  {
+   "id": "q_g_mat42_0",
+   "texto": "48 minutos."
+  },
+  {
+   "id": "q_g_mat42_1",
+   "texto": "24 minutos."
+  },
+  {
+   "id": "q_g_mat42_2",
+   "texto": "1 hora."
+  },
+  {
+   "id": "q_g_mat42_3",
+   "texto": "2 horas."
+  },
+  {
+   "id": "q_g_mat43",
+   "texto": "Quantos apertos de mão acontecem se 12 pessoas se cumprimentarem, cada uma com todas as outras uma vez?"
+  },
+  {
+   "id": "q_g_mat43_0",
+   "texto": "66."
+  },
+  {
+   "id": "q_g_mat43_1",
+   "texto": "144."
+  },
+  {
+   "id": "q_g_mat43_2",
+   "texto": "132."
+  },
+  {
+   "id": "q_g_mat43_3",
+   "texto": "78."
+  },
+  {
+   "id": "q_g_mat44",
+   "texto": "Um panetone de 1 kg custa 40 reais. Quanto custa 250 gramas, no mesmo preço?"
+  },
+  {
+   "id": "q_g_mat44_0",
+   "texto": "10 reais."
+  },
+  {
+   "id": "q_g_mat44_1",
+   "texto": "12 reais."
+  },
+  {
+   "id": "q_g_mat44_2",
+   "texto": "8 reais."
+  },
+  {
+   "id": "q_g_mat44_3",
+   "texto": "15 reais."
+  },
+  {
+   "id": "q_g_mat45",
+   "texto": "Qual é o resultado de 2 + 2 x 2?"
+  },
+  {
+   "id": "q_g_mat45_0",
+   "texto": "6."
+  },
+  {
+   "id": "q_g_mat45_1",
+   "texto": "8."
+  },
+  {
+   "id": "q_g_mat45_2",
+   "texto": "4."
+  },
+  {
+   "id": "q_g_mat45_3",
+   "texto": "10."
+  },
+  {
+   "id": "q_g_mat46",
+   "texto": "Um carro faz 12 km por litro. Quantos litros gasta para andar 300 km?"
+  },
+  {
+   "id": "q_g_mat46_0",
+   "texto": "25."
+  },
+  {
+   "id": "q_g_mat46_1",
+   "texto": "30."
+  },
+  {
+   "id": "q_g_mat46_2",
+   "texto": "20."
+  },
+  {
+   "id": "q_g_mat46_3",
+   "texto": "36."
+  },
+  {
+   "id": "q_g_mat47",
+   "texto": "Qual é o próximo número: 3, 6, 12, 24, ...?"
+  },
+  {
+   "id": "q_g_mat47_0",
+   "texto": "48."
+  },
+  {
+   "id": "q_g_mat47_1",
+   "texto": "36."
+  },
+  {
+   "id": "q_g_mat47_2",
+   "texto": "30."
+  },
+  {
+   "id": "q_g_mat47_3",
+   "texto": "42."
+  },
+  {
+   "id": "q_g_mat48",
+   "texto": "Se hoje é sexta-feira, que dia da semana será daqui a 100 dias?"
+  },
+  {
+   "id": "q_g_mat48_0",
+   "texto": "Domingo."
+  },
+  {
+   "id": "q_g_mat48_1",
+   "texto": "Sábado."
+  },
+  {
+   "id": "q_g_mat48_2",
+   "texto": "Segunda-feira."
+  },
+  {
+   "id": "q_g_mat48_3",
+   "texto": "Sexta-feira."
+  },
+  {
+   "id": "q_g_mat49",
+   "texto": "Quantos meses tem 28 dias?"
+  },
+  {
+   "id": "q_g_mat49_0",
+   "texto": "Todos os 12."
+  },
+  {
+   "id": "q_g_mat49_1",
+   "texto": "1."
+  },
+  {
+   "id": "q_g_mat49_2",
+   "texto": "2."
+  },
+  {
+   "id": "q_g_mat49_3",
+   "texto": "Nenhum."
+  },
+  {
+   "id": "q_g_com36",
+   "texto": "Qual é a origem da caipirinha, segundo a tradição?"
+  },
+  {
+   "id": "q_g_com36_0",
+   "texto": "Interior de São Paulo."
+  },
+  {
+   "id": "q_g_com36_1",
+   "texto": "Bahia."
+  },
+  {
+   "id": "q_g_com36_2",
+   "texto": "Rio de Janeiro."
+  },
+  {
+   "id": "q_g_com36_3",
+   "texto": "Minas Gerais."
+  },
+  {
+   "id": "q_g_com37",
+   "texto": "O que é o 'arroz de pato', prato típico português?"
+  },
+  {
+   "id": "q_g_com37_0",
+   "texto": "Arroz no forno com pato desfiado e chouriço."
+  },
+  {
+   "id": "q_g_com37_1",
+   "texto": "Arroz doce com canela."
+  },
+  {
+   "id": "q_g_com37_2",
+   "texto": "Risoto de cogumelos."
+  },
+  {
+   "id": "q_g_com37_3",
+   "texto": "Arroz com feijão e pato frito."
+  },
+  {
+   "id": "q_g_com38",
+   "texto": "Qual é o nome do queijo português mais famoso da Serra da Estrela?"
+  },
+  {
+   "id": "q_g_com38_0",
+   "texto": "Queijo da Serra."
+  },
+  {
+   "id": "q_g_com38_1",
+   "texto": "Queijo de Azeitão."
+  },
+  {
+   "id": "q_g_com38_2",
+   "texto": "Queijo Flamengo."
+  },
+  {
+   "id": "q_g_com38_3",
+   "texto": "Queijo de Nisa."
+  },
+  {
+   "id": "q_g_com39",
+   "texto": "Qual é a pimenta mais usada na culinária baiana, em moquecas e acarajé?"
+  },
+  {
+   "id": "q_g_com39_0",
+   "texto": "Malagueta."
+  },
+  {
+   "id": "q_g_com39_1",
+   "texto": "Dedo-de-moça."
+  },
+  {
+   "id": "q_g_com39_2",
+   "texto": "Biquinho."
+  },
+  {
+   "id": "q_g_com39_3",
+   "texto": "Jalapeño."
+  },
+  {
+   "id": "q_g_com40",
+   "texto": "O 'bacalhau à Gomes de Sá' é típico de qual cidade portuguesa?"
+  },
+  {
+   "id": "q_g_com40_0",
+   "texto": "Porto."
+  },
+  {
+   "id": "q_g_com40_1",
+   "texto": "Lisboa."
+  },
+  {
+   "id": "q_g_com40_2",
+   "texto": "Braga."
+  },
+  {
+   "id": "q_g_com40_3",
+   "texto": "Aveiro."
+  },
+  {
+   "id": "q_g_com41",
+   "texto": "Qual país inventou o croissant, apesar da fama francesa?"
+  },
+  {
+   "id": "q_g_com41_0",
+   "texto": "Áustria."
+  },
+  {
+   "id": "q_g_com41_1",
+   "texto": "Itália."
+  },
+  {
+   "id": "q_g_com41_2",
+   "texto": "Bélgica."
+  },
+  {
+   "id": "q_g_com41_3",
+   "texto": "Suíça."
+  },
+  {
+   "id": "q_g_atu29",
+   "texto": "Qual seleção, com Haaland, chegou às quartas de final da Copa de 2026, sua melhor campanha?"
+  },
+  {
+   "id": "q_g_atu29_0",
+   "texto": "Noruega."
+  },
+  {
+   "id": "q_g_atu29_1",
+   "texto": "Suécia."
+  },
+  {
+   "id": "q_g_atu29_2",
+   "texto": "Dinamarca."
+  },
+  {
+   "id": "q_g_atu29_3",
+   "texto": "Islândia."
+  },
+  {
+   "id": "q_g_atu30",
+   "texto": "Qual jogador português marcou em seis Copas do Mundo diferentes, um recorde, em 2026?"
+  },
+  {
+   "id": "q_g_atu30_0",
+   "texto": "Cristiano Ronaldo."
+  },
+  {
+   "id": "q_g_atu30_1",
+   "texto": "Pepe."
+  },
+  {
+   "id": "q_g_atu30_2",
+   "texto": "Bruno Fernandes."
+  },
+  {
+   "id": "q_g_atu30_3",
+   "texto": "Bernardo Silva."
+  },
+  {
+   "id": "q_g_atu31",
+   "texto": "Qual país menor da história a disputar uma Copa empatou com o Equador por 0 a 0 em 2026?"
+  },
+  {
+   "id": "q_g_atu31_0",
+   "texto": "Curaçao."
+  },
+  {
+   "id": "q_g_atu31_1",
+   "texto": "Cabo Verde."
+  },
+  {
+   "id": "q_g_atu31_2",
+   "texto": "Islândia."
+  },
+  {
+   "id": "q_g_atu31_3",
+   "texto": "Panamá."
+  },
+  {
+   "id": "q_g_esp35",
+   "texto": "Qual brasileira é a maior medalhista olímpica do país, com 6 medalhas até 2024?"
+  },
+  {
+   "id": "q_g_esp35_0",
+   "texto": "Rebeca Andrade."
+  },
+  {
+   "id": "q_g_esp35_1",
+   "texto": "Mayra Aguiar."
+  },
+  {
+   "id": "q_g_esp35_2",
+   "texto": "Martine Grael."
+  },
+  {
+   "id": "q_g_esp35_3",
+   "texto": "Ana Marcela Cunha."
+  },
+  {
+   "id": "q_g_esp36",
+   "texto": "Em qual esporte competiam os campeões olímpicos brasileiros Robert Scheidt e Torben Grael?"
+  },
+  {
+   "id": "q_g_esp36_0",
+   "texto": "Vela."
+  },
+  {
+   "id": "q_g_esp36_1",
+   "texto": "Remo."
+  },
+  {
+   "id": "q_g_esp36_2",
+   "texto": "Canoagem."
+  },
+  {
+   "id": "q_g_esp36_3",
+   "texto": "Natação."
+  },
+  {
+   "id": "q_g_esp37",
+   "texto": "Qual piloto brasileiro foi o primeiro campeão mundial de Fórmula 1 do país?"
+  },
+  {
+   "id": "q_g_esp37_0",
+   "texto": "Emerson Fittipaldi."
+  },
+  {
+   "id": "q_g_esp37_1",
+   "texto": "Nelson Piquet."
+  },
+  {
+   "id": "q_g_esp37_2",
+   "texto": "Ayrton Senna."
+  },
+  {
+   "id": "q_g_esp37_3",
+   "texto": "Rubens Barrichello."
+  },
+  {
+   "id": "q_g_esp38",
+   "texto": "Quantos títulos mundiais de Fórmula 1 o Ayrton Senna conquistou?"
+  },
+  {
+   "id": "q_g_esp38_0",
+   "texto": "3."
+  },
+  {
+   "id": "q_g_esp38_1",
+   "texto": "2."
+  },
+  {
+   "id": "q_g_esp38_2",
+   "texto": "4."
+  },
+  {
+   "id": "q_g_esp38_3",
+   "texto": "5."
+  },
+  {
+   "id": "q_g_esp39",
+   "texto": "Em qual cidade foram as Olimpíadas de 2016?"
+  },
+  {
+   "id": "q_g_esp39_0",
+   "texto": "Rio de Janeiro."
+  },
+  {
+   "id": "q_g_esp39_1",
+   "texto": "Londres."
+  },
+  {
+   "id": "q_g_esp39_2",
+   "texto": "Pequim."
+  },
+  {
+   "id": "q_g_esp39_3",
+   "texto": "Tóquio."
+  },
+  {
+   "id": "q_g_esp40",
+   "texto": "Qual judoca brasileira ganhou ouro em Paris 2024?"
+  },
+  {
+   "id": "q_g_esp40_0",
+   "texto": "Beatriz Souza."
+  },
+  {
+   "id": "q_g_esp40_1",
+   "texto": "Mayra Aguiar."
+  },
+  {
+   "id": "q_g_esp40_2",
+   "texto": "Sarah Menezes."
+  },
+  {
+   "id": "q_g_esp40_3",
+   "texto": "Rafaela Silva."
+  },
+  {
+   "id": "ajuda_abre",
+   "texto": "Ajuda da família! Quem você escolhe pra te ajudar?"
+  },
+  {
+   "id": "rg_s4b",
+   "texto": "Tá difícil? Você tem três ajudas, uma vez cada no jogo inteiro: as cartas, que tiram duas respostas erradas; a ajuda da família, em que você escolhe uma pessoa pra te ajudar, com mais trinta segundos; e o pulo, que troca a pergunta."
+  },
+  {
+   "id": "ajuda_bruno",
+   "texto": "Ajuda da família! Quem vai ajudar é o Bruno! Mais trinta segundos!"
+  },
+  {
+   "id": "ajuda_daniela",
+   "texto": "Ajuda da família! Quem vai ajudar é a Dani! Mais trinta segundos!"
+  },
+  {
+   "id": "ajuda_arthur",
+   "texto": "Ajuda da família! Quem vai ajudar é o Arthur! Mais trinta segundos!"
+  },
+  {
+   "id": "ajuda_lucca",
+   "texto": "Ajuda da família! Quem vai ajudar é o Lucca! Mais trinta segundos!"
+  },
+  {
+   "id": "ajuda_fatima",
+   "texto": "Ajuda da família! Quem vai ajudar é a Fátima! Mais trinta segundos!"
+  },
+  {
+   "id": "ajuda_junior",
+   "texto": "Ajuda da família! Quem vai ajudar é o Júnior! Mais trinta segundos!"
+  },
+  {
+   "id": "ajuda_felipe",
+   "texto": "Ajuda da família! Quem vai ajudar é o Felipe! Mais trinta segundos!"
+  },
+  {
+   "id": "ajuda_juliana",
+   "texto": "Ajuda da família! Quem vai ajudar é a Juliana! Mais trinta segundos!"
+  },
+  {
+   "id": "ajuda_amanda",
+   "texto": "Ajuda da família! Quem vai ajudar é a Amanda! Mais trinta segundos!"
+  },
+  {
+   "id": "ajuda_leo",
+   "texto": "Ajuda da família! Quem vai ajudar é o Léo! Mais trinta segundos!"
+  },
+  {
+   "id": "ajuda_angela",
+   "texto": "Ajuda da família! Quem vai ajudar é a Ângela! Mais trinta segundos!"
+  },
+  {
+   "id": "ajuda_otto",
+   "texto": "Ajuda da família! Quem vai ajudar é o Otto! Mais trinta segundos!"
   }
  ],
  "tom": "+4Hz"

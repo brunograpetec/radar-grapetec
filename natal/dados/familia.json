@@ -826,5 +826,19 @@
    "Volkswagen Gol vinho"
   ],
   "c": 0
+ },
+ {
+  "id": "b26",
+  "sobre": "Bruno",
+  "lado": "bruno",
+  "nivel": 3,
+  "p": "Quando o Bruno ainda morava com os pais, a família teve um cachorrinho pinscher. Qual era o nome dele?",
+  "a": [
+   "Átila",
+   "Nero",
+   "Thor",
+   "Sansão"
+  ],
+  "c": 0
  }
 ]

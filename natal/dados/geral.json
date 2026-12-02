@@ -547,7 +547,7 @@
 {
 "id": "g_tv15",
 "tema": "tv",
-"nivel": 3,
+"nivel": 2,
 "p": "Qual apresentador ficou famoso pelo bordão 'Ô loco, meu!'?",
 "a": [
 "Faustão",
@@ -846,7 +846,7 @@
 {
 "id": "g_mus18",
 "tema": "musica",
-"nivel": 3,
+"nivel": 2,
 "p": "Qual destes ritmos nasceu no Rio de Janeiro?",
 "a": [
 "Samba",
@@ -1353,7 +1353,7 @@
 {
 "id": "g_his14",
 "tema": "historia",
-"nivel": 3,
+"nivel": 2,
 "p": "Qual inventor brasileiro é chamado de Pai da Aviação?",
 "a": [
 "Santos Dumont",
@@ -1366,7 +1366,7 @@
 {
 "id": "g_his15",
 "tema": "historia",
-"nivel": 3,
+"nivel": 2,
 "p": "Qual era o nome do navio famoso que afundou em 1912 após bater num iceberg?",
 "a": [
 "Titanic",
@@ -1379,7 +1379,7 @@
 {
 "id": "g_his16",
 "tema": "historia",
-"nivel": 3,
+"nivel": 2,
 "p": "Qual império era governado a partir de Roma?",
 "a": [
 "Império Romano",
@@ -1639,7 +1639,7 @@
 {
 "id": "g_cie15",
 "tema": "ciencia",
-"nivel": 3,
+"nivel": 2,
 "p": "Qual cientista formulou a Teoria da Relatividade?",
 "a": [
 "Albert Einstein",
@@ -1691,7 +1691,7 @@
 {
 "id": "g_cie19",
 "tema": "ciencia",
-"nivel": 3,
+"nivel": 2,
 "p": "Qual destes animais é um mamífero?",
 "a": [
 "Golfinho",
@@ -2276,7 +2276,7 @@
 {
 "id": "g_nat20",
 "tema": "natal",
-"nivel": 3,
+"nivel": 2,
 "p": "Em que mês começa o verão no Brasil?",
 "a": [
 "Dezembro",
@@ -2510,7 +2510,7 @@
 {
 "id": "g_mat18",
 "tema": "matematica",
-"nivel": 3,
+"nivel": 2,
 "p": "Quantos zeros tem um milhão?",
 "a": [
 "6",
@@ -2757,7 +2757,7 @@
 {
 "id": "g_com15",
 "tema": "comida",
-"nivel": 3,
+"nivel": 2,
 "p": "Qual queijo italiano é usado na pizza margherita?",
 "a": [
 "Muçarela",
@@ -2809,7 +2809,7 @@
 {
 "id": "g_com19",
 "tema": "comida",
-"nivel": 3,
+"nivel": 2,
 "p": "O acarajé é um bolinho frito típico de qual estado?",
 "a": [
 "Bahia",
@@ -3186,7 +3186,7 @@
 {
 "id": "g_esp11",
 "tema": "esportes",
-"nivel": 3,
+"nivel": 2,
 "p": "Em que cidade foram as Olimpíadas de 2024?",
 "a": [
 "Paris",
@@ -3251,7 +3251,7 @@
 {
 "id": "g_esp16",
 "tema": "esportes",
-"nivel": 3,
+"nivel": 2,
 "p": "Em qual arte marcial brasileira se joga numa roda, com berimbau?",
 "a": [
 "Capoeira",
@@ -3771,7 +3771,7 @@
 {
 "id": "g_tv37",
 "tema": "tv",
-"nivel": 3,
+"nivel": 2,
 "p": "Qual apresentador comandava o 'Programa do Ratinho'?",
 "a": [
 "Ratinho",
@@ -4226,7 +4226,7 @@
 {
 "id": "g_geo36",
 "tema": "geografia",
-"nivel": 3,
+"nivel": 2,
 "p": "Qual é a capital do Egito?",
 "a": [
 "Cairo",
@@ -4265,7 +4265,7 @@
 {
 "id": "g_geo39",
 "tema": "geografia",
-"nivel": 3,
+"nivel": 2,
 "p": "Em que país fica a cidade de Machu Picchu?",
 "a": [
 "Peru",
@@ -4733,7 +4733,7 @@
 {
 "id": "g_cie39",
 "tema": "ciencia",
-"nivel": 3,
+"nivel": 2,
 "p": "Qual destes animais é um anfíbio?",
 "a": [
 "Sapo",
@@ -4746,7 +4746,7 @@
 {
 "id": "g_cie40",
 "tema": "ciencia",
-"nivel": 3,
+"nivel": 2,
 "p": "Quanto tempo a Terra leva para dar uma volta em torno do Sol?",
 "a": [
 "Um ano",
@@ -4759,7 +4759,7 @@
 {
 "id": "g_cie41",
 "tema": "ciencia",
-"nivel": 3,
+"nivel": 2,
 "p": "O tubarão é um...",
 "a": [
 "Peixe",
@@ -4941,7 +4941,7 @@
 {
 "id": "g_cin36",
 "tema": "cinema",
-"nivel": 3,
+"nivel": 2,
 "p": "Em 'Harry Potter', qual é o nome da escola de magia?",
 "a": [
 "Hogwarts",
@@ -4954,7 +4954,7 @@
 {
 "id": "g_cin37",
 "tema": "cinema",
-"nivel": 3,
+"nivel": 2,
 "p": "Qual é o nome do vilão de 'O Rei Leão'?",
 "a": [
 "Scar",
@@ -4993,7 +4993,7 @@
 {
 "id": "g_cin40",
 "tema": "cinema",
-"nivel": 3,
+"nivel": 2,
 "p": "Qual é o nome da boneca da Mattel que ganhou filme em 2023 com Margot Robbie?",
 "a": [
 "Barbie",
@@ -5383,7 +5383,7 @@
 {
 "id": "g_mat37",
 "tema": "matematica",
-"nivel": 3,
+"nivel": 2,
 "p": "Um ônibus sai com 20 pessoas. Descem 8, sobem 5. Quantas pessoas ficam?",
 "a": [
 "17",
@@ -5422,7 +5422,7 @@
 {
 "id": "g_mat40",
 "tema": "matematica",
-"nivel": 3,
+"nivel": 2,
 "p": "Qual é o menor número primo?",
 "a": [
 "2",
@@ -5435,7 +5435,7 @@
 {
 "id": "g_mat41",
 "tema": "matematica",
-"nivel": 3,
+"nivel": 2,
 "p": "Quanto é 7 x 8?",
 "a": [
 "56",
@@ -5643,7 +5643,7 @@
 {
 "id": "g_com35",
 "tema": "comida",
-"nivel": 3,
+"nivel": 2,
 "p": "Qual é a fruta usada para fazer o vinho?",
 "a": [
 "Uva",
@@ -5955,7 +5955,7 @@
 {
 "id": "g_esp32",
 "tema": "esportes",
-"nivel": 3,
+"nivel": 2,
 "p": "Quantos jogadores tem um time de futsal em quadra?",
 "a": [
 "5",
@@ -6371,7 +6371,7 @@
 {
 "id": "g_geo46",
 "tema": "geografia",
-"nivel": 3,
+"nivel": 2,
 "p": "Qual é o rio que passa por Paris?",
 "a": [
 "Sena",
@@ -6774,7 +6774,7 @@
 {
 "id": "g_cin48",
 "tema": "cinema",
-"nivel": 3,
+"nivel": 2,
 "p": "Em 'O Senhor dos Anéis', qual é o nome do hobbit que carrega o anel?",
 "a": [
 "Frodo",
@@ -7125,7 +7125,7 @@
 {
 "id": "g_esp39",
 "tema": "esportes",
-"nivel": 3,
+"nivel": 2,
 "p": "Em qual cidade foram as Olimpíadas de 2016?",
 "a": [
 "Rio de Janeiro",

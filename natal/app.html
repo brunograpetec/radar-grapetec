@@ -1170,7 +1170,7 @@ document.getElementById("scanbtn").onclick=conectou;
 document.getElementById("pular").onclick=conectou;
 document.getElementById("games").addEventListener("click",e=>{const b=e.target.closest(".game");if(!b)return;const g=+b.dataset.g;
   if(MODO!=="livre"){toast("🔒 No campeonato os jogos seguem a ordem. Vire a chave pro MODO LIVRE!");return}
-  poeModo("livre");const entra=j=>{JOGO=j;filaJog=[];rodada=0;SNAP=null;pendente=null;PAR=null;if(j==="passa")TIMES=null};
+  poeModo("livre");const entra=j=>{JOGO=j;filaJog=[];rodada=0;SNAP=null;pendente=null;PAR=null;MS.usados={};MS.etapa=1;if(j==="passa")TIMES=null};
   if(g===2){regras("milhao",()=>{entra("milhao");abreMilhao()})}else if(g===3){regras("passa",()=>{entra("passa");iniciaPassa()})}else if(g===0){regras("familia",()=>{entra("familia");show("quiz")})}else if(g===1){regras("mimica",()=>{entra("mimica");show("quiz")})}});
 function show(v){if(v!=="home"){const m=document.getElementById("milhao");if(m&&!m.hidden){m.hidden=true;paraTema()}}
   tabs.forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));
@@ -1313,6 +1313,7 @@ function msTema(){
   ++sessao;paraVoz();clearInterval(tick);done=true;respondeu=false;pendente=JOG;
   const r3=MS.etapa>=3&&MODO==="campeonato";const ri=document.getElementById("rodinfo");if(ri)ri.textContent="Pergunta "+MS.etapa+" de 3";
   if(r3){const outros=P.map(p=>p[0]).filter(n=>n!==JOG);MS.quem=outros[Math.random()*outros.length|0]}else MS.quem=JOG;
+  if(MS.etapa===1)MS.usados[JOG]=[];
   const us=MS.usados[JOG]||[],ks=Object.keys(TEMAS);let livres=ks.filter(k=>!us.includes(k));if(!livres.length)livres=ks;
   const a=artigo(JOG),q=MS.quem;
   document.getElementById("tb-av").outerHTML=av(q,color(q)).replace('class="av"','class="av" id="tb-av"');

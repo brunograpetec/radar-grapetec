@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-01",
+ "ultimo": "2026-12-02",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -1742,6 +1742,24 @@
    "desde": "2026-12-01",
    "posts": 2,
    "exemplo": "Aliexpress - SSD CUSU M2 NVMe 256GB PCIe 3.0"
+  },
+  "Teclado Attack Shark X98": {
+   "cat": "Teclados",
+   "desde": "2026-12-02",
+   "posts": 3,
+   "exemplo": "Teclado Mecânico Gamer Sem Fio ATTACK SHARK X98 - Hot-Swappable RGB Tamanho Completo com Montagem Gasket Tri-Mode BT/2.4"
+  },
+  "Headset Havit H612BT": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-02",
+   "posts": 2,
+   "exemplo": "Fone de Ouvido Sem Fio Havit H612BT Bluetooth, Até 50 Horas de Duração da Bateria Cor Preto"
+  },
+  "SSD WD Green 1TB": {
+   "cat": "SSD",
+   "desde": "2026-12-02",
+   "posts": 2,
+   "exemplo": "SSD WD Green 1TB SATA lll 2,5\""
   }
  }
 }

@@ -101,3 +101,8 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Monitores** (1): Monitor Haiz R1500
 - **SSD** (1): SSD CUSU 3.0 256GB
 - **Teclados** (1): Teclado Attack Shark M86
+
+## 02/12/2026: 3 produtos novos
+- **Headsets e fones** (1): Headset Havit H612BT
+- **SSD** (1): SSD WD Green 1TB
+- **Teclados** (1): Teclado Attack Shark X98

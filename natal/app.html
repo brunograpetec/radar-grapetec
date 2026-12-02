@@ -379,7 +379,7 @@ body.jogo-mimica #v-quiz>.qhead,body.jogo-mimica #v-quiz>.question,body.jogo-mim
 .wrap:fullscreen .fsbtn:hover{opacity:1}
 body.modo-celular .fsbtn{display:none}
 .wrap:fullscreen{background:var(--bg);overflow:auto;max-width:none;width:100vw;height:100vh;padding:0;margin:0;display:flex;flex-direction:column;justify-content:center}
-.wrap:fullscreen .top{display:none}
+.wrap:fullscreen .top>div,.wrap:fullscreen .tvlabel{display:none!important}.wrap:fullscreen .top{min-height:0;margin:0;padding:0;height:0;overflow:visible}
 .wrap:fullscreen .tv{width:min(100vw,calc(100vh*16/9));max-width:none;margin:0 auto;border-radius:0}
 .wrap:fullscreen .note,.wrap:fullscreen .phbox{display:none!important}
 
@@ -674,7 +674,7 @@ document.getElementById("bulbs").innerHTML="<i></i>".repeat(30);
 const G=[["❓","Quiz da Família","Curiosidades sobre a gente. Quem conhece mais a família?","Individual"],
 ["🎭","Mímica","A palavra aparece só no tablet. 1 minuto, sem falar!","Individual"],
 ["💰","Show do Milhão","Você escolhe o tema em 2 rodadas. Na 3ª, outra pessoa escolhe por você!","Individual"],
-["🔁","Passa ou Repassa","Duelos! Responde, passa ou repassa. Vale 200.","Duelos"]];
+["🔁","Passa ou Repassa","Time Rena × Time Duende, dupla contra dupla. Responde, passa ou repassa!","Times"]];
 document.getElementById("games").innerHTML=G.map((g,i)=>`<button class="game" data-g="${i}"><span class="tag">${g[3]}</span><span class="ic" aria-hidden="true">${g[0]}</span><b>${g[1]}</b><span>${g[2]}</span></button>`).join("");
 
 function renderPeople(){try{salvaJogo()}catch(e){}

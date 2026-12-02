@@ -15929,6 +15929,62 @@
   {
    "id": "m_ani_urso_hibernando",
    "texto": "A palavra era: Urso hibernando."
+  },
+  {
+   "id": "rg_s4c",
+   "texto": "Tá difícil? Você tem três ajudas, uma vez cada no jogo inteiro: as cartas, que tiram duas respostas erradas; a ajuda da família, em que você escolhe uma pessoa pra te ajudar, ganha mais trinta segundos, e se acertar, os pontos são divididos meio a meio com ela; e o pulo, que troca a pergunta."
+  },
+  {
+   "id": "acerto_dividido",
+   "texto": "Acertou! Os pontos ficam divididos meio a meio com quem ajudou!"
+  },
+  {
+   "id": "ajudb_bruno",
+   "texto": "Ajuda da família! Quem vai ajudar é o Bruno! Mais trinta segundos, e se acertar, os pontos são divididos!"
+  },
+  {
+   "id": "ajudb_daniela",
+   "texto": "Ajuda da família! Quem vai ajudar é a Dani! Mais trinta segundos, e se acertar, os pontos são divididos!"
+  },
+  {
+   "id": "ajudb_arthur",
+   "texto": "Ajuda da família! Quem vai ajudar é o Arthur! Mais trinta segundos, e se acertar, os pontos são divididos!"
+  },
+  {
+   "id": "ajudb_lucca",
+   "texto": "Ajuda da família! Quem vai ajudar é o Lucca! Mais trinta segundos, e se acertar, os pontos são divididos!"
+  },
+  {
+   "id": "ajudb_fatima",
+   "texto": "Ajuda da família! Quem vai ajudar é a Fátima! Mais trinta segundos, e se acertar, os pontos são divididos!"
+  },
+  {
+   "id": "ajudb_junior",
+   "texto": "Ajuda da família! Quem vai ajudar é o Júnior! Mais trinta segundos, e se acertar, os pontos são divididos!"
+  },
+  {
+   "id": "ajudb_felipe",
+   "texto": "Ajuda da família! Quem vai ajudar é o Felipe! Mais trinta segundos, e se acertar, os pontos são divididos!"
+  },
+  {
+   "id": "ajudb_juliana",
+   "texto": "Ajuda da família! Quem vai ajudar é a Juliana! Mais trinta segundos, e se acertar, os pontos são divididos!"
+  },
+  {
+   "id": "ajudb_amanda",
+   "texto": "Ajuda da família! Quem vai ajudar é a Amanda! Mais trinta segundos, e se acertar, os pontos são divididos!"
+  },
+  {
+   "id": "ajudb_leo",
+   "texto": "Ajuda da família! Quem vai ajudar é o Léo! Mais trinta segundos, e se acertar, os pontos são divididos!"
+  },
+  {
+   "id": "ajudb_angela",
+   "texto": "Ajuda da família! Quem vai ajudar é a Ângela! Mais trinta segundos, e se acertar, os pontos são divididos!"
+  },
+  {
+   "id": "ajudb_otto",
+   "texto": "Ajuda da família! Quem vai ajudar é o Otto! Mais trinta segundos, e se acertar, os pontos são divididos!"
   }
  ],
  "tom": "+4Hz"

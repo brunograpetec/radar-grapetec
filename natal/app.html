@@ -908,13 +908,13 @@ function answer(i){
   setTimeout(()=>{
     tv.forEach((e,j)=>{e.classList.remove("pick");e.classList.toggle("dim",j!==CERTA);if(j===CERTA)e.classList.add("right")});
     const ok=i===CERTA,V=PTS(),camp=MODO==="campeonato",outro=JOGO==="passa"&&PS?(PS.vez===PS.a?PS.b:PS.a):null;respondeu=true;pendente=null;setTimeout(salvaJogo,0);RT.estado("resultado",{i,certa:CERTA,ok});res.hidden=false;res.className="result"+(ok?"":" bad");
-    res.textContent=ok?(camp?(outro?"ACERTOU! +150 DUPLA · +50 TIME":"ACERTOU! +"+V):"ACERTOU!"):((i<0?"TEMPO ESGOTADO!":"ERROU!")+(outro&&camp?" PONTO PRO "+TNOME[timeD(outro)]:""));
-    if(ok){SOM.acerto();confete();SOM.aplausos(2.5);setTimeout(()=>{if(camp&&outro)fala("Acertou! Ponto pro "+TNOMEF[timeD(PS.vez)]+"!","acerto_time_"+timeD(PS.vez));else if(camp)fala("Acertou! "+EXT[V]+" pontos para "+artigo(JOG)+" "+NF(JOG)+"!","acerto"+(V===100?"":V)+"_"+SLUG[JOG]);else fala("Acertou!","acertou_livre")},900);if(outro)premia(PS.vez);else darPonto(JOG,V)}
+    res.textContent=ok?(camp?(outro?"ACERTOU! +150 DUPLA · +50 TIME":(AJUDANTE?"ACERTOU! +"+(V/2)+" "+JOG.toUpperCase()+" · +"+(V/2)+" "+AJUDANTE.toUpperCase():"ACERTOU! +"+V)):"ACERTOU!"):((i<0?"TEMPO ESGOTADO!":"ERROU!")+(outro&&camp?" PONTO PRO "+TNOME[timeD(outro)]:""));
+    if(ok){SOM.acerto();confete();SOM.aplausos(2.5);setTimeout(()=>{if(camp&&AJUDANTE&&!outro)fala("Acertou! Os pontos ficam divididos meio a meio com quem ajudou!","acerto_dividido");else if(camp&&outro)fala("Acertou! Ponto pro "+TNOMEF[timeD(PS.vez)]+"!","acerto_time_"+timeD(PS.vez));else if(camp)fala("Acertou! "+EXT[V]+" pontos para "+artigo(JOG)+" "+NF(JOG)+"!","acerto"+(V===100?"":V)+"_"+SLUG[JOG]);else fala("Acertou!","acertou_livre")},900);if(outro)premia(PS.vez);else if(AJUDANTE){darPonto(JOG,V/2);darPonto(AJUDANTE,V/2)}else darPonto(JOG,V)}
     else if(outro){SOM.erro();premia(outro);setTimeout(async()=>{if(camp)await fala("Errou! Os pontos vão pro "+TNOMEF[timeD(outro)]+"!","ps_errou_time_"+timeD(outro));await fala("A resposta certa era","resposta_certa_era2");await fala(A[CERTA][1],audioAlt(CERTA))},900)}
     else{SOM.erro();setTimeout(async()=>{if(Q){await fala("Que pena! A resposta certa era","resposta_certa_era");await fala("Letra "+A[CERTA][0]+".","letra_"+A[CERTA][0].toLowerCase());await fala(A[CERTA][1],audioAlt(CERTA))}else fala("Que pena! A resposta certa era letra "+A[CERTA][0]+", "+A[CERTA][1]+".","exemplo_erro")},1000)}
     document.getElementById("btnprox").hidden=false;
     if(navigator.vibrate)try{navigator.vibrate(ok?[80,40,80]:[300])}catch(e){}
-    pmsg.textContent=ok?"Você acertou! +"+V+" pontos":"Não foi dessa vez!";
+    pmsg.textContent=ok?(AJUDANTE?"Acertou! +"+(V/2)+" pra você e +"+(V/2)+" pra "+AJUDANTE:"Você acertou! +"+V+" pontos"):"Não foi dessa vez!";
     again.hidden=false;
   },1800);
 }
@@ -929,7 +929,7 @@ document.getElementById("var-anula").onclick=async()=>{contesta();desfazPontos()
 document.getElementById("var-valida").onclick=()=>{contesta();VARBOX.hidden=true;
   if(!respondeu){done=true;clearInterval(tick);PAUSA=false;respondeu=true;pendente=null;setTimeout(salvaJogo,0);["btnpula","btncartas","btnajuda"].forEach(id=>document.getElementById(id).hidden=true);document.getElementById("psbar").hidden=true;document.getElementById("ajbox").hidden=true;
     [...tvans.children].forEach((e,j)=>{e.classList.remove("hide","pick","elim");e.classList.toggle("dim",j!==CERTA);if(j===CERTA)e.classList.add("right")})}
-  RT.estado("resultado",{i:CERTA,certa:CERTA,ok:true});const V=PTS();desfazPontos();if(JOGO==="passa"&&PS)premia(PS.vez);else darPonto(JOG,V);res.hidden=false;res.className="result";res.textContent=MODO==="campeonato"?"PONTO VALIDADO! +"+V:"PONTO VALIDADO!";SOM.acerto();confete();fala("Ponto validado pelo VAR!","var_validada");document.getElementById("btnprox").hidden=false};
+  RT.estado("resultado",{i:CERTA,certa:CERTA,ok:true});const V=PTS();desfazPontos();if(JOGO==="passa"&&PS)premia(PS.vez);else if(AJUDANTE){darPonto(JOG,V/2);darPonto(AJUDANTE,V/2)}else darPonto(JOG,V);res.hidden=false;res.className="result";res.textContent=MODO==="campeonato"?(AJUDANTE&&JOGO!=="passa"?"PONTO VALIDADO! +"+(V/2)+" CADA":"PONTO VALIDADO! +"+V):"PONTO VALIDADO!";SOM.acerto();confete();fala("Ponto validado pelo VAR!","var_validada");document.getElementById("btnprox").hidden=false};
 /* ===== PULAR ===== */
 async function pular(){if(done||pulosRest(JOG)<=0)return;const k=KJ(JOG);PULOS[k]=(PULOS[k]||0)+1;lsSet("natal26pulos",PULOS);done=true;clearInterval(tick);paraVoz();await fala("Pulou! Lá vem outra.","pulou");setupQ()}
 const PULQ=document.getElementById("pularq");
@@ -945,8 +945,8 @@ function ajudaAbre(){if(done||ajudaRest(JOG)<=0||AJUDANTE)return;PAUSA=true;para
   fala("Ajuda da família! Quem você escolhe pra te ajudar?","ajuda_abre")}
 function ajudaFecha(){document.getElementById("ajbox").hidden=true;PAUSA=false;if(!done)estadoValendo()}
 function ajudaQuem(n){if(document.getElementById("ajbox").hidden||n===JOG||!(n in pts))return;const k=KJ(JOG);AJUDAS[k]=(AJUDAS[k]||0)+1;lsSet("natal26ajudas",AJUDAS);
-  AJUDANTE=n;AJ_EXTRA=30;document.getElementById("ajbox").hidden=true;const t=document.getElementById("ajtag");t.textContent="👨‍👩‍👧 AJUDA: "+n.toUpperCase();t.hidden=false;
-  SOM.acerto();ajudasTV();PAUSA=false;estadoValendo();fala("Ajuda da família! Quem vai ajudar é "+artigo(n)+" "+NF(n)+"! Mais trinta segundos!","ajuda_"+SLUG[n])}
+  AJUDANTE=n;AJ_EXTRA=30;document.getElementById("ajbox").hidden=true;const t=document.getElementById("ajtag");t.textContent="👨‍👩‍👧 AJUDA: "+n.toUpperCase()+" · pontos divididos";t.hidden=false;
+  SOM.acerto();ajudasTV();PAUSA=false;estadoValendo();fala("Ajuda da família! Quem vai ajudar é "+artigo(n)+" "+NF(n)+"! Mais trinta segundos, e se acertar, os pontos são divididos!","ajudb_"+SLUG[n])}
 document.getElementById("btnajuda").onclick=ajudaAbre;document.getElementById("aj-volta").onclick=ajudaFecha;
 document.getElementById("btnpula").onclick=()=>pular();
 document.getElementById("btncartas").onclick=()=>cartas();
@@ -1394,7 +1394,7 @@ const REGRAS={
    html:()=>'<div class="rg-rods" style="left:8%"><span style="animation-delay:.2s">1ª ⚽ ✅</span><span style="animation-delay:.8s">2ª 🧮 ✅</span><span style="animation-delay:1.4s">3ª ⚽ ❌</span></div>'+mini("Arthur",60,4,9)+'<div class="rg-badge" style="left:40%;top:30%">+100</div>'},
   {t:"A RODADA DA MALDADE",leg:"Na 3ª rodada, o sorteio escolhe OUTRA pessoa pra escolher o seu tema. Vale 150!",id:"rg_s3",txt:"Agora, a rodada da maldade: na terceira rodada, o sorteio escolhe outra pessoa pra escolher o tema pra você! E aí vale cento e cinquenta pontos.",
    html:()=>mini("Felipe",8,4,9)+bub("😈 Matemática pra você!",4,70,.4)+mini("Bruno",70,4,9)+bub("😱",74,72,1.6)+'<div class="rg-badge b" style="left:44%;top:24%">+150</div>'},
-  {t:"AS AJUDAS",leg:"Uma vez cada no jogo: 🃏 Cartas tiram 2 erradas, 👨‍👩‍👧 Ajuda da família (você escolhe quem te ajuda) e ⏭ Pular.",id:"rg_s4b",txt:"Tá difícil? Você tem três ajudas, uma vez cada no jogo inteiro: as cartas, que tiram duas respostas erradas; a ajuda da família, em que você escolhe uma pessoa pra te ajudar, com mais trinta segundos; e o pulo, que troca a pergunta.",
+  {t:"AS AJUDAS",leg:"Uma vez cada no jogo: 🃏 Cartas tiram 2 erradas, 👨‍👩‍👧 Ajuda da família (você escolhe quem ajuda e os pontos são divididos meio a meio) e ⏭ Pular.",id:"rg_s4c",txt:"Tá difícil? Você tem três ajudas, uma vez cada no jogo inteiro: as cartas, que tiram duas respostas erradas; a ajuda da família, em que você escolhe uma pessoa pra te ajudar, ganha mais trinta segundos, e se acertar, os pontos são divididos meio a meio com ela; e o pulo, que troca a pergunta.",
    html:()=>'<div class="rg-cards" style="left:22%;right:22%;top:6%">'+["A","B","C","D"].map((k,i)=>`<div class="rg-card ${i===1?"certo":i===3?"":"dim"}" style="--c:${CORES[i]};animation-delay:${.2+i*.2}s"><i>${k}</i>${["Saturno","Júpiter","Marte","Vênus"][i]}</div>`).join("")+'</div><div class="rg-1x" style="left:5%;right:auto;top:8%">🃏</div><div class="rg-1x" style="right:5%;top:8%;animation-delay:.3s">⏭</div>'+mini("Fátima",22,2,7.5)+mini("Otto",62,2,7.5)+bub("👨‍👩‍👧 Me ajuda, Otto?",14,52,1.2)+bub("É Júpiter! +30s",56,52,2.4)},
   {t:"VALENDO!",leg:"45 segundos por pergunta. Tem VAR também! Bora pro Show do Milhão!",id:"rg_s5",txt:"São quarenta e cinco segundos por pergunta, e o VAR continua valendo. Preparados? Então, vai começar o Show do Milhão!",
    html:()=>'<div class="rg-rel" style="left:42%;top:18%"><span>45</span></div><div class="rg-chip" style="top:auto;bottom:8%">💰 SHOW DO MILHÃO</div>',on:(pc,me)=>relogio(pc.querySelector(".rg-rel"),45,me,90)}

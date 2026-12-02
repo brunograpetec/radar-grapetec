@@ -409,6 +409,25 @@ body.modo-celular .fsbtn{display:none}
 .ps-bts{display:flex;gap:2cqw}.ps-bts .big{font-size:2.2cqw;padding:1.2cqw 3.4cqw}
 .ans.elim{opacity:.12!important;pointer-events:none;filter:grayscale(1)}
 body.jogo-passa #v-quiz .qhead .who b{font-size:2.6cqw}
+
+/* ===== TIMES DO PASSA OU REPASSA ===== */
+.tplacar{display:none}
+body.jogo-passa .tplacar{display:flex;position:absolute;left:50%;top:.6cqw;translate:-50% 0;z-index:6;gap:1.2cqw;align-items:center;font:400 1.6cqw var(--display);padding:.4cqw 1.8cqw;border-radius:999px;background:#000a;border:.15cqw solid #ffffff22}
+.tplacar b{font-size:2cqw;color:#fff}.tplacar i{font-style:normal;color:var(--muted)}
+.sorteio{position:absolute;inset:0;z-index:13;display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:1.6cqw;padding:2cqw;background:radial-gradient(ellipse at 50% 40%,#1f5a3a,#0b1d16 75%)}
+.sorteio[hidden]{display:none!important}
+.st-col{border-radius:1.6cqw;background:#ffffff08;border:.3cqw solid var(--tc);padding:1.2cqw;display:flex;flex-direction:column;gap:.7cqw;box-shadow:inset 0 0 3cqw color-mix(in srgb,var(--tc) 30%,transparent)}
+.st-col h3{margin:0 0 .4cqw;text-align:center;font:400 2.2cqw var(--display);color:var(--tc)}
+.st-lista{display:flex;flex-direction:column;gap:.6cqw}
+.st-item{display:flex;align-items:center;gap:1cqw;padding:.4cqw .8cqw;border-radius:1cqw;background:#ffffff12;font:600 1.6cqw var(--body);animation:stchega .7s cubic-bezier(.3,1.4,.5,1) both}
+.st-item .av{width:3.6cqw;border-width:.18cqw}
+@keyframes stchega{from{transform:translateX(var(--dx)) scale(1.8);opacity:0}to{transform:none;opacity:1}}
+.st-meio{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.2cqw;text-align:center}
+.st-meio small{font:400 1.3cqw var(--display);letter-spacing:.3em;color:var(--red)}
+.st-tit{font:400 3cqw var(--display);color:var(--gold);line-height:1}
+.st-roda{width:17cqw;aspect-ratio:1;border-radius:50%;background:#0b1d16 center/cover;border:.6cqw solid var(--gold);box-shadow:0 0 4cqw #f4c24f88}
+.st-roda.gira{animation:pulse .15s infinite}
+.st-nome{font:400 3.4cqw var(--display);min-height:4cqw;color:#fff;text-shadow:0 .3cqw 0 #000}
 </style>
 
 <div class="wrap">
@@ -452,6 +471,11 @@ body.jogo-passa #v-quiz .qhead .who b{font-size:2.6cqw}
           <p class="rg-leg" id="rg-leg"></p>
           <div class="rg-dots" id="rg-dots"></div>
           <div class="rg-bts"><button class="big alt" id="rg-pula">⏭ Pular explicação</button><button class="big mega" id="rg-go" hidden>▶ BORA!</button></div>
+        </div>
+        <div class="sorteio" id="sorteio" hidden>
+          <div class="st-col" style="--tc:#e0323f"><h3>🦌 TIME RENA</h3><div class="st-lista" id="st-rena"></div></div>
+          <div class="st-meio"><small>PASSA OU REPASSA</small><b class="st-tit">SORTEIO DOS TIMES</b><div class="st-roda" id="st-roda"></div><div class="st-nome" id="st-nome"></div><button class="big mega" id="st-go" hidden>▶ COMEÇAR OS DUELOS</button></div>
+          <div class="st-col" style="--tc:#27b86a"><h3>🧝 TIME DUENDE</h3><div class="st-lista" id="st-duende"></div></div>
         </div>
         <div class="cortina" id="cortina" hidden><div class="ct-e"></div><div class="ct-d"></div><div class="ct-txt"><small id="ct-sub">PRÓXIMO JOGO</small><span class="ct-ic" id="ct-ic">🎭</span><b id="ct-nome">MÍMICA</b></div></div>
         <div class="festa" id="festa" hidden>
@@ -524,6 +548,7 @@ body.jogo-passa #v-quiz .qhead .who b{font-size:2.6cqw}
           </div>
           <div class="ajbox" id="ajbox" hidden><b>👨‍👩‍👧 QUEM VAI AJUDAR?</b><div class="mm-grid" id="aj-grid"></div><button class="big alt" id="aj-volta">↩ Cancelar</button></div>
           <div class="ajtag" id="ajtag" hidden></div>
+          <div class="tplacar" id="tplacar"></div>
           <div class="psbar" id="psbar" hidden><b id="ps-txt">BRUNO: RESPONDE OU PASSA?</b><div class="ps-bts"><button class="big" id="ps-resp">✋ RESPONDE</button><button class="big alt" id="ps-passa">👉 PASSA</button></div></div>
           <div class="mimbox" id="mimbox" hidden>
             <div class="mm-top"><div class="av" id="mm-av"></div><div><small id="mm-rod">Mímica · Rodada 1</small><b class="nomevez">VEZ DO FELIPE!</b></div><div class="mm-timer" id="mm-timer">60</div></div>
@@ -587,7 +612,7 @@ const P=[["Bruno","#e0323f"],["Daniela","#b0459a"],["Arthur","#3b82e0"],["Lucca"
 const pts={Bruno:300,Daniela:400,Arthur:200,Lucca:500,"Fátima":100,"Júnior":200,Felipe:300,Juliana:100,Amanda:200,"Léo":0,"Ângela":300,Otto:100};
 if(ASSET)Object.keys(pts).forEach(k=>pts[k]=0);
 /* ===== SALVAR O CAMPEONATO (sobrevive a atualizar a página) ===== */
-function salvaJogo(){try{localStorage.setItem("natal26jogo",JSON.stringify({pts,filaJog,rodada,ultimo,JOG,MODO,JOGO,SNAP,PAR,PARES,TUS:MS.usados,emJogo:!document.getElementById("v-quiz").hidden,t:Date.now()}))}catch(e){}}
+function salvaJogo(){try{localStorage.setItem("natal26jogo",JSON.stringify({pts,filaJog,rodada,ultimo,JOG,MODO,JOGO,SNAP,PAR,PARES,TIMES,TP,TUS:MS.usados,emJogo:!document.getElementById("v-quiz").hidden,t:Date.now()}))}catch(e){}}
 function carregaJogo(){try{const g=JSON.parse(localStorage.getItem("natal26jogo")||"null");if(!g)return null;Object.assign(pts,g.pts||{});return g}catch(e){return null}}
 const FOTO={"Bruno":ASSET+"fotos/bruno-480.jpg","Daniela":ASSET+"fotos/daniella-480.jpg","Arthur":ASSET+"fotos/arthur-480.jpg","Lucca":ASSET+"fotos/lucca-480.jpg","Fátima":ASSET+"fotos/fatima-480.jpg","Júnior":ASSET+"fotos/junior-480.jpg","Felipe":ASSET+"fotos/felipe-480.jpg","Juliana":ASSET+"fotos/juliana-480.jpg","Amanda":ASSET+"fotos/amanda-480.jpg","Léo":ASSET+"fotos/leo-480.jpg","Ângela":ASSET+"fotos/angela-480.jpg","Otto":ASSET+"fotos/otto-480.jpg"};
 const ini=n=>n.normalize("NFD").replace(/[̀-ͯ]/g,"")[0];
@@ -685,7 +710,10 @@ let A=[["A","1950",CORES[0]],["B","1958",CORES[1]],["C","1962",CORES[2]],["D","1
 let Q=null,ALTIDX=[0,1,2,3];
 /* ===== BANCO DO QUIZ DA FAMÍLIA ===== */
 let JOGO="familia";            // jogo atual
-let PAR=null,PS=null,PARES=[];const MS={tema:null,quem:null,usados:{}};
+let PAR=null,PS=null,PARES=[],TIMES=null,TIMEDE={},TP={rena:0,duende:0};
+const TNOME={rena:"TIME RENA",duende:"TIME DUENDE"},TNOMEF={rena:"Time Rena",duende:"Time Duende"},TIC={rena:"🦌",duende:"🧝"},TCOR={rena:"#e0323f",duende:"#27b86a"};
+const mem=d=>d.split("+"),nomeD=d=>mem(d).map(n=>n==="Daniela"?"Dani":n).join(" e "),timeD=d=>TIMEDE[mem(d)[0]];
+function poeTimes(t){TIMES=t;TIMEDE={};Object.keys(t).forEach(k=>t[k].forEach(n=>TIMEDE[n]=k))}const MS={tema:null,quem:null,usados:{}};
 let MODO="campeonato";         // "campeonato" (vale ponto) ou "livre"
 let BANCO=[];
 const LADO={"Bruno":"bruno","Fátima":"bruno","Júnior":"bruno","Felipe":"bruno","Juliana":"bruno","Daniela":"dani","Amanda":"dani","Léo":"dani","Ângela":"dani","Otto":"dani","Arthur":"todos","Lucca":"todos"};
@@ -710,12 +738,14 @@ function sorteiaGeral(j,tema){
   for(const dist of [0,1,2]){const c=livres.filter(q=>Math.abs(q.nivel-alvo)===dist);if(c.length)return c[Math.random()*c.length|0]}
   return livres[Math.random()*livres.length|0];
 }
-function PTS(){return {familia:50,mimica:150,milhao:(rodada>=3&&MODO==="campeonato")?150:100,passa:200}[JOGO]||100}
+function PTS(){return {familia:50,mimica:150,milhao:(rodada>=3&&MODO==="campeonato")?150:100,passa:150}[JOGO]||100}
 const EXT={50:"Cinquenta",100:"Cem",150:"Cento e cinquenta",200:"Duzentos"};
 const NF=n=>n==="Daniela"?"Dani":n;
 let GANHO=[];
-function darPonto(n,v){if(MODO!=="campeonato")return;pts[n]+=v;GANHO.push([n,v]);ganhou=true;renderPeople()}
-function desfazPontos(){GANHO.forEach(([n,v])=>pts[n]-=v);GANHO=[];ganhou=false;renderPeople()}
+function darPonto(n,v){if(MODO!=="campeonato")return;pts[n]+=v;GANHO.push([n,v]);ganhou=true;if(JOGO==="passa"&&TIMEDE[n])TP[TIMEDE[n]]+=v;renderPeople();pintaTP()}
+function premia(d){const t=timeD(d);mem(d).forEach(n=>darPonto(n,150));(TIMES&&TIMES[t]||[]).filter(n=>!mem(d).includes(n)).forEach(n=>darPonto(n,50))}
+function pintaTP(){const el=document.getElementById("tplacar");if(!el)return;el.innerHTML=`<span style="color:${TCOR.rena}">🦌 RENA <b>${TP.rena}</b></span><i>×</i><span style="color:${TCOR.duende}"><b>${TP.duende}</b> DUENDE 🧝</span>`}
+function desfazPontos(){GANHO.forEach(([n,v])=>{pts[n]-=v;if(JOGO==="passa"&&TIMEDE[n])TP[TIMEDE[n]]-=v});pintaTP();GANHO=[];ganhou=false;renderPeople()}
 const AJUDA_MAX={milhao:1};let AJUDAS=lsGet("natal26ajudas",{}),PAUSA=false;
 function ajudaRest(j){return (AJUDA_MAX[JOGO]||0)-(AJUDAS[JOGO+":"+j]||0)}
 const CARTAS_MAX={milhao:1};let CARTAS=lsGet("natal26cartas",{}),ELIM=[];
@@ -790,7 +820,7 @@ async function setupQ(manter){
   paraVoz();
   done=true;clearInterval(tick);res.hidden=true;again.hidden=true;
   document.getElementById("btnprox").hidden=true;document.getElementById("var").hidden=true;ganhou=false;GANHO=[];ELIM=[];AJUDANTE=null;AJ_EXTRA=0;PAUSA=false;document.getElementById("ajbox").hidden=true;document.getElementById("ajtag").hidden=true;respondeu=false;pendente=(JOGO==="passa"&&PAR)?PAR:JOG;["btnpula","btncartas","btnajuda"].forEach(id=>document.getElementById(id).hidden=true);document.getElementById("psbar").hidden=true;
-  if(JOGO==="passa"&&PAR){PS={a:PAR.split("|")[0],b:PAR.split("|")[1],vez:PAR.split("|")[0],passes:0,fase:"lendo"};JOG=PS.vez;poeNomes()}
+  if(JOGO==="passa"&&PAR){PS={a:PAR.split("|")[0],b:PAR.split("|")[1],vez:PAR.split("|")[0],passes:0,fase:"lendo"};JOG=mem(PS.vez)[0];poeNomes();pintaTP()}
   if(!manter&&JOGO==="familia"&&BANCO.length){const q=sorteiaPergunta(JOG);if(q)carregaPergunta(q)}
   else if(!manter&&(JOGO==="milhao"||JOGO==="passa")&&GERAL.length){const q=sorteiaGeral(JOG,JOGO==="milhao"?MS.tema:null);if(q)carregaPergunta(q)}
   tvans.innerHTML=A.map(([k,t,c],i)=>`<div class="ans hide" role="button" tabindex="0" data-i="${i}" style="--c:${c}"><span class="k">${k}</span>${t}</div>`).join("");
@@ -830,10 +860,10 @@ function answer(i){
   SOM.suspense();
   setTimeout(()=>{
     tv.forEach((e,j)=>{e.classList.remove("pick");e.classList.toggle("dim",j!==CERTA);if(j===CERTA)e.classList.add("right")});
-    const ok=i===CERTA,V=PTS(),camp=MODO==="campeonato",outro=JOGO==="passa"&&PS?(JOG===PS.a?PS.b:PS.a):null;respondeu=true;pendente=null;RT.estado("resultado",{i,certa:CERTA,ok});res.hidden=false;res.className="result"+(ok?"":" bad");
-    res.textContent=ok?(camp?"ACERTOU! +"+V:"ACERTOU!"):((i<0?"TEMPO ESGOTADO!":"ERROU!")+(outro&&camp?" +"+V+" PR"+(artigo(outro)==="a"?"A ":"O ")+outro.toUpperCase():""));
-    if(ok){SOM.acerto();confete();SOM.aplausos(2.5);setTimeout(()=>{if(camp)fala("Acertou! "+EXT[V]+" pontos para "+artigo(JOG)+" "+NF(JOG)+"!","acerto"+(V===100?"":V)+"_"+SLUG[JOG]);else fala("Acertou!","acertou_livre")},900);darPonto(JOG,V)}
-    else if(outro){SOM.erro();darPonto(outro,V);setTimeout(async()=>{if(camp)await fala("Errou! Os duzentos pontos vão para "+artigo(outro)+" "+NF(outro)+"!","ps_errou_"+SLUG[outro]);await fala("A resposta certa era","resposta_certa_era2");await fala(A[CERTA][1],audioAlt(CERTA))},900)}
+    const ok=i===CERTA,V=PTS(),camp=MODO==="campeonato",outro=JOGO==="passa"&&PS?(PS.vez===PS.a?PS.b:PS.a):null;respondeu=true;pendente=null;RT.estado("resultado",{i,certa:CERTA,ok});res.hidden=false;res.className="result"+(ok?"":" bad");
+    res.textContent=ok?(camp?(outro?"ACERTOU! +150 DUPLA · +50 TIME":"ACERTOU! +"+V):"ACERTOU!"):((i<0?"TEMPO ESGOTADO!":"ERROU!")+(outro&&camp?" PONTO PRO "+TNOME[timeD(outro)]:""));
+    if(ok){SOM.acerto();confete();SOM.aplausos(2.5);setTimeout(()=>{if(camp&&outro)fala("Acertou! Ponto pro "+TNOMEF[timeD(PS.vez)]+"!","acerto_time_"+timeD(PS.vez));else if(camp)fala("Acertou! "+EXT[V]+" pontos para "+artigo(JOG)+" "+NF(JOG)+"!","acerto"+(V===100?"":V)+"_"+SLUG[JOG]);else fala("Acertou!","acertou_livre")},900);if(outro)premia(PS.vez);else darPonto(JOG,V)}
+    else if(outro){SOM.erro();premia(outro);setTimeout(async()=>{if(camp)await fala("Errou! Os pontos vão pro "+TNOMEF[timeD(outro)]+"!","ps_errou_time_"+timeD(outro));await fala("A resposta certa era","resposta_certa_era2");await fala(A[CERTA][1],audioAlt(CERTA))},900)}
     else{SOM.erro();setTimeout(async()=>{if(Q){await fala("Que pena! A resposta certa era","resposta_certa_era");await fala("Letra "+A[CERTA][0]+".","letra_"+A[CERTA][0].toLowerCase());await fala(A[CERTA][1],audioAlt(CERTA))}else fala("Que pena! A resposta certa era letra "+A[CERTA][0]+", "+A[CERTA][1]+".","exemplo_erro")},1000)}
     document.getElementById("btnprox").hidden=false;
     if(navigator.vibrate)try{navigator.vibrate(ok?[80,40,80]:[300])}catch(e){}
@@ -849,7 +879,7 @@ document.getElementById("btnvar").onclick=()=>{paraVoz();clearInterval(tick);don
 document.getElementById("var-volta").onclick=()=>{VARBOX.hidden=true;document.getElementById("btnprox").hidden=false};
 function contesta(){if(Q&&!CONTEST.includes(Q.id)){CONTEST.push(Q.id);lsSet("natal26contest",CONTEST)}}
 document.getElementById("var-anula").onclick=async()=>{contesta();desfazPontos();VARBOX.hidden=true;await fala("Pergunta anulada! Vem uma nova.","var_anulada");setupQ()};
-document.getElementById("var-valida").onclick=()=>{contesta();VARBOX.hidden=true;const V=PTS();desfazPontos();darPonto(JOG,V);res.hidden=false;res.className="result";res.textContent=MODO==="campeonato"?"PONTO VALIDADO! +"+V:"PONTO VALIDADO!";SOM.acerto();confete();fala("Ponto validado pelo VAR!","var_validada");document.getElementById("btnprox").hidden=false};
+document.getElementById("var-valida").onclick=()=>{contesta();VARBOX.hidden=true;const V=PTS();desfazPontos();if(JOGO==="passa"&&PS)premia(PS.vez);else darPonto(JOG,V);res.hidden=false;res.className="result";res.textContent=MODO==="campeonato"?"PONTO VALIDADO! +"+V:"PONTO VALIDADO!";SOM.acerto();confete();fala("Ponto validado pelo VAR!","var_validada");document.getElementById("btnprox").hidden=false};
 /* ===== PULAR ===== */
 async function pular(){if(done||pulosRest(JOG)<=0)return;const k=JOGO+":"+JOG;PULOS[k]=(PULOS[k]||0)+1;lsSet("natal26pulos",PULOS);done=true;clearInterval(tick);paraVoz();await fala("Pulou! Lá vem outra.","pulou");setupQ()}
 const PULQ=document.getElementById("pularq");
@@ -938,7 +968,7 @@ document.getElementById("festa-go").onclick=()=>{paraVoz();document.getElementBy
 function mostraClassif(){
   paraVoz();clearInterval(tick);done=true;
   const ov=document.getElementById("classif"),lista=document.getElementById("cl-lista"),fim=rodada>=(RODADAS[JOGO]||4);
-  document.getElementById("cl-sub").textContent=fim?(JOGO==="passa"&&MODO==="campeonato"?"🏆 CLASSIFICAÇÃO FINAL DO CAMPEONATO":"RESULTADO FINAL"):"CLASSIFICAÇÃO";
+  document.getElementById("cl-sub").textContent=fim?(JOGO==="passa"&&MODO==="campeonato"?(TP.rena===TP.duende?"🦌🧝 EMPATE ENTRE OS TIMES":(TP.rena>TP.duende?"🦌 TIME RENA":"🧝 TIME DUENDE")+" VENCEU ("+Math.max(TP.rena,TP.duende)+" × "+Math.min(TP.rena,TP.duende)+")")+" · 🏆 CLASSIFICAÇÃO FINAL":"RESULTADO FINAL"):"CLASSIFICAÇÃO";
   document.getElementById("cl-tit").textContent=fim?(NOMEJ[JOGO]||"FIM"):"DEPOIS DA RODADA "+rodada;const prox=fim?SEQ[SEQ.indexOf(JOGO)+1]:null;
   const go=document.getElementById("cl-go");go.textContent=fim?(prox?"▶ PRÓXIMO JOGO: "+NOMEJ[prox]:(JOGO==="passa"?"🎄 FIM DE NOITE! VOLTAR AO INÍCIO":"🏠 VOLTAR PRO INÍCIO")):"▶ RODADA "+(rodada+1);
   const antes=(SNAP&&SNAP.ord)||ordem(),depois=ordem(),pa=(SNAP&&SNAP.pts)||{},H=3.2;
@@ -952,7 +982,7 @@ function mostraClassif(){
     SOM.explosao();if(fim){fogos(6000);confete(260);SOM.aplausos(4)}
     const lider=depois[0];const finalNoite=fim&&!prox&&JOGO==="passa"&&MODO==="campeonato";
     if(finalNoite){fogos(12000);setTimeout(()=>confete(300),2500);setTimeout(()=>{fogos(8000);confete(300)},9000)}
-    setTimeout(async()=>{if(finalNoite){await fala("Fim do Passa ou Repassa! E agora, o momento mais esperado da noite...","fim_noite");fala((artigo(lider)==="a"?"E a grande campeã":"E o grande campeão")+" do Natal em Família dois mil e vinte e seis é... "+NF(lider)+"! Parabéns!","campeao_noite_"+SLUG[lider])}else if(fim&&JOGO==="milhao"){await fala("Fim do Show do Milhão!","fim_milhao");fala("Olha a classificação! Quem lidera agora é "+lider+"!","lider_"+SLUG[lider])}else if(fim&&JOGO==="familia")fala("E o grande campeão do Quiz da Família é "+lider+"!","campeao_familia_"+SLUG[lider]);else{if(fim&&JOGO==="mimica")await fala("Fim da Mímica! Que show de gestos!","fim_mimica");fala("Olha a classificação! Quem lidera agora é "+lider+"!","lider_"+SLUG[lider])}},900);
+    setTimeout(async()=>{if(finalNoite){await fala(TP.rena===TP.duende?"Empate entre os times!":"O "+(TP.rena>TP.duende?"Time Rena":"Time Duende")+" venceu o Passa ou Repassa!",TP.rena===TP.duende?"ps_empate":"ps_venceu_"+(TP.rena>TP.duende?"rena":"duende"));await fala("Fim do Passa ou Repassa! E agora, o momento mais esperado da noite...","fim_noite");fala((artigo(lider)==="a"?"E a grande campeã":"E o grande campeão")+" do Natal em Família dois mil e vinte e seis é... "+NF(lider)+"! Parabéns!","campeao_noite_"+SLUG[lider])}else if(fim&&JOGO==="milhao"){await fala("Fim do Show do Milhão!","fim_milhao");fala("Olha a classificação! Quem lidera agora é "+lider+"!","lider_"+SLUG[lider])}else if(fim&&JOGO==="familia")fala("E o grande campeão do Quiz da Família é "+lider+"!","campeao_familia_"+SLUG[lider]);else{if(fim&&JOGO==="mimica")await fala("Fim da Mímica! Que show de gestos!","fim_mimica");fala("Olha a classificação! Quem lidera agora é "+lider+"!","lider_"+SLUG[lider])}},900);
   },1500);
   go.onclick=()=>{paraVoz();ov.hidden=true;if(fim){filaJog=[];rodada=0;SNAP=null;if(prox){JOGO=prox;pendente=null;salvaJogo();transicao(prox)}else{salvaJogo();show("home")}}else chamar(true)};
 }
@@ -978,36 +1008,39 @@ let filaJog=[],rodada=0,ultimo=null;
 let SNAP=null;const RODADAS={familia:3,milhao:3,mimica:1,passa:2};const SEQ=["familia","mimica","milhao","passa"];const NOMEJ={familia:"QUIZ DA FAMÍLIA",mimica:"MÍMICA",milhao:"SHOW DO MILHÃO",passa:"PASSA OU REPASSA"};
 function ordem(){return P.map(p=>p[0]).sort((a,b)=>pts[b]-pts[a]||P.findIndex(p=>p[0]===a)-P.findIndex(p=>p[0]===b))}
 function novaRodada(){SNAP={ord:ordem(),pts:{...pts}};
-  if(JOGO==="passa"){let melhor=null;for(let t=0;t<40;t++){const f=shuf(P.map(p=>p[0]));const pares=[];for(let i=0;i<f.length;i+=2)pares.push(f[i]+"|"+f[i+1]);const rep=pares.filter(x=>PARES.includes(x)||PARES.includes(x.split("|").reverse().join("|"))).length;if(!melhor||rep<melhor.r)melhor={pares,r:rep};if(!rep)break}
-    filaJog=melhor.pares;PARES=PARES.concat(melhor.pares);rodada++;return}
+  if(JOGO==="passa"){if(!TIMES)poeTimes(montaTimes());const key=d=>mem(d).sort().join("+");let melhor=null;
+    for(let t=0;t<80;t++){const ra=shuf(TIMES.rena.slice()),du=shuf(TIMES.duende.slice()),da=[],db=[];for(let i=0;i<ra.length;i+=2){da.push(ra[i]+"+"+ra[i+1]);db.push(du[i]+"+"+du[i+1])}
+      const r=da.concat(db).filter(d=>PARES.includes(key(d))).length;if(!melhor||r<melhor.r)melhor={da,db,r};if(!r)break}
+    const comeca=Math.random()<.5;filaJog=melhor.da.map((d,i)=>((i%2===0)===comeca)?d+"|"+melhor.db[i]:melhor.db[i]+"|"+d);
+    PARES=PARES.concat(melhor.da.concat(melhor.db).map(key));rodada++;return}
   let f=shuf(P.map(p=>p[0]));if(f[0]===ultimo){f.push(f.shift())}filaJog=f;rodada++}
-function proximoJogador(){if(!filaJog.length)novaRodada();const x=filaJog.shift();if(x.indexOf("|")>0){PAR=x;JOG=x.split("|")[0]}else{PAR=null;JOG=x}ultimo=JOG;salvaJogo();return JOG}
-const valFila=x=>x&&x.split("|").every(n=>P.some(p=>p[0]===n));
+function proximoJogador(){if(!filaJog.length)novaRodada();const x=filaJog.shift();if(x.indexOf("|")>0){PAR=x;JOG=x.split(/[|+]/)[0]}else{PAR=null;JOG=x}ultimo=JOG;salvaJogo();return JOG}
+const valFila=x=>x&&x.split(/[|+]/).every(n=>P.some(p=>p[0]===n));
 function poeNomes(){const n=JOG,a=artigo(n);
-  document.querySelectorAll(".nomevez").forEach(e=>e.textContent=JOGO==="passa"&&PAR?(PS&&PS.fase!=="lendo"?`VEZ D${a.toUpperCase()} ${n.toUpperCase()}!`:PAR.split("|").map(x=>x.toUpperCase()).join(" × ")):`VEZ D${a.toUpperCase()} ${n.toUpperCase()}!`);
+  document.querySelectorAll(".nomevez").forEach(e=>e.textContent=JOGO==="passa"&&PAR?(PS&&PS.fase!=="lendo"?`VEZ DE ${nomeD(PS.vez).toUpperCase()}!`:PAR.split("|").map(x=>nomeD(x).toUpperCase()).join(" × ")):`VEZ D${a.toUpperCase()} ${n.toUpperCase()}!`);
   document.querySelectorAll(".nomejog").forEach(e=>e.textContent=e.tagName==="B"?n.toUpperCase():n);
   ["qav","pav"].forEach(id=>{document.getElementById(id).outerHTML=av(n,color(n)).replace('class="av"',`class="av" id="${id}"`)})}
 function poeJogador(){
   const n=JOG,a=artigo(n);
-  document.querySelectorAll(".nomevez").forEach(e=>e.textContent=JOGO==="passa"&&PAR?"DUELO: "+PAR.split("|").map(x=>x.toUpperCase()).join(" × "):`VEZ D${a.toUpperCase()} ${n.toUpperCase()}!`);
+  document.querySelectorAll(".nomevez").forEach(e=>e.textContent=JOGO==="passa"&&PAR?PAR.split("|").map(x=>nomeD(x).toUpperCase()).join(" × "):`VEZ D${a.toUpperCase()} ${n.toUpperCase()}!`);
   document.querySelectorAll(".nomejog").forEach(e=>e.textContent=e.tagName==="B"?n.toUpperCase():n);
   ["qav","pav"].forEach(id=>{document.getElementById(id).outerHTML=av(n,color(n)).replace('class="av"',`class="av" id="${id}"`)});
   ["chav","okav"].forEach(id=>document.getElementById(id).style.backgroundImage=FOTO[n]?`url(${FOTO[n]})`:"none");
   const ri=document.getElementById("rodinfo");if(ri)ri.textContent=`Rodada ${rodada}`;
-  const prox=filaJog.slice(0,3);document.getElementById("fila").innerHTML=prox.length?"Próximos:"+prox.map(x=>x.split("|").map(y=>av(y,color(y))).join(x.indexOf("|")>0?"<small>×</small>":"")).join(" "):"Última da rodada!";
+  const prox=filaJog.slice(0,3);document.getElementById("fila").innerHTML=prox.length?"Próximos:"+prox.map(x=>x.split("|").map(d=>d.split("+").map(y=>av(y,color(y))).join("")).join("<small>×</small>")).join(" "):"Última da rodada!";
 }
 async function chamar(forcar){
   if(!RETOMAR&&pendente&&MODO==="campeonato"&&valFila(pendente)&&!filaJog.includes(pendente)&&(JOGO==="passa")===(pendente.indexOf("|")>0)){filaJog.unshift(pendente)}
   pendente=null;respondeu=false;document.getElementById("btnprox").hidden=true;
   if(!RETOMAR&&!forcar&&!filaJog.length&&rodada>0&&MODO==="campeonato"){mostraClassif();return}
-  const me=++sessao;if(RETOMAR){RETOMAR=false;if(JOGO==="passa"&&PAR)JOG=PAR.split("|")[0]}else proximoJogador();PS=null;pendente=(JOGO==="passa"&&PAR)?PAR:JOG;poeJogador();document.getElementById("temabox").hidden=true;document.getElementById("psbar").hidden=true;salvaJogo();RT.novaChamada();paraVoz();
+  const me=++sessao;if(RETOMAR){RETOMAR=false;if(JOGO==="passa"&&PAR)JOG=PAR.split(/[|+]/)[0]}else proximoJogador();PS=null;pendente=(JOGO==="passa"&&PAR)?PAR:JOG;poeJogador();document.getElementById("temabox").hidden=true;document.getElementById("psbar").hidden=true;salvaJogo();RT.novaChamada();paraVoz();
   clearInterval(tick);done=true;res.hidden=true;again.hidden=true;
   chamada.hidden=false;pscan.hidden=false;pok.hidden=true;
   chst.className="ch-status";chst.innerHTML='<span class="dot"></span>Aguardando o celular d'+artigo(JOG)+' '+JOG+'…';
-  chmsg.textContent="Passa o tablet pr"+(artigo(JOG)==="a"?"a ":"o ")+JOG+"!";
+  chmsg.textContent=JOGO==="passa"&&PAR?"Duelo de duplas! "+PAR.split("|").map(d=>TIC[timeD(d)]+" "+nomeD(d)).join("  ×  "):"Passa o tablet pr"+(artigo(JOG)==="a"?"a ":"o ")+JOG+"!";
   document.body.classList.toggle("jogo-mimica",JOGO==="mimica");document.body.classList.toggle("jogo-passa",JOGO==="passa");if(JOGO!=="mimica")mimbox.hidden=true;clearInterval(mimTick);const nomeJogo={familia:"Quiz da Família",milhao:"Show do Milhão",mimica:"Mímica",passa:"Passa ou Repassa"}[JOGO]||"";document.getElementById("chjogo").textContent=nomeJogo+(MODO==="livre"?" · modo livre":"");document.getElementById("qjogo").textContent=nomeJogo;
   SOM.sorteio();
-  await fala("Atenção! É a vez d"+artigo(JOG)+" "+JOG+"! Passa o tablet!","chamada_"+SLUG[JOG]);
+  if(JOGO==="passa"&&PAR)await fala("Próximo duelo! Duplas, venham pra frente!","ps_chamada");else await fala("Atenção! É a vez d"+artigo(JOG)+" "+JOG+"! Passa o tablet!","chamada_"+SLUG[JOG]);
 }
 async function conectou(){
   if(chamada.hidden)return;RT.estado("conectado");
@@ -1024,8 +1057,8 @@ async function conectou(){
 document.getElementById("scanbtn").onclick=conectou;
 document.getElementById("pular").onclick=conectou;
 document.getElementById("games").addEventListener("click",e=>{const b=e.target.closest(".game");if(!b)return;const g=+b.dataset.g;
-  const entra=j=>{if(JOGO!==j){JOGO=j;filaJog=[];rodada=0;SNAP=null;pendente=null;PAR=null}};
-  if(g===2){regras("milhao",()=>{entra("milhao");abreMilhao()})}else if(g===3){regras("passa",()=>{entra("passa");show("quiz")})}else if(g===0){JOGO="familia";show("quiz")}else if(g===1){regras("mimica",()=>{if(JOGO!=="mimica"){JOGO="mimica";filaJog=[];rodada=0;SNAP=null;pendente=null}show("quiz")})}else{paraVoz();toast("🎄 Em preparação! 🎄");fala("Calma, família! Essa brincadeira ainda está sendo preparada. Em breve!","em_breve")}});
+  const entra=j=>{if(JOGO!==j){JOGO=j;filaJog=[];rodada=0;SNAP=null;pendente=null;PAR=null;if(j==="passa")TIMES=null}};
+  if(g===2){regras("milhao",()=>{entra("milhao");abreMilhao()})}else if(g===3){regras("passa",()=>{entra("passa");iniciaPassa()})}else if(g===0){JOGO="familia";show("quiz")}else if(g===1){regras("mimica",()=>{if(JOGO!=="mimica"){JOGO="mimica";filaJog=[];rodada=0;SNAP=null;pendente=null}show("quiz")})}else{paraVoz();toast("🎄 Em preparação! 🎄");fala("Calma, família! Essa brincadeira ainda está sendo preparada. Em breve!","em_breve")}});
 function show(v){if(v!=="home"){const m=document.getElementById("milhao");if(m&&!m.hidden){m.hidden=true;paraTema()}}
   tabs.forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));
   ["home","times","quiz"].forEach(x=>document.getElementById("v-"+x).hidden=x!==v);
@@ -1075,7 +1108,7 @@ const RT=(function(){
       else if(m.t==="resp"&&!done)answer(m.i);
       else if(m.t==="pular")pular();
       else if(m.t==="prox"&&done&&respondeu)avancar();
-      else if(m.t==="m_comeca")mimComeca();else if(m.t==="m_troca")mimTroca();else if(m.t==="m_acertou")mimAcertou();else if(m.t==="m_quem")mimQuem(m.n);else if(m.t==="m_volta")mimVolta();else if(m.t==="t_tema")msEscolhe(m.k);else if(m.t==="cartas")cartas();else if(m.t==="ajuda")ajudaAbre();else if(m.t==="ajuda_quem")ajudaQuem(m.n);else if(m.t==="ajuda_volta")ajudaFecha();else if(m.t==="p_resp")psResponde();else if(m.t==="p_passa")psPassa();
+      else if(m.t==="m_comeca")mimComeca();else if(m.t==="m_troca")mimTroca();else if(m.t==="m_acertou")mimAcertou();else if(m.t==="m_quem")mimQuem(m.n);else if(m.t==="m_volta")mimVolta();else if(m.t==="m_elimina")mimElimina();else if(m.t==="t_tema")msEscolhe(m.k);else if(m.t==="cartas")cartas();else if(m.t==="ajuda")ajudaAbre();else if(m.t==="ajuda_quem")ajudaQuem(m.n);else if(m.t==="ajuda_volta")ajudaFecha();else if(m.t==="p_resp")psResponde();else if(m.t==="p_passa")psPassa();
     })},
     novaChamada(){token=rnd(6);const u=PROD?urlControle():URL_CELULAR;desenhaQR("qrbig",u);desenhaQR("qr",u);this.estado("chamada");setTimeout(statusCtrl,50)},
     trocaControle(){CTRL_ID=null;vistoCtrl=0;try{localStorage.removeItem("natal26ctrl")}catch(x){}pub(sala,{fase:"recusado",alvo:"*"});statusCtrl()},
@@ -1102,11 +1135,11 @@ function mimCat(){const c=MIMB&&MIM.p&&MIMB.categorias[MIM.p.cat];return c?c[0]+
 function mimEstado(fase,extra){RT.estado(fase,Object.assign({palavra:MIM.p.w,cat:mimCat(),trocas:MIM.trocas},extra||{}))}
 function mimBotoes(){const f=MIM.fase,T=MIM.trocas>0?`<button class="hb" data-a="troca">🔄 Trocar palavra (${MIM.trocas})</button>`:"";let h="";
   if(f==="palavra")h=`<button class="hb" data-a="ver">👁️ Ver palavra (sem tablet)</button>${T}<button class="hb go" data-a="comeca">▶ COMEÇAR</button>`;
-  else if(f==="valendo")h=`<button class="hb" data-a="ver">👁️ Ver palavra</button>${T}<button class="hb go" data-a="acertou">✅ ACERTARAM!</button>`;
+  else if(f==="valendo")h=`<button class="hb" data-a="ver">👁️ Ver palavra</button>${T}<button class="hb" data-a="elimina" style="border-color:#e0323f">🟥 Falou! Eliminado</button><button class="hb go" data-a="acertou">✅ ACERTARAM!</button>`;
   else if(f==="quem")h=`<button class="hb" data-a="volta">↩️ Ninguém ainda, voltar</button>`;
   else if(f==="fim")h=`<button class="hb" data-a="corrige">✏️ Corrigir quem acertou</button><button class="hb go" data-a="prox">▶ Próximo</button>`;
   mmB.innerHTML=h}
-mmB.onclick=e=>{const b=e.target.closest("button");if(!b)return;const f={ver:mimVer,troca:mimTroca,comeca:mimComeca,acertou:mimAcertou,volta:mimVolta,corrige:mimCorrige,prox:avancar}[b.dataset.a];if(f)f()};
+mmB.onclick=e=>{const b=e.target.closest("button");if(!b)return;const f={elimina:mimElimina,ver:mimVer,troca:mimTroca,comeca:mimComeca,acertou:mimAcertou,volta:mimVolta,corrige:mimCorrige,prox:avancar}[b.dataset.a];if(f)f()};
 function mimVer(){document.getElementById("mm-espia-w").textContent=MIM.p.w;document.getElementById("mm-espia").hidden=false}
 document.getElementById("mm-espia-ok").onclick=()=>{document.getElementById("mm-espia").hidden=true};
 const MSG_VALE='<div class="mm-msg"><span class="mm-shh">🤐</span><b>VALENDO! SEM FALAR!</b><p>Todo mundo chuta em voz alta!</p></div>';
@@ -1144,6 +1177,10 @@ async function mimQuem(n){if(MIM.fase!=="quem"||n===JOG||!(n in pts))return;MIM.
   mimBotoes();mimEstado("m_fim",{ok:true,quem:n});paraVoz();SOM.acerto();confete();SOM.aplausos(2.5);
   const me=sessao;await fala("A palavra era: "+MIM.p.w+".","m_"+MIM.p.id);if(me!==sessao||MIM.fase!=="fim")return;
   if(MODO==="campeonato")fala("Cento e cinquenta pontos pro mímico e cinquenta pra quem acertou!","mim_pontos150");else fala("Boa! Mandaram bem!","mim_boa")}
+async function mimElimina(){if(MIM.fase!=="valendo")return;MIM.fase="fim";clearInterval(mimTick);respondeu=true;pendente=null;
+  mmC.innerHTML=`<div class="mm-rev"><small>🟥 FALOU! ELIMINAD${artigo(JOG)==="a"?"A":"O"}!</small><b>${MIM.p.w}</b><p>Ninguém pontua nessa vez 😂</p></div>`;
+  mimBotoes();mimEstado("m_fim",{ok:false,elim:true});paraVoz();SOM.apito();SOM.erro();
+  const me=sessao;await fala("Falou? Está eliminado! Ninguém pontua!","mim_eliminado");if(me!==sessao||MIM.fase!=="fim")return;fala("A palavra era: "+MIM.p.w+".","m_"+MIM.p.id)}
 async function mimFim(){if(MIM.fase!=="valendo"&&MIM.fase!=="palavra")return;MIM.fase="fim";clearInterval(mimTick);respondeu=true;pendente=null;
   mmC.innerHTML=`<div class="mm-rev"><small>A PALAVRA ERA</small><b>${MIM.p.w}</b><p>⏰ Ninguém acertou dessa vez!</p></div>`;
   mimBotoes();mimEstado("m_fim",{ok:false});paraVoz();SOM.erro();
@@ -1182,21 +1219,50 @@ function psDecide(me){
   const tv=[...tvans.children];tv.forEach(e=>e.classList.remove("hide"));
   if(!pode){psResponde(true);return}
   const bar=document.getElementById("psbar");bar.hidden=false;
-  document.getElementById("ps-txt").textContent=`${PS.vez.toUpperCase()}: RESPONDE OU ${PS.passes===0?"PASSA":"REPASSA"}?`;
+  document.getElementById("ps-txt").textContent=`${TIC[timeD(PS.vez)]} ${nomeD(PS.vez).toUpperCase()}: RESPONDE OU ${PS.passes===0?"PASSA":"REPASSA"}?`;
   document.getElementById("ps-passa").textContent=PS.passes===0?"👉 PASSA":"🔁 REPASSA";
-  RT.estado("p_decide",{vez:PS.vez,outro,passes:PS.passes});
+  RT.estado("p_decide",{vez:nomeD(PS.vez),outro:TNOMEF[timeD(outro)],passes:PS.passes});
   timerEl.classList.remove("lendo");let s=15;timerEl.textContent=s;clearInterval(psTick);
   psTick=setInterval(()=>{if(me!==sessao||PS.fase!=="decide"){clearInterval(psTick);return}s--;timerEl.textContent=s;if(s<=3&&s>0)SOM.tique(880);if(s<=0){clearInterval(psTick);psResponde()}},1000);
-  if(PS.passes===0)fala("E aí, "+NF(PS.vez)+"? Responde ou passa?","ps_vez_"+SLUG[PS.vez]);else fala(NF(PS.vez)+", responde ou repassa?","ps_rep_"+SLUG[PS.vez]);
+  const tn=timeD(PS.vez);if(PS.passes===0)fala(TNOMEF[tn]+", responde ou passa?","ps_vez_"+tn);else fala(TNOMEF[tn]+", responde ou repassa?","ps_rep_"+tn);
 }
-async function psPassa(){if(!PS||PS.fase!=="decide"||PS.passes>=2)return;clearInterval(psTick);PS.passes++;PS.vez=PS.vez===PS.a?PS.b:PS.a;JOG=PS.vez;SOM.clique();SOM.suspense();
+async function psPassa(){if(!PS||PS.fase!=="decide"||PS.passes>=2)return;clearInterval(psTick);PS.passes++;PS.vez=PS.vez===PS.a?PS.b:PS.a;JOG=mem(PS.vez)[0];SOM.clique();SOM.suspense();
   document.getElementById("psbar").hidden=true;toast(PS.passes===1?"👉 PASSOU!":"🔁 REPASSOU!");
-  if(PS.passes>=2){PS.fase="forcado";poeNomes();RT.estado("lendo");await fala("Repassou! Agora "+artigo(JOG)+" "+NF(JOG)+" tem que responder!","ps_tem_"+SLUG[JOG]);psResponde(true)}
+  if(PS.passes>=2){PS.fase="forcado";poeNomes();RT.estado("lendo");await fala("Repassou! Agora o "+TNOMEF[timeD(PS.vez)]+" tem que responder!","ps_tem_"+timeD(PS.vez));psResponde(true)}
   else psDecide(sessao)}
-function psResponde(forcado){if(!PS||(PS.fase!=="decide"&&PS.fase!=="forcado"))return;clearInterval(psTick);PS.fase="resp";JOG=PS.vez;poeNomes();document.getElementById("psbar").hidden=true;
+function psResponde(forcado){if(!PS||(PS.fase!=="decide"&&PS.fase!=="forcado"))return;clearInterval(psTick);PS.fase="resp";JOG=mem(PS.vez)[0];poeNomes();document.getElementById("psbar").hidden=true;
   timerEl.classList.add("lendo");timerEl.textContent="🔊";valendo(sessao)}
 document.getElementById("ps-resp").onclick=()=>psResponde();
 document.getElementById("ps-passa").onclick=()=>psPassa();
+
+/* ===== SORTEIO DOS TIMES (Passa ou Repassa) ===== */
+function montaTimes(){
+  const ord=ordem(),seq="ABBAABBAABBA",t={rena:[],duende:[]};ord.forEach((n,i)=>t[seq[i]==="A"?"rena":"duende"].push(n));
+  const lado=n=>t.rena.includes(n)?"rena":"duende";
+  if(lado("Arthur")===lado("Lucca")){const a=lado("Lucca"),b=a==="rena"?"duende":"rena",iL=ord.indexOf("Lucca");
+    const cand=t[b].filter(n=>n!=="Arthur").sort((x,y)=>Math.abs(ord.indexOf(x)-iL)-Math.abs(ord.indexOf(y)-iL))[0];
+    t[a]=t[a].map(n=>n==="Lucca"?cand:n);t[b]=t[b].map(n=>n===cand?"Lucca":n)}
+  return t}
+let stDepois=null;
+async function sorteioTimes(depois){
+  stDepois=depois;const me=++sessao;paraVoz();const t=montaTimes();poeTimes(t);TP={rena:0,duende:0};filaJog=[];rodada=0;PARES=[];salvaJogo();
+  const ov=document.getElementById("sorteio"),roda=document.getElementById("st-roda"),nome=document.getElementById("st-nome"),go=document.getElementById("st-go");
+  ["rena","duende"].forEach(k=>document.getElementById("st-"+k).innerHTML="");go.hidden=true;nome.textContent="";roda.style.backgroundImage="none";ov.hidden=false;
+  await fala("Atenção! Agora vamos sortear os times! Um pra cada lado!","st_abre");
+  const ordemRev=[];for(let i=0;i<6;i++){ordemRev.push(["rena",t.rena[i]]);ordemRev.push(["duende",t.duende[i]])}
+  const resto=P.map(p=>p[0]);
+  for(const [k,n] of ordemRev){if(me!==sessao)return;
+    roda.classList.add("gira");SOM.tambor(1.1);const fim=performance.now()+1100;
+    while(performance.now()<fim){const r=resto[Math.random()*resto.length|0];roda.style.backgroundImage=`url(${FOTO[r]})`;await new Promise(x=>setTimeout(x,80))}
+    if(me!==sessao)return;roda.classList.remove("gira");roda.style.backgroundImage=`url(${FOTO[n]})`;roda.style.borderColor=TCOR[k];resto.splice(resto.indexOf(n),1);
+    nome.textContent=n.toUpperCase()+" → "+TIC[k];SOM.estouro();
+    const it=document.createElement("div");it.className="st-item";it.style.setProperty("--dx",k==="rena"?"30cqw":"-30cqw");it.innerHTML=av(n,color(n))+n;document.getElementById("st-"+k).appendChild(it);
+    await fala(NF(n)+", "+TNOMEF[k]+"!","vai_"+k+"_"+SLUG[n]);await new Promise(x=>setTimeout(x,350))}
+  if(me!==sessao)return;roda.style.borderColor="";roda.style.backgroundImage="none";roda.textContent="";nome.textContent="🦌 × 🧝";
+  fogos(5000);confete(200);SOM.aplausos(3);go.hidden=false;fala("Os times estão formados! Bora pra guerra!","times_formados");pintaTP();
+}
+document.getElementById("st-go").onclick=()=>{sessao++;paraVoz();document.getElementById("sorteio").hidden=true;const f=stDepois;stDepois=null;if(f)f()};
+function iniciaPassa(){JOGO="passa";if(!TIMES||(rodada===0&&!filaJog.length))sorteioTimes(()=>show("quiz"));else show("quiz")}
 /* ===== REGRAS ANIMADAS (explicação de cada jogo) ===== */
 function mini(n,l,b,w,cls){return `<div class="boneco ${cls||""}" style="left:${l}%;bottom:${b==null?4:b}%;top:auto;width:${w||7.5}cqw;animation-delay:-${(Math.random()*.5).toFixed(2)}s"><div class="cabw"><img class="cab" src="${ASSET}cabecas/${CABECA[n]}.png" alt="">${GORRO}</div>${corpo(color(n))}<span class="nm">${n==="Daniela"?"Dani":n}</span></div>`}
 const bub=(t,l,b,d)=>`<div class="rg-bub" style="left:${l}%;bottom:${b}%;animation-delay:${d||0}s,${(d||0)+.5}s">${t}</div>`;
@@ -1233,23 +1299,25 @@ const REGRAS={
   {t:"VALENDO!",leg:"45 segundos por pergunta. Tem VAR também! Bora pro Show do Milhão!",id:"rg_s5",txt:"São quarenta e cinco segundos por pergunta, e o VAR continua valendo. Preparados? Então, vai começar o Show do Milhão!",
    html:()=>'<div class="rg-rel" style="left:42%;top:18%"><span>45</span></div><div class="rg-chip" style="top:auto;bottom:8%">💰 SHOW DO MILHÃO</div>',on:(pc,me)=>relogio(pc.querySelector(".rg-rel"),45,me,90)}
  ]},
- passa:{nome:"PASSA OU REPASSA",go:"▶ COMEÇAR OS DUELOS",cenas:[
-  {t:"É DUELO!",leg:"Duas pessoas, uma pergunta. Os duelos são sorteados!",id:"rg_p1",txt:"No Passa ou Repassa é duelo! Duas pessoas, uma pergunta só. E os duelos são sorteados!",
-   html:()=>mini("Júnior",14,4,10)+mini("Léo",70,4,10)+'<div class="rg-q" style="top:26%;color:#fff;text-shadow:0 0 2cqw #e0323f">VS</div>',on:()=>SOM.explosao()},
-  {t:"RESPONDE OU PASSA?",leg:"Quem começa escolhe: responde ou passa. O outro pode responder ou REPASSAR de volta!",id:"rg_p2",txt:"Quem começa escolhe: responde, ou passa pro adversário. O adversário pode responder, ou repassar de volta. E depois do repassa, não tem jeito: tem que responder!",
-   html:()=>mini("Júnior",10,4,9)+mini("Léo",74,4,9)+bub("👉 PASSA!",12,70,.4)+bub("🔁 REPASSA!",70,70,1.8)+'<div class="rg-tab" style="animation-duration:2.4s"><span>❓</span></div>'},
-  {t:"VALE 200!",leg:"Acertou? +200 pontos!",id:"rg_p3",txt:"Acertou, ganha duzentos pontos!",
-   html:()=>mini("Léo",44,4,10)+'<div class="rg-badge" style="left:56%;top:16%">+200</div>',on:()=>setTimeout(()=>confete(100),600)},
-  {t:"ERROU? É DO OUTRO!",leg:"Mas cuidado: se errar, os 200 pontos vão pro adversário! É aqui que o campeonato vira!",id:"rg_p4",txt:"Mas cuidado: se errar, os duzentos pontos vão pro adversário! É aqui que o campeonato vira!",
-   html:()=>mini("Júnior",14,4,10)+bub("😬",18,72,.3)+mini("Léo",70,4,10)+'<div class="rg-badge b" style="left:74%;top:14%;animation-delay:.8s">+200</div>'},
-  {t:"DUAS RODADAS",leg:"Duas rodadas de duelos. Que vença o melhor!",id:"rg_p5",txt:"São duas rodadas de duelos. No final, a gente conhece o grande campeão da noite. Que vença o melhor!",
-   html:()=>'<div class="rg-pod"><div class="pd p2">'+avf("Otto")+'<i>2</i></div><div class="pd p1">🏆'+avf("Amanda")+'<i>1</i></div><div class="pd p3">'+avf("Júnior")+'<i>3</i></div></div>',on:()=>setTimeout(()=>fogos(2500),800)}
+ passa:{nome:"PASSA OU REPASSA",go:"▶ SORTEAR OS TIMES",cenas:[
+  {t:"DOIS TIMES",leg:"A família vira dois times de 6: 🦌 Time Rena contra 🧝 Time Duende. O sorteio é agora!",id:"rg_t1",txt:"No Passa ou Repassa, a família vira dois times de seis: Time Rena contra Time Duende! O sorteio separa os líderes, pra ficar justo.",
+   html:()=>'<div class="rg-lab" style="left:6%">🦌 TIME RENA</div><div class="rg-lab b" style="right:6%;background:#27b86a">🧝 TIME DUENDE</div>'+mini("Bruno",3,4,6.4)+mini("Ângela",12,4,6.4)+mini("Lucca",21,4,6.4)+mini("Otto",61,4,6.4)+mini("Arthur",70,4,6.4)+mini("Juliana",79,4,6.4)+'<div class="rg-q" style="top:30%;color:#fff">VS</div>',on:()=>SOM.explosao()},
+  {t:"DUPLA CONTRA DUPLA",leg:"Cada duelo é uma dupla de um time contra uma dupla do outro. As duplas são sorteadas!",id:"rg_t2",txt:"Cada duelo é uma dupla de um time contra uma dupla do outro time. E as duplas são sorteadas, então todo mundo joga com parceiros diferentes!",
+   html:()=>mini("Daniela",6,4,7.5)+mini("Felipe",18,4,7.5)+mini("Júnior",62,4,7.5)+mini("Amanda",74,4,7.5)+bub("🤫 cochicha...",8,68,.6)+'<div class="rg-q" style="top:28%;color:#f4c24f">×</div>'},
+  {t:"PASSA OU REPASSA?",leg:"A dupla da vez escolhe: responde ou passa. A outra responde ou REPASSA. Depois do repassa, tem que responder!",id:"rg_t3",txt:"A dupla da vez escolhe: responde, ou passa. A outra dupla pode responder, ou repassar de volta. E depois do repassa, não tem jeito: tem que responder!",
+   html:()=>mini("Daniela",6,4,7.5)+mini("Felipe",18,4,7.5)+mini("Júnior",62,4,7.5)+mini("Amanda",74,4,7.5)+bub("👉 PASSA!",10,68,.4)+bub("🔁 REPASSA!",64,68,1.8)+'<div class="rg-tab" style="animation-duration:2.4s"><span>❓</span></div>'},
+  {t:"PONTO PRO TIME",leg:"Acertou? A dupla ganha +150 cada, e o resto do time ganha +50. Torcida vale ponto!",id:"rg_t4",txt:"Acertou? Os dois da dupla ganham cento e cinquenta pontos cada, e o resto do time ganha cinquenta. Então torce, que vale ponto!",
+   html:()=>mini("Bruno",10,4,8)+mini("Ângela",24,4,8)+'<div class="rg-badge" style="left:12%;top:14%">+150</div><div class="rg-badge" style="left:26%;top:14%;animation-delay:.2s">+150</div>'+mini("Lucca",50,4,7)+mini("Otto",62,4,7)+mini("Fátima",74,4,7)+'<div class="rg-badge b" style="left:58%;top:22%;animation-delay:.8s">+50</div><div class="rg-badge b" style="left:72%;top:22%;animation-delay:1s">+50</div>',on:()=>setTimeout(()=>confete(100),700)},
+  {t:"ERROU? É DO OUTRO TIME!",leg:"Errou? Seu time fica com zero, e os pontos vão pra dupla e pro time adversário!",id:"rg_t5",txt:"Mas se errar, seu time fica com zero, e os pontos vão todos pro time adversário! É aqui que o campeonato vira!",
+   html:()=>mini("Daniela",8,4,8)+mini("Felipe",20,4,8)+bub("😬",14,70,.3)+mini("Júnior",62,4,8)+mini("Amanda",74,4,8)+'<div class="rg-badge" style="left:66%;top:14%;animation-delay:.6s">+150</div>'},
+  {t:"DUAS RODADAS",leg:"Duas rodadas de duelos, com placar dos times na tela. Que vença o melhor!",id:"rg_t6",txt:"São duas rodadas de duelos, com o placar dos times ali em cima. No final, a gente conhece o grande campeão da noite. Que vença o melhor!",
+   html:()=>'<div class="rg-chip" style="top:12%;font-size:2.4cqw">🦌 RENA 450 × 300 DUENDE 🧝</div><div class="rg-pod"><div class="pd p2">'+avf("Otto")+'<i>2</i></div><div class="pd p1">🏆'+avf("Amanda")+'<i>1</i></div><div class="pd p3">'+avf("Júnior")+'<i>3</i></div></div>',on:()=>setTimeout(()=>fogos(2500),800)}
  ]},
  mimica:{nome:"MÍMICA",go:"▶ COMEÇAR A MÍMICA",cenas:[
   {t:"A PALAVRA É SECRETA",leg:"Na sua vez, a palavra aparece só no tablet. Não deixa ninguém espiar!",id:"rg_m1",txt:"Na mímica, cada um tem a sua vez. A palavra aparece só no tablet. Não deixa ninguém espiar!",
    html:()=>mini("Amanda",14,4,8)+mini("Lucca",44,4,9)+mini("Léo",74,4,8)+'<div class="rg-tab fixo" style="left:55%;top:16%"><span>?????</span></div>'+bub("👀",20,68,.4)+bub("👀",80,68,.9)+bub("🤫",42,80,.2)},
-  {t:"SEM FALAR!",leg:"1 minuto pra família adivinhar só com gestos. Nada de falar, fazer som ou apontar!",id:"rg_m2",txt:"Você tem um minuto pra fazer a família adivinhar só com gestos. Não pode falar, não pode fazer som, e não pode apontar pras coisas!",
-   html:()=>mini("Júnior",44,4,10,"doido")+bub("🤐",56,78,.3)+'<div class="rg-proib" style="left:6%;animation-delay:.6s">🗣️</div><div class="rg-proib" style="left:20%;animation-delay:1s">🔊</div><div class="rg-proib" style="right:8%;animation-delay:1.4s">👉</div>'},
+  {t:"SEM FALAR!",leg:"1 minuto, só com gestos. Não pode falar, nem mexer a boca, nem fazer som, nem apontar. Falou? ELIMINADO! Entendeu, seu Júnior? 😂",id:"rg_m2b",txt:"Você tem um minuto pra fazer a família adivinhar, só com mímica. Não pode falar, não pode mexer a boca, não pode fazer som, e nem apontar pras coisas. Nada de roubar! Falou? Está eliminado! Entendeu, seu Júnior?",
+   html:()=>mini("Júnior",42,4,10,"doido")+bub("🤐",54,78,.3)+'<div class="rg-proib" style="left:4%;top:8%;animation-delay:.5s">🗣️</div><div class="rg-proib" style="left:16%;top:8%;animation-delay:.8s">👄</div><div class="rg-proib" style="left:4%;top:46%;animation-delay:1.1s">🔊</div><div class="rg-proib" style="left:16%;top:46%;animation-delay:1.4s">👉</div><div class="rg-stamp a" style="top:30%">🟥 FALOU? ELIMINADO!</div>'+mini("Bruno",70,4,7.5)+bub("Entendeu, Júnior? 😂",62,66,2.6)},
   {t:"TODO MUNDO CHUTA",leg:"Sabe o que é? Grita! A categoria aparece na TV pra dar uma ajudinha.",id:"rg_m3",txt:"Todo mundo pode chutar, é só gritar a resposta! E a categoria aparece na TV pra dar uma ajudinha.",
    html:()=>'<div class="rg-chip">🎬 FILME OU DESENHO</div>'+mini("Fátima",6,4,7.5)+mini("Otto",30,4,7.5)+mini("Juliana",54,4,7.5)+mini("Felipe",78,4,7.5)+bub("Shrek?!",9,64,.3)+bub("Frozen!",33,64,.9)+bub("Rei Leão?",57,64,1.5)+bub("TITANIC!!",80,64,2.1)},
   {t:"PONTO PRA DOIS",leg:"Acertaram? Aperta “Acertaram!” e escolhe quem foi. Mímico +150, quem acertou +50!",id:"rg_m4b",txt:"Acertaram? Aperta Acertaram no tablet e escolhe quem foi. Quem fez a mímica ganha cento e cinquenta pontos, e quem acertou ganha cinquenta!",
@@ -1293,7 +1361,7 @@ async function transicao(jogo){
   await new Promise(r=>setTimeout(r,1300));ct.classList.add("titulo");SOM.explosao();fogos(3500);
   await fala(TR[1],"trans_"+jogo);
   await new Promise(r=>setTimeout(r,700));
-  JOGO=jogo;show("home");regras(jogo,()=>{JOGO=jogo;if(jogo==="milhao")abreMilhao();else show("quiz")});
+  JOGO=jogo;show("home");regras(jogo,()=>{JOGO=jogo;if(jogo==="milhao")abreMilhao();else if(jogo==="passa"){TIMES=null;iniciaPassa()}else show("quiz")});
   ct.classList.remove("titulo");await new Promise(r=>setTimeout(r,300));ct.classList.remove("fechada");
   setTimeout(()=>{ct.hidden=true},1300);
 }
@@ -1301,19 +1369,19 @@ async function transicao(jogo){
 if(/[?&]zerar/.test(location.search)){["natal26jogo","natal26pulos","natal26cartas","natal26ajudas"].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});try{history.replaceState(null,"",location.pathname)}catch(e){}}
 let RETOMAR=false;
 (function(){if(/[?&]c=/.test(location.search))return;const g=carregaJogo();if(!g)return;
-  filaJog=g.filaJog||[];rodada=g.rodada||0;SNAP=g.SNAP||null;PAR=g.PAR||null;PARES=g.PARES||[];MS.usados=g.TUS||{};ultimo=g.ultimo||null;MODO=g.MODO||"campeonato";JOGO=g.JOGO||"familia";poeModo(MODO);renderPeople();
+  filaJog=g.filaJog||[];rodada=g.rodada||0;SNAP=g.SNAP||null;PAR=g.PAR||null;PARES=g.PARES||[];if(g.TIMES)poeTimes(g.TIMES);TP=g.TP||{rena:0,duende:0};MS.usados=g.TUS||{};ultimo=g.ultimo||null;MODO=g.MODO||"campeonato";JOGO=g.JOGO||"familia";poeModo(MODO);renderPeople();
   if(g.emJogo&&g.JOG){JOG=g.JOG;RETOMAR=true;toast("↩️ Voltando de onde parou…");setTimeout(()=>show("quiz"),600)}
 })();
 /* ===== MENU DO APRESENTADOR ===== */
 document.getElementById("menubtn").onclick=()=>document.body.classList.toggle("menuaberto");
 document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{if(b.id!=="t-zera")document.body.classList.remove("menuaberto")}));
-document.getElementById("t-home").addEventListener("click",()=>{paraVoz();clearInterval(tick);done=true;["festa","milhao","pareia","var","regras","cortina","mm-espia"].forEach(id=>{const e=document.getElementById(id);if(e)e.hidden=true});clearInterval(mimTick)});
+document.getElementById("t-home").addEventListener("click",()=>{paraVoz();clearInterval(tick);done=true;["festa","milhao","pareia","var","regras","cortina","mm-espia","sorteio"].forEach(id=>{const e=document.getElementById(id);if(e)e.hidden=true});clearInterval(mimTick)});
 function telaCheia(){try{if(document.fullscreenElement)document.exitFullscreen();else{const w=document.querySelector(".wrap");(w.requestFullscreen?w.requestFullscreen():w.webkitRequestFullscreen())}}catch(e){}}
 function pintaFS(){const on=!!document.fullscreenElement;document.getElementById("fsbtn").textContent=on?"↩ Sair da tela cheia":"⛶ Tela cheia";document.getElementById("t-full").textContent=on?"↩ Sair da tela cheia":"⛶ Tela cheia";setTimeout(()=>{try{tamFX()}catch(e){}},300)}
 document.getElementById("t-full").onclick=telaCheia;document.getElementById("fsbtn").onclick=telaCheia;document.addEventListener("fullscreenchange",pintaFS);
 (function(){const b=document.getElementById("t-zera");let arm=null;b.onclick=()=>{
   if(!arm){b.classList.add("armado");b.textContent="⚠️ Clique de novo pra reiniciar";arm=setTimeout(()=>{arm=null;b.classList.remove("armado");b.textContent="♻️ Reiniciar campeonato"},3500);return}
-  clearTimeout(arm);arm=null;["natal26jogo","natal26pulos","natal26cartas","natal26ajudas"].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});CARTAS={};AJUDAS={};MS.usados={};PAR=null;PARES=[];
+  clearTimeout(arm);arm=null;["natal26jogo","natal26pulos","natal26cartas","natal26ajudas"].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});CARTAS={};AJUDAS={};MS.usados={};PAR=null;PARES=[];TIMES=null;TIMEDE={};TP={rena:0,duende:0};
   Object.keys(pts).forEach(k=>pts[k]=0);filaJog=[];rodada=0;ultimo=null;PULOS={};poeModo("campeonato");renderPeople();
   b.classList.remove("armado");b.textContent="♻️ Reiniciar campeonato";document.body.classList.remove("menuaberto");paraVoz();clearInterval(tick);["festa","milhao","pareia","var"].forEach(id=>{const e=document.getElementById(id);if(e)e.hidden=true});["regras","cortina","mm-espia"].forEach(id=>document.getElementById(id).hidden=true);JOGO="familia";show("home");toast("♻️ Campeonato reiniciado! Placar zerado.")}})();
 /* ===== TELA DO CELULAR / TABLET (controle) ===== */
@@ -1370,7 +1438,7 @@ document.getElementById("t-full").onclick=telaCheia;document.getElementById("fsb
     else
     if(e.fase==="t_tema"){pq.textContent=e.r3?`😈 ${e.quem} escolhe o tema pr${e.art==="a"?"a":"o"} ${e.jog}!`:`${e.jog}, escolha o seu tema!`;
       h='<div class="mgrid">'+e.temas.map(t=>'<button class="mp" data-a="t_tema" data-k="'+t.k+'" '+(t.ok?"":"disabled")+'><span style="font-size:1.8rem">'+t.ic+'</span>'+t.nome+'</button>').join("")+'</div>';pmsg.textContent="Vale "+e.vale+" pontos";}
-    else{pq.textContent=e.perg;h='<div class="mword" style="font-size:1.4rem">'+e.vez+': responde ou '+(e.passes===0?"passa":"repassa")+'?</div><button class="mbtn go" data-a="p_resp">✋ RESPONDE</button><button class="mbtn" data-a="p_passa">'+(e.passes===0?"👉 PASSA":"🔁 REPASSA")+' pr'+(e.outro==="Daniela"||/a$/.test(e.outro)?"a ":"o ")+e.outro+'</button>';pmsg.textContent="Vale 200 pontos!"}
+    else{pq.textContent=e.perg;h='<div class="mword" style="font-size:1.4rem">'+e.vez+': responde ou '+(e.passes===0?"passa":"repassa")+'?</div><button class="mbtn go" data-a="p_resp">✋ RESPONDE</button><button class="mbtn" data-a="p_passa">'+(e.passes===0?"👉 PASSA":"🔁 REPASSA")+' pro '+e.outro+'</button>';pmsg.textContent="Dupla: +150 cada · resto do time: +50"}
     pb.innerHTML=h;
     pb.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{const bs=[...pb.querySelectorAll("button")];bs.forEach(x=>x.disabled=true);setTimeout(()=>bs.forEach(x=>{if(!x.hasAttribute("data-off"))x.disabled=false}),4000);enviar(b.dataset.k?{t:b.dataset.a,k:b.dataset.k}:{t:b.dataset.a});if(navigator.vibrate)try{navigator.vibrate(60)}catch(x){}});
     pb.querySelectorAll("button[disabled]").forEach(x=>x.setAttribute("data-off",""));
@@ -1379,9 +1447,9 @@ document.getElementById("t-full").onclick=telaCheia;document.getElementById("fsb
     pokE.hidden=true;pul.hidden=true;const px=document.getElementById("proxq");px.hidden=e.fase!=="m_fim";pq.textContent=e.cat||"Mímica";pb.classList.add("mim");
     const W='<div class="mword">'+e.palavra+'</div>',TR=e.trocas>0?'<button class="mbtn" data-a="m_troca">🔄 Trocar palavra ('+e.trocas+')</button>':"";let h="";
     if(e.fase==="m_palavra"){h=W+'<button class="mbtn go" data-a="m_comeca">▶ COMEÇAR</button>'+TR;pmsg.textContent="🤫 Não deixa ninguém ver!";if(navigator.vibrate)try{navigator.vibrate([100,60,100])}catch(x){}}
-    else if(e.fase==="m_valendo"){h=W+'<button class="mbtn go" data-a="m_acertou">✅ ACERTARAM!</button>'+TR;pmsg.textContent="🤐 Valendo! Sem falar!"}
+    else if(e.fase==="m_valendo"){h=W+'<button class="mbtn go" data-a="m_acertou">✅ ACERTARAM!</button>'+TR+'<button class="mbtn" data-a="m_elimina">🟥 Falou! Eliminado</button>';pmsg.textContent="🤐 Valendo! Sem falar!"}
     else if(e.fase==="m_quem"){h='<div class="mgrid">'+(e.lista||[]).map(x=>'<button class="mp" data-a="m_quem" data-n="'+x.n+'"><i style="background-image:url('+x.foto+')"></i>'+x.n+'</button>').join("")+'</div><button class="mbtn" data-a="m_volta">↩️ Ninguém ainda, voltar</button>';pmsg.textContent="Quem acertou?"}
-    else if(e.fase==="m_fim"){h='<div class="mword '+(e.ok?"ok":"nok")+'">'+e.palavra+'</div>';pmsg.textContent=e.ok?"🎉 "+e.quem+" acertou!":"⏰ Ninguém acertou!"}
+    else if(e.fase==="m_fim"){h='<div class="mword '+(e.ok?"ok":"nok")+'">'+e.palavra+'</div>';pmsg.textContent=e.ok?"🎉 "+e.quem+" acertou!":(e.elim?"🟥 Falou! Eliminado!":"⏰ Ninguém acertou!")}
     pb.innerHTML=h;
     pb.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{const bs=[...pb.querySelectorAll("button")];bs.forEach(x=>x.disabled=true);setTimeout(()=>bs.forEach(x=>x.disabled=false),4000);enviar(b.dataset.n?{t:b.dataset.a,n:b.dataset.n}:{t:b.dataset.a});if(navigator.vibrate)try{navigator.vibrate(60)}catch(x){}});
   }

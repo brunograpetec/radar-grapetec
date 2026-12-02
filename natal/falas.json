@@ -14925,6 +14925,190 @@
   {
    "id": "ajuda_otto",
    "texto": "Ajuda da família! Quem vai ajudar é o Otto! Mais trinta segundos!"
+  },
+  {
+   "id": "rg_t1",
+   "texto": "No Passa ou Repassa, a família vira dois times de seis: Time Rena contra Time Duende! O sorteio separa os líderes, pra ficar justo."
+  },
+  {
+   "id": "rg_t2",
+   "texto": "Cada duelo é uma dupla de um time contra uma dupla do outro time. E as duplas são sorteadas, então todo mundo joga com parceiros diferentes!"
+  },
+  {
+   "id": "rg_t3",
+   "texto": "A dupla da vez escolhe: responde, ou passa. A outra dupla pode responder, ou repassar de volta. E depois do repassa, não tem jeito: tem que responder!"
+  },
+  {
+   "id": "rg_t4",
+   "texto": "Acertou? Os dois da dupla ganham cento e cinquenta pontos cada, e o resto do time ganha cinquenta. Então torce, que vale ponto!"
+  },
+  {
+   "id": "rg_t5",
+   "texto": "Mas se errar, seu time fica com zero, e os pontos vão todos pro time adversário! É aqui que o campeonato vira!"
+  },
+  {
+   "id": "rg_t6",
+   "texto": "São duas rodadas de duelos, com o placar dos times ali em cima. No final, a gente conhece o grande campeão da noite. Que vença o melhor!"
+  },
+  {
+   "id": "rg_m2b",
+   "texto": "Você tem um minuto pra fazer a família adivinhar, só com mímica. Não pode falar, não pode mexer a boca, não pode fazer som, e nem apontar pras coisas. Nada de roubar! Falou? Está eliminado! Entendeu, seu Júnior?"
+  },
+  {
+   "id": "ps_chamada",
+   "texto": "Próximo duelo! Duplas, venham pra frente!"
+  },
+  {
+   "id": "mim_eliminado",
+   "texto": "Falou? Está eliminado! Ninguém pontua!"
+  },
+  {
+   "id": "st_abre",
+   "texto": "Atenção! Agora vamos sortear os times! Um pra cada lado!"
+  },
+  {
+   "id": "ps_vez_rena",
+   "texto": "Time Rena, responde ou passa?"
+  },
+  {
+   "id": "ps_rep_rena",
+   "texto": "Time Rena, responde ou repassa?"
+  },
+  {
+   "id": "ps_tem_rena",
+   "texto": "Repassou! Agora o Time Rena tem que responder!"
+  },
+  {
+   "id": "acerto_time_rena",
+   "texto": "Acertou! Ponto pro Time Rena!"
+  },
+  {
+   "id": "ps_errou_time_rena",
+   "texto": "Errou! Os pontos vão pro Time Rena!"
+  },
+  {
+   "id": "ps_venceu_rena",
+   "texto": "O Time Rena venceu o Passa ou Repassa!"
+  },
+  {
+   "id": "ps_vez_duende",
+   "texto": "Time Duende, responde ou passa?"
+  },
+  {
+   "id": "ps_rep_duende",
+   "texto": "Time Duende, responde ou repassa?"
+  },
+  {
+   "id": "ps_tem_duende",
+   "texto": "Repassou! Agora o Time Duende tem que responder!"
+  },
+  {
+   "id": "acerto_time_duende",
+   "texto": "Acertou! Ponto pro Time Duende!"
+  },
+  {
+   "id": "ps_errou_time_duende",
+   "texto": "Errou! Os pontos vão pro Time Duende!"
+  },
+  {
+   "id": "ps_venceu_duende",
+   "texto": "O Time Duende venceu o Passa ou Repassa!"
+  },
+  {
+   "id": "vai_rena_bruno",
+   "texto": "Bruno, Time Rena!"
+  },
+  {
+   "id": "vai_duende_bruno",
+   "texto": "Bruno, Time Duende!"
+  },
+  {
+   "id": "vai_rena_daniela",
+   "texto": "Dani, Time Rena!"
+  },
+  {
+   "id": "vai_duende_daniela",
+   "texto": "Dani, Time Duende!"
+  },
+  {
+   "id": "vai_rena_arthur",
+   "texto": "Arthur, Time Rena!"
+  },
+  {
+   "id": "vai_duende_arthur",
+   "texto": "Arthur, Time Duende!"
+  },
+  {
+   "id": "vai_rena_lucca",
+   "texto": "Lucca, Time Rena!"
+  },
+  {
+   "id": "vai_duende_lucca",
+   "texto": "Lucca, Time Duende!"
+  },
+  {
+   "id": "vai_rena_fatima",
+   "texto": "Fátima, Time Rena!"
+  },
+  {
+   "id": "vai_duende_fatima",
+   "texto": "Fátima, Time Duende!"
+  },
+  {
+   "id": "vai_rena_junior",
+   "texto": "Júnior, Time Rena!"
+  },
+  {
+   "id": "vai_duende_junior",
+   "texto": "Júnior, Time Duende!"
+  },
+  {
+   "id": "vai_rena_felipe",
+   "texto": "Felipe, Time Rena!"
+  },
+  {
+   "id": "vai_duende_felipe",
+   "texto": "Felipe, Time Duende!"
+  },
+  {
+   "id": "vai_rena_juliana",
+   "texto": "Juliana, Time Rena!"
+  },
+  {
+   "id": "vai_duende_juliana",
+   "texto": "Juliana, Time Duende!"
+  },
+  {
+   "id": "vai_rena_amanda",
+   "texto": "Amanda, Time Rena!"
+  },
+  {
+   "id": "vai_duende_amanda",
+   "texto": "Amanda, Time Duende!"
+  },
+  {
+   "id": "vai_rena_leo",
+   "texto": "Léo, Time Rena!"
+  },
+  {
+   "id": "vai_duende_leo",
+   "texto": "Léo, Time Duende!"
+  },
+  {
+   "id": "vai_rena_angela",
+   "texto": "Ângela, Time Rena!"
+  },
+  {
+   "id": "vai_duende_angela",
+   "texto": "Ângela, Time Duende!"
+  },
+  {
+   "id": "vai_rena_otto",
+   "texto": "Otto, Time Rena!"
+  },
+  {
+   "id": "vai_duende_otto",
+   "texto": "Otto, Time Duende!"
   }
  ],
  "tom": "+4Hz"

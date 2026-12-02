@@ -446,6 +446,20 @@ body.emcamp #t-home{display:none!important}
 .pr-plateia{display:flex;justify-content:center;gap:.4cqw;width:100%;height:8.6cqw;margin-top:.4cqw;border-top:.2cqw solid #ffffff18;padding-top:.4cqw}
 .pr-plateia .pb{width:6.2cqw;position:relative}.pr-plateia .boneco{left:0;top:0;width:100%}.pr-plateia .boneco .nm{font-size:.8cqw}
 #pr-go{position:absolute;right:2cqw;top:1.4cqw;font-size:1.4cqw}
+
+/* ===== CHAVE CAMPEONATO / MODO LIVRE ===== */
+.hostbar{align-items:center}
+.chave{display:flex;padding:.35cqw;border-radius:999px;background:#0008;border:.2cqw solid var(--line)}
+.chave button{font:400 1.3cqw var(--display);padding:.8cqw 1.8cqw;border-radius:999px;border:none;background:transparent;color:var(--muted);cursor:pointer;transition:.25s}
+.chave button[aria-pressed="true"]{background:var(--gold);color:#1b1305;box-shadow:0 0 1.6cqw #f4c24f88}
+body.modo-livre .chave button[aria-pressed="true"]{background:#38bdf8;color:#04202e;box-shadow:0 0 1.6cqw #38bdf888}
+body.modo-livre #btncamp{display:none}
+body:not(.modo-livre) .games .game{opacity:.4;filter:grayscale(.6);cursor:not-allowed;position:relative}
+body:not(.modo-livre) .games .game:hover{transform:none;border-color:var(--line)}
+body:not(.modo-livre) .games .game::after{content:"🔒";position:absolute;right:1cqw;top:.8cqw;font-size:1.6cqw}
+body.modo-livre .games .game{box-shadow:0 0 0 .2cqw #38bdf855}
+.modotag{position:absolute;left:1cqw;bottom:.7cqw;z-index:20;font:400 .9cqw var(--display);letter-spacing:.08em;padding:.25cqw .9cqw;border-radius:999px;background:#000a;color:var(--gold);pointer-events:none;opacity:.85}
+body.modo-livre .modotag{color:#7dd3fc}
 </style>
 
 <div class="wrap">
@@ -474,6 +488,7 @@ body.emcamp #t-home{display:none!important}
       <p class="tvlabel">TV da sala · 75"</p>
       <div class="tv" id="tv">
         <div class="bulbs" id="bulbs"></div>
+        <div class="modotag" id="modotag"></div>
         <div class="neve" id="neve" aria-hidden="true"></div>
         <canvas class="fx" id="fx" aria-hidden="true"></canvas>
         <div class="contagem" id="contagem" hidden></div>
@@ -524,8 +539,9 @@ body.emcamp #t-home{display:none!important}
           <div class="games" id="games"></div>
           <div class="rank"><h3>PLACAR DA NOITE</h3><div class="people" id="people"></div></div>
           <div class="hostbar">
-                        <button class="big" id="btncamp">🏆 Campeonato</button>
-            <button class="big alt" id="btnlivre">🎉 Modo livre</button>
+            <div class="chave" id="chave" role="group" aria-label="Modo de jogo"><button data-m="campeonato">🏆 CAMPEONATO</button><button data-m="livre">🎉 MODO LIVRE</button></div>
+            <button class="big" id="btncamp">🏆 Campeonato</button>
+            <button class="big alt" id="btnlivre" hidden>🎉 Modo livre</button>
             <button class="big alt" id="btnctrl">📱 Conectar tablets</button>
           </div>
           <div class="modo" id="modo">🏆 Campeonato · valendo pontos</div>
@@ -932,7 +948,9 @@ async function cartas(){if(done||cartasRest(JOG)<=0||ELIM.length)return;const k=
   estadoValendo();
   fala("Cartas na mesa! Saíram duas respostas erradas!","cartas")}
 /* ===== MODOS ===== */
-function poeModo(m){MODO=m;setTimeout(marcaCamp,0);const el=document.getElementById("modo");el.textContent=m==="campeonato"?"🏆 Campeonato · valendo pontos":"🎉 Modo livre · não vale ponto";el.classList.toggle("livre",m==="livre")}
+function poeModo(m){MODO=m;setTimeout(marcaCamp,0);document.body.classList.toggle("modo-livre",m==="livre");
+  document.querySelectorAll("#chave button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===m));
+  const mt=document.getElementById("modotag");if(mt)mt.textContent=m==="livre"?"🎉 MODO LIVRE · não vale ponto":"🏆 CAMPEONATO · valendo pontos";const el=document.getElementById("modo");el.textContent=m==="campeonato"?"🏆 Campeonato · valendo pontos":"🎉 Modo livre · não vale ponto";el.classList.toggle("livre",m==="livre")}
 document.getElementById("btnctrl").onclick=()=>{const pa=document.getElementById("pareia");pa.hidden=false;desenhaQR("qrctrl",PROD?RT.urlControle():URL_CELULAR)};
 document.getElementById("pareia-ok").onclick=()=>{document.getElementById("pareia").hidden=true};
 
@@ -940,7 +958,7 @@ function lerSave(){try{return JSON.parse(localStorage.getItem("natal26jogo")||"n
 function aplicaSave(g){Object.assign(pts,g.pts||{});filaJog=g.filaJog||[];rodada=g.rodada||0;SNAP=g.SNAP||null;PAR=g.PAR||null;PARES=g.PARES||[];if(g.TIMES)poeTimes(g.TIMES);else{TIMES=null;TIMEDE={}}TP=g.TP||{rena:0,duende:0};MS.usados=g.TUS||{};ultimo=g.ultimo||null;JOGO=g.JOGO||"familia";CAMP=g.CAMP||{ativo:!!(g.rodada||(g.filaJog||[]).length),fim:false};renderPeople()}
 function resetCamp(){["natal26jogo","natal26pulos","natal26cartas","natal26ajudas"].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});
   Object.keys(pts).forEach(k=>pts[k]=0);filaJog=[];rodada=0;SNAP=null;ultimo=null;pendente=null;PULOS={};CARTAS={};AJUDAS={};MS.usados={};PAR=null;PARES=[];TIMES=null;TIMEDE={};TP={rena:0,duende:0};JOGO="familia";CAMP={ativo:false,fim:false};renderPeople();marcaCamp()}
-function marcaCamp(){const em=MODO==="campeonato"&&CAMP.ativo&&!CAMP.fim;document.body.classList.toggle("emcamp",em);const b=document.getElementById("btncamp");if(b&&!b.classList.contains("armado"))b.textContent=CAMP.ativo&&!CAMP.fim?"▶ Continuar campeonato":(CAMP.fim?"🏆 Novo campeonato":"🏆 Campeonato")}
+function marcaCamp(){const em=MODO==="campeonato"&&CAMP.ativo&&!CAMP.fim;document.body.classList.toggle("emcamp",em);const b=document.getElementById("btncamp");if(b&&!b.classList.contains("armado"))b.textContent=CAMP.ativo&&!CAMP.fim?"▶ Continuar campeonato":(CAMP.fim?"🏆 Novo campeonato":"▶ Começar o campeonato")}
 function continuarCamp(g){paraVoz();clearInterval(tick);done=true;["festa","milhao","pareia","var","regras","cortina","mm-espia","sorteio","classif","premio"].forEach(id=>{const e=document.getElementById(id);if(e)e.hidden=true});
   MODO="campeonato";aplicaSave(g);poeModo("campeonato");toast("🏆 Voltando pro campeonato…");
   if(g.emJogo&&g.JOG){JOG=g.JOG;RETOMAR=true;setTimeout(()=>show("quiz"),500)}
@@ -951,7 +969,9 @@ document.getElementById("btncamp").onclick=()=>{const b=document.getElementById(
   if(g&&g.CAMP&&g.CAMP.ativo&&!g.CAMP.fim){continuarCamp(g);return}
   if(g&&g.CAMP&&g.CAMP.fim&&!armCamp){b.classList.add("armado");b.textContent="⚠️ Clique de novo: zera o placar";armCamp=setTimeout(()=>{armCamp=null;b.classList.remove("armado");marcaCamp()},3500);return}
   clearTimeout(armCamp);armCamp=null;b.classList.remove("armado");MODO="campeonato";resetCamp();poeModo("campeonato");aberturaCampeonato()};
+document.querySelectorAll("#chave button").forEach(b=>b.onclick=()=>{if(b.dataset.m===MODO)return;SOM.clique();if(b.dataset.m==="livre")document.getElementById("btnlivre").onclick();else{poeModo("campeonato");toast("🏆 Chave no CAMPEONATO");}});
 document.getElementById("btnlivre").onclick=()=>{poeModo("livre");Object.keys(PULOS).concat(Object.keys(CARTAS),Object.keys(AJUDAS)).forEach(k=>{if(k.indexOf("L:")===0){delete PULOS[k];delete CARTAS[k];delete AJUDAS[k]}});toast("🎉 Modo livre: clique numa brincadeira!");fala("Modo livre! Escolham uma brincadeira!","modo_livre")};
+poeModo(MODO);
 
 /* abas */
 const tabs=document.querySelectorAll(".tabs button");
@@ -1097,6 +1117,7 @@ async function conectou(){
 document.getElementById("scanbtn").onclick=conectou;
 document.getElementById("pular").onclick=conectou;
 document.getElementById("games").addEventListener("click",e=>{const b=e.target.closest(".game");if(!b)return;const g=+b.dataset.g;
+  if(MODO!=="livre"){toast("🔒 No campeonato os jogos seguem a ordem. Vire a chave pro MODO LIVRE!");return}
   poeModo("livre");const entra=j=>{JOGO=j;filaJog=[];rodada=0;SNAP=null;pendente=null;PAR=null;if(j==="passa")TIMES=null};
   if(g===2){regras("milhao",()=>{entra("milhao");abreMilhao()})}else if(g===3){regras("passa",()=>{entra("passa");iniciaPassa()})}else if(g===0){regras("familia",()=>{entra("familia");show("quiz")})}else if(g===1){regras("mimica",()=>{entra("mimica");show("quiz")})}});
 function show(v){if(v!=="home"){const m=document.getElementById("milhao");if(m&&!m.hidden){m.hidden=true;paraTema()}}
@@ -1327,7 +1348,7 @@ async function premiacao(){
     if(me!==sessao)return;await espera(900)}
   await fala("Parabéns a todos! Feliz Natal, família!","feliz_natal");if(me!==sessao)return;
   document.getElementById("pr-go").hidden=false;setTimeout(()=>{if(!ov.hidden)fogos(6000)},1500)}
-document.getElementById("pr-go").onclick=()=>{sessao++;paraVoz();document.getElementById("premio").hidden=true;CAMP.fim=true;salvaJogo();marcaCamp();filaJog=[];rodada=0;show("home")};
+document.getElementById("pr-go").onclick=()=>{sessao++;paraVoz();document.getElementById("premio").hidden=true;CAMP.fim=true;salvaJogo();marcaCamp();filaJog=[];rodada=0;poeModo("livre");show("home")};
 /* ===== REGRAS ANIMADAS (explicação de cada jogo) ===== */
 function mini(n,l,b,w,cls){return `<div class="boneco ${cls||""}" style="left:${l}%;bottom:${b==null?4:b}%;top:auto;width:${w||7.5}cqw;animation-delay:-${(Math.random()*.5).toFixed(2)}s"><div class="cabw"><img class="cab" src="${ASSET}cabecas/${CABECA[n]}.png" alt="">${GORRO}</div>${corpo(color(n))}<span class="nm">${n==="Daniela"?"Dani":n}</span></div>`}
 const bub=(t,l,b,d)=>`<div class="rg-bub" style="left:${l}%;bottom:${b}%;animation-delay:${d||0}s,${(d||0)+.5}s">${t}</div>`;

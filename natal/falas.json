@@ -15261,6 +15261,46 @@
   {
    "id": "q_f29_3",
    "texto": "Volkswagen Gol verde."
+  },
+  {
+   "id": "q_b24",
+   "texto": "Qual foi o primeiro carro do Felipe?"
+  },
+  {
+   "id": "q_b24_0",
+   "texto": "Chevrolet Cruze branco."
+  },
+  {
+   "id": "q_b24_1",
+   "texto": "Chevrolet Cruze prata."
+  },
+  {
+   "id": "q_b24_2",
+   "texto": "Chevrolet Onix branco."
+  },
+  {
+   "id": "q_b24_3",
+   "texto": "Toyota Corolla branco."
+  },
+  {
+   "id": "q_b25",
+   "texto": "Qual foi o primeiro carro do Júnior?"
+  },
+  {
+   "id": "q_b25_0",
+   "texto": "Ford Fiesta vinho."
+  },
+  {
+   "id": "q_b25_1",
+   "texto": "Ford Fiesta prata."
+  },
+  {
+   "id": "q_b25_2",
+   "texto": "Ford Ka vinho."
+  },
+  {
+   "id": "q_b25_3",
+   "texto": "Volkswagen Gol vinho."
   }
  ],
  "tom": "+4Hz"

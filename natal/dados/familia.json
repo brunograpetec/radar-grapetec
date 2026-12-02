@@ -1,832 +1,788 @@
 [
-{
-"id": "f01",
-"sobre": "Amanda",
-"lado": "dani",
-"nivel": 1,
-"p": "Qual é o nome do canal de YouTube da Amanda?",
-"a": [
-"Pedal & Braçadas",
-"Bike & Mar",
-"Pedala Rio",
-"Braçadas da Dinda"
-],
-"c": 0
-},
-{
-"id": "f02",
-"sobre": "Amanda",
-"lado": "dani",
-"nivel": 2,
-"p": "A Amanda faz aniversário no mesmo dia de qual sobrinho?",
-"a": [
-"Arthur",
-"Lucca",
-"Júlia",
-"De nenhum deles"
-],
-"c": 0
-},
-{
-"id": "f03",
-"sobre": "Amanda",
-"lado": "dani",
-"nivel": 3,
-"p": "Que nome a Amanda deu para a sua bicicleta verde nova?",
-"a": [
-"Fiona",
-"Shrek",
-"Hulk",
-"Esmeralda"
-],
-"c": 0
-},
-{
-"id": "f04",
-"sobre": "Amanda",
-"lado": "dani",
-"nivel": 3,
-"p": "Num desafio solo, quantos quilômetros a Amanda pedalou de uma vez?",
-"a": [
-"212 km",
-"100 km",
-"150 km",
-"300 km"
-],
-"c": 0
-},
-{
-"id": "f05",
-"sobre": "Amanda",
-"lado": "dani",
-"nivel": 2,
-"p": "A Amanda nadou 8 km no mar saindo de Ipanema até onde?",
-"a": [
-"Ilhas Cagarras",
-"Niterói",
-"Arpoador",
-"Pedra do Arpoador"
-],
-"c": 0
-},
-{
-"id": "f06",
-"sobre": "Amanda",
-"lado": "dani",
-"nivel": 1,
-"p": "Além da bike, em que a Amanda adora andar pela cidade?",
-"a": [
-"Scooter",
-"Moto de trilha",
-"Patinete elétrico",
-"Skate"
-],
-"c": 0
-},
-{
-"id": "f07",
-"sobre": "Amanda e Léo",
-"lado": "dani",
-"nivel": 2,
-"p": "Num pedal de madrugada, a Amanda e o Léo saíram da Ilha do Governador e foram até onde?",
-"a": [
-"Cristo Redentor",
-"Pão de Açúcar",
-"Petrópolis",
-"Prainha"
-],
-"c": 0
-},
-{
-"id": "f08",
-"sobre": "Amanda e Léo",
-"lado": "dani",
-"nivel": 2,
-"p": "Em 2022, a Amanda e o Léo foram a qual festival de música?",
-"a": [
-"Rock in Rio",
-"Lollapalooza",
-"The Town",
-"Tomorrowland"
-],
-"c": 0
-},
-{
-"id": "f09",
-"sobre": "Amanda e Léo",
-"lado": "dani",
-"nivel": 2,
-"p": "Em 2022, a Amanda e o Léo viajaram para qual cidade mineira famosa pelas cachoeiras e cânions?",
-"a": [
-"Capitólio",
-"Ouro Preto",
-"Monte Verde",
-"Tiradentes"
-],
-"c": 0
-},
-{
-"id": "f10",
-"sobre": "Léo",
-"lado": "dani",
-"nivel": 1,
-"p": "Qual é o time do coração do Léo?",
-"a": [
-"Flamengo",
-"Vasco",
-"Fluminense",
-"Botafogo"
-],
-"c": 0,
-"confirmar": true
-},
-{
-"id": "f11",
-"sobre": "Léo",
-"lado": "dani",
-"nivel": 2,
-"p": "Qual é o esporte que o Léo treina com a equipe BR Cycling Team?",
-"a": [
-"Ciclismo de estrada",
-"Corrida de rua",
-"Natação",
-"Triatlo de praia"
-],
-"c": 0
-},
-{
-"id": "f12",
-"sobre": "Ângela",
-"lado": "dani",
-"nivel": 1,
-"p": "Qual esporte a Ângela joga com a turma na praia?",
-"a": [
-"Vôlei",
-"Futevôlei",
-"Beach tennis",
-"Frescobol"
-],
-"c": 0
-},
-{
-"id": "f13",
-"sobre": "Ângela",
-"lado": "dani",
-"nivel": 2,
-"p": "A Ângela tem um ateliê de toalhas de mesa bordadas. Qual é o tipo de bordado?",
-"a": [
-"Richelieu",
-"Ponto cruz",
-"Vagonite",
-"Crochê"
-],
-"c": 0
-},
-{
-"id": "f14",
-"sobre": "Ângela",
-"lado": "dani",
-"nivel": 2,
-"p": "Em julho de 2026, a Ângela conheceu qual cordilheira, encarando 5 graus negativos?",
-"a": [
-"Cordilheira dos Andes",
-"Alpes",
-"Himalaia",
-"Montanhas Rochosas"
-],
-"c": 0
-},
-{
-"id": "f15",
-"sobre": "Ângela",
-"lado": "dani",
-"nivel": 3,
-"p": "Qual cidade europeia a Ângela visitou, conhecendo a antiga parte Oriental e Ocidental?",
-"a": [
-"Berlim",
-"Viena",
-"Praga",
-"Budapeste"
-],
-"c": 0
-},
-{
-"id": "f16",
-"sobre": "Ângela",
-"lado": "dani",
-"nivel": 3,
-"p": "Por qual escola de samba a Ângela já desfilou na Sapucaí?",
-"a": [
-"Paraíso do Tuiuti",
-"Mangueira",
-"Beija-Flor",
-"União da Ilha do Governador"
-],
-"c": 0,
-"confirmar": true,
-"fora": true
-},
-{
-"id": "f17",
-"sobre": "Otto",
-"lado": "dani",
-"nivel": 1,
-"p": "Qual é o time do coração do Otto?",
-"a": [
-"Fluminense",
-"Flamengo",
-"Vasco",
-"Botafogo"
-],
-"c": 0
-},
-{
-"id": "f18",
-"sobre": "Otto",
-"lado": "dani",
-"nivel": 3,
-"p": "Qual é o nome de verdade do Otto?",
-"a": [
-"Ottomar",
-"Otávio",
-"Otoniel",
-"Otto mesmo"
-],
-"c": 0
-},
-{
-"id": "f19",
-"sobre": "Dani",
-"lado": "dani",
-"nivel": 1,
-"p": "Qual é a profissão da Dani?",
-"a": [
-"Comissária de bordo",
-"Professora",
-"Enfermeira",
-"Advogada"
-],
-"c": 0
-},
-{
-"id": "f21",
-"sobre": "Dani",
-"lado": "dani",
-"nivel": 3,
-"p": "A Dani contou que estava aprendendo o seu sexto idioma. Qual?",
-"a": [
-"Libras",
-"Japonês",
-"Alemão",
-"Italiano"
-],
-"c": 0
-},
-{
-"id": "f22",
-"sobre": "Dani e Bruno",
-"lado": "dani",
-"nivel": 2,
-"p": "O Bruno fez uma surpresa e renovou os votos de casamento com a Dani. Eles completavam quantos anos de casados?",
-"a": [
-"15 anos",
-"10 anos",
-"20 anos",
-"12 anos"
-],
-"c": 0
-},
-{
-"id": "f23",
-"sobre": "Dani e família",
-"lado": "dani",
-"nivel": 3,
-"p": "Num cruzeiro de férias, a família da Dani passou por Montevidéu e qual outra capital?",
-"a": [
-"Buenos Aires",
-"Santiago",
-"Assunção",
-"Lima"
-],
-"c": 0
-},
-{
-"id": "f24",
-"sobre": "Otto",
-"lado": "dani",
-"nivel": 3,
-"p": "O pai do Otto foi jogador de futebol. Em qual time ele fez sucesso?",
-"a": [
-"Santa Cruz",
-"Sport",
-"Náutico",
-"Fluminense"
-],
-"c": 0
-},
-{
-"id": "f25",
-"sobre": "Otto",
-"lado": "dani",
-"nivel": 3,
-"p": "Na juventude, o Otto foi remador, até como bolsista. Por qual clube ele remava?",
-"a": [
-"São Cristóvão",
-"Flamengo",
-"Vasco",
-"Botafogo"
-],
-"c": 0
-},
-{
-"id": "b01",
-"sobre": "Juliana",
-"lado": "bruno",
-"nivel": 2,
-"p": "Com o que a Juliana trabalha?",
-"a": [
-"Produtora executiva de grandes eventos",
-"Corretora de imóveis",
-"Arquiteta",
-"Professora de inglês"
-],
-"c": 0
-},
-{
-"id": "b02",
-"sobre": "Felipe",
-"lado": "bruno",
-"nivel": 2,
-"p": "Em qual empresa o Felipe trabalha?",
-"a": [
-"Joca Home Center",
-"Rei de Mesquita",
-"Leroy Merlin",
-"Casa Show"
-],
-"c": 0
-},
-{
-"id": "b03",
-"sobre": "Felipe e Juliana",
-"lado": "bruno",
-"nivel": 1,
-"p": "Qual foi a primeira viagem internacional da pequena Júlia?",
-"a": [
-"Cancún",
-"Orlando",
-"Buenos Aires",
-"Lisboa"
-],
-"c": 0
-},
-{
-"id": "b04",
-"sobre": "Felipe e Juliana",
-"lado": "bruno",
-"nivel": 2,
-"p": "Em 2021, o Felipe e a Juliana fizeram safári no deserto em qual cidade?",
-"a": [
-"Dubai",
-"Marrakech",
-"Cairo",
-"Doha"
-],
-"c": 0
-},
-{
-"id": "b05",
-"sobre": "Felipe e Juliana",
-"lado": "bruno",
-"nivel": 2,
-"p": "Em fevereiro de 2024, o Felipe e a Juliana curtiram a neve em qual país?",
-"a": [
-"Suíça",
-"Canadá",
-"Chile",
-"Noruega"
-],
-"c": 0
-},
-{
-"id": "b06",
-"sobre": "Felipe e Juliana",
-"lado": "bruno",
-"nivel": 3,
-"p": "Em 2023, por qual estrada famosa dos Estados Unidos o Felipe e a Juliana passaram?",
-"a": [
-"Rota 66",
-"Highway 1",
-"Overseas Highway",
-"Las Vegas Strip"
-],
-"c": 0
-},
-{
-"id": "b07",
-"sobre": "Felipe e Juliana",
-"lado": "bruno",
-"nivel": 2,
-"p": "Em 2022, o Felipe e a Juliana visitaram o Estádio Centenário. Em qual país?",
-"a": [
-"Uruguai",
-"Argentina",
-"Paraguai",
-"Chile"
-],
-"c": 0
-},
-{
-"id": "b08",
-"sobre": "Felipe e Juliana",
-"lado": "bruno",
-"nivel": 3,
-"p": "Em 2024, o Felipe e a Juliana foram para qual ilha colombiana do Caribe?",
-"a": [
-"San Andrés",
-"Ilha Margarita",
-"Aruba",
-"Curaçao"
-],
-"c": 0
-},
-{
-"id": "b09",
-"sobre": "Felipe e Juliana",
-"lado": "bruno",
-"nivel": 3,
-"p": "Em 2025, numa viagem pela Europa, o Felipe e a Juliana passaram por qual dessas cidades?",
-"a": [
-"Bruxelas",
-"Roma",
-"Atenas",
-"Praga"
-],
-"c": 0
-},
-{
-"id": "b10",
-"sobre": "Fátima",
-"lado": "bruno",
-"nivel": 1,
-"p": "A Fátima é famosa no Instagram por postar todo dia...",
-"a": [
-"Bom diaaaá e boa noitinha",
-"Receitas",
-"Fotos de viagem",
-"Piadas"
-],
-"c": 0
-},
-{
-"id": "b11",
-"sobre": "Fátima",
-"lado": "bruno",
-"nivel": 3,
-"p": "Mais ou menos quantos posts a Fátima tem no Instagram?",
-"a": [
-"Mais de 16 mil",
-"Uns 3 mil",
-"Uns 800",
-"Mais de 50 mil"
-],
-"c": 0
-},
-{
-"id": "b12",
-"sobre": "Fátima",
-"lado": "bruno",
-"nivel": 2,
-"p": "Em novembro de 2026, a Fátima foi ao show de qual cantora?",
-"a": [
-"Simone Mendes",
-"Ivete Sangalo",
-"Marília Mendonça",
-"Ludmilla"
-],
-"c": 0
-},
-{
-"id": "b13",
-"sobre": "Fátima",
-"lado": "bruno",
-"nivel": 3,
-"p": "A Fátima foi ao show que comemorava 40 anos de carreira de qual cantor?",
-"a": [
-"Elymar Santos",
-"Zeca Pagodinho",
-"Fagner",
-"Roupa Nova"
-],
-"c": 0
-},
-{
-"id": "b14",
-"sobre": "Júnior",
-"lado": "bruno",
-"nivel": 1,
-"p": "Qual é o nome do estúdio de treinamento do Júnior?",
-"a": [
-"Interação",
-"Movimento",
-"Energia Fit",
-"Corpo Livre"
-],
-"c": 0
-},
-{
-"id": "b15",
-"sobre": "Júnior",
-"lado": "bruno",
-"nivel": 2,
-"p": "Em qual bairro do Rio fica o estúdio do Júnior?",
-"a": [
-"Ilha do Governador",
-"Tijuca",
-"Méier",
-"Campo Grande"
-],
-"c": 0
-},
-{
-"id": "b16",
-"sobre": "Júnior",
-"lado": "bruno",
-"nivel": 3,
-"p": "Qual dessas aulas o estúdio do Júnior NÃO oferece?",
-"a": [
-"Jiu-jitsu",
-"Spinning",
-"Treino funcional",
-"Turma sênior"
-],
-"c": 0
-},
-{
-"id": "b17",
-"sobre": "Felipe",
-"lado": "bruno",
-"nivel": 3,
-"p": "O Felipe jogou futsal em três dos quatro grandes do Rio. Em qual deles ele NÃO jogou?",
-"a": [
-"Botafogo",
-"Flamengo",
-"Fluminense",
-"Vasco"
-],
-"c": 0
-},
-{
-"id": "b18",
-"sobre": "Júnior",
-"lado": "bruno",
-"nivel": 1,
-"p": "O Júnior já foi treinador nas categorias de base. Qual jogador da Seleção Brasileira na Copa de 2026 foi treinado por ele?",
-"a": [
-"Rayan",
-"Vinícius Júnior",
-"Lucas Paquetá",
-"João Pedro"
-],
-"c": 0
-},
-{
-"id": "b19",
-"sobre": "Fátima",
-"lado": "bruno",
-"nivel": 2,
-"p": "A Fátima é portuguesa. Em qual cidade de Portugal ela nasceu?",
-"a": [
-"Porto",
-"Lisboa",
-"Coimbra",
-"Braga"
-],
-"c": 0
-},
-{
-"id": "b20",
-"sobre": "Bruno",
-"lado": "bruno",
-"nivel": 3,
-"p": "Em 2007, o Bruno jogou futsal em Portugal. Em qual cidade portuguesa ele morou?",
-"a": [
-"Mogadouro",
-"Porto",
-"Bragança",
-"Lisboa"
-],
-"c": 0
-},
-{
-"id": "n01",
-"sobre": "Arthur",
-"lado": "todos",
-"nivel": 3,
-"p": "No musical Matilda, qual personagem o Arthur interpretou?",
-"a": [
-"A diretora Trunchbull",
-"O pai da Matilda",
-"O Bruce",
-"O professor"
-],
-"c": 0
-},
-{
-"id": "n02",
-"sobre": "Arthur",
-"lado": "todos",
-"nivel": 2,
-"p": "Em High School Musical, qual personagem o Arthur fez?",
-"a": [
-"Ryan",
-"Troy",
-"Chad",
-"Zeke"
-],
-"c": 0
-},
-{
-"id": "n03",
-"sobre": "Lucca",
-"lado": "todos",
-"nivel": 2,
-"p": "No futebol, o Lucca chuta melhor com qual perna?",
-"a": [
-"Esquerda",
-"Direita",
-"As duas",
-"Ele é goleiro e não chuta"
-],
-"c": 0
-},
-{
-"id": "n04",
-"sobre": "Família do Bruno",
-"lado": "todos",
-"nivel": 1,
-"p": "Em 2022, o Bruno, a Dani e os meninos moraram em qual cidade?",
-"a": [
-"Curitiba",
-"Florianópolis",
-"São Paulo",
-"Porto Alegre"
-],
-"c": 0
-},
-{
-"id": "s01",
-"sobre": "Otto",
-"lado": "dani",
-"nivel": 2,
-"p": "Qual é o signo do Otto?",
-"a": [
-"Áries",
-"Leão",
-"Peixes",
-"Escorpião"
-],
-"c": 0,
-"obs": "Bruno acha que é 18/04"
-},
-{
-"id": "s02",
-"sobre": "Ângela",
-"lado": "dani",
-"nivel": 2,
-"p": "Qual é o signo da Ângela?",
-"a": [
-"Aquário",
-"Capricórnio",
-"Sagitário",
-"Áries"
-],
-"c": 0
-},
-{
-"id": "f26",
-"sobre": "Dani",
-"lado": "dani",
-"nivel": 3,
-"p": "A Dani começou na aviação vendendo passagens, antes de virar comissária. Em qual companhia aérea foi isso?",
-"a": [
-"Nordeste",
-"Varig",
-"Gol",
-"VASP"
-],
-"c": 0
-},
-{
-"id": "f27",
-"sobre": "Otto e Ângela",
-"lado": "dani",
-"nivel": 2,
-"p": "O Otto e a Ângela tiveram uma confecção chamada Ranc, que era forte em roupas de lycra. Para qual esporte eles mais faziam roupas?",
-"a": [
-"Natação",
-"Ciclismo",
-"Surfe",
-"Ginástica"
-],
-"c": 0
-},
-{
-"id": "f28",
-"sobre": "Léo",
-"lado": "dani",
-"nivel": 3,
-"p": "Além do time do coração, o pai do Léo tem um carinho especial por outro time do Rio. Qual?",
-"a": [
-"Portuguesa",
-"America",
-"Bangu",
-"Madureira"
-],
-"c": 0
-},
-{
-"id": "s05",
-"sobre": "Bruno",
-"lado": "bruno",
-"nivel": 2,
-"p": "Qual é o signo do Bruno?",
-"a": [
-"Câncer",
-"Gêmeos",
-"Escorpião",
-"Leão"
-],
-"c": 0
-},
-{
-"id": "b21",
-"sobre": "Fátima",
-"lado": "bruno",
-"nivel": 2,
-"p": "Em que curso a Fátima é formada?",
-"a": [
-"Pedagogia",
-"Enfermagem",
-"Direito",
-"Administração"
-],
-"c": 0
-},
-{
-"id": "b22",
-"sobre": "Juliana",
-"lado": "bruno",
-"nivel": 3,
-"p": "Qual é a nacionalidade do pai da Juliana, e em qual país ele mora hoje?",
-"a": [
-"Português, mora na Suíça",
-"Português, mora em Portugal",
-"Suíço, mora em Portugal",
-"Italiano, mora na Suíça"
-],
-"c": 0
-},
-{
-"id": "s09",
-"sobre": "Arthur",
-"lado": "todos",
-"nivel": 2,
-"p": "Qual é o signo do Arthur?",
-"a": [
-"Peixes",
-"Libra",
-"Virgem",
-"Câncer"
-],
-"c": 0
-},
-{
-"id": "s10",
-"sobre": "Lucca",
-"lado": "todos",
-"nivel": 2,
-"p": "Qual é o signo do Lucca?",
-"a": [
-"Áries",
-"Aquário",
-"Touro",
-"Peixes"
-],
-"c": 0
-},
-{
-"id": "n05",
-"sobre": "Lucca",
-"lado": "todos",
-"nivel": 2,
-"p": "No jiu-jitsu, qual é a faixa do Lucca?",
-"a": [
-"Cinza e branca",
-"Branca",
-"Cinza",
-"Cinza e preta"
-],
-"c": 0
-}
+ {
+  "id": "f01",
+  "sobre": "Amanda",
+  "lado": "dani",
+  "nivel": 1,
+  "p": "Qual é o nome do canal de YouTube da Amanda?",
+  "a": [
+   "Pedal & Braçadas",
+   "Bike & Mar",
+   "Pedala Rio",
+   "Braçadas da Dinda"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f03",
+  "sobre": "Amanda",
+  "lado": "dani",
+  "nivel": 3,
+  "p": "Que nome a Amanda deu para a sua bicicleta verde nova?",
+  "a": [
+   "Fiona",
+   "Shrek",
+   "Hulk",
+   "Esmeralda"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f04",
+  "sobre": "Amanda",
+  "lado": "dani",
+  "nivel": 3,
+  "p": "Num desafio solo, quantos quilômetros a Amanda pedalou de uma vez?",
+  "a": [
+   "212 km",
+   "100 km",
+   "150 km",
+   "300 km"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f05",
+  "sobre": "Amanda",
+  "lado": "dani",
+  "nivel": 2,
+  "p": "A Amanda nadou 8 km no mar saindo de Ipanema até onde?",
+  "a": [
+   "Ilhas Cagarras",
+   "Niterói",
+   "Arpoador",
+   "Pedra do Arpoador"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f06",
+  "sobre": "Amanda",
+  "lado": "dani",
+  "nivel": 1,
+  "p": "Além da bike, em que a Amanda adora andar pela cidade?",
+  "a": [
+   "Scooter",
+   "Moto de trilha",
+   "Patinete elétrico",
+   "Skate"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f07",
+  "sobre": "Amanda e Léo",
+  "lado": "dani",
+  "nivel": 2,
+  "p": "Num pedal de madrugada, a Amanda e o Léo saíram da Ilha do Governador e foram até onde?",
+  "a": [
+   "Cristo Redentor",
+   "Pão de Açúcar",
+   "Petrópolis",
+   "Prainha"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f08",
+  "sobre": "Amanda e Léo",
+  "lado": "dani",
+  "nivel": 2,
+  "p": "Em 2022, a Amanda e o Léo foram a qual festival de música?",
+  "a": [
+   "Rock in Rio",
+   "Lollapalooza",
+   "The Town",
+   "Tomorrowland"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f09",
+  "sobre": "Amanda e Léo",
+  "lado": "dani",
+  "nivel": 2,
+  "p": "Em 2022, a Amanda e o Léo viajaram para qual cidade mineira famosa pelas cachoeiras e cânions?",
+  "a": [
+   "Capitólio",
+   "Ouro Preto",
+   "Monte Verde",
+   "Tiradentes"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f10",
+  "sobre": "Léo",
+  "lado": "dani",
+  "nivel": 1,
+  "p": "Qual é o time do coração do Léo?",
+  "a": [
+   "Flamengo",
+   "Vasco",
+   "Fluminense",
+   "Botafogo"
+  ],
+  "c": 0,
+  "confirmar": true
+ },
+ {
+  "id": "f11",
+  "sobre": "Léo",
+  "lado": "dani",
+  "nivel": 2,
+  "p": "Qual é o esporte que o Léo treina com a equipe BR Cycling Team?",
+  "a": [
+   "Ciclismo de estrada",
+   "Corrida de rua",
+   "Natação",
+   "Triatlo de praia"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f12",
+  "sobre": "Ângela",
+  "lado": "dani",
+  "nivel": 1,
+  "p": "Qual esporte a Ângela joga com a turma na praia?",
+  "a": [
+   "Vôlei",
+   "Futevôlei",
+   "Beach tennis",
+   "Frescobol"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f13",
+  "sobre": "Ângela",
+  "lado": "dani",
+  "nivel": 2,
+  "p": "A Ângela tem um ateliê de toalhas de mesa bordadas. Qual é o tipo de bordado?",
+  "a": [
+   "Richelieu",
+   "Ponto cruz",
+   "Vagonite",
+   "Crochê"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f14",
+  "sobre": "Ângela",
+  "lado": "dani",
+  "nivel": 2,
+  "p": "Em julho de 2026, a Ângela conheceu qual cordilheira, encarando 5 graus negativos?",
+  "a": [
+   "Cordilheira dos Andes",
+   "Alpes",
+   "Himalaia",
+   "Montanhas Rochosas"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f15",
+  "sobre": "Ângela",
+  "lado": "dani",
+  "nivel": 3,
+  "p": "Qual cidade europeia a Ângela visitou, conhecendo a antiga parte Oriental e Ocidental?",
+  "a": [
+   "Berlim",
+   "Viena",
+   "Praga",
+   "Budapeste"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f17",
+  "sobre": "Otto",
+  "lado": "dani",
+  "nivel": 1,
+  "p": "Qual é o time do coração do Otto?",
+  "a": [
+   "Fluminense",
+   "Flamengo",
+   "Vasco",
+   "Botafogo"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f18",
+  "sobre": "Otto",
+  "lado": "dani",
+  "nivel": 3,
+  "p": "Qual é o nome de verdade do Otto?",
+  "a": [
+   "Ottomar",
+   "Otávio",
+   "Otoniel",
+   "Otto mesmo"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f21",
+  "sobre": "Dani",
+  "lado": "dani",
+  "nivel": 3,
+  "p": "A Dani contou que estava aprendendo o seu sexto idioma. Qual?",
+  "a": [
+   "Libras",
+   "Japonês",
+   "Alemão",
+   "Italiano"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f22",
+  "sobre": "Dani e Bruno",
+  "lado": "dani",
+  "nivel": 2,
+  "p": "O Bruno fez uma surpresa e renovou os votos de casamento com a Dani. Eles completavam quantos anos de casados?",
+  "a": [
+   "15 anos",
+   "10 anos",
+   "20 anos",
+   "12 anos"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f23",
+  "sobre": "Dani e família",
+  "lado": "dani",
+  "nivel": 3,
+  "p": "Num cruzeiro de férias, a família da Dani passou por Montevidéu e qual outra capital?",
+  "a": [
+   "Buenos Aires",
+   "Santiago",
+   "Assunção",
+   "Lima"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f24",
+  "sobre": "Otto",
+  "lado": "dani",
+  "nivel": 3,
+  "p": "O pai do Otto foi jogador de futebol. Em qual time ele fez sucesso?",
+  "a": [
+   "Santa Cruz",
+   "Sport",
+   "Náutico",
+   "Fluminense"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f25",
+  "sobre": "Otto",
+  "lado": "dani",
+  "nivel": 3,
+  "p": "Na juventude, o Otto foi remador, até como bolsista. Por qual clube ele remava?",
+  "a": [
+   "São Cristóvão",
+   "Flamengo",
+   "Vasco",
+   "Botafogo"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b01",
+  "sobre": "Juliana",
+  "lado": "bruno",
+  "nivel": 2,
+  "p": "Com o que a Juliana trabalha?",
+  "a": [
+   "Produtora executiva de grandes eventos",
+   "Corretora de imóveis",
+   "Arquiteta",
+   "Professora de inglês"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b02",
+  "sobre": "Felipe",
+  "lado": "bruno",
+  "nivel": 2,
+  "p": "Em qual empresa o Felipe trabalha?",
+  "a": [
+   "Joca Home Center",
+   "Rei de Mesquita",
+   "Leroy Merlin",
+   "Casa Show"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b03",
+  "sobre": "Felipe e Juliana",
+  "lado": "bruno",
+  "nivel": 1,
+  "p": "Qual foi a primeira viagem internacional da pequena Júlia?",
+  "a": [
+   "Cancún",
+   "Orlando",
+   "Buenos Aires",
+   "Lisboa"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b04",
+  "sobre": "Felipe e Juliana",
+  "lado": "bruno",
+  "nivel": 2,
+  "p": "Em 2021, o Felipe e a Juliana fizeram safári no deserto em qual cidade?",
+  "a": [
+   "Dubai",
+   "Marrakech",
+   "Cairo",
+   "Doha"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b05",
+  "sobre": "Felipe e Juliana",
+  "lado": "bruno",
+  "nivel": 2,
+  "p": "Em fevereiro de 2024, o Felipe e a Juliana curtiram a neve em qual país?",
+  "a": [
+   "Suíça",
+   "Canadá",
+   "Chile",
+   "Noruega"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b06",
+  "sobre": "Felipe e Juliana",
+  "lado": "bruno",
+  "nivel": 3,
+  "p": "Em 2023, por qual estrada famosa dos Estados Unidos o Felipe e a Juliana passaram?",
+  "a": [
+   "Rota 66",
+   "Highway 1",
+   "Overseas Highway",
+   "Las Vegas Strip"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b07",
+  "sobre": "Felipe e Juliana",
+  "lado": "bruno",
+  "nivel": 2,
+  "p": "Em 2022, o Felipe e a Juliana visitaram o Estádio Centenário. Em qual país?",
+  "a": [
+   "Uruguai",
+   "Argentina",
+   "Paraguai",
+   "Chile"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b08",
+  "sobre": "Felipe e Juliana",
+  "lado": "bruno",
+  "nivel": 3,
+  "p": "Em 2024, o Felipe e a Juliana foram para qual ilha colombiana do Caribe?",
+  "a": [
+   "San Andrés",
+   "Ilha Margarita",
+   "Aruba",
+   "Curaçao"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b09",
+  "sobre": "Felipe e Juliana",
+  "lado": "bruno",
+  "nivel": 3,
+  "p": "Em 2025, numa viagem pela Europa, o Felipe e a Juliana passaram por qual dessas cidades?",
+  "a": [
+   "Bruxelas",
+   "Roma",
+   "Atenas",
+   "Praga"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b10",
+  "sobre": "Fátima",
+  "lado": "bruno",
+  "nivel": 1,
+  "p": "A Fátima é famosa no Instagram por postar todo dia...",
+  "a": [
+   "Bom diaaaá e boa noitinha",
+   "Receitas",
+   "Fotos de viagem",
+   "Piadas"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b11",
+  "sobre": "Fátima",
+  "lado": "bruno",
+  "nivel": 3,
+  "p": "Mais ou menos quantos posts a Fátima tem no Instagram?",
+  "a": [
+   "Mais de 16 mil",
+   "Uns 3 mil",
+   "Uns 800",
+   "Mais de 50 mil"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b12",
+  "sobre": "Fátima",
+  "lado": "bruno",
+  "nivel": 2,
+  "p": "Em novembro de 2026, a Fátima foi ao show de qual cantora?",
+  "a": [
+   "Simone Mendes",
+   "Ivete Sangalo",
+   "Marília Mendonça",
+   "Ludmilla"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b13",
+  "sobre": "Fátima",
+  "lado": "bruno",
+  "nivel": 3,
+  "p": "A Fátima foi ao show que comemorava 40 anos de carreira de qual cantor?",
+  "a": [
+   "Elymar Santos",
+   "Zeca Pagodinho",
+   "Fagner",
+   "Roupa Nova"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b14",
+  "sobre": "Júnior",
+  "lado": "bruno",
+  "nivel": 1,
+  "p": "Qual é o nome do estúdio de treinamento do Júnior?",
+  "a": [
+   "Interação",
+   "Movimento",
+   "Energia Fit",
+   "Corpo Livre"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b15",
+  "sobre": "Júnior",
+  "lado": "bruno",
+  "nivel": 2,
+  "p": "Em qual bairro do Rio fica o estúdio do Júnior?",
+  "a": [
+   "Ilha do Governador",
+   "Tijuca",
+   "Méier",
+   "Campo Grande"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b16",
+  "sobre": "Júnior",
+  "lado": "bruno",
+  "nivel": 3,
+  "p": "Qual dessas aulas o estúdio do Júnior NÃO oferece?",
+  "a": [
+   "Jiu-jitsu",
+   "Spinning",
+   "Treino funcional",
+   "Turma sênior"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b17",
+  "sobre": "Felipe",
+  "lado": "bruno",
+  "nivel": 3,
+  "p": "O Felipe jogou futsal em três dos quatro grandes do Rio. Em qual deles ele NÃO jogou?",
+  "a": [
+   "Botafogo",
+   "Flamengo",
+   "Fluminense",
+   "Vasco"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b18",
+  "sobre": "Júnior",
+  "lado": "bruno",
+  "nivel": 1,
+  "p": "O Júnior já foi treinador nas categorias de base. Qual jogador da Seleção Brasileira na Copa de 2026 foi treinado por ele?",
+  "a": [
+   "Rayan",
+   "Vinícius Júnior",
+   "Lucas Paquetá",
+   "João Pedro"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b19",
+  "sobre": "Fátima",
+  "lado": "bruno",
+  "nivel": 2,
+  "p": "A Fátima é portuguesa. Em qual cidade de Portugal ela nasceu?",
+  "a": [
+   "Porto",
+   "Lisboa",
+   "Coimbra",
+   "Braga"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b20",
+  "sobre": "Bruno",
+  "lado": "bruno",
+  "nivel": 3,
+  "p": "Em 2007, o Bruno jogou futsal em Portugal. Em qual cidade portuguesa ele morou?",
+  "a": [
+   "Mogadouro",
+   "Porto",
+   "Bragança",
+   "Lisboa"
+  ],
+  "c": 0
+ },
+ {
+  "id": "n01",
+  "sobre": "Arthur",
+  "lado": "todos",
+  "nivel": 3,
+  "p": "No musical Matilda, qual personagem o Arthur interpretou?",
+  "a": [
+   "A diretora Trunchbull",
+   "O pai da Matilda",
+   "O Bruce",
+   "O professor"
+  ],
+  "c": 0
+ },
+ {
+  "id": "n02",
+  "sobre": "Arthur",
+  "lado": "todos",
+  "nivel": 2,
+  "p": "Em High School Musical, qual personagem o Arthur fez?",
+  "a": [
+   "Ryan",
+   "Troy",
+   "Chad",
+   "Zeke"
+  ],
+  "c": 0
+ },
+ {
+  "id": "n03",
+  "sobre": "Lucca",
+  "lado": "todos",
+  "nivel": 2,
+  "p": "No futebol, o Lucca chuta melhor com qual perna?",
+  "a": [
+   "Esquerda",
+   "Direita",
+   "As duas",
+   "Ele é goleiro e não chuta"
+  ],
+  "c": 0
+ },
+ {
+  "id": "n04",
+  "sobre": "Família do Bruno",
+  "lado": "todos",
+  "nivel": 1,
+  "p": "Em 2022, o Bruno, a Dani e os meninos moraram em qual cidade?",
+  "a": [
+   "Curitiba",
+   "Florianópolis",
+   "São Paulo",
+   "Porto Alegre"
+  ],
+  "c": 0
+ },
+ {
+  "id": "s01",
+  "sobre": "Otto",
+  "lado": "dani",
+  "nivel": 2,
+  "p": "Qual é o signo do Otto?",
+  "a": [
+   "Áries",
+   "Leão",
+   "Peixes",
+   "Escorpião"
+  ],
+  "c": 0,
+  "obs": "Bruno acha que é 18/04"
+ },
+ {
+  "id": "s02",
+  "sobre": "Ângela",
+  "lado": "dani",
+  "nivel": 2,
+  "p": "Qual é o signo da Ângela?",
+  "a": [
+   "Aquário",
+   "Capricórnio",
+   "Sagitário",
+   "Áries"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f26",
+  "sobre": "Dani",
+  "lado": "dani",
+  "nivel": 3,
+  "p": "A Dani começou na aviação vendendo passagens, antes de virar comissária. Em qual companhia aérea foi isso?",
+  "a": [
+   "Nordeste",
+   "Varig",
+   "Gol",
+   "VASP"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f27",
+  "sobre": "Otto e Ângela",
+  "lado": "dani",
+  "nivel": 2,
+  "p": "O Otto e a Ângela tiveram uma confecção chamada Ranc, que era forte em roupas de lycra. Para qual esporte eles mais faziam roupas?",
+  "a": [
+   "Natação",
+   "Ciclismo",
+   "Surfe",
+   "Ginástica"
+  ],
+  "c": 0
+ },
+ {
+  "id": "f28",
+  "sobre": "Léo",
+  "lado": "dani",
+  "nivel": 3,
+  "p": "Além do time do coração, o pai do Léo tem um carinho especial por outro time do Rio. Qual?",
+  "a": [
+   "Portuguesa",
+   "America",
+   "Bangu",
+   "Madureira"
+  ],
+  "c": 0
+ },
+ {
+  "id": "s05",
+  "sobre": "Bruno",
+  "lado": "bruno",
+  "nivel": 2,
+  "p": "Qual é o signo do Bruno?",
+  "a": [
+   "Câncer",
+   "Gêmeos",
+   "Escorpião",
+   "Leão"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b21",
+  "sobre": "Fátima",
+  "lado": "bruno",
+  "nivel": 2,
+  "p": "Em que curso a Fátima é formada?",
+  "a": [
+   "Pedagogia",
+   "Enfermagem",
+   "Direito",
+   "Administração"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b22",
+  "sobre": "Juliana",
+  "lado": "bruno",
+  "nivel": 3,
+  "p": "Qual é a nacionalidade do pai da Juliana, e em qual país ele mora hoje?",
+  "a": [
+   "Português, mora na Suíça",
+   "Português, mora em Portugal",
+   "Suíço, mora em Portugal",
+   "Italiano, mora na Suíça"
+  ],
+  "c": 0
+ },
+ {
+  "id": "s09",
+  "sobre": "Arthur",
+  "lado": "todos",
+  "nivel": 2,
+  "p": "Qual é o signo do Arthur?",
+  "a": [
+   "Peixes",
+   "Libra",
+   "Virgem",
+   "Câncer"
+  ],
+  "c": 0
+ },
+ {
+  "id": "s10",
+  "sobre": "Lucca",
+  "lado": "todos",
+  "nivel": 2,
+  "p": "Qual é o signo do Lucca?",
+  "a": [
+   "Áries",
+   "Aquário",
+   "Touro",
+   "Peixes"
+  ],
+  "c": 0
+ },
+ {
+  "id": "n05",
+  "sobre": "Lucca",
+  "lado": "todos",
+  "nivel": 2,
+  "p": "No jiu-jitsu, qual é a faixa do Lucca?",
+  "a": [
+   "Cinza e branca",
+   "Branca",
+   "Cinza",
+   "Cinza e preta"
+  ],
+  "c": 0
+ }
 ]

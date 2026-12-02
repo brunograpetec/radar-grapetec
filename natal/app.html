@@ -899,7 +899,7 @@ async function valendo(me){
   tick=setInterval(()=>{if(done||PAUSA)return;if(AJ_EXTRA){s+=AJ_EXTRA;AJ_EXTRA=0}s--;timerEl.textContent=s;if(s===10)fala("Dez segundos!","dez_segundos");if(s<=5&&s>0)SOM.tique(s<=3?1175:880);if(s<=0){clearInterval(tick);answer(-1)}},1000);
 }
 function answer(i){
-  if(done||ELIM.includes(i))return;done=true;clearInterval(tick);PAUSA=false;document.getElementById("ajbox").hidden=true;["btnpula","btncartas","btnajuda"].forEach(id=>document.getElementById(id).hidden=true);
+  if(done||ELIM.includes(i))return;done=true;clearInterval(tick);PAUSA=false;VARBOX.hidden=true;document.getElementById("ajbox").hidden=true;["btnpula","btncartas","btnajuda"].forEach(id=>document.getElementById(id).hidden=true);
   const tv=[...tvans.children],pbs=[...pb.children];
   pbs.forEach((b,j)=>{b.disabled=true;if(j===i)b.classList.add("sel")});
   if(i>=0){tv.forEach((e,j)=>{if(j!==i)e.classList.add("dim")});tv[i].classList.add("pick")}
@@ -922,11 +922,14 @@ again.onclick=avancar;
 document.getElementById("btnprox").onclick=avancar;
 /* ===== VAR ===== */
 const VARBOX=document.getElementById("var");
-document.getElementById("btnvar").onclick=()=>{paraVoz();clearInterval(tick);done=true;VARBOX.hidden=false;SOM.apito();fala("Atenção! O VAR está revisando o lance.","var")};
-document.getElementById("var-volta").onclick=()=>{VARBOX.hidden=true;document.getElementById("btnprox").hidden=false};
+document.getElementById("btnvar").onclick=()=>{paraVoz();if(!respondeu&&!done)PAUSA=true;VARBOX.hidden=false;SOM.apito();fala("Atenção! O VAR está revisando o lance.","var")};
+document.getElementById("var-volta").onclick=()=>{VARBOX.hidden=true;if(respondeu)document.getElementById("btnprox").hidden=false;else PAUSA=false};
 function contesta(){if(Q&&!CONTEST.includes(Q.id)){CONTEST.push(Q.id);lsSet("natal26contest",CONTEST)}}
 document.getElementById("var-anula").onclick=async()=>{contesta();desfazPontos();VARBOX.hidden=true;await fala("Pergunta anulada! Vem uma nova.","var_anulada");setupQ()};
-document.getElementById("var-valida").onclick=()=>{contesta();VARBOX.hidden=true;const V=PTS();desfazPontos();if(JOGO==="passa"&&PS)premia(PS.vez);else darPonto(JOG,V);res.hidden=false;res.className="result";res.textContent=MODO==="campeonato"?"PONTO VALIDADO! +"+V:"PONTO VALIDADO!";SOM.acerto();confete();fala("Ponto validado pelo VAR!","var_validada");document.getElementById("btnprox").hidden=false};
+document.getElementById("var-valida").onclick=()=>{contesta();VARBOX.hidden=true;
+  if(!respondeu){done=true;clearInterval(tick);PAUSA=false;respondeu=true;pendente=null;["btnpula","btncartas","btnajuda"].forEach(id=>document.getElementById(id).hidden=true);document.getElementById("psbar").hidden=true;document.getElementById("ajbox").hidden=true;
+    [...tvans.children].forEach((e,j)=>{e.classList.remove("hide","pick","elim");e.classList.toggle("dim",j!==CERTA);if(j===CERTA)e.classList.add("right")})}
+  RT.estado("resultado",{i:CERTA,certa:CERTA,ok:true});const V=PTS();desfazPontos();if(JOGO==="passa"&&PS)premia(PS.vez);else darPonto(JOG,V);res.hidden=false;res.className="result";res.textContent=MODO==="campeonato"?"PONTO VALIDADO! +"+V:"PONTO VALIDADO!";SOM.acerto();confete();fala("Ponto validado pelo VAR!","var_validada");document.getElementById("btnprox").hidden=false};
 /* ===== PULAR ===== */
 async function pular(){if(done||pulosRest(JOG)<=0)return;const k=KJ(JOG);PULOS[k]=(PULOS[k]||0)+1;lsSet("natal26pulos",PULOS);done=true;clearInterval(tick);paraVoz();await fala("Pulou! Lá vem outra.","pulou");setupQ()}
 const PULQ=document.getElementById("pularq");

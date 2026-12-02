@@ -215,3 +215,27 @@ Observações tiradas das consultorias que contradizem ou não estão em regras_
 ### Observação sobre os dados
 - Peças frequentes sem modelo no site: Gamemax GX750/GX850 Pro, Mancer CV500L, TeamGroup T-Force Delta DDR5 2x16 6000, Kingston NV2 1TB, ASUS TUF B650M-Plus, Corsair RM850e, RX 7700 XT, RX 7800 XT, Ryzen 9 9950, Kalkan Iota 360, Juhor DDR5.
 - Várias consultorias deram duas opções de GPU/CPU; contei só a recomendada (ou as duas quando ele não indicou preferência, como na 33). Vários docs vieram truncados no fim pelo conector.
+
+
+## 02/12/2026 (consultoria 253 + as últimas sem número/antigas: 13, 14, Alan, Renan, Matheus Batista, Matheus Pedroso, Ivson, Matheus Dal Pra, Vinicius, Eduardo Sousa, Eduardo Cortes, Edison — mai-jun/2025)
+
+### Processador e plataforma
+- 253 (nov/2026, R$ 10 mil com monitor QHD, foco competitivo + campanha + live): voltou pro AM4 com **Ryzen 7 5800X3D + RX 9060 XT 16GB + 16GB DDR4**, por causa do preço da DDR5, e deixou ~R$ 1 mil de margem pra oscilação de preço. Contradiz as consultorias de 27/11, que já iam de AM5 nessa faixa. Vale conferir se o site, com DDR5 cara, deveria preferir AM4 X3D até ~R$ 8 mil só de PC.
+- Nas antigas (mai-jun/2025) o Ryzen 5 7600 era o "xodó do AM5" a partir de ~R$ 5,7 mil (13, Matheus Batista) e chegou a ser sugerido no lugar do 5700X "por FPS" (Edison). Com orçamento ≥ R$ 11 mil, sobe do 7600 pro 7700 pela longevidade (14).
+- Prefere 7700 + RTX 5070 a 7800X3D + RTX 5060 no mesmo dinheiro (Renan) — confirma a regra "GPU antes de X3D".
+- Ryzen 5 5500 + A520 só em entrada/upgrade barato (Alan, Vinicius); diz que B550 não compensa com o 5500 (fica em PCIe 3.0 de qualquer jeito).
+- Recusa kit Xeon e processador com iGPU (8600G) quando vai ter placa dedicada (Vinicius, Matheus Batista).
+
+### Placa de vídeo, memória e refrigeração
+- Mínimo de 16GB de VRAM pra QHD dentro de R$ 10 mil (253). Em upgrade só de GPU com ~R$ 3 mil, foi de RX 7700 XT (Eduardo Sousa) — peça que o site não tem.
+- 16GB DDR4 no AM4 de R$ 10 mil, com recomendação de subir pra 32GB se for fazer live (253).
+- Ryzen 7 7700 com cooler box no começo e air cooler (AK400) depois, em vez de water cooler, quando o orçamento aperta (Eduardo Cortes, Renan).
+- Water cooler: pede marca reconhecida (Cooler Master, Corsair, DeepCool, Lian Li, NZXT, MSI, ASUS), nada de marca barata (Matheus Pedroso).
+
+### Periféricos
+- Ordem de prioridade: monitor > mouse > headset > teclado; teclado mecânico com fio (sem fio não compensa); orçamento de ~R$ 600-650 pros três (253). No primeiro PC, chegou a priorizar periféricos sem fio em vez de subir a GPU (13).
+
+### Observação sobre os dados
+- Com esta execução, todas as consultorias da pasta foram lidas (253 de 253).
+- Peças sem modelo no site: Ryzen 5 5600 (sem X), ASUS Prime A520M-K, ASUS TUF B650M-Plus/B650M-E sem WiFi, MSI MAG A850GL, Corsair RM750e, Gabinete Redragon Wideload Lite, Montech X3, RX 7700 XT, RX 6700 XT, Kingston NV2, Kingston Fury Beast DDR5 2x16 5600, XPG Lancer DDR5 2x16.
+- Contei as duas opções quando ele deu as duas com preço e sem preferência clara (14: 7600 e 7700; Renan: 7800X3D+5060 e 7700+5070). Ivson e Eduardo Sousa (só GPU fora do catálogo) não somaram peças.

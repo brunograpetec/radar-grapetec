@@ -1198,7 +1198,7 @@ if(PROD&&!/[?&]c=/.test(location.search)){document.body.classList.add("prod");RT
 let MIMB=null,mimTick=null;const MIM={p:null,trocas:1,fase:"",s:60,premio:null,ultCat:""};const MIM_TEMPO=60;
 fetch(ASSET+"dados/mimica.json?t="+Date.now()).then(r=>r.json()).then(d=>{MIMB=d}).catch(()=>{});
 const mimbox=document.getElementById("mimbox"),mmC=document.getElementById("mm-centro"),mmB=document.getElementById("mm-bts"),mmT=document.getElementById("mm-timer");
-function mimNivel(j){if(j==="Lucca")return 1;if(j==="Arthur")return Math.random()<.5?1:2;const r=Math.random();return r<.55?2:r<.8?3:1}
+function mimNivel(j){if(j==="Lucca")return Math.random()<.6?1:2;if(j==="Arthur")return Math.random()<.5?2:3;return Math.random()<.75?3:2}
 function mimSorteia(j,excl){
   if(!MIMB||!MIMB.palavras)return{id:"x",w:"Papai Noel",cat:"natal",nivel:1};
   const alvo=mimNivel(j);let livres=MIMB.palavras.filter(p=>USADAS.indexOf("m:"+p.id)<0&&p.id!==excl);

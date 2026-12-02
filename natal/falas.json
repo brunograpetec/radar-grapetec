@@ -15361,6 +15361,574 @@
   {
    "id": "q_b27_3",
    "texto": "45 anos."
+  },
+  {
+   "id": "m_fil_interestelar",
+   "texto": "A palavra era: Interestelar."
+  },
+  {
+   "id": "m_fil_gravidade",
+   "texto": "A palavra era: Gravidade."
+  },
+  {
+   "id": "m_fil_a_origem",
+   "texto": "A palavra era: A Origem."
+  },
+  {
+   "id": "m_fil_o_sexto_sentido",
+   "texto": "A palavra era: O Sexto Sentido."
+  },
+  {
+   "id": "m_fil_clube_da_luta",
+   "texto": "A palavra era: Clube da Luta."
+  },
+  {
+   "id": "m_fil_os_vingadores_ultimato",
+   "texto": "A palavra era: Os Vingadores: Ultimato."
+  },
+  {
+   "id": "m_fil_o_diabo_veste_prada",
+   "texto": "A palavra era: O Diabo Veste Prada."
+  },
+  {
+   "id": "m_fil_curtindo_a_vida_adoidado",
+   "texto": "A palavra era: Curtindo a Vida Adoidado."
+  },
+  {
+   "id": "m_fil_apertem_os_cintos_o_piloto_s",
+   "texto": "A palavra era: Apertem os Cintos, o Piloto Sumiu."
+  },
+  {
+   "id": "m_fil_se_beber_nao_case",
+   "texto": "A palavra era: Se Beber, Não Case."
+  },
+  {
+   "id": "m_fil_mudanca_de_habito",
+   "texto": "A palavra era: Mudança de Hábito."
+  },
+  {
+   "id": "m_fil_o_rei_do_show",
+   "texto": "A palavra era: O Rei do Show."
+  },
+  {
+   "id": "m_fil_bohemian_rhapsody",
+   "texto": "A palavra era: Bohemian Rhapsody."
+  },
+  {
+   "id": "m_fil_oppenheimer",
+   "texto": "A palavra era: Oppenheimer."
+  },
+  {
+   "id": "m_fil_duna",
+   "texto": "A palavra era: Duna."
+  },
+  {
+   "id": "m_fil_avatar_o_caminho_da_agua",
+   "texto": "A palavra era: Avatar: O Caminho da Água."
+  },
+  {
+   "id": "m_fil_toy_story_3",
+   "texto": "A palavra era: Toy Story 3."
+  },
+  {
+   "id": "m_fil_a_fantastica_fabrica_de_choc",
+   "texto": "A palavra era: A Fantástica Fábrica de Chocolate."
+  },
+  {
+   "id": "m_fil_ghost",
+   "texto": "A palavra era: Ghost."
+  },
+  {
+   "id": "m_fil_dirty_dancing",
+   "texto": "A palavra era: Dirty Dancing."
+  },
+  {
+   "id": "m_fil_jumanji",
+   "texto": "A palavra era: Jumanji."
+  },
+  {
+   "id": "m_fil_quem_vai_ficar_com_mary",
+   "texto": "A palavra era: Quem Vai Ficar com Mary?."
+  },
+  {
+   "id": "m_fil_o_maskara",
+   "texto": "A palavra era: O Máskara."
+  },
+  {
+   "id": "m_pro_controlador_de_trafego_aereo",
+   "texto": "A palavra era: Controlador de tráfego aéreo."
+  },
+  {
+   "id": "m_pro_comissaria_de_bordo_fazendo_",
+   "texto": "A palavra era: Comissária de bordo fazendo a demonstração de segurança."
+  },
+  {
+   "id": "m_pro_apicultor",
+   "texto": "A palavra era: Apicultor."
+  },
+  {
+   "id": "m_pro_domador_de_cavalos",
+   "texto": "A palavra era: Domador de cavalos."
+  },
+  {
+   "id": "m_pro_instrutor_de_autoescola",
+   "texto": "A palavra era: Instrutor de autoescola."
+  },
+  {
+   "id": "m_pro_locutor_de_radio",
+   "texto": "A palavra era: Locutor de rádio."
+  },
+  {
+   "id": "m_pro_leiloeiro",
+   "texto": "A palavra era: Leiloeiro."
+  },
+  {
+   "id": "m_pro_juiz_de_volei",
+   "texto": "A palavra era: Juiz de vôlei."
+  },
+  {
+   "id": "m_pro_professor_de_academia",
+   "texto": "A palavra era: Professor de academia."
+  },
+  {
+   "id": "m_pro_barbeiro",
+   "texto": "A palavra era: Barbeiro."
+  },
+  {
+   "id": "m_pro_sommelier",
+   "texto": "A palavra era: Sommelier."
+  },
+  {
+   "id": "m_pro_jardineiro_podando_arvore",
+   "texto": "A palavra era: Jardineiro podando árvore."
+  },
+  {
+   "id": "m_pro_bombeiro_resgatando_gato",
+   "texto": "A palavra era: Bombeiro resgatando gato."
+  },
+  {
+   "id": "m_pro_duble_de_cinema",
+   "texto": "A palavra era: Dublê de cinema."
+  },
+  {
+   "id": "m_pro_guia_de_museu",
+   "texto": "A palavra era: Guia de museu."
+  },
+  {
+   "id": "m_pro_garcom_equilibrando_bandeja",
+   "texto": "A palavra era: Garçom equilibrando bandeja."
+  },
+  {
+   "id": "m_aca_tentar_abrir_um_pote_de_vidr",
+   "texto": "A palavra era: Tentar abrir um pote de vidro."
+  },
+  {
+   "id": "m_aca_procurar_o_controle_remoto_n",
+   "texto": "A palavra era: Procurar o controle remoto no sofá."
+  },
+  {
+   "id": "m_aca_pisar_numa_peca_de_lego",
+   "texto": "A palavra era: Pisar numa peça de Lego."
+  },
+  {
+   "id": "m_aca_entrar_no_mar_gelado",
+   "texto": "A palavra era: Entrar no mar gelado."
+  },
+  {
+   "id": "m_aca_montar_um_movel_sem_manual",
+   "texto": "A palavra era: Montar um móvel sem manual."
+  },
+  {
+   "id": "m_aca_perder_o_onibus_correndo",
+   "texto": "A palavra era: Perder o ônibus correndo."
+  },
+  {
+   "id": "m_aca_fazer_selfie_com_pau_de_self",
+   "texto": "A palavra era: Fazer selfie com pau de selfie."
+  },
+  {
+   "id": "m_aca_desembaracar_o_pisca_pisca",
+   "texto": "A palavra era: Desembaraçar o pisca-pisca."
+  },
+  {
+   "id": "m_aca_embrulhar_presente_com_fita_",
+   "texto": "A palavra era: Embrulhar presente com fita durex."
+  },
+  {
+   "id": "m_aca_tomar_sorvete_e_congelar_o_c",
+   "texto": "A palavra era: Tomar sorvete e congelar o cérebro."
+  },
+  {
+   "id": "m_aca_cair_no_sono_no_cinema",
+   "texto": "A palavra era: Cair no sono no cinema."
+  },
+  {
+   "id": "m_aca_ficar_preso_no_elevador",
+   "texto": "A palavra era: Ficar preso no elevador."
+  },
+  {
+   "id": "m_aca_comer_pimenta_muito_ardida",
+   "texto": "A palavra era: Comer pimenta muito ardida."
+  },
+  {
+   "id": "m_aca_andar_numa_ponte_balancando",
+   "texto": "A palavra era: Andar numa ponte balançando."
+  },
+  {
+   "id": "m_aca_trocar_a_lampada_em_cima_da_",
+   "texto": "A palavra era: Trocar a lâmpada em cima da cadeira."
+  },
+  {
+   "id": "m_aca_ser_picado_por_um_mosquito",
+   "texto": "A palavra era: Ser picado por um mosquito."
+  },
+  {
+   "id": "m_aca_atender_videochamada_com_o_c",
+   "texto": "A palavra era: Atender videochamada com o cabelo molhado."
+  },
+  {
+   "id": "m_aca_dancar_valsa",
+   "texto": "A palavra era: Dançar valsa."
+  },
+  {
+   "id": "m_aca_tirar_a_meia_com_o_pe",
+   "texto": "A palavra era: Tirar a meia com o pé."
+  },
+  {
+   "id": "m_aca_fazer_escova_progressiva",
+   "texto": "A palavra era: Fazer escova progressiva."
+  },
+  {
+   "id": "m_aca_pagar_mico_na_festa_da_firma",
+   "texto": "A palavra era: Pagar mico na festa da firma."
+  },
+  {
+   "id": "m_aca_escorregar_numa_casca_de_ban",
+   "texto": "A palavra era: Escorregar numa casca de banana."
+  },
+  {
+   "id": "m_aca_pular_de_bungee_jump",
+   "texto": "A palavra era: Pular de bungee jump."
+  },
+  {
+   "id": "m_aca_apagar_incendio_na_cozinha",
+   "texto": "A palavra era: Apagar incêndio na cozinha."
+  },
+  {
+   "id": "m_aca_pegar_onda_e_tomar_caldo",
+   "texto": "A palavra era: Pegar onda e tomar caldo."
+  },
+  {
+   "id": "m_aca_mandar_audio_de_5_minutos",
+   "texto": "A palavra era: Mandar áudio de 5 minutos."
+  },
+  {
+   "id": "m_aca_furar_fila_sem_ser_visto",
+   "texto": "A palavra era: Furar fila sem ser visto."
+  },
+  {
+   "id": "m_aca_atravessar_a_rua_com_o_sinal",
+   "texto": "A palavra era: Atravessar a rua com o sinal fechado."
+  },
+  {
+   "id": "m_aca_fazer_churrasco_na_chuva",
+   "texto": "A palavra era: Fazer churrasco na chuva."
+  },
+  {
+   "id": "m_aca_colocar_lente_de_contato",
+   "texto": "A palavra era: Colocar lente de contato."
+  },
+  {
+   "id": "m_obj_guarda_roupa",
+   "texto": "A palavra era: Guarda-roupa."
+  },
+  {
+   "id": "m_obj_ventilador_de_teto",
+   "texto": "A palavra era: Ventilador de teto."
+  },
+  {
+   "id": "m_obj_abajur",
+   "texto": "A palavra era: Abajur."
+  },
+  {
+   "id": "m_obj_maquina_de_lavar",
+   "texto": "A palavra era: Máquina de lavar."
+  },
+  {
+   "id": "m_obj_cafeteira",
+   "texto": "A palavra era: Cafeteira."
+  },
+  {
+   "id": "m_obj_pula_pula",
+   "texto": "A palavra era: Pula-pula."
+  },
+  {
+   "id": "m_obj_rede_de_pesca",
+   "texto": "A palavra era: Rede de pesca."
+  },
+  {
+   "id": "m_obj_bussola",
+   "texto": "A palavra era: Bússola."
+  },
+  {
+   "id": "m_obj_ampulheta",
+   "texto": "A palavra era: Ampulheta."
+  },
+  {
+   "id": "m_obj_catavento",
+   "texto": "A palavra era: Catavento."
+  },
+  {
+   "id": "m_obj_metronomo",
+   "texto": "A palavra era: Metrônomo."
+  },
+  {
+   "id": "m_obj_varal",
+   "texto": "A palavra era: Varal."
+  },
+  {
+   "id": "m_obj_mangueira_de_jardim",
+   "texto": "A palavra era: Mangueira de jardim."
+  },
+  {
+   "id": "m_obj_ralador_de_queijo",
+   "texto": "A palavra era: Ralador de queijo."
+  },
+  {
+   "id": "m_obj_abridor_de_lata",
+   "texto": "A palavra era: Abridor de lata."
+  },
+  {
+   "id": "m_obj_lupa",
+   "texto": "A palavra era: Lupa."
+  },
+  {
+   "id": "m_obj_desentupidor",
+   "texto": "A palavra era: Desentupidor."
+  },
+  {
+   "id": "m_obj_halteres",
+   "texto": "A palavra era: Halteres."
+  },
+  {
+   "id": "m_obj_esteira_de_academia",
+   "texto": "A palavra era: Esteira de academia."
+  },
+  {
+   "id": "m_obj_carrinho_de_supermercado",
+   "texto": "A palavra era: Carrinho de supermercado."
+  },
+  {
+   "id": "m_esp_saltos_ornamentais",
+   "texto": "A palavra era: Saltos ornamentais."
+  },
+  {
+   "id": "m_esp_nado_sincronizado",
+   "texto": "A palavra era: Nado sincronizado."
+  },
+  {
+   "id": "m_esp_lancamento_de_dardo",
+   "texto": "A palavra era: Lançamento de dardo."
+  },
+  {
+   "id": "m_esp_arremesso_de_martelo",
+   "texto": "A palavra era: Arremesso de martelo."
+  },
+  {
+   "id": "m_esp_curling",
+   "texto": "A palavra era: Curling."
+  },
+  {
+   "id": "m_esp_polo",
+   "texto": "A palavra era: Polo."
+  },
+  {
+   "id": "m_esp_rugby",
+   "texto": "A palavra era: Rugby."
+  },
+  {
+   "id": "m_esp_triatlo",
+   "texto": "A palavra era: Triatlo."
+  },
+  {
+   "id": "m_esp_hipismo",
+   "texto": "A palavra era: Hipismo."
+  },
+  {
+   "id": "m_esp_tiro_com_arco",
+   "texto": "A palavra era: Tiro com arco."
+  },
+  {
+   "id": "m_esp_luta_greco_romana",
+   "texto": "A palavra era: Luta greco-romana."
+  },
+  {
+   "id": "m_esp_escalada_indoor",
+   "texto": "A palavra era: Escalada indoor."
+  },
+  {
+   "id": "m_esp_wakeboard",
+   "texto": "A palavra era: Wakeboard."
+  },
+  {
+   "id": "m_esp_kitesurf",
+   "texto": "A palavra era: Kitesurf."
+  },
+  {
+   "id": "m_esp_stand_up_paddle",
+   "texto": "A palavra era: Stand up paddle."
+  },
+  {
+   "id": "m_per_cristovao_colombo",
+   "texto": "A palavra era: Cristóvão Colombo."
+  },
+  {
+   "id": "m_per_tiradentes",
+   "texto": "A palavra era: Tiradentes."
+  },
+  {
+   "id": "m_per_dom_pedro_gritando_independe",
+   "texto": "A palavra era: Dom Pedro gritando Independência."
+  },
+  {
+   "id": "m_per_napoleao",
+   "texto": "A palavra era: Napoleão."
+  },
+  {
+   "id": "m_per_cleopatra",
+   "texto": "A palavra era: Cleópatra."
+  },
+  {
+   "id": "m_per_estatua_da_liberdade",
+   "texto": "A palavra era: Estátua da Liberdade."
+  },
+  {
+   "id": "m_per_mona_lisa",
+   "texto": "A palavra era: Mona Lisa."
+  },
+  {
+   "id": "m_per_o_pensador",
+   "texto": "A palavra era: O Pensador."
+  },
+  {
+   "id": "m_per_rapunzel_jogando_a_tranca",
+   "texto": "A palavra era: Rapunzel jogando a trança."
+  },
+  {
+   "id": "m_per_pinoquio_mentindo",
+   "texto": "A palavra era: Pinóquio mentindo."
+  },
+  {
+   "id": "m_per_edward_maos_de_tesoura",
+   "texto": "A palavra era: Edward Mãos de Tesoura."
+  },
+  {
+   "id": "m_per_forrest_gump_correndo",
+   "texto": "A palavra era: Forrest Gump correndo."
+  },
+  {
+   "id": "m_per_rocky_balboa",
+   "texto": "A palavra era: Rocky Balboa."
+  },
+  {
+   "id": "m_per_tarzan_gritando",
+   "texto": "A palavra era: Tarzan gritando."
+  },
+  {
+   "id": "m_per_mestre_dos_magos",
+   "texto": "A palavra era: Mestre dos Magos."
+  },
+  {
+   "id": "m_per_ze_carioca",
+   "texto": "A palavra era: Zé Carioca."
+  },
+  {
+   "id": "m_nat_papai_noel_preso_na_chamine",
+   "texto": "A palavra era: Papai Noel preso na chaminé."
+  },
+  {
+   "id": "m_nat_rena_com_nariz_vermelho",
+   "texto": "A palavra era: Rena com nariz vermelho."
+  },
+  {
+   "id": "m_nat_pisca_pisca_queimado",
+   "texto": "A palavra era: Pisca-pisca queimado."
+  },
+  {
+   "id": "m_nat_amigo_oculto_que_ninguem_gos",
+   "texto": "A palavra era: Amigo oculto que ninguém gostou do presente."
+  },
+  {
+   "id": "m_nat_tio_do_pave",
+   "texto": "A palavra era: Tio do pavê."
+  },
+  {
+   "id": "m_nat_discurso_na_ceia",
+   "texto": "A palavra era: Discurso na ceia."
+  },
+  {
+   "id": "m_nat_foto_oficial_da_familia",
+   "texto": "A palavra era: Foto oficial da família."
+  },
+  {
+   "id": "m_nat_uva_passa_no_arroz",
+   "texto": "A palavra era: Uva-passa no arroz."
+  },
+  {
+   "id": "m_nat_cantar_noite_feliz",
+   "texto": "A palavra era: Cantar Noite Feliz."
+  },
+  {
+   "id": "m_nat_fila_do_shopping_no_natal",
+   "texto": "A palavra era: Fila do shopping no Natal."
+  },
+  {
+   "id": "m_nat_abrir_presente_com_cara_de_s",
+   "texto": "A palavra era: Abrir presente com cara de surpresa."
+  },
+  {
+   "id": "m_nat_embrulho_de_presente_de_ulti",
+   "texto": "A palavra era: Embrulho de presente de última hora."
+  },
+  {
+   "id": "m_ani_pavao_abrindo_a_cauda",
+   "texto": "A palavra era: Pavão abrindo a cauda."
+  },
+  {
+   "id": "m_ani_canguru_com_filhote",
+   "texto": "A palavra era: Canguru com filhote."
+  },
+  {
+   "id": "m_ani_pinguim_escorregando_no_gelo",
+   "texto": "A palavra era: Pinguim escorregando no gelo."
+  },
+  {
+   "id": "m_ani_polvo_soltando_tinta",
+   "texto": "A palavra era: Polvo soltando tinta."
+  },
+  {
+   "id": "m_ani_bicho_preguica_descendo_da_a",
+   "texto": "A palavra era: Bicho-preguiça descendo da árvore."
+  },
+  {
+   "id": "m_ani_peixe_baiacu_inchando",
+   "texto": "A palavra era: Peixe-baiacu inchando."
+  },
+  {
+   "id": "m_ani_galo_cantando_de_manha",
+   "texto": "A palavra era: Galo cantando de manhã."
+  },
+  {
+   "id": "m_ani_caranguejo_andando_de_lado",
+   "texto": "A palavra era: Caranguejo andando de lado."
+  },
+  {
+   "id": "m_ani_flamingo_numa_perna_so",
+   "texto": "A palavra era: Flamingo numa perna só."
+  },
+  {
+   "id": "m_ani_urso_hibernando",
+   "texto": "A palavra era: Urso hibernando."
   }
  ],
  "tom": "+4Hz"

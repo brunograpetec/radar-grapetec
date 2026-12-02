@@ -2715,6 +2715,858 @@
 "cat": "personagem",
 "w": "Curupira",
 "nivel": 3
+},
+{
+"id": "fil_interestelar",
+"cat": "filme",
+"w": "Interestelar",
+"nivel": 3
+},
+{
+"id": "fil_gravidade",
+"cat": "filme",
+"w": "Gravidade",
+"nivel": 3
+},
+{
+"id": "fil_a_origem",
+"cat": "filme",
+"w": "A Origem",
+"nivel": 3
+},
+{
+"id": "fil_o_sexto_sentido",
+"cat": "filme",
+"w": "O Sexto Sentido",
+"nivel": 3
+},
+{
+"id": "fil_clube_da_luta",
+"cat": "filme",
+"w": "Clube da Luta",
+"nivel": 3
+},
+{
+"id": "fil_os_vingadores_ultimato",
+"cat": "filme",
+"w": "Os Vingadores: Ultimato",
+"nivel": 3
+},
+{
+"id": "fil_o_diabo_veste_prada",
+"cat": "filme",
+"w": "O Diabo Veste Prada",
+"nivel": 3
+},
+{
+"id": "fil_curtindo_a_vida_adoidado",
+"cat": "filme",
+"w": "Curtindo a Vida Adoidado",
+"nivel": 3
+},
+{
+"id": "fil_apertem_os_cintos_o_piloto_s",
+"cat": "filme",
+"w": "Apertem os Cintos, o Piloto Sumiu",
+"nivel": 3
+},
+{
+"id": "fil_se_beber_nao_case",
+"cat": "filme",
+"w": "Se Beber, Não Case",
+"nivel": 3
+},
+{
+"id": "fil_mudanca_de_habito",
+"cat": "filme",
+"w": "Mudança de Hábito",
+"nivel": 3
+},
+{
+"id": "fil_o_rei_do_show",
+"cat": "filme",
+"w": "O Rei do Show",
+"nivel": 3
+},
+{
+"id": "fil_bohemian_rhapsody",
+"cat": "filme",
+"w": "Bohemian Rhapsody",
+"nivel": 3
+},
+{
+"id": "fil_oppenheimer",
+"cat": "filme",
+"w": "Oppenheimer",
+"nivel": 3
+},
+{
+"id": "fil_duna",
+"cat": "filme",
+"w": "Duna",
+"nivel": 3
+},
+{
+"id": "fil_avatar_o_caminho_da_agua",
+"cat": "filme",
+"w": "Avatar: O Caminho da Água",
+"nivel": 3
+},
+{
+"id": "fil_toy_story_3",
+"cat": "filme",
+"w": "Toy Story 3",
+"nivel": 3
+},
+{
+"id": "fil_a_fantastica_fabrica_de_choc",
+"cat": "filme",
+"w": "A Fantástica Fábrica de Chocolate",
+"nivel": 3
+},
+{
+"id": "fil_ghost",
+"cat": "filme",
+"w": "Ghost",
+"nivel": 3
+},
+{
+"id": "fil_dirty_dancing",
+"cat": "filme",
+"w": "Dirty Dancing",
+"nivel": 3
+},
+{
+"id": "fil_jumanji",
+"cat": "filme",
+"w": "Jumanji",
+"nivel": 3
+},
+{
+"id": "fil_quem_vai_ficar_com_mary",
+"cat": "filme",
+"w": "Quem Vai Ficar com Mary?",
+"nivel": 3
+},
+{
+"id": "fil_o_maskara",
+"cat": "filme",
+"w": "O Máskara",
+"nivel": 3
+},
+{
+"id": "pro_controlador_de_trafego_aereo",
+"cat": "profissao",
+"w": "Controlador de tráfego aéreo",
+"nivel": 3
+},
+{
+"id": "pro_comissaria_de_bordo_fazendo_",
+"cat": "profissao",
+"w": "Comissária de bordo fazendo a demonstração de segurança",
+"nivel": 3
+},
+{
+"id": "pro_apicultor",
+"cat": "profissao",
+"w": "Apicultor",
+"nivel": 3
+},
+{
+"id": "pro_domador_de_cavalos",
+"cat": "profissao",
+"w": "Domador de cavalos",
+"nivel": 3
+},
+{
+"id": "pro_instrutor_de_autoescola",
+"cat": "profissao",
+"w": "Instrutor de autoescola",
+"nivel": 3
+},
+{
+"id": "pro_locutor_de_radio",
+"cat": "profissao",
+"w": "Locutor de rádio",
+"nivel": 3
+},
+{
+"id": "pro_leiloeiro",
+"cat": "profissao",
+"w": "Leiloeiro",
+"nivel": 3
+},
+{
+"id": "pro_juiz_de_volei",
+"cat": "profissao",
+"w": "Juiz de vôlei",
+"nivel": 3
+},
+{
+"id": "pro_professor_de_academia",
+"cat": "profissao",
+"w": "Professor de academia",
+"nivel": 3
+},
+{
+"id": "pro_barbeiro",
+"cat": "profissao",
+"w": "Barbeiro",
+"nivel": 3
+},
+{
+"id": "pro_sommelier",
+"cat": "profissao",
+"w": "Sommelier",
+"nivel": 3
+},
+{
+"id": "pro_jardineiro_podando_arvore",
+"cat": "profissao",
+"w": "Jardineiro podando árvore",
+"nivel": 3
+},
+{
+"id": "pro_bombeiro_resgatando_gato",
+"cat": "profissao",
+"w": "Bombeiro resgatando gato",
+"nivel": 3
+},
+{
+"id": "pro_duble_de_cinema",
+"cat": "profissao",
+"w": "Dublê de cinema",
+"nivel": 3
+},
+{
+"id": "pro_guia_de_museu",
+"cat": "profissao",
+"w": "Guia de museu",
+"nivel": 3
+},
+{
+"id": "pro_garcom_equilibrando_bandeja",
+"cat": "profissao",
+"w": "Garçom equilibrando bandeja",
+"nivel": 3
+},
+{
+"id": "aca_tentar_abrir_um_pote_de_vidr",
+"cat": "acao",
+"w": "Tentar abrir um pote de vidro",
+"nivel": 3
+},
+{
+"id": "aca_procurar_o_controle_remoto_n",
+"cat": "acao",
+"w": "Procurar o controle remoto no sofá",
+"nivel": 3
+},
+{
+"id": "aca_pisar_numa_peca_de_lego",
+"cat": "acao",
+"w": "Pisar numa peça de Lego",
+"nivel": 3
+},
+{
+"id": "aca_entrar_no_mar_gelado",
+"cat": "acao",
+"w": "Entrar no mar gelado",
+"nivel": 3
+},
+{
+"id": "aca_montar_um_movel_sem_manual",
+"cat": "acao",
+"w": "Montar um móvel sem manual",
+"nivel": 3
+},
+{
+"id": "aca_perder_o_onibus_correndo",
+"cat": "acao",
+"w": "Perder o ônibus correndo",
+"nivel": 3
+},
+{
+"id": "aca_fazer_selfie_com_pau_de_self",
+"cat": "acao",
+"w": "Fazer selfie com pau de selfie",
+"nivel": 3
+},
+{
+"id": "aca_desembaracar_o_pisca_pisca",
+"cat": "acao",
+"w": "Desembaraçar o pisca-pisca",
+"nivel": 3
+},
+{
+"id": "aca_embrulhar_presente_com_fita_",
+"cat": "acao",
+"w": "Embrulhar presente com fita durex",
+"nivel": 3
+},
+{
+"id": "aca_tomar_sorvete_e_congelar_o_c",
+"cat": "acao",
+"w": "Tomar sorvete e congelar o cérebro",
+"nivel": 3
+},
+{
+"id": "aca_cair_no_sono_no_cinema",
+"cat": "acao",
+"w": "Cair no sono no cinema",
+"nivel": 3
+},
+{
+"id": "aca_ficar_preso_no_elevador",
+"cat": "acao",
+"w": "Ficar preso no elevador",
+"nivel": 3
+},
+{
+"id": "aca_comer_pimenta_muito_ardida",
+"cat": "acao",
+"w": "Comer pimenta muito ardida",
+"nivel": 3
+},
+{
+"id": "aca_andar_numa_ponte_balancando",
+"cat": "acao",
+"w": "Andar numa ponte balançando",
+"nivel": 3
+},
+{
+"id": "aca_trocar_a_lampada_em_cima_da_",
+"cat": "acao",
+"w": "Trocar a lâmpada em cima da cadeira",
+"nivel": 3
+},
+{
+"id": "aca_ser_picado_por_um_mosquito",
+"cat": "acao",
+"w": "Ser picado por um mosquito",
+"nivel": 3
+},
+{
+"id": "aca_atender_videochamada_com_o_c",
+"cat": "acao",
+"w": "Atender videochamada com o cabelo molhado",
+"nivel": 3
+},
+{
+"id": "aca_dancar_valsa",
+"cat": "acao",
+"w": "Dançar valsa",
+"nivel": 3
+},
+{
+"id": "aca_tirar_a_meia_com_o_pe",
+"cat": "acao",
+"w": "Tirar a meia com o pé",
+"nivel": 3
+},
+{
+"id": "aca_fazer_escova_progressiva",
+"cat": "acao",
+"w": "Fazer escova progressiva",
+"nivel": 3
+},
+{
+"id": "aca_pagar_mico_na_festa_da_firma",
+"cat": "acao",
+"w": "Pagar mico na festa da firma",
+"nivel": 3
+},
+{
+"id": "aca_escorregar_numa_casca_de_ban",
+"cat": "acao",
+"w": "Escorregar numa casca de banana",
+"nivel": 3
+},
+{
+"id": "aca_pular_de_bungee_jump",
+"cat": "acao",
+"w": "Pular de bungee jump",
+"nivel": 3
+},
+{
+"id": "aca_apagar_incendio_na_cozinha",
+"cat": "acao",
+"w": "Apagar incêndio na cozinha",
+"nivel": 3
+},
+{
+"id": "aca_pegar_onda_e_tomar_caldo",
+"cat": "acao",
+"w": "Pegar onda e tomar caldo",
+"nivel": 3
+},
+{
+"id": "aca_mandar_audio_de_5_minutos",
+"cat": "acao",
+"w": "Mandar áudio de 5 minutos",
+"nivel": 3
+},
+{
+"id": "aca_furar_fila_sem_ser_visto",
+"cat": "acao",
+"w": "Furar fila sem ser visto",
+"nivel": 3
+},
+{
+"id": "aca_atravessar_a_rua_com_o_sinal",
+"cat": "acao",
+"w": "Atravessar a rua com o sinal fechado",
+"nivel": 3
+},
+{
+"id": "aca_fazer_churrasco_na_chuva",
+"cat": "acao",
+"w": "Fazer churrasco na chuva",
+"nivel": 3
+},
+{
+"id": "aca_colocar_lente_de_contato",
+"cat": "acao",
+"w": "Colocar lente de contato",
+"nivel": 3
+},
+{
+"id": "obj_guarda_roupa",
+"cat": "objeto",
+"w": "Guarda-roupa",
+"nivel": 3
+},
+{
+"id": "obj_ventilador_de_teto",
+"cat": "objeto",
+"w": "Ventilador de teto",
+"nivel": 3
+},
+{
+"id": "obj_abajur",
+"cat": "objeto",
+"w": "Abajur",
+"nivel": 3
+},
+{
+"id": "obj_maquina_de_lavar",
+"cat": "objeto",
+"w": "Máquina de lavar",
+"nivel": 3
+},
+{
+"id": "obj_cafeteira",
+"cat": "objeto",
+"w": "Cafeteira",
+"nivel": 3
+},
+{
+"id": "obj_pula_pula",
+"cat": "objeto",
+"w": "Pula-pula",
+"nivel": 3
+},
+{
+"id": "obj_rede_de_pesca",
+"cat": "objeto",
+"w": "Rede de pesca",
+"nivel": 3
+},
+{
+"id": "obj_bussola",
+"cat": "objeto",
+"w": "Bússola",
+"nivel": 3
+},
+{
+"id": "obj_ampulheta",
+"cat": "objeto",
+"w": "Ampulheta",
+"nivel": 3
+},
+{
+"id": "obj_catavento",
+"cat": "objeto",
+"w": "Catavento",
+"nivel": 3
+},
+{
+"id": "obj_metronomo",
+"cat": "objeto",
+"w": "Metrônomo",
+"nivel": 3
+},
+{
+"id": "obj_varal",
+"cat": "objeto",
+"w": "Varal",
+"nivel": 3
+},
+{
+"id": "obj_mangueira_de_jardim",
+"cat": "objeto",
+"w": "Mangueira de jardim",
+"nivel": 3
+},
+{
+"id": "obj_ralador_de_queijo",
+"cat": "objeto",
+"w": "Ralador de queijo",
+"nivel": 3
+},
+{
+"id": "obj_abridor_de_lata",
+"cat": "objeto",
+"w": "Abridor de lata",
+"nivel": 3
+},
+{
+"id": "obj_lupa",
+"cat": "objeto",
+"w": "Lupa",
+"nivel": 3
+},
+{
+"id": "obj_desentupidor",
+"cat": "objeto",
+"w": "Desentupidor",
+"nivel": 3
+},
+{
+"id": "obj_halteres",
+"cat": "objeto",
+"w": "Halteres",
+"nivel": 3
+},
+{
+"id": "obj_esteira_de_academia",
+"cat": "objeto",
+"w": "Esteira de academia",
+"nivel": 3
+},
+{
+"id": "obj_carrinho_de_supermercado",
+"cat": "objeto",
+"w": "Carrinho de supermercado",
+"nivel": 3
+},
+{
+"id": "esp_saltos_ornamentais",
+"cat": "esporte",
+"w": "Saltos ornamentais",
+"nivel": 3
+},
+{
+"id": "esp_nado_sincronizado",
+"cat": "esporte",
+"w": "Nado sincronizado",
+"nivel": 3
+},
+{
+"id": "esp_lancamento_de_dardo",
+"cat": "esporte",
+"w": "Lançamento de dardo",
+"nivel": 3
+},
+{
+"id": "esp_arremesso_de_martelo",
+"cat": "esporte",
+"w": "Arremesso de martelo",
+"nivel": 3
+},
+{
+"id": "esp_curling",
+"cat": "esporte",
+"w": "Curling",
+"nivel": 3
+},
+{
+"id": "esp_polo",
+"cat": "esporte",
+"w": "Polo",
+"nivel": 3
+},
+{
+"id": "esp_rugby",
+"cat": "esporte",
+"w": "Rugby",
+"nivel": 3
+},
+{
+"id": "esp_triatlo",
+"cat": "esporte",
+"w": "Triatlo",
+"nivel": 3
+},
+{
+"id": "esp_hipismo",
+"cat": "esporte",
+"w": "Hipismo",
+"nivel": 3
+},
+{
+"id": "esp_tiro_com_arco",
+"cat": "esporte",
+"w": "Tiro com arco",
+"nivel": 3
+},
+{
+"id": "esp_luta_greco_romana",
+"cat": "esporte",
+"w": "Luta greco-romana",
+"nivel": 3
+},
+{
+"id": "esp_escalada_indoor",
+"cat": "esporte",
+"w": "Escalada indoor",
+"nivel": 3
+},
+{
+"id": "esp_wakeboard",
+"cat": "esporte",
+"w": "Wakeboard",
+"nivel": 3
+},
+{
+"id": "esp_kitesurf",
+"cat": "esporte",
+"w": "Kitesurf",
+"nivel": 3
+},
+{
+"id": "esp_stand_up_paddle",
+"cat": "esporte",
+"w": "Stand up paddle",
+"nivel": 3
+},
+{
+"id": "per_cristovao_colombo",
+"cat": "personagem",
+"w": "Cristóvão Colombo",
+"nivel": 3
+},
+{
+"id": "per_tiradentes",
+"cat": "personagem",
+"w": "Tiradentes",
+"nivel": 3
+},
+{
+"id": "per_dom_pedro_gritando_independe",
+"cat": "personagem",
+"w": "Dom Pedro gritando Independência",
+"nivel": 3
+},
+{
+"id": "per_napoleao",
+"cat": "personagem",
+"w": "Napoleão",
+"nivel": 3
+},
+{
+"id": "per_cleopatra",
+"cat": "personagem",
+"w": "Cleópatra",
+"nivel": 3
+},
+{
+"id": "per_estatua_da_liberdade",
+"cat": "personagem",
+"w": "Estátua da Liberdade",
+"nivel": 3
+},
+{
+"id": "per_mona_lisa",
+"cat": "personagem",
+"w": "Mona Lisa",
+"nivel": 3
+},
+{
+"id": "per_o_pensador",
+"cat": "personagem",
+"w": "O Pensador",
+"nivel": 3
+},
+{
+"id": "per_rapunzel_jogando_a_tranca",
+"cat": "personagem",
+"w": "Rapunzel jogando a trança",
+"nivel": 3
+},
+{
+"id": "per_pinoquio_mentindo",
+"cat": "personagem",
+"w": "Pinóquio mentindo",
+"nivel": 3
+},
+{
+"id": "per_edward_maos_de_tesoura",
+"cat": "personagem",
+"w": "Edward Mãos de Tesoura",
+"nivel": 3
+},
+{
+"id": "per_forrest_gump_correndo",
+"cat": "personagem",
+"w": "Forrest Gump correndo",
+"nivel": 3
+},
+{
+"id": "per_rocky_balboa",
+"cat": "personagem",
+"w": "Rocky Balboa",
+"nivel": 3
+},
+{
+"id": "per_tarzan_gritando",
+"cat": "personagem",
+"w": "Tarzan gritando",
+"nivel": 3
+},
+{
+"id": "per_mestre_dos_magos",
+"cat": "personagem",
+"w": "Mestre dos Magos",
+"nivel": 3
+},
+{
+"id": "per_ze_carioca",
+"cat": "personagem",
+"w": "Zé Carioca",
+"nivel": 3
+},
+{
+"id": "nat_papai_noel_preso_na_chamine",
+"cat": "natal",
+"w": "Papai Noel preso na chaminé",
+"nivel": 3
+},
+{
+"id": "nat_rena_com_nariz_vermelho",
+"cat": "natal",
+"w": "Rena com nariz vermelho",
+"nivel": 3
+},
+{
+"id": "nat_pisca_pisca_queimado",
+"cat": "natal",
+"w": "Pisca-pisca queimado",
+"nivel": 3
+},
+{
+"id": "nat_amigo_oculto_que_ninguem_gos",
+"cat": "natal",
+"w": "Amigo oculto que ninguém gostou do presente",
+"nivel": 3
+},
+{
+"id": "nat_tio_do_pave",
+"cat": "natal",
+"w": "Tio do pavê",
+"nivel": 3
+},
+{
+"id": "nat_discurso_na_ceia",
+"cat": "natal",
+"w": "Discurso na ceia",
+"nivel": 3
+},
+{
+"id": "nat_foto_oficial_da_familia",
+"cat": "natal",
+"w": "Foto oficial da família",
+"nivel": 3
+},
+{
+"id": "nat_uva_passa_no_arroz",
+"cat": "natal",
+"w": "Uva-passa no arroz",
+"nivel": 3
+},
+{
+"id": "nat_cantar_noite_feliz",
+"cat": "natal",
+"w": "Cantar Noite Feliz",
+"nivel": 3
+},
+{
+"id": "nat_fila_do_shopping_no_natal",
+"cat": "natal",
+"w": "Fila do shopping no Natal",
+"nivel": 3
+},
+{
+"id": "nat_abrir_presente_com_cara_de_s",
+"cat": "natal",
+"w": "Abrir presente com cara de surpresa",
+"nivel": 3
+},
+{
+"id": "nat_embrulho_de_presente_de_ulti",
+"cat": "natal",
+"w": "Embrulho de presente de última hora",
+"nivel": 3
+},
+{
+"id": "ani_pavao_abrindo_a_cauda",
+"cat": "animal",
+"w": "Pavão abrindo a cauda",
+"nivel": 3
+},
+{
+"id": "ani_canguru_com_filhote",
+"cat": "animal",
+"w": "Canguru com filhote",
+"nivel": 3
+},
+{
+"id": "ani_pinguim_escorregando_no_gelo",
+"cat": "animal",
+"w": "Pinguim escorregando no gelo",
+"nivel": 3
+},
+{
+"id": "ani_polvo_soltando_tinta",
+"cat": "animal",
+"w": "Polvo soltando tinta",
+"nivel": 3
+},
+{
+"id": "ani_bicho_preguica_descendo_da_a",
+"cat": "animal",
+"w": "Bicho-preguiça descendo da árvore",
+"nivel": 3
+},
+{
+"id": "ani_peixe_baiacu_inchando",
+"cat": "animal",
+"w": "Peixe-baiacu inchando",
+"nivel": 3
+},
+{
+"id": "ani_galo_cantando_de_manha",
+"cat": "animal",
+"w": "Galo cantando de manhã",
+"nivel": 3
+},
+{
+"id": "ani_caranguejo_andando_de_lado",
+"cat": "animal",
+"w": "Caranguejo andando de lado",
+"nivel": 3
+},
+{
+"id": "ani_flamingo_numa_perna_so",
+"cat": "animal",
+"w": "Flamingo numa perna só",
+"nivel": 3
+},
+{
+"id": "ani_urso_hibernando",
+"cat": "animal",
+"w": "Urso hibernando",
+"nivel": 3
 }
 ]
 }

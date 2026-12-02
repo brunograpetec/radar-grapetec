@@ -15109,6 +15109,118 @@
   {
    "id": "vai_duende_otto",
    "texto": "Otto, Time Duende!"
+  },
+  {
+   "id": "modo_livre",
+   "texto": "Modo livre! Escolham uma brincadeira!"
+  },
+  {
+   "id": "hora_premiacao",
+   "texto": "Chegou a hora da premiação!"
+  },
+  {
+   "id": "premio_abre",
+   "texto": "Atenção, família! Chegou a hora da premiação do Natal em Família!"
+  },
+  {
+   "id": "feliz_natal",
+   "texto": "Parabéns a todos! Feliz Natal, família!"
+  },
+  {
+   "id": "premio3_bruno",
+   "texto": "Em terceiro lugar, com o troféu de bronze... Bruno!"
+  },
+  {
+   "id": "premio2_bruno",
+   "texto": "Em segundo lugar, com o troféu de prata... Bruno!"
+  },
+  {
+   "id": "premio3_daniela",
+   "texto": "Em terceiro lugar, com o troféu de bronze... Dani!"
+  },
+  {
+   "id": "premio2_daniela",
+   "texto": "Em segundo lugar, com o troféu de prata... Dani!"
+  },
+  {
+   "id": "premio3_arthur",
+   "texto": "Em terceiro lugar, com o troféu de bronze... Arthur!"
+  },
+  {
+   "id": "premio2_arthur",
+   "texto": "Em segundo lugar, com o troféu de prata... Arthur!"
+  },
+  {
+   "id": "premio3_lucca",
+   "texto": "Em terceiro lugar, com o troféu de bronze... Lucca!"
+  },
+  {
+   "id": "premio2_lucca",
+   "texto": "Em segundo lugar, com o troféu de prata... Lucca!"
+  },
+  {
+   "id": "premio3_fatima",
+   "texto": "Em terceiro lugar, com o troféu de bronze... Fátima!"
+  },
+  {
+   "id": "premio2_fatima",
+   "texto": "Em segundo lugar, com o troféu de prata... Fátima!"
+  },
+  {
+   "id": "premio3_junior",
+   "texto": "Em terceiro lugar, com o troféu de bronze... Júnior!"
+  },
+  {
+   "id": "premio2_junior",
+   "texto": "Em segundo lugar, com o troféu de prata... Júnior!"
+  },
+  {
+   "id": "premio3_felipe",
+   "texto": "Em terceiro lugar, com o troféu de bronze... Felipe!"
+  },
+  {
+   "id": "premio2_felipe",
+   "texto": "Em segundo lugar, com o troféu de prata... Felipe!"
+  },
+  {
+   "id": "premio3_juliana",
+   "texto": "Em terceiro lugar, com o troféu de bronze... Juliana!"
+  },
+  {
+   "id": "premio2_juliana",
+   "texto": "Em segundo lugar, com o troféu de prata... Juliana!"
+  },
+  {
+   "id": "premio3_amanda",
+   "texto": "Em terceiro lugar, com o troféu de bronze... Amanda!"
+  },
+  {
+   "id": "premio2_amanda",
+   "texto": "Em segundo lugar, com o troféu de prata... Amanda!"
+  },
+  {
+   "id": "premio3_leo",
+   "texto": "Em terceiro lugar, com o troféu de bronze... Léo!"
+  },
+  {
+   "id": "premio2_leo",
+   "texto": "Em segundo lugar, com o troféu de prata... Léo!"
+  },
+  {
+   "id": "premio3_angela",
+   "texto": "Em terceiro lugar, com o troféu de bronze... Ângela!"
+  },
+  {
+   "id": "premio2_angela",
+   "texto": "Em segundo lugar, com o troféu de prata... Ângela!"
+  },
+  {
+   "id": "premio3_otto",
+   "texto": "Em terceiro lugar, com o troféu de bronze... Otto!"
+  },
+  {
+   "id": "premio2_otto",
+   "texto": "Em segundo lugar, com o troféu de prata... Otto!"
   }
  ],
  "tom": "+4Hz"

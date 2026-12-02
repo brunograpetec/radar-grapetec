@@ -695,13 +695,13 @@ body.emcordas .modotag{display:none}
 <script>
 (function(){"use strict";
 const ASSET=(/grapetec\.com\.br$/.test(location.hostname)||/[?&]prod/.test(location.search))?"https://raw.githubusercontent.com/brunograpetec/radar-grapetec/main/natal/":"";
-const P=[["Bruno","#e0323f"],["Daniela","#b0459a"],["Arthur","#3b82e0"],["Lucca","#27b86a"],["Fátima","#d9822b"],["Júnior","#7a5cd6"],["Felipe","#1aa3a3"],["Juliana","#c9478a"],["Amanda","#5d8f2f"],["Léo","#2f63b8"],["Ângela","#b8862f"],["Otto","#8a4b2f"]];
-const pts={Bruno:300,Daniela:400,Arthur:200,Lucca:500,"Fátima":100,"Júnior":200,Felipe:300,Juliana:100,Amanda:200,"Léo":0,"Ângela":300,Otto:100};
+const P=[["Daniella","#b0459a"],["Arthur","#3b82e0"],["Lucca","#27b86a"],["Catharina","#e0323f"],["Fátima","#d9822b"],["Júnior","#7a5cd6"],["Felipe","#1aa3a3"],["Juliana","#c9478a"],["Amanda","#5d8f2f"],["Léo","#2f63b8"],["Ângela","#b8862f"],["Otto","#8a4b2f"]];
+const pts={};P.forEach(p=>pts[p[0]]=0);
 if(ASSET)Object.keys(pts).forEach(k=>pts[k]=0);
 /* ===== SALVAR O CAMPEONATO (sobrevive a atualizar a página) ===== */
 function salvaJogo(){try{if(MODO==="livre"||/[?&]c=/.test(location.search))return;localStorage.setItem("natal26jogo",JSON.stringify({vezOk:respondeu,CAMP,pts,filaJog,rodada,ultimo,JOG,MODO,JOGO,SNAP,PAR,PARES,TIMES,TP,TUS:MS.usados,MSE:MS.etapa,emJogo:!document.getElementById("v-quiz").hidden,t:Date.now()}))}catch(e){}}
 function carregaJogo(){try{const g=JSON.parse(localStorage.getItem("natal26jogo")||"null");if(!g)return null;Object.assign(pts,g.pts||{});return g}catch(e){return null}}
-const FOTO={"Bruno":ASSET+"fotos/bruno-480.jpg","Daniela":ASSET+"fotos/daniella-480.jpg","Arthur":ASSET+"fotos/arthur-480.jpg","Lucca":ASSET+"fotos/lucca-480.jpg","Fátima":ASSET+"fotos/fatima-480.jpg","Júnior":ASSET+"fotos/junior-480.jpg","Felipe":ASSET+"fotos/felipe-480.jpg","Juliana":ASSET+"fotos/juliana-480.jpg","Amanda":ASSET+"fotos/amanda-480.jpg","Léo":ASSET+"fotos/leo-480.jpg","Ângela":ASSET+"fotos/angela-480.jpg","Otto":ASSET+"fotos/otto-480.jpg"};
+const FOTO={"Bruno":ASSET+"fotos/bruno-480.jpg","Catharina":ASSET+"fotos/catharina-480.jpg","Daniella":ASSET+"fotos/daniella-480.jpg","Arthur":ASSET+"fotos/arthur-480.jpg","Lucca":ASSET+"fotos/lucca-480.jpg","Fátima":ASSET+"fotos/fatima-480.jpg","Júnior":ASSET+"fotos/junior-480.jpg","Felipe":ASSET+"fotos/felipe-480.jpg","Juliana":ASSET+"fotos/juliana-480.jpg","Amanda":ASSET+"fotos/amanda-480.jpg","Léo":ASSET+"fotos/leo-480.jpg","Ângela":ASSET+"fotos/angela-480.jpg","Otto":ASSET+"fotos/otto-480.jpg"};
 const ini=n=>n.normalize("NFD").replace(/[̀-ͯ]/g,"")[0];
 const av=(n,c)=>FOTO[n]?`<div class="av" style="background:${c} url(${FOTO[n]}) center/cover"></div>`:`<div class="av" style="background:${c}">${ini(n)}</div>`;
 
@@ -748,13 +748,13 @@ renderPeople();
 
 /* sorteio equilibrado: experientes e jovens separados, casais em times diferentes */
 const shuf=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
-const casais=[["Bruno","Daniela"],["Felipe","Juliana"],["Amanda","Léo"],["Ângela","Otto"]];
+const casais=[["Felipe","Juliana"],["Amanda","Léo"],["Ângela","Otto"]];
 function sortear(){
   for(let t=0;t<200;t++){
     const T=[[],[],[]];
     shuf(["Fátima","Ângela","Otto"]).forEach((n,i)=>T[i].push(n));
     const k=shuf([0,1,2]);T[k[0]].push("Arthur");T[k[1]].push("Lucca");
-    shuf(["Bruno","Daniela","Júnior","Felipe","Juliana","Amanda","Léo"]).forEach(n=>{T.filter(x=>x.length<4).sort((a,b)=>a.length-b.length)[0].push(n)});
+    shuf(["Catharina","Daniella","Júnior","Felipe","Juliana","Amanda","Léo"]).forEach(n=>{T.filter(x=>x.length<4).sort((a,b)=>a.length-b.length)[0].push(n)});
     if(casais.every(([a,b])=>!T.some(x=>x.includes(a)&&x.includes(b))))return T;
   }
 }
@@ -800,14 +800,14 @@ let JOGO="familia";            // jogo atual
 let CAMP={ativo:false,fim:false};
 let PAR=null,PS=null,PARES=[],TIMES=null,TIMEDE={},TP={rena:0,duende:0};
 const TNOME={rena:"TIME RENA",duende:"TIME DUENDE"},TNOMEF={rena:"Time Rena",duende:"Time Duende"},TIC={rena:"🦌",duende:"🧝"},TCOR={rena:"#e0323f",duende:"#27b86a"};
-const mem=d=>d.split("+"),nomeD=d=>mem(d).map(n=>n==="Daniela"?"Dani":n).join(" e "),timeD=d=>TIMEDE[mem(d)[0]];
+const mem=d=>d.split("+"),nomeD=d=>mem(d).map(n=>n==="Daniella"?"Dani":n).join(" e "),timeD=d=>TIMEDE[mem(d)[0]];
 function poeTimes(t){TIMES=t;TIMEDE={};Object.keys(t).forEach(k=>t[k].forEach(n=>TIMEDE[n]=k))}const MS={tema:null,quem:null,usados:{},etapa:1};
 let MODO="campeonato";         // "campeonato" (vale ponto) ou "livre"
 let BANCO=[];
-const LADO={"Bruno":"bruno","Fátima":"bruno","Júnior":"bruno","Felipe":"bruno","Juliana":"bruno","Daniela":"dani","Amanda":"dani","Léo":"dani","Ângela":"dani","Otto":"dani","Arthur":"todos","Lucca":"todos"};
-const APELIDO={"Daniela":["Dani","Daniela"],"Léo":["Léo"],"Júnior":["Júnior"],"Fátima":["Fátima"],"Ângela":["Ângela"]};
+const LADO={"Bruno":"bruno","Catharina":"bruno","Fátima":"bruno","Júnior":"bruno","Felipe":"bruno","Juliana":"bruno","Daniella":"dani","Amanda":"dani","Léo":"dani","Ângela":"dani","Otto":"dani","Arthur":"todos","Lucca":"todos"};
+const APELIDO={"Daniella":["Dani","Daniella"],"Léo":["Léo"],"Júnior":["Júnior"],"Fátima":["Fátima"],"Ângela":["Ângela"]};
 const NIVEL_TXT={1:"fácil",2:"médio",3:"difícil"};
-const CASA={"Bruno":["Dani","Arthur","Lucca","Família do Bruno"],"Daniela":["Bruno","Arthur","Lucca","Família do Bruno"],"Arthur":["Bruno","Dani","Lucca","Família do Bruno"],"Lucca":["Bruno","Dani","Arthur","Família do Bruno"],"Felipe":["Juliana"],"Juliana":["Felipe"],"Amanda":["Léo"],"Léo":["Amanda"],"Ângela":["Otto"],"Otto":["Ângela"]};
+const CASA={"Bruno":["Dani","Arthur","Lucca","Família do Bruno"],"Daniella":["Bruno","Arthur","Lucca","Família do Bruno"],"Arthur":["Bruno","Dani","Lucca","Família do Bruno"],"Lucca":["Bruno","Dani","Arthur","Família do Bruno"],"Felipe":["Juliana"],"Juliana":["Felipe"],"Júnior":["Catharina"],"Catharina":["Júnior"],"Amanda":["Léo"],"Léo":["Amanda"],"Ângela":["Otto"],"Otto":["Ângela"]};
 function lsGet(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
 function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 let USADAS=lsGet("natal26usadas",[]),CONTEST=lsGet("natal26contest",[]);
@@ -821,14 +821,14 @@ function sorteiaGeral(j,tema){
   if(!livres.length)return null;
   const acima=P.filter(p=>pts[p[0]]>pts[j]).length,fr=acima/(P.length-1);let alvo;
   if(j==="Lucca")alvo=acima===0&&MODO==="campeonato"&&pts[j]>0?2:1;
-  else if(j==="Arthur")alvo=fr<.34?3:2;
+  else if(j==="Arthur"||j==="Catharina")alvo=fr<.34?3:2;
   else alvo=MODO==="livre"?3:(fr<.67?3:2);
   for(const dist of [0,1,2]){const c=livres.filter(q=>Math.abs(q.nivel-alvo)===dist);if(c.length)return c[Math.random()*c.length|0]}
   return livres[Math.random()*livres.length|0];
 }
 function PTS(){return {familia:50,mimica:150,milhao:(MS.etapa>=3&&MODO==="campeonato")?150:100,passa:150}[JOGO]||100}
 const EXT={50:"Cinquenta",100:"Cem",150:"Cento e cinquenta",200:"Duzentos"};
-const NF=n=>n==="Daniela"?"Dani":n;
+const NF=n=>n==="Daniella"?"Dani":n;
 let GANHO=[];
 function darPonto(n,v){if(MODO!=="campeonato")return;pts[n]+=v;GANHO.push([n,v]);ganhou=true;if(JOGO==="passa"&&TIMEDE[n])TP[TIMEDE[n]]+=v;renderPeople();pintaTP()}
 function premia(d){const t=timeD(d);mem(d).forEach(n=>darPonto(n,150));(TIMES&&TIMES[t]||[]).filter(n=>!mem(d).includes(n)).forEach(n=>darPonto(n,50))}
@@ -846,7 +846,7 @@ function podePara(q,j){
   if(CASA[j]&&CASA[j].some(n=>q.sobre.includes(n)))return false;    // nem sobre quem mora junto
   const l=LADO[j];
   if(l==="todos")return q.lado!=="todos";                           // meninos: perguntas dos dois lados
-  if(q.lado==="todos")return !["Bruno","Daniela"].includes(j);     // dos meninos: não pros pais
+  if(q.lado==="todos")return !["Bruno","Daniella"].includes(j);     // dos meninos: não pros pais
   return q.lado!==l;                                                // regra dos lados
 }
 function nivelAlvo(j){
@@ -898,7 +898,7 @@ try{pegaVoz();speechSynthesis.onvoiceschanged=pegaVoz}catch(e){}
 let vozIdx=-1;
 function trocaVoz(btn){try{const v=speechSynthesis.getVoices().filter(v=>/pt[-_]BR/i.test(v.lang));if(!v.length){btn.textContent="🎙️ Nenhuma voz pt-BR";return}vozIdx=(vozIdx+1)%v.length;voz=v[vozIdx];try{localStorage.setItem("voz",voz.name)}catch(e){}btn.textContent="🎙️ "+voz.name.replace(/Microsoft |Google | - Portuguese.*| \(Brazil\)/g,"").slice(0,32);paraVoz();falaVoz("Olá, família! Bem-vindos ao Natal em Família!")}catch(e){}}
 const AUDIO_BASE=ASSET+"audio/";
-const SLUG={"Bruno":"bruno","Daniela":"daniela","Arthur":"arthur","Lucca":"lucca","Fátima":"fatima","Júnior":"junior","Felipe":"felipe","Juliana":"juliana","Amanda":"amanda","Léo":"leo","Ângela":"angela","Otto":"otto"};
+const SLUG={"Bruno":"bruno","Catharina":"catharina","Daniella":"daniela","Arthur":"arthur","Lucca":"lucca","Fátima":"fatima","Júnior":"junior","Felipe":"felipe","Juliana":"juliana","Amanda":"amanda","Léo":"leo","Ângela":"angela","Otto":"otto"};
 let audioAtual=null;
 function paraVoz(){try{speechSynthesis.cancel()}catch(e){}try{if(audioAtual){audioAtual.pause();audioAtual=null}}catch(e){}}
 function falaVoz(txt,vel){return new Promise(ok=>{try{if(!window.speechSynthesis)return setTimeout(ok,txt.length*60);const u=new SpeechSynthesisUtterance(txt);u.lang="pt-BR";if(voz)u.voice=voz;u.rate=vel?1.02*vel:1.02;let fim=false;const f=()=>{if(!fim){fim=true;ok()}};u.onend=f;u.onerror=f;setTimeout(f,txt.length*110+1500);speechSynthesis.speak(u)}catch(e){setTimeout(ok,txt.length*60)}})}
@@ -1007,7 +1007,7 @@ document.getElementById("btnctrl").onclick=()=>{const pa=document.getElementById
 document.getElementById("pareia-ok").onclick=()=>{document.getElementById("pareia").hidden=true};
 
 function lerSave(){try{return JSON.parse(localStorage.getItem("natal26jogo")||"null")}catch(e){return null}}
-function aplicaSave(g){Object.assign(pts,g.pts||{});filaJog=g.filaJog||[];rodada=g.rodada||0;SNAP=g.SNAP||null;PAR=g.PAR||null;PARES=g.PARES||[];if(g.TIMES)poeTimes(g.TIMES);else{TIMES=null;TIMEDE={}}TP=g.TP||{rena:0,duende:0};MS.usados=g.TUS||{};MS.etapa=g.MSE||1;ultimo=g.ultimo||null;JOGO=g.JOGO||"familia";CAMP=g.CAMP||{ativo:!!(g.rodada||(g.filaJog||[]).length),fim:false};renderPeople()}
+function aplicaSave(g){Object.assign(pts,g.pts||{});Object.keys(pts).forEach(k=>{if(!P.some(p=>p[0]===k))delete pts[k]});P.forEach(p=>{if(pts[p[0]]==null)pts[p[0]]=0});filaJog=g.filaJog||[];rodada=g.rodada||0;SNAP=g.SNAP||null;PAR=g.PAR||null;PARES=g.PARES||[];if(g.TIMES)poeTimes(g.TIMES);else{TIMES=null;TIMEDE={}}TP=g.TP||{rena:0,duende:0};MS.usados=g.TUS||{};MS.etapa=g.MSE||1;ultimo=g.ultimo||null;JOGO=g.JOGO||"familia";CAMP=g.CAMP||{ativo:!!(g.rodada||(g.filaJog||[]).length),fim:false};renderPeople()}
 function resetCamp(){["natal26jogo","natal26pulos","natal26cartas","natal26ajudas"].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});
   Object.keys(pts).forEach(k=>pts[k]=0);filaJog=[];rodada=0;SNAP=null;ultimo=null;pendente=null;PULOS={};CARTAS={};AJUDAS={};MS.usados={};PAR=null;PARES=[];TIMES=null;TIMEDE={};TP={rena:0,duende:0};JOGO="familia";CAMP={ativo:false,fim:false};renderPeople();marcaCamp()}
 function marcaCamp(){const em=MODO==="campeonato"&&CAMP.ativo&&!CAMP.fim;document.body.classList.toggle("emcamp",em);const b=document.getElementById("btncamp");if(b&&!b.classList.contains("armado"))b.textContent=CAMP.ativo&&!CAMP.fim?"▶ Continuar campeonato":(CAMP.fim?"🏆 Novo campeonato":"▶ Começar o campeonato")}
@@ -1052,7 +1052,7 @@ function abreMilhao(){
 document.getElementById("mlgo").onclick=()=>{paraTema();document.getElementById("milhao").hidden=true;show("quiz")};
 
 /* ===== ABERTURA DO CAMPEONATO: bonequinhos comemorando ===== */
-const CABECA={"Bruno":"bruno","Daniela":"daniella","Arthur":"arthur","Lucca":"lucca","Fátima":"fatima","Júnior":"junior","Felipe":"felipe","Juliana":"juliana","Amanda":"amanda","Léo":"leo","Ângela":"angela","Otto":"otto"};
+const CABECA={"Bruno":"bruno","Catharina":"catharina","Daniella":"daniella","Arthur":"arthur","Lucca":"lucca","Fátima":"fatima","Júnior":"junior","Felipe":"felipe","Juliana":"juliana","Amanda":"amanda","Léo":"leo","Ângela":"angela","Otto":"otto"};
 const GORRO='<svg class="gorro" viewBox="0 0 60 50" aria-hidden="true"><path d="M6 40 Q20 4 52 8 Q44 22 50 40 Z" fill="#d7263d"/><path d="M52 8 Q58 18 56 26" stroke="#d7263d" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="56" cy="28" r="6" fill="#fff"/><rect x="2" y="36" width="52" height="10" rx="5" fill="#fff"/></svg>';
 function corpo(c){return `<svg class="corpo" viewBox="0 0 100 110" aria-hidden="true">
  <g class="be"><path d="M28 46 L8 20" stroke="${c}" stroke-width="11" stroke-linecap="round"/><circle cx="8" cy="18" r="6.5" fill="#f2c9a0"/></g>
@@ -1114,7 +1114,7 @@ const chamada=document.getElementById("chamada"),chst=document.getElementById("c
 document.getElementById("chav").style.backgroundImage=`url(${FOTO[JOG]})`;document.getElementById("okav").style.backgroundImage=`url(${FOTO[JOG]})`;
 
 /* ===== RODÍZIO: todo mundo joga uma vez por rodada, em ordem embaralhada ===== */
-const ART={"Daniela":"a","Fátima":"a","Juliana":"a","Amanda":"a","Ângela":"a"};
+const ART={"Daniella":"a","Catharina":"a","Fátima":"a","Juliana":"a","Amanda":"a","Ângela":"a"};
 const artigo=n=>ART[n]||"o";
 let filaJog=[],rodada=0,ultimo=null;
 let SNAP=null;const RODADAS={familia:3,milhao:1,mimica:1,passa:2};const SEQ=["familia","mimica","milhao","passa"];const NOMEJ={familia:"QUIZ DA FAMÍLIA",mimica:"MÍMICA",milhao:"SHOW DO MILHÃO",passa:"PASSA OU REPASSA"};
@@ -1242,7 +1242,7 @@ if(PROD&&!/[?&]c=/.test(location.search)){document.body.classList.add("prod");RT
 let MIMB=null,mimTick=null;const MIM={p:null,trocas:1,fase:"",s:60,premio:null,ultCat:""};const MIM_TEMPO=60;
 fetch(ASSET+"dados/mimica.json?t="+Date.now()).then(r=>r.json()).then(d=>{MIMB=d}).catch(()=>{});
 const mimbox=document.getElementById("mimbox"),mmC=document.getElementById("mm-centro"),mmB=document.getElementById("mm-bts"),mmT=document.getElementById("mm-timer");
-function mimNivel(j){if(j==="Lucca")return Math.random()<.6?1:2;if(j==="Arthur")return Math.random()<.5?2:3;return Math.random()<.75?3:2}
+function mimNivel(j){if(j==="Lucca")return Math.random()<.6?1:2;if(j==="Arthur"||j==="Catharina")return Math.random()<.5?2:3;return Math.random()<.75?3:2}
 function mimSorteia(j,excl){
   if(!MIMB||!MIMB.palavras)return{id:"x",w:"Papai Noel",cat:"natal",nivel:1};
   const alvo=mimNivel(j);let livres=MIMB.palavras.filter(p=>USADAS.indexOf("m:"+p.id)<0&&p.id!==excl);
@@ -1391,7 +1391,7 @@ function trofeu(i){const c=[["#fff1b0","#f4c24f","#a87400"],["#ffffff","#cfd6dd"
   <path d="M24 8h52v28c0 20-12 34-26 34S24 56 24 36z" fill="url(#tg${i})"/><path d="M33 14v20c0 10 5 18 12 22" stroke="#fff8" stroke-width="4" fill="none" stroke-linecap="round"/>
   <rect x="44" y="68" width="12" height="20" fill="url(#tg${i})"/><rect x="30" y="86" width="40" height="9" rx="3" fill="url(#tg${i})"/>
   <rect x="22" y="95" width="56" height="30" rx="4" fill="#2a1d08"/><text x="50" y="117" text-anchor="middle" font-family="Bungee,Impact,sans-serif" font-size="20" fill="${c[0]}">${i+1}º</text></svg>`}
-const bon=n=>`<div class="boneco" style="animation-delay:-${(Math.random()*.5).toFixed(2)}s"><div class="cabw"><img class="cab" src="${ASSET}cabecas/${CABECA[n]}.png" alt="">${GORRO}</div>${corpo(color(n))}<span class="nm">${n==="Daniela"?"Dani":n}</span></div>`;
+const bon=n=>`<div class="boneco" style="animation-delay:-${(Math.random()*.5).toFixed(2)}s"><div class="cabw"><img class="cab" src="${ASSET}cabecas/${CABECA[n]}.png" alt="">${GORRO}</div>${corpo(color(n))}<span class="nm">${n==="Daniella"?"Dani":n}</span></div>`;
 async function premiacao(){
   const me=++sessao;paraVoz();const ov=document.getElementById("premio"),ord=ordem(),top=ord.slice(0,3),resto=ord.slice(3);const espera=t=>new Promise(r=>setTimeout(r,t));
   document.getElementById("pr-podio").innerHTML=[1,0,2].map(i=>`<div class="pr-col p${i+1}" id="prc${i}"><div class="pr-trof">${trofeu(i)}</div><div class="pr-bon">${bon(top[i])}</div><div class="pr-nm">${top[i]}<small>${pts[top[i]]} pontos</small></div><div class="pr-bloco">${i+1}º</div></div>`).join("");
@@ -1431,14 +1431,14 @@ document.getElementById("cd-volta").onclick=()=>{sessao++;paraVoz();document.bod
 (function(){const b=document.getElementById("cd-zera");let arm=null;b.onclick=()=>{if(!arm){b.textContent="⚠️ Clique de novo";arm=setTimeout(()=>{arm=null;b.textContent="♻️ Recomeçar"},3000);return}
   clearTimeout(arm);arm=null;b.textContent="♻️ Recomeçar";CD_USO={};lsSet("natal26cordas",CD_USO);cdGrade();toast("🎀 Cordinhas zeradas!")}})();
 /* ===== REGRAS ANIMADAS (explicação de cada jogo) ===== */
-function mini(n,l,b,w,cls){return `<div class="boneco ${cls||""}" style="left:${l}%;bottom:${b==null?4:b}%;top:auto;width:${w||7.5}cqw;animation-delay:-${(Math.random()*.5).toFixed(2)}s"><div class="cabw"><img class="cab" src="${ASSET}cabecas/${CABECA[n]}.png" alt="">${GORRO}</div>${corpo(color(n))}<span class="nm">${n==="Daniela"?"Dani":n}</span></div>`}
+function mini(n,l,b,w,cls){return `<div class="boneco ${cls||""}" style="left:${l}%;bottom:${b==null?4:b}%;top:auto;width:${w||7.5}cqw;animation-delay:-${(Math.random()*.5).toFixed(2)}s"><div class="cabw"><img class="cab" src="${ASSET}cabecas/${CABECA[n]}.png" alt="">${GORRO}</div>${corpo(color(n))}<span class="nm">${n==="Daniella"?"Dani":n}</span></div>`}
 const bub=(t,l,b,d)=>`<div class="rg-bub" style="left:${l}%;bottom:${b}%;animation-delay:${d||0}s,${(d||0)+.5}s">${t}</div>`;
 const avf=n=>`<div class="av" style="background:${color(n)} url(${FOTO[n]}) center/cover"></div>`;
 function relogio(el,de,me,passo){let s=de;const sp=el.querySelector("span");const h=setInterval(()=>{if(me!==sessao||!el.isConnected){clearInterval(h);return}s=s<=0?de:s-1;sp.textContent=s;el.style.setProperty("--p",(s/de*100)+"%")},passo||110)}
 const REGRAS={
  familia:{nome:"QUIZ DA FAMÍLIA",go:"▶ COMEÇAR O QUIZ",cenas:[
   {t:"CADA UM NA SUA VEZ",leg:"Apareceu a sua foto na TV? Pega o tablet e aperta “Sou eu”!",id:"rg_q1",txt:"Funciona assim: cada um joga na sua vez. Quando a sua foto aparecer na TV, pega o tablet e aperta: Sou eu!",
-   html:()=>mini("Bruno",10,4,8.5)+mini("Daniela",76,4,8.5)+'<div class="rg-tab"><span>🎮</span></div>'+`<div class="rg-tv">${avf("Daniela")}<b>VEZ DA DANI!</b></div>`+bub("🙋 Sou eu!",68,66,2.2)},
+   html:()=>mini("Bruno",10,4,8.5)+mini("Daniella",76,4,8.5)+'<div class="rg-tab"><span>🎮</span></div>'+`<div class="rg-tv">${avf("Daniella")}<b>VEZ DA DANI!</b></div>`+bub("🙋 Sou eu!",68,66,2.2)},
   {t:"SEMPRE O OUTRO LADO",leg:"Quem é da família do Bruno responde sobre a família da Dani. E vice-versa!",id:"rg_q2",txt:"As perguntas são sempre sobre a família do outro lado. Quem é da família do Bruno responde sobre a família da Dani. E quem é da família da Dani responde sobre a família do Bruno!",
    html:()=>'<div class="rg-lab" style="left:3%">FAMÍLIA DO BRUNO</div><div class="rg-lab b" style="right:3%">FAMÍLIA DA DANI</div>'+mini("Fátima",2,4,6.5)+mini("Júnior",11,4,6.5)+mini("Felipe",20,4,6.5)+mini("Otto",62,4,6.5)+mini("Ângela",71,4,6.5)+mini("Amanda",80,4,6.5)+
    '<svg class="rg-setas" viewBox="0 0 200 100" aria-hidden="true"><defs><marker id="pv" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f4c24f"/></marker><marker id="pa" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3b82e0"/></marker></defs><path d="M10 40 Q100 -20 190 40" stroke="#f4c24f" marker-end="url(#pv)"/><path class="b" d="M190 80 Q100 140 10 80" stroke="#3b82e0" marker-end="url(#pa)"/></svg><div class="rg-q">?</div>'},
@@ -1470,13 +1470,13 @@ const REGRAS={
   {t:"DOIS TIMES",leg:"A família vira dois times de 6: 🦌 Time Rena contra 🧝 Time Duende. O sorteio é agora!",id:"rg_t1",txt:"No Passa ou Repassa, a família vira dois times de seis: Time Rena contra Time Duende! O sorteio separa os líderes, pra ficar justo.",
    html:()=>'<div class="rg-lab" style="left:6%">🦌 TIME RENA</div><div class="rg-lab b" style="right:6%;background:#27b86a">🧝 TIME DUENDE</div>'+mini("Bruno",3,4,6.4)+mini("Ângela",12,4,6.4)+mini("Lucca",21,4,6.4)+mini("Otto",61,4,6.4)+mini("Arthur",70,4,6.4)+mini("Juliana",79,4,6.4)+'<div class="rg-q" style="top:30%;color:#fff">VS</div>',on:()=>SOM.explosao()},
   {t:"DUPLA CONTRA DUPLA",leg:"Cada duelo é uma dupla de um time contra uma dupla do outro. As duplas são sorteadas!",id:"rg_t2",txt:"Cada duelo é uma dupla de um time contra uma dupla do outro time. E as duplas são sorteadas, então todo mundo joga com parceiros diferentes!",
-   html:()=>mini("Daniela",6,4,7.5)+mini("Felipe",18,4,7.5)+mini("Júnior",62,4,7.5)+mini("Amanda",74,4,7.5)+bub("🤫 cochicha...",8,68,.6)+'<div class="rg-q" style="top:28%;color:#f4c24f">×</div>'},
+   html:()=>mini("Daniella",6,4,7.5)+mini("Felipe",18,4,7.5)+mini("Júnior",62,4,7.5)+mini("Amanda",74,4,7.5)+bub("🤫 cochicha...",8,68,.6)+'<div class="rg-q" style="top:28%;color:#f4c24f">×</div>'},
   {t:"PASSA OU REPASSA?",leg:"A dupla da vez escolhe: responde ou passa. A outra responde ou REPASSA. Depois do repassa, tem que responder!",id:"rg_t3",txt:"A dupla da vez escolhe: responde, ou passa. A outra dupla pode responder, ou repassar de volta. E depois do repassa, não tem jeito: tem que responder!",
-   html:()=>mini("Daniela",6,4,7.5)+mini("Felipe",18,4,7.5)+mini("Júnior",62,4,7.5)+mini("Amanda",74,4,7.5)+bub("👉 PASSA!",10,68,.4)+bub("🔁 REPASSA!",64,68,1.8)+'<div class="rg-tab" style="animation-duration:2.4s"><span>❓</span></div>'},
+   html:()=>mini("Daniella",6,4,7.5)+mini("Felipe",18,4,7.5)+mini("Júnior",62,4,7.5)+mini("Amanda",74,4,7.5)+bub("👉 PASSA!",10,68,.4)+bub("🔁 REPASSA!",64,68,1.8)+'<div class="rg-tab" style="animation-duration:2.4s"><span>❓</span></div>'},
   {t:"PONTO PRO TIME",leg:"Acertou? A dupla ganha +150 cada, e o resto do time ganha +50. Torcida vale ponto!",id:"rg_t4",txt:"Acertou? Os dois da dupla ganham cento e cinquenta pontos cada, e o resto do time ganha cinquenta. Então torce, que vale ponto!",
    html:()=>mini("Bruno",10,4,8)+mini("Ângela",24,4,8)+'<div class="rg-badge" style="left:12%;top:14%">+150</div><div class="rg-badge" style="left:26%;top:14%;animation-delay:.2s">+150</div>'+mini("Lucca",50,4,7)+mini("Otto",62,4,7)+mini("Fátima",74,4,7)+'<div class="rg-badge b" style="left:58%;top:22%;animation-delay:.8s">+50</div><div class="rg-badge b" style="left:72%;top:22%;animation-delay:1s">+50</div>',on:()=>setTimeout(()=>confete(100),700)},
   {t:"ERROU? É DO OUTRO TIME!",leg:"Errou? Seu time fica com zero, e os pontos vão pra dupla e pro time adversário!",id:"rg_t5",txt:"Mas se errar, seu time fica com zero, e os pontos vão todos pro time adversário! É aqui que o campeonato vira!",
-   html:()=>mini("Daniela",8,4,8)+mini("Felipe",20,4,8)+bub("😬",14,70,.3)+mini("Júnior",62,4,8)+mini("Amanda",74,4,8)+'<div class="rg-badge" style="left:66%;top:14%;animation-delay:.6s">+150</div>'},
+   html:()=>mini("Daniella",8,4,8)+mini("Felipe",20,4,8)+bub("😬",14,70,.3)+mini("Júnior",62,4,8)+mini("Amanda",74,4,8)+'<div class="rg-badge" style="left:66%;top:14%;animation-delay:.6s">+150</div>'},
   {t:"DUAS RODADAS",leg:"Duas rodadas de duelos, com placar dos times na tela. Que vença o melhor!",id:"rg_t6",txt:"São duas rodadas de duelos, com o placar dos times ali em cima. No final, a gente conhece o grande campeão da noite. Que vença o melhor!",
    html:()=>'<div class="rg-chip" style="top:12%;font-size:2.4cqw">🦌 RENA 450 × 300 DUENDE 🧝</div><div class="rg-pod"><div class="pd p2">'+avf("Otto")+'<i>2</i></div><div class="pd p1">🏆'+avf("Amanda")+'<i>1</i></div><div class="pd p3">'+avf("Júnior")+'<i>3</i></div></div>',on:()=>setTimeout(()=>fogos(2500),800)}
  ]},
@@ -1493,7 +1493,7 @@ const REGRAS={
    html:()=>'<div class="rg-rel" style="left:6%;top:22%"><span>60</span></div><div class="rg-flip"><div class="f">Matrix 😵</div><div class="v">🔄 Frozen</div></div>'+mini("Juliana",80,4,8),
    on:(pc,me)=>relogio(pc.querySelector(".rg-rel"),60,me,140)},
   {t:"UMA VOLTA!",leg:"Cada um faz uma mímica. Capricha nos gestos e boa sorte!",id:"rg_m6",txt:"Cada um faz uma mímica. Capricha nos gestos, e boa sorte!",
-   html:()=>["Bruno","Daniela","Arthur","Lucca","Fátima","Júnior","Felipe","Juliana","Amanda","Léo","Ângela","Otto"].map((n,i)=>mini(n,1+i*8.2,4,6.6)).join(""),
+   html:()=>["Bruno","Daniella","Arthur","Lucca","Fátima","Júnior","Felipe","Juliana","Amanda","Léo","Ângela","Otto"].map((n,i)=>mini(n,1+i*8.2,4,6.6)).join(""),
    on:()=>setTimeout(()=>{fogos(2500)},300)}
  ]}
 };

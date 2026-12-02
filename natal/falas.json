@@ -16129,6 +16129,130 @@
   {
    "id": "cd_prem_prateado",
    "texto": "É... Bombom gigante!"
+  },
+  {
+   "id": "chamada_catharina",
+   "texto": "Atenção! É a vez da Catharina! Passa o tablet!"
+  },
+  {
+   "id": "pergunta_para_catharina",
+   "texto": "Pergunta para a Catharina."
+  },
+  {
+   "id": "acerto_catharina",
+   "texto": "Acertou! Cem pontos para a Catharina!"
+  },
+  {
+   "id": "lider_catharina",
+   "texto": "Olha a classificação! Quem lidera agora é a Catharina!"
+  },
+  {
+   "id": "campeao_familia_catharina",
+   "texto": "E a grande campeã do Quiz da Família é... Catharina!"
+  },
+  {
+   "id": "acerto50_catharina",
+   "texto": "Acertou! Cinquenta pontos para a Catharina!"
+  },
+  {
+   "id": "acerto150_catharina",
+   "texto": "Acertou! Cento e cinquenta pontos para a Catharina!"
+  },
+  {
+   "id": "acerto200_catharina",
+   "texto": "Acertou! Duzentos pontos para a Catharina!"
+  },
+  {
+   "id": "maldade_catharina",
+   "texto": "Rodada da maldade! Quem escolhe o tema agora é Catharina!"
+  },
+  {
+   "id": "ps_vez_catharina",
+   "texto": "E aí, Catharina? Responde ou passa?"
+  },
+  {
+   "id": "ps_rep_catharina",
+   "texto": "Catharina, responde ou repassa?"
+  },
+  {
+   "id": "ps_tem_catharina",
+   "texto": "Repassou! Agora a Catharina tem que responder!"
+  },
+  {
+   "id": "ps_errou_catharina",
+   "texto": "Errou! Os duzentos pontos vão para a Catharina!"
+  },
+  {
+   "id": "campeao_noite_catharina",
+   "texto": "E a grande campeã do Natal em Família dois mil e vinte e seis é... Catharina! Parabéns!"
+  },
+  {
+   "id": "ajuda_catharina",
+   "texto": "Ajuda da família! Quem vai ajudar é a Catharina! Mais trinta segundos!"
+  },
+  {
+   "id": "vai_rena_catharina",
+   "texto": "Catharina, Time Rena!"
+  },
+  {
+   "id": "vai_duende_catharina",
+   "texto": "Catharina, Time Duende!"
+  },
+  {
+   "id": "premio3_catharina",
+   "texto": "Em terceiro lugar, com o troféu de bronze... Catharina!"
+  },
+  {
+   "id": "premio2_catharina",
+   "texto": "Em segundo lugar, com o troféu de prata... Catharina!"
+  },
+  {
+   "id": "ajudb_catharina",
+   "texto": "Ajuda da família! Quem vai ajudar é a Catharina! Mais trinta segundos, e se acertar, os pontos são divididos!"
+  },
+  {
+   "id": "maldad2_catharina",
+   "texto": "Pergunta da maldade! Quem escolhe o tema agora é Catharina!"
+  },
+  {
+   "id": "q_s11",
+   "texto": "Qual é o signo da Catharina?"
+  },
+  {
+   "id": "q_s11_0",
+   "texto": "Câncer."
+  },
+  {
+   "id": "q_s11_1",
+   "texto": "Gêmeos."
+  },
+  {
+   "id": "q_s11_2",
+   "texto": "Leão."
+  },
+  {
+   "id": "q_s11_3",
+   "texto": "Touro."
+  },
+  {
+   "id": "q_b28",
+   "texto": "A Catharina faz aniversário no mesmo dia de qual tio?"
+  },
+  {
+   "id": "q_b28_0",
+   "texto": "Bruno."
+  },
+  {
+   "id": "q_b28_1",
+   "texto": "Felipe."
+  },
+  {
+   "id": "q_b28_2",
+   "texto": "Otto."
+  },
+  {
+   "id": "q_b28_3",
+   "texto": "Léo."
   }
  ],
  "tom": "+4Hz"

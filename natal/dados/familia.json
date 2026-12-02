@@ -854,5 +854,33 @@
    "45 anos"
   ],
   "c": 0
+ },
+ {
+  "id": "s11",
+  "sobre": "Catharina",
+  "lado": "bruno",
+  "nivel": 1,
+  "p": "Qual é o signo da Catharina?",
+  "a": [
+   "Câncer",
+   "Gêmeos",
+   "Leão",
+   "Touro"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b28",
+  "sobre": "Catharina",
+  "lado": "bruno",
+  "nivel": 2,
+  "p": "A Catharina faz aniversário no mesmo dia de qual tio?",
+  "a": [
+   "Bruno",
+   "Felipe",
+   "Otto",
+   "Léo"
+  ],
+  "c": 0
  }
 ]

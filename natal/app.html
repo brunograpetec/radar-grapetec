@@ -507,6 +507,7 @@ body.emcordas .modotag{display:none}
       <button id="t-home" aria-pressed="true" data-v="home">🏠 Início</button>
       <button id="t-times" class="soprevia" aria-pressed="false" data-v="times">🎲 Times</button>
       <button id="t-placar" aria-pressed="false">🏆 Ver classificação</button>
+      <button id="btncordas" aria-pressed="false">🎀 Jogo das Cordinhas</button>
       <button id="t-quiz" class="soprevia" aria-pressed="false" data-v="quiz">Pergunta + celular</button>
       <button id="t-mus" aria-pressed="false">🔕 Música: desligada</button>
       <button id="t-voz" class="soprevia" aria-pressed="false">🎙️ Voz: automática</button>
@@ -589,7 +590,6 @@ body.emcordas .modotag{display:none}
             <button class="big" id="btncamp">🏆 Campeonato</button>
             <button class="big alt" id="btnlivre" hidden>🎉 Modo livre</button>
             <button class="big alt" id="btnctrl">📱 Conectar tablets</button>
-            <button class="big alt cordbtn" id="btncordas">🎀 Cordinhas</button>
           </div>
           <div class="modo" id="modo">🏆 Campeonato · valendo pontos</div>
         </section>
@@ -1423,7 +1423,7 @@ async function cdRevela(id){const c=CORDAS.find(x=>x.id===id);if(!c||CD_USO[id])
   gift.classList.remove("treme");gift.classList.add("aberto");SOM.explosao();fogos(5000);confete(220);SOM.aplausos(3);
   setTimeout(()=>pr.classList.add("on"),350);CD_USO[id]=1;lsSet("natal26cordas",CD_USO);
   await fala("É... "+c.premio+"!","cd_prem_"+id);if(me!==sessao)return;ok.hidden=false}
-document.getElementById("btncordas").onclick=abreCordas;
+document.getElementById("btncordas").onclick=()=>{document.body.classList.remove("menuaberto");abreCordas()};
 document.getElementById("cd-ok").onclick=()=>{sessao++;paraVoz();document.getElementById("cd-rev").hidden=true;cdGrade();
   if(CORDAS.every(c=>CD_USO[c.id])){fogos(4000);fala("Acabaram as cordinhas! Feliz Natal!","cd_fim")}};
 document.getElementById("cd-volta").onclick=()=>{sessao++;paraVoz();document.body.classList.remove("emcordas");document.getElementById("cordas").hidden=true};

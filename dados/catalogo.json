@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-02",
+ "ultimo": "2026-12-03",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -1760,6 +1760,66 @@
    "desde": "2026-12-02",
    "posts": 2,
    "exemplo": "SSD WD Green 1TB SATA lll 2,5\""
+  },
+  "Gabinete Aigo DY470": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-03",
+   "posts": 3,
+   "exemplo": "Gabinete Gamer Aigo Darkflash Arcee DY470 ARGB FullTower Lateral de Vidro C/4 Fans Preto DY470-BK-4F"
+  },
+  "Placa-mãe Gigabyte H610M-K": {
+   "cat": "Placas-mãe",
+   "desde": "2026-12-03",
+   "posts": 3,
+   "exemplo": "Placa Mãe Gigabyte H610M K DDR4, Intel LGA 1700, Micro ATX, DDR4, HDMI, M.2 - 9MH610MK-00-20"
+  },
+  "Headset SuperFrame Wind Wireless": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-03",
+   "posts": 3,
+   "exemplo": "Headset Gamer SuperFrame Wind Wireless RGB White"
+  },
+  "Fonte XPG 1200G-BKCBR": {
+   "cat": "Fontes",
+   "desde": "2026-12-03",
+   "posts": 2,
+   "exemplo": "Fonte XPG Core Reactor II 1200G-BKCBR, 1200W, 80 Plus Gold, Modular, PFC Ativo - 75261222"
+  },
+  "SSD SanDisk SDSSDA-2T00-G2 2TB": {
+   "cat": "SSD",
+   "desde": "2026-12-03",
+   "posts": 2,
+   "exemplo": "SSD SanDisk PLUS 2.5'' SATA III 2TB 535 MB/s - SDSSDA-2T00-G2"
+  },
+  "Gabinete Cooler Master Elite": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-03",
+   "posts": 2,
+   "exemplo": "Gabinete Cooler Master Elite 481 Wood mATX 3 Fans"
+  },
+  "Teclado Husky HTG100PTMA": {
+   "cat": "Teclados",
+   "desde": "2026-12-03",
+   "posts": 2,
+   "exemplo": "Teclado Mecanico Gamer Husky Prince 60 Rgb Ampliado Switch Gateron Ef Brown Hotswap Abnt Preto Htg100Ptma"
+  },
+  "Gabinete Redragon CA-611B": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-03",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Redragon Wideload Mini Lite RGB Micro-ATX Sem Fans Preto CA-611B"
+  },
+  "Gabinete Bluecase BG-058": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-03",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Bluecase BG-058 Tokyo, Mini-Tower, Lateral de Vidro, Preto"
+  },
+  "Gabinete Acegeek Horizon": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-03",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Acegeek Horizon, Mid-Tower, Lateral de Vidro, Preto, AG-HORIZON-BK"
   }
  }
 }

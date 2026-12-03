@@ -106,3 +106,11 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Headsets e fones** (1): Headset Havit H612BT
 - **SSD** (1): SSD WD Green 1TB
 - **Teclados** (1): Teclado Attack Shark X98
+
+## 03/12/2026: 10 produtos novos
+- **Fontes** (1): Fonte XPG 1200G-BKCBR
+- **Gabinetes** (5): Gabinete Aigo DY470, Gabinete Cooler Master Elite, Gabinete Redragon CA-611B, Gabinete Bluecase BG-058, Gabinete Acegeek Horizon
+- **Headsets e fones** (1): Headset SuperFrame Wind Wireless
+- **Placas-mãe** (1): Placa-mãe Gigabyte H610M-K
+- **SSD** (1): SSD SanDisk SDSSDA-2T00-G2 2TB
+- **Teclados** (1): Teclado Husky HTG100PTMA

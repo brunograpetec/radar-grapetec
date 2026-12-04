@@ -882,5 +882,19 @@
    "Léo"
   ],
   "c": 0
+ },
+ {
+  "id": "b29",
+  "sobre": "Catharina",
+  "lado": "bruno",
+  "nivel": 3,
+  "p": "Qual é o nome da avó materna da Catharina?",
+  "a": [
+   "Valéria",
+   "Vânia",
+   "Vera",
+   "Valquíria"
+  ],
+  "c": 0
  }
 ]

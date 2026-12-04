@@ -16273,6 +16273,26 @@
   {
    "id": "q_b29_3",
    "texto": "Maria."
+  },
+  {
+   "id": "q_f30",
+   "texto": "No dia em que o Arthur nasceu, o Otto pediu um lanche e todo mundo comeu ali mesmo, no meio do saguão. Que lanche era?"
+  },
+  {
+   "id": "q_f30_0",
+   "texto": "Pizza."
+  },
+  {
+   "id": "q_f30_1",
+   "texto": "Hambúrguer."
+  },
+  {
+   "id": "q_f30_2",
+   "texto": "Comida japonesa."
+  },
+  {
+   "id": "q_f30_3",
+   "texto": "Esfiha."
   }
  ],
  "tom": "+4Hz"

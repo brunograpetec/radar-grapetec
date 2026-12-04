@@ -900,5 +900,23 @@
    "Amanda",
    "Léo"
   ]
+ },
+ {
+  "id": "f30",
+  "sobre": "Otto e Arthur",
+  "lado": "dani",
+  "nivel": 3,
+  "para": [
+   "Juliana",
+   "Léo"
+  ],
+  "p": "No dia em que o Arthur nasceu, o Otto pediu um lanche e todo mundo comeu ali mesmo, no meio do saguão. Que lanche era?",
+  "a": [
+   "Pizza",
+   "Hambúrguer",
+   "Comida japonesa",
+   "Esfiha"
+  ],
+  "c": 0
  }
 ]

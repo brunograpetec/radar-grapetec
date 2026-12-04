@@ -1007,5 +1007,20 @@
    "Morar nos Estados Unidos"
   ],
   "c": 0
+ },
+ {
+  "id": "n07",
+  "sobre": "Família do Bruno",
+  "lado": "todos",
+  "nivel": 3,
+  "paraTodos": true,
+  "p": "Em 2020, o Bruno, a Dani e os meninos moravam em Curitiba. Em qual bairro?",
+  "a": [
+   "Alto da Glória",
+   "Boa Vista",
+   "Cabral",
+   "Juvevê"
+  ],
+  "c": 0
  }
 ]

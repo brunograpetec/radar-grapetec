@@ -842,7 +842,8 @@ function cartasRest(j){return (CARTAS_MAX[JOGO]||0)-(CARTAS[KJ(j)]||0)}
 function nomes(j){return APELIDO[j]||[j]}
 function podePara(q,j){
   if(CONTEST.includes(q.id))return false;
-  if(q.para)return q.para.includes(j);                               // pergunta com destino certo
+  if(q.para)return q.para.includes(j);
+  if(q.paraTodos)return true;                                        // pergunta liberada pra qualquer um (até da casa)                               // pergunta com destino certo
   if(nomes(j).some(n=>q.sobre.includes(n)))return false;           // nada sobre a própria pessoa
   if(CASA[j]&&CASA[j].some(n=>q.sobre.includes(n)))return false;    // nem sobre quem mora junto
   const l=LADO[j];

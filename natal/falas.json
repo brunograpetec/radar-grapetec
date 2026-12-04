@@ -16413,6 +16413,26 @@
   {
    "id": "q_b34_3",
    "texto": "Morar nos Estados Unidos."
+  },
+  {
+   "id": "q_n07",
+   "texto": "Em 2020, o Bruno, a Dani e os meninos moravam em Curitiba. Em qual bairro?"
+  },
+  {
+   "id": "q_n07_0",
+   "texto": "Alto da Glória."
+  },
+  {
+   "id": "q_n07_1",
+   "texto": "Boa Vista."
+  },
+  {
+   "id": "q_n07_2",
+   "texto": "Cabral."
+  },
+  {
+   "id": "q_n07_3",
+   "texto": "Juvevê."
   }
  ],
  "tom": "+4Hz"

@@ -239,3 +239,19 @@ Observações tiradas das consultorias que contradizem ou não estão em regras_
 - Com esta execução, todas as consultorias da pasta foram lidas (253 de 253).
 - Peças sem modelo no site: Ryzen 5 5600 (sem X), ASUS Prime A520M-K, ASUS TUF B650M-Plus/B650M-E sem WiFi, MSI MAG A850GL, Corsair RM750e, Gabinete Redragon Wideload Lite, Montech X3, RX 7700 XT, RX 6700 XT, Kingston NV2, Kingston Fury Beast DDR5 2x16 5600, XPG Lancer DDR5 2x16.
 - Contei as duas opções quando ele deu as duas com preço e sem preferência clara (14: 7600 e 7700; Renan: 7800X3D+5060 e 7700+5070). Ivson e Eduardo Sousa (só GPU fora do catálogo) não somaram peças.
+
+
+## 04/12/2026 (consultoria 254)
+
+### Processador e plataforma
+- 254 (R$ 6.000-6.600 no PIX, AAA + competitivo + programação, Full HD): montou AM4 e AM5 lado a lado e recomendou o **AM4 (Ryzen 7 5700X + RTX 5060 + 16GB DDR4)** em vez do AM5 (Ryzen 5 7500F + RX 7600 + 16GB DDR5). Motivo: a DDR5 custava quase 3x a DDR4 pelos mesmos 16GB e tirava dinheiro da placa de vídeo. Confirma a regra da 253: com DDR5 cara, AM4 até ~R$ 6,5 mil (e talvez mais) dá mais FPS. Vale o site comparar o custo total da plataforma antes de escolher AM5 nessa faixa.
+- Evita o **Ryzen 5 8400F**: menos cache L3 e menos linhas PCIe pra placa de vídeo que o 7500F. Se o site tiver o 8400F, preferir o 7500F no AM5 de entrada.
+- Evita PC pronto com **um único pente de memória**; sempre dual channel.
+
+### Upgrade e orçamento
+- Quando o cliente já tem SSD, pode deixar o NVMe de 1TB pra depois e usar o que já tem pra caber no orçamento.
+- Ordem de upgrade sugerida no AM4: SSD → 32GB de RAM → placa de vídeo (só quando precisar e tiver promoção).
+- Não conta com upgrade futuro de GPU pra corrigir placa fraca agora (rejeitou a opção AM5 com RX 7600 por isso).
+
+### Observação sobre os dados
+- Contei só a opção recomendada (AM4). Todas as peças dela têm modelo no site.

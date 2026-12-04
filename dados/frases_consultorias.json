@@ -53,7 +53,8 @@
     "{cpu} + {gpu} é desempenho competitivo máximo em {res}, com FPS alto e estável.",
     "Se for montar agora, eu iria de {cpu} + {gpu}: é o setup mais parrudo e equilibrado pra games em {res} e uso pesado.",
     "Com esse orçamento dá pra equilibrar placa de vídeo grande e processador forte: {cpu} + {gpu} pra jogar em {res} com preset alto por muitos anos.",
-    "<b>{cpu} + {gpu}</b>: processador forte pro competitivo e placa com memória de sobra pra {res}."
+    "<b>{cpu} + {gpu}</b>: processador forte pro competitivo e placa com memória de sobra pra {res}.",
+    "Se fosse meu dinheiro, eu iria de <b>{cpu} + {gpu}</b>: máquina mais forte agora em {res}, sem sacrificar a placa pra caber plataforma nova."
   ],
   "why_gpu": [
     "Essa placa atende o orçamento de hoje, mas não é a definitiva: o PC foi montado pra receber uma <b>mais forte</b> depois.",
@@ -87,7 +88,8 @@
     "Upgrade de placa de vídeo só vale se entregar <b>pelo menos uns 40% a mais</b> que a atual.",
     "A placa tem <b>codificação por hardware</b>: dá pra fazer live no OBS sem jogar todo o peso no processador.",
     "Modelo de linha premium é bonito, mas <b>o chip é o mesmo</b>: real gasto em enfeite na placa é real que não vira FPS.",
-    "Jogo e live na mesma placa é viável; só pode ser preciso <b>transmitir em Full HD</b> pra live ficar estável."
+    "Jogo e live na mesma placa é viável; só pode ser preciso <b>transmitir em Full HD</b> pra live ficar estável.",
+    "Não conta com dinheiro futuro pra corrigir uma placa fraca agora: <b>nada garante</b> que vai dar pra um upgrade que valha a pena."
   ],
   "why_mobo": [
     "Evitei placa-mãe básica demais só pra baixar o total: a base fica pronta pra um processador melhor depois.",
@@ -311,7 +313,10 @@
     "Com essa placa você fecha o ciclo do AM4: não tem muito mais evolução, então fica com ela e daqui a um ou dois anos migra se sentir necessidade.",
     "A plataforma já é antiga, não dá pra evoluir muito dentro dela, mas <b>segura o setup por um bom tempo</b>.",
     "Fui de <b>AM4</b> porque a DDR5 ainda pesa no orçamento: aqui cabe mais memória e uma placa de vídeo mais forte.",
-    "Se a DDR5 baratear até a hora da compra, vale reavaliar: aí o <b>AM5</b> pode passar a fazer mais sentido."
+    "Se a DDR5 baratear até a hora da compra, vale reavaliar: aí o <b>AM5</b> pode passar a fazer mais sentido.",
+    "Nem sempre a plataforma mais nova é o <b>computador mais potente</b>: com DDR5 cara, o AM4 entrega mais jogo pelo mesmo dinheiro.",
+    "Não compra uma plataforma, <b>compra desempenho</b>: o que importa é a máquina inteira atender o que você precisa.",
+    "Pagar quase o triplo na DDR5 pelos mesmos 16GB tira dinheiro justamente da <b>placa de vídeo</b>, que é o que dá FPS."
   ],
   "why_per": [
     "Periférico já resolvido? Então nenhum centavo vai pra isso agora.",
@@ -344,7 +349,8 @@
     "Parabéns pela iniciativa de buscar consultoria antes de sair comprando peça aleatória. É esse cuidado que faz você montar um PC <b>equilibrado</b>, sem gastar à toa.",
     "Montei o resto do setup em volta da sua placa de vídeo pra extrair o máximo dela <b>sem gargalo</b> e sem desperdiçar grana onde não precisa.",
     "Teu perfil é bem completo, trabalho, estudo e jogo pesado, então o foco foi equilibrar <b>força bruta, eficiência e investimento inteligente</b>.",
-    "Fala! Seu perfil mistura competitivo e campanha, então o <b>Quad HD</b> é o equilíbrio certo entre imagem, FPS e longevidade."
+    "Fala! Seu perfil mistura competitivo e campanha, então o <b>Quad HD</b> é o equilíbrio certo entre imagem, FPS e longevidade.",
+    "Fala! Jogo AAA, competitivo e programação no mesmo PC: montei pensando em <b>desempenho, estabilidade e tranquilidade</b> no dia a dia."
   ],
   "why_co_wc": [
     "Pelo preço que saiu, deu pra colocar 360mm sem pesar no orçamento.",
@@ -437,7 +443,8 @@
     "SSD de 1TB NVMe 3.0 com boa velocidade, garantindo desempenho sem pesar no orçamento.",
     "Como sobrou uma margem no orçamento, subi o SSD pra 2TB. Não faz diferença no desempenho, mas agrega bastante em armazenamento.",
     "SSD é crucial no <b>preview da edição</b>: joga o arquivo bruto nele, porque o disco pode gargalar.",
-    "Um PCIe 4.0 básico de 3.000MB/s já é <b>perfeito pro que você precisa</b>."
+    "Um PCIe 4.0 básico de 3.000MB/s já é <b>perfeito pro que você precisa</b>.",
+    "Já tem um SSD? Dá pra começar com ele e deixar o NVMe de 1TB como <b>primeiro upgrade</b>, segurando o orçamento."
   ],
   "dica_misto": [
     "Orçamento no cartão? Deixa uma <b>margem</b>: preço parcelado costuma sair mais caro que o da oferta à vista.",

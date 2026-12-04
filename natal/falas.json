@@ -16333,6 +16333,86 @@
   {
    "id": "q_t01_3",
    "texto": "Felipe e Lucca."
+  },
+  {
+   "id": "q_b31",
+   "texto": "Como se chama a cachorra da Catharina?"
+  },
+  {
+   "id": "q_b31_0",
+   "texto": "Cindy."
+  },
+  {
+   "id": "q_b31_1",
+   "texto": "Mel."
+  },
+  {
+   "id": "q_b31_2",
+   "texto": "Luna."
+  },
+  {
+   "id": "q_b31_3",
+   "texto": "Pandora."
+  },
+  {
+   "id": "q_b32",
+   "texto": "Que atividade a Catharina pratica?"
+  },
+  {
+   "id": "q_b32_0",
+   "texto": "Tecido acrobático."
+  },
+  {
+   "id": "q_b32_1",
+   "texto": "Ballet."
+  },
+  {
+   "id": "q_b32_2",
+   "texto": "Ginástica rítmica."
+  },
+  {
+   "id": "q_b32_3",
+   "texto": "Patinação."
+  },
+  {
+   "id": "q_b33",
+   "texto": "Quantas vezes a Catharina já pintou o cabelo?"
+  },
+  {
+   "id": "q_b33_0",
+   "texto": "5 vezes."
+  },
+  {
+   "id": "q_b33_1",
+   "texto": "2 vezes."
+  },
+  {
+   "id": "q_b33_2",
+   "texto": "3 vezes."
+  },
+  {
+   "id": "q_b33_3",
+   "texto": "7 vezes."
+  },
+  {
+   "id": "q_b34",
+   "texto": "Qual é o maior sonho da Catharina?"
+  },
+  {
+   "id": "q_b34_0",
+   "texto": "Morar na Austrália."
+  },
+  {
+   "id": "q_b34_1",
+   "texto": "Morar no Canadá."
+  },
+  {
+   "id": "q_b34_2",
+   "texto": "Morar em Portugal."
+  },
+  {
+   "id": "q_b34_3",
+   "texto": "Morar nos Estados Unidos."
   }
  ],
  "tom": "+4Hz"

@@ -965,5 +965,61 @@
    "Felipe e Lucca"
   ],
   "c": 0
+ },
+ {
+  "id": "b31",
+  "sobre": "Catharina",
+  "lado": "bruno",
+  "nivel": 2,
+  "p": "Como se chama a cachorra da Catharina?",
+  "a": [
+   "Cindy",
+   "Mel",
+   "Luna",
+   "Pandora"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b32",
+  "sobre": "Catharina",
+  "lado": "bruno",
+  "nivel": 2,
+  "p": "Que atividade a Catharina pratica?",
+  "a": [
+   "Tecido acrobático",
+   "Ballet",
+   "Ginástica rítmica",
+   "Patinação"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b33",
+  "sobre": "Catharina",
+  "lado": "bruno",
+  "nivel": 3,
+  "p": "Quantas vezes a Catharina já pintou o cabelo?",
+  "a": [
+   "5 vezes",
+   "2 vezes",
+   "3 vezes",
+   "7 vezes"
+  ],
+  "c": 0
+ },
+ {
+  "id": "b34",
+  "sobre": "Catharina",
+  "lado": "bruno",
+  "nivel": 2,
+  "p": "Qual é o maior sonho da Catharina?",
+  "a": [
+   "Morar na Austrália",
+   "Morar no Canadá",
+   "Morar em Portugal",
+   "Morar nos Estados Unidos"
+  ],
+  "c": 0
  }
 ]

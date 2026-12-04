@@ -16313,6 +16313,26 @@
   {
    "id": "q_b30_3",
    "texto": "Albertina."
+  },
+  {
+   "id": "q_t01",
+   "texto": "Duas pessoas que estão jogando hoje são canhotas no pé e destras na mão. Quem são?"
+  },
+  {
+   "id": "q_t01_0",
+   "texto": "Júnior e Lucca."
+  },
+  {
+   "id": "q_t01_1",
+   "texto": "Felipe e Arthur."
+  },
+  {
+   "id": "q_t01_2",
+   "texto": "Júnior e Arthur."
+  },
+  {
+   "id": "q_t01_3",
+   "texto": "Felipe e Lucca."
   }
  ],
  "tom": "+4Hz"

@@ -939,5 +939,31 @@
    "Albertina"
   ],
   "c": 0
+ },
+ {
+  "id": "t01",
+  "sobre": "Júnior e Lucca",
+  "lado": "todos",
+  "nivel": 3,
+  "para": [
+   "Daniella",
+   "Arthur",
+   "Catharina",
+   "Fátima",
+   "Felipe",
+   "Juliana",
+   "Amanda",
+   "Léo",
+   "Ângela",
+   "Otto"
+  ],
+  "p": "Duas pessoas que estão jogando hoje são canhotas no pé e destras na mão. Quem são?",
+  "a": [
+   "Júnior e Lucca",
+   "Felipe e Arthur",
+   "Júnior e Arthur",
+   "Felipe e Lucca"
+  ],
+  "c": 0
  }
 ]

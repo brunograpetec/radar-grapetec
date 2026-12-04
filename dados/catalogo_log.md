@@ -114,3 +114,10 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Placas-mãe** (1): Placa-mãe Gigabyte H610M-K
 - **SSD** (1): SSD SanDisk SDSSDA-2T00-G2 2TB
 - **Teclados** (1): Teclado Husky HTG100PTMA
+
+## 04/12/2026: 5 produtos novos
+- **Gabinetes** (1): Gabinete PCYes Forcefield V2
+- **Headsets e fones** (1): Headset Attack Shark L30
+- **Monitores** (1): Monitor Duex DXMO27F180S
+- **Placas-mãe** (1): Placa-mãe ASRock PRO B760M
+- **Processadores** (1): Intel Core i5-11400F

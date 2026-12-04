@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-03",
+ "ultimo": "2026-12-04",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -1820,6 +1820,36 @@
    "desde": "2026-12-03",
    "posts": 2,
    "exemplo": "Gabinete Gamer Acegeek Horizon, Mid-Tower, Lateral de Vidro, Preto, AG-HORIZON-BK"
+  },
+  "Gabinete PCYes Forcefield V2": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-04",
+   "posts": 3,
+   "exemplo": "Gabinete Gamer com Vidro Branco Aquário Pcyes Forcefield V2 White Ghost - Gffv2wg"
+  },
+  "Monitor Duex DXMO27F180S": {
+   "cat": "Monitores",
+   "desde": "2026-12-04",
+   "posts": 3,
+   "exemplo": "Monitor Gamer Duex 27\", 180Hz, 1ms, IPS, Adaptative-Sync, HDR 10, HDMI e DisplayPort, Som Integrado, Preto - DXMO27F180S"
+  },
+  "Headset Attack Shark L30": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-04",
+   "posts": 2,
+   "exemplo": "Headset Gamer Sem Fio Attack Shark L30 Pro, Bluetooth, Som Surround, Preto e Vermelho - L30PRO"
+  },
+  "Placa-mãe ASRock PRO B760M": {
+   "cat": "Placas-mãe",
+   "desde": "2026-12-04",
+   "posts": 2,
+   "exemplo": "Placa-Mãe ASRock B760M Pro-A B760 LGA 1700 mATX DDR5"
+  },
+  "Intel Core i5-11400F": {
+   "cat": "Processadores",
+   "desde": "2026-12-04",
+   "posts": 2,
+   "exemplo": "Intel Core i5-11400F 2.6GHz processador para desktop OEM/Bandeja"
   }
  }
 }

@@ -495,6 +495,17 @@ body.emcordas .modotag{display:none}
 .cd-cor:disabled small{opacity:1;font-size:1.2cqw}
 .cd-premio{font:400 5cqw var(--display);color:#fff;text-align:center;line-height:1.05;max-width:80cqw;opacity:0;transform:scale(.3);transition:all .7s cubic-bezier(.3,1.6,.5,1);text-shadow:0 .5cqw 0 #000,0 0 3cqw var(--c)}
 .cd-premio.on{opacity:1;transform:none}
+
+/* aviso de prêmio na abertura */
+.festa-premio{position:absolute;left:50%;top:52%;translate:-50% -50%;z-index:5;display:flex;align-items:center;gap:2cqw;padding:1.6cqw 3cqw;border-radius:2cqw;background:linear-gradient(160deg,#3a2a08f2,#1a1206f2);border:.35cqw solid var(--gold);box-shadow:0 0 5cqw #f4c24f77,0 2cqw 4cqw #000a;opacity:0;transform:scale(.3);pointer-events:none;transition:opacity .5s,transform .7s cubic-bezier(.3,1.6,.5,1)}
+.festa-premio.on{opacity:1;transform:none}
+.fp-trofs{display:flex;align-items:flex-end;gap:.6cqw}
+.fp-trofs svg{width:5cqw;animation:pula .5s infinite alternate}.fp-trofs svg:nth-child(2){width:7cqw;animation-delay:.15s}.fp-trofs svg:nth-child(3){animation-delay:.3s}
+.fp-txt{display:flex;flex-direction:column;gap:.5cqw;max-width:46cqw}
+.fp-txt b{font:400 3cqw var(--display);color:var(--gold);line-height:1.05;text-shadow:0 .3cqw 0 #000}
+.fp-txt span{font:600 1.7cqw var(--body);color:#fff}
+.fp-txt em{font:400 2.4cqw var(--display);font-style:normal;color:#ff5a5a;text-shadow:0 0 1.6cqw #e0323f;animation:pulse .6s infinite}
+#festa-go[hidden]{display:none!important}
 </style>
 
 <div class="wrap">
@@ -567,6 +578,7 @@ body.emcordas .modotag{display:none}
         <div class="festa" id="festa" hidden>
           <div class="festa-t"><small>ATENÇÃO, FAMÍLIA!</small><b>VAMOS COMEÇAR!</b></div>
           <div class="bonecos" id="bonecos"></div>
+          <div class="festa-premio" id="festa-premio"><div class="fp-trofs" id="fp-trofs"></div><div class="fp-txt"><b>🏆 ESSE CAMPEONATO VALE PRÊMIO!</b><span>🎁 Prêmios surpresa pra muita gente… mas quem chegar no topo leva os melhores!</span><em>SANGUE NOS OLHOS! 🔥</em></div></div>
           <button class="big mega" id="festa-go">▶ COMEÇAR O QUIZ DA FAMÍLIA</button>
         </div>
         <div class="pareia" id="pareia" hidden>
@@ -1080,7 +1092,15 @@ function montaBonecos(){
 async function aberturaCampeonato(){
   paraVoz();const f=document.getElementById("festa");montaBonecos();f.hidden=false;
   SOM.abertura();fogos(9000);setTimeout(()=>confete(220),900);setTimeout(()=>SOM.aplausos(3),2500);
-  setTimeout(()=>fala("Atenção, família! Vamos começar!","abertura"),1600);
+  const go=document.getElementById("festa-go"),fp=document.getElementById("festa-premio"),me=++sessao;go.hidden=true;fp.classList.remove("on");
+  document.getElementById("fp-trofs").innerHTML=[1,0,2].map(i=>trofeu(i)).join("");
+  const libera=setTimeout(()=>{go.hidden=false},30000);
+  await new Promise(r=>setTimeout(r,1600));if(me!==sessao)return;
+  await fala("Atenção, família! Vamos começar!","abertura");if(me!==sessao)return;
+  SOM.tambor(1.6);await new Promise(r=>setTimeout(r,1500));if(me!==sessao)return;
+  fp.classList.add("on");SOM.explosao();fogos(4000);
+  await fala("Mas atenção: esse campeonato vale prêmio! Os prêmios são surpresa, e muita gente vai ser premiada. Mas é claro: quem chegar no topo leva os melhores! Então nada de moleza. Cada pergunta, cada mímica, cada duelo vale ouro. Quero ver todo mundo com sangue nos olhos! Que vença o melhor!","aviso_premio");
+  if(me!==sessao)return;clearTimeout(libera);SOM.aplausos(3);confete(160);go.hidden=false;
 }
 document.getElementById("festa-go").onclick=()=>{paraVoz();document.getElementById("festa").hidden=true;JOGO="familia";CAMP={ativo:true,fim:false};salvaJogo();marcaCamp();transicao("familia")};
 

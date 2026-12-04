@@ -589,20 +589,6 @@
   "c": 0
  },
  {
-  "id": "n04",
-  "sobre": "Família do Bruno",
-  "lado": "todos",
-  "nivel": 1,
-  "p": "Em 2022, o Bruno, a Dani e os meninos moraram em qual cidade?",
-  "a": [
-   "Curitiba",
-   "Florianópolis",
-   "São Paulo",
-   "Porto Alegre"
-  ],
-  "c": 0
- },
- {
   "id": "s01",
   "sobre": "Otto",
   "lado": "dani",

@@ -16293,6 +16293,26 @@
   {
    "id": "q_f30_3",
    "texto": "Esfiha."
+  },
+  {
+   "id": "q_b30",
+   "texto": "Qual era o nome da mãe da Fátima?"
+  },
+  {
+   "id": "q_b30_0",
+   "texto": "Miquelina."
+  },
+  {
+   "id": "q_b30_1",
+   "texto": "Joaquina."
+  },
+  {
+   "id": "q_b30_2",
+   "texto": "Guilhermina."
+  },
+  {
+   "id": "q_b30_3",
+   "texto": "Albertina."
   }
  ],
  "tom": "+4Hz"

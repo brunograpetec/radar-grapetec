@@ -842,6 +842,7 @@ function cartasRest(j){return (CARTAS_MAX[JOGO]||0)-(CARTAS[KJ(j)]||0)}
 function nomes(j){return APELIDO[j]||[j]}
 function podePara(q,j){
   if(CONTEST.includes(q.id))return false;
+  if(q.para)return q.para.includes(j);                               // pergunta com destino certo
   if(nomes(j).some(n=>q.sobre.includes(n)))return false;           // nada sobre a própria pessoa
   if(CASA[j]&&CASA[j].some(n=>q.sobre.includes(n)))return false;    // nem sobre quem mora junto
   const l=LADO[j];
@@ -862,6 +863,7 @@ function sorteiaPergunta(j){
   let livres=pool.filter(q=>!USADAS.includes(q.id));
   if(!livres.length&&pool.length){USADAS=USADAS.filter(id=>!pool.some(q=>q.id===id));lsSet("natal26usadas",USADAS);livres=pool}
   if(!livres.length)return null;
+  const minhas=livres.filter(q=>q.para&&q.para.includes(j));if(minhas.length)return minhas[Math.random()*minhas.length|0];   // as designadas saem primeiro
   const alvo=nivelAlvo(j);
   for(const dist of [0,1,2]){const c=livres.filter(q=>Math.abs(q.nivel-alvo)===dist);if(c.length)return c[Math.random()*c.length|0]}
   return livres[Math.random()*livres.length|0];

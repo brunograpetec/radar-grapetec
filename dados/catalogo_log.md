@@ -121,3 +121,10 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Monitores** (1): Monitor Duex DXMO27F180S
 - **Placas-mãe** (1): Placa-mãe ASRock PRO B760M
 - **Processadores** (1): Intel Core i5-11400F
+
+## 05/12/2026: 9 produtos novos
+- **Gabinetes** (1): Gabinete Spectrum Cube
+- **Monitores** (4): Monitor HQ M24100HQ, Monitor LG 22U403A, Monitor Philips 24M2N3200L, Monitor Edifier R980T
+- **Mouses** (2): Mouse Redragon M815, Mouse Havit HOUYI-M4 Pro
+- **SSD** (1): SSD SanDisk SDSSDE10-1T00-G25 1TB
+- **Teclados** (1): Teclado Akko Verde Naruto

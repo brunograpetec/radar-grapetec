@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-04",
+ "ultimo": "2026-12-05",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -1850,6 +1850,65 @@
    "desde": "2026-12-04",
    "posts": 2,
    "exemplo": "Intel Core i5-11400F 2.6GHz processador para desktop OEM/Bandeja"
+  },
+  "Gabinete Spectrum Cube": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-05",
+   "posts": 4,
+   "exemplo": "Gabinete Gamer Spectrum CUBE 200 ATX 5 Fans Vidro"
+  },
+  "Monitor HQ M24100HQ": {
+   "cat": "Monitores",
+   "desde": "2026-12-05",
+   "posts": 4,
+   "exemplo": "Monitor 24\" HQ Pro, 100Hz, FullHD+ 1920x1080, Widescreen, HDMI, VGA, VESA, Ajuste de inclinação - M24100HQ"
+  },
+  "Teclado Akko Verde Naruto": {
+   "cat": "Teclados",
+   "desde": "2026-12-05",
+   "posts": 3,
+   "exemplo": "Teclado Mecanico Akko 5108 Verde Naruto Kakashi"
+  },
+  "Monitor LG 22U403A": {
+   "cat": "Monitores",
+   "desde": "2026-12-05",
+   "posts": 2,
+   "exemplo": "Monitor LG 22 Full Hd 120hz 1ms 22u403a Preto"
+  },
+  "Monitor LG 22U403A-B": {
+   "cat": "Monitores",
+   "desde": "2026-12-05",
+   "igual": "Monitor LG 22U403A"
+  },
+  "Mouse Redragon M815": {
+   "cat": "Mouses",
+   "desde": "2026-12-05",
+   "posts": 2,
+   "exemplo": "Mouse Gamer Ultraleve Redragon Neva Preto 6 Botões M815 Preto"
+  },
+  "SSD SanDisk SDSSDE10-1T00-G25 1TB": {
+   "cat": "SSD",
+   "desde": "2026-12-05",
+   "posts": 2,
+   "exemplo": "SSD Externo Portátil SanDisk Portable Drive 1TB USB-C 600 MB/s - SDSSDE10-1T00-G25"
+  },
+  "Mouse Havit HOUYI-M4 Pro": {
+   "cat": "Mouses",
+   "desde": "2026-12-05",
+   "posts": 2,
+   "exemplo": "Mouse Gamer Sem Fio Havit Houyi-m4 Pro X, Sensor Paw3395, 26000 Dpi, Com Dock de Carregamento, Preto - Houyi-m4 Pro X"
+  },
+  "Monitor Philips 24M2N3200L": {
+   "cat": "Monitores",
+   "desde": "2026-12-05",
+   "posts": 2,
+   "exemplo": "Monitor Gamer Philips 24 Evnia 24m2n3200l Ips 180hz 0,5ms Cor Preto"
+  },
+  "Monitor Edifier R980T": {
+   "cat": "Monitores",
+   "desde": "2026-12-05",
+   "posts": 2,
+   "exemplo": "Monitor de áudio R980T 24W RMS, preto - Edifier"
   }
  }
 }

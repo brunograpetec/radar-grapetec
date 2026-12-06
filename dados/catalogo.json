@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-05",
+ "ultimo": "2026-12-06",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -1909,6 +1909,24 @@
    "desde": "2026-12-05",
    "posts": 2,
    "exemplo": "Monitor de áudio R980T 24W RMS, preto - Edifier"
+  },
+  "Teclado HP 3L1E7AA": {
+   "cat": "Teclados",
+   "desde": "2026-12-06",
+   "posts": 3,
+   "exemplo": "Teclado sem Fio HP 230 - com Dongle USB Wireless, Digitação Silenciosa e Precisa, Design Elegante, Até 16 Meses de Bater"
+  },
+  "Monitor Dell SE2225HM": {
+   "cat": "Monitores",
+   "desde": "2026-12-06",
+   "posts": 3,
+   "exemplo": "Monitor Dell 22\", Full Hd 1920 x 1080 , 100 Hz, Va, Se2225hm 3000 1 de contraste, brilho 250 nits , Ângulo de visão 178 "
+  },
+  "Mouse Logitech M170": {
+   "cat": "Mouses",
+   "desde": "2026-12-06",
+   "posts": 2,
+   "exemplo": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto"
   }
  }
 }

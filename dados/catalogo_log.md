@@ -128,3 +128,8 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Mouses** (2): Mouse Redragon M815, Mouse Havit HOUYI-M4 Pro
 - **SSD** (1): SSD SanDisk SDSSDE10-1T00-G25 1TB
 - **Teclados** (1): Teclado Akko Verde Naruto
+
+## 06/12/2026: 3 produtos novos
+- **Monitores** (1): Monitor Dell SE2225HM
+- **Mouses** (1): Mouse Logitech M170
+- **Teclados** (1): Teclado HP 3L1E7AA

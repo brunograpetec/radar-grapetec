@@ -133,3 +133,8 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Monitores** (1): Monitor Dell SE2225HM
 - **Mouses** (1): Mouse Logitech M170
 - **Teclados** (1): Teclado HP 3L1E7AA
+
+## 07/12/2026: 3 produtos novos
+- **Gabinetes** (1): Gabinete Gamemax Vista White
+- **Monitores** (1): Monitor Samsung LS27F320GALM
+- **Teclados** (1): Teclado Logitech K250

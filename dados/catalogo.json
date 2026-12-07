@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-06",
+ "ultimo": "2026-12-07",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -1927,6 +1927,24 @@
    "desde": "2026-12-06",
    "posts": 2,
    "exemplo": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto"
+  },
+  "Teclado Logitech K250": {
+   "cat": "Teclados",
+   "desde": "2026-12-07",
+   "posts": 3,
+   "exemplo": "Teclado Sem Fio Logitech K250 Bluetooth com Conectividade Rápida e Fácil, Design Compacto, Teclado Numérico, Layout ABNT"
+  },
+  "Monitor Samsung LS27F320GALM": {
+   "cat": "Monitores",
+   "desde": "2026-12-07",
+   "posts": 2,
+   "exemplo": "Monitor Gamer Samsung 27'' FHD 120Hz 5ms HDMI - LS27F320GALM"
+  },
+  "Gabinete Gamemax Vista White": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-07",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Gamemax Vista White, Mid Tower, ATX, Vidro Temperado, Branco,"
   }
  }
 }

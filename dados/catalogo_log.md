@@ -138,3 +138,9 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Gabinetes** (1): Gabinete Gamemax Vista White
 - **Monitores** (1): Monitor Samsung LS27F320GALM
 - **Teclados** (1): Teclado Logitech K250
+
+## 08/12/2026: 5 produtos novos
+- **Gabinetes** (1): Gabinete Acegeek R425
+- **Headsets e fones** (2): Headset Redragon H270-RGB, Headset Havit TW982
+- **Monitores** (1): Monitor LG 34U620B
+- **Teclados** (1): Teclado SuperFrame Striker

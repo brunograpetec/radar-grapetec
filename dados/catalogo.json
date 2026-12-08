@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-07",
+ "ultimo": "2026-12-08",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -1945,6 +1945,41 @@
    "desde": "2026-12-07",
    "posts": 2,
    "exemplo": "Gabinete Gamer Gamemax Vista White, Mid Tower, ATX, Vidro Temperado, Branco,"
+  },
+  "Teclado SuperFrame Striker": {
+   "cat": "Teclados",
+   "desde": "2026-12-08",
+   "posts": 2,
+   "exemplo": "Teclado Gamer SuperFrame Striker Switch Blue ABNT2"
+  },
+  "Gabinete Acegeek R425": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-08",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Acegeek Mercury R425, Mid-Tower, Lateral de Vidro, Branco, AG-MERCURY-R425-WH"
+  },
+  "Headset Redragon H270-RGB": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-08",
+   "posts": 2,
+   "exemplo": "Headset Gamer Redragon Mento Preto Com Fio, Iluminação Redragon Chroma H270-RGB"
+  },
+  "Headset Havit TW982": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-08",
+   "posts": 2,
+   "exemplo": "Fone De Ouvido TWS Havit TW982 ENC, Bluetooth 5.4, Até 33h de Reprodução, IPX4, In-Ear, 13mm bio diafragma, Cor Preto"
+  },
+  "Monitor LG 34U620B": {
+   "cat": "Monitores",
+   "desde": "2026-12-08",
+   "posts": 2,
+   "exemplo": "Monitor LG Ultrawide Curvo 144hz 2k Wqhd 34u620b Preto Bivolt"
+  },
+  "SSD Kootion X15LITE 256GB": {
+   "cat": "SSD",
+   "desde": "2026-12-08",
+   "igual": "SSD Kootion X15LITE 1TB"
   }
  }
 }

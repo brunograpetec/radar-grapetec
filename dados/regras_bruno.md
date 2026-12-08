@@ -138,3 +138,7 @@ Regras que o Bruno passou e que o algoritmo segue. Anotar aqui cada regra nova (
 - Ryzen 7 5800XT: tá caro, não vale. Nunca. (5600XT, 5500X3D, 7600X, 9600X, 7600X3D também saíram do montador; 5500/5600/7500F/7600 só em orçamento curto.)
 - 5700X segura placa grande no casual (sem alerta de gargalo).
 - Sem orçamento pra placa grande: bota a placa grande e pede pra aumentar o orçamento.
+
+## "Já tenho" no Eu sei montar (07/12)
+- Cada peça tem o botão "Já tenho": a peça não entra na conta. Ele escolhe a dele na lista (o site confere compatibilidade) ou marca "não está na lista" com 1 pergunta rápida (memória: GB e pentes; fonte: watts; cooler: tipo; gabinete: radiador; placa-mãe: tamanho) e um campo opcional "qual é?".
+- Avaliação: memória em 1 pente -> comprar outro igual (dual channel); 8GB é pouco; fonte/gabinete que ele tem e não servem -> alerta "vai precisar trocar". Sem comparação "com esse dinheiro eu iria de..." quando ele já tem peças.

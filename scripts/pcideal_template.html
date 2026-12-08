@@ -162,6 +162,20 @@
 #pci .sei + .tema{margin-left:6px}
 #pci .mmtop{margin:8px 0 18px}#pci .mmh{font-size:26px;margin:0 0 6px}
 #pci .mmsec{border:1px solid var(--bd);background:var(--s1);border-radius:16px;padding:14px 16px;margin-bottom:12px}
+#pci .mmt .mmjt{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;margin-left:auto;font-size:12.5px;font-weight:600;border:1px dashed var(--bd);border-radius:999px;padding:4px 11px 4px 6px;color:var(--mut)}
+#pci .mmt .mmjt i{font-style:normal;width:16px;height:16px;border-radius:5px;border:1px solid var(--dim);display:grid;place-items:center;font-size:11px}
+#pci .mmt .mmjt:hover{border-color:var(--ok);color:var(--ink)}
+#pci .mmt .mmjt.on{border-style:solid;border-color:var(--ok);color:var(--okt);background:rgba(76,194,140,.1)}
+#pci .mmt .mmjt.on i{background:var(--ok);border-color:var(--ok);color:#05210f}
+#pci .mmt .mmjt:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+#pci .mmt .lnk.mmtroca{margin-left:0}
+#pci .mmsec.jt{border-color:rgba(76,194,140,.45)}
+#pci .mmsec.jt .mmsel b{color:var(--okt);font-family:inherit}
+#pci .mo .moj{display:grid;place-items:center;background:rgba(76,194,140,.14)!important;color:var(--okt);font-weight:800;font-size:20px}
+#pci .jtx{font-size:13px;color:var(--mut);margin:-2px 0 10px}
+#pci .mmjtt{width:100%;box-sizing:border-box;margin:0 0 10px;background:var(--s2);border:1px solid var(--bd);border-radius:10px;padding:9px 12px;color:var(--ink);font:inherit;font-size:14px}
+#pci .mmjtt:focus{outline:none;border-color:var(--ac)}
+#pci .mmbar small+small{display:block;font-size:10.5px;color:var(--dim)}
 #pci .mmsec.feito{border-color:rgba(199,125,255,.45)}
 #pci .mmt{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline;margin-bottom:10px}#pci .mmt>b{font-size:16px}
 #pci .mmsec.feito .mmt{margin-bottom:0}
@@ -1243,10 +1257,35 @@ function canaisHTML(){ return `<div class="ch">
 const MM_SECS = [
   ['pl','Plataforma'],['cpu','Processador'],['mobo','Placa-mãe'],['ram','Memória'],['ssd','SSD'],['gpu','Placa de vídeo'],['psu','Fonte'],['co','Refrigeração'],['ca','Gabinete']
 ];
-const mmGet = () => (st.mm = st.mm || {pl:'', f:{}});
+const mmGet = () => { st.mm = st.mm || {pl:'', f:{}}; st.mm.jt = st.mm.jt || {}; st.mm.jtt = st.mm.jtt || {}; return st.mm; };
+// "Já tenho": a peça entra no PC mas não entra na conta. Ele escolhe da lista (o site confere compatibilidade)
+// ou marca "não está na lista" e responde 1 pergunta rápida.
+const jtOn = k => { const m = mmGet(); return !!m.jt[k]; };
+const JTQ = {   // pergunta rápida do "não está na lista": [chave, [valor, rótulo]...]
+  cpu: null, mobo: ['tam', [['mATX','Micro-ATX (mATX)'],['ATX','ATX'],['ITX','Mini-ITX']]],
+  ram: ['ram', [['8-1','8GB (1 pente)'],['8-2','8GB (2x4)'],['16-1','16GB (1 pente)'],['16-2','16GB (2x8)'],['32-1','32GB (1 pente)'],['32-2','32GB (2x16)']]],
+  ssd: null, gpu: null,
+  psu: ['w', [['500','até 500W'],['550','550W'],['650','650W'],['750','750W'],['850','850W ou mais']]],
+  co: ['co', [['air','Air cooler / box'],['240','Water cooler 240'],['360','Water cooler 360']]],
+  ca: ['rad', [['0','Pequeno, sem water'],['240','Cabe water 240'],['360','Cabe water 360']]]
+};
+const JTL = {cpu:'processador', mobo:'placa-mãe', ram:'memória', ssd:'SSD', gpu:'placa de vídeo', psu:'fonte', co:'cooler', ca:'gabinete'};
+const JTN = {cpu:'Outro processador', mobo:'Outra placa-mãe', ram:'Minha memória', ssd:'Meu SSD', gpu:'Outra placa de vídeo', psu:'Minha fonte', co:'Meu cooler', ca:'Meu gabinete'};
+function jtGen(sec){
+  const m = mmGet(), q = JTQ[sec], v = q ? (m.f['jt_'+sec] || q[1][Math.min(1, q[1].length-1)][0]) : '';
+  const lab = q ? (q[1].find(x => x[0]===v) || q[1][0])[1] : '';
+  const o = {id:'JTX', it:null, preco:0, jtx:true, nome: JTN[sec] + (lab ? `: ${lab}` : ''), sub: 'não está na lista · não entra na conta'};
+  if(sec==='psu') o.w = +v;
+  if(sec==='co') o.rad = v==='air' ? 0 : +v;
+  if(sec==='ram'){ const [c, p] = v.split('-'); o.cap = +c; o.pentes = +p; }
+  if(sec==='mobo') o.tam = v;
+  if(sec==='ca') o.spec = {tam:'Mid Tower', mobo:['ATX','mATX','ITX'], rad:+v, gpu: +v ? 330 : 300, tier: 2};
+  return o;
+}
 const radMm = it => /360/.test(it.n + ((it.a||{}).Radiador||'')) ? 360 : /Water/.test(it.n) ? 240 : 0;
 const watts = it => { const m = ((it.a||{})['Potência']||'').match(/(\d+)W$/) || (it.n||'').match(/(\d{3,4})W/); return m ? +m[1] : 0; };
-function mmOpts(sec){
+function mmOpts(sec){ const L = mmOpts0(sec); if(jtOn(sec)) L.unshift(jtGen(sec)); return L; }
+function mmOpts0(sec){
   const m = mmGet(), f = m.f, C = CPU[m.cpu];
   const ddr = m.pl==='AM4' ? 4 : 5;
   if(sec==='cpu') return (P.cpu||[]).filter(x => CPU[x.n] && CPU[x.n].pl===m.pl).map(x => ({id:x.n, it:x, preco:x.p, nome:x.n, sub:`${CPU[x.n].c} núcleos${CPU[x.n].x3d?' · 3D V-Cache':''}${CPU[x.n].apu?' · vídeo '+CPU[x.n].apu:CPU[x.n].igb?' · vídeo básico':' · sem vídeo'}`}));
@@ -1273,14 +1312,16 @@ function mmOpts(sec){
   return [];
 }
 // o que impede a peça (compatibilidade). Retorna o motivo ou ''.
-function mmBloq(sec, o){
+function mmBloq(sec, o, force){
+  if(!force && jtOn(sec)) return '';   // peça que ele já tem não some da lista: vira alerta na avaliação
   const m = mmGet(), gpu = m.gpu && m.gpu!=='iGPU' ? GPU[m.gpu] : null;
   if(sec==='gpu' && o.id==='iGPU') return '';
-  if(sec==='psu'){ const need = gpu ? gpu.w : 450; if(watts(o.it) < need) return `fraca pra ${m.gpu} (pede ${need}W)`; }
+  if(sec==='psu'){ const need = gpu ? gpu.w : 450, w = o.jtx ? o.w : watts(o.it); if(w && w < need) return `fraca pra ${m.gpu} (pede ${need}W)`; }
   if(sec==='ca'){
     const c = o.spec, mob = m.mobo && (P.mobo||[]).find(x=>x.n===m.mobo), co = m.co && (P.cooler||[]).find(x=>x.n===m.co);
-    if(mob && !c.mobo.includes(moboTam(mob))) return `não cabe placa-mãe ${moboTam(mob)}`;
-    if(co && radMm(co) > c.rad) return `não cabe radiador ${radMm(co)}mm`;
+    const mtam = mob ? moboTam(mob) : m.mobo==='JTX' ? (m.f.jt_mobo||'ATX') : '', crad = co ? radMm(co) : m.co==='JTX' ? jtGen('co').rad : 0;
+    if(mtam && !c.mobo.includes(mtam)) return `não cabe placa-mãe ${mtam}`;
+    if(crad && crad > c.rad) return `não cabe radiador ${crad}mm`;
     if(gpu && gpu.i>=175 && c.gpu < 330) return 'placa de vídeo grande não cabe';
   }
   return '';
@@ -1288,8 +1329,9 @@ function mmBloq(sec, o){
 function mmAvalia(){
   const m = mmGet(), C = CPU[m.cpu];
   const pick = (sec, id) => mmOpts(sec).find(o => o.id===id);
-  const sel = {}; let tot = 0;
-  for(const [k] of MM_SECS.slice(1)){ const o = m[k] ? pick(k, m[k]) : null; sel[k] = o; if(o) tot += o.preco; }
+  const sel = {}; let tot = 0, totT = 0;   // tot = o que ele vai comprar; totT = valor do PC inteiro (pras regras)
+  for(const [k] of MM_SECS.slice(1)){ const o = m[k] ? pick(k, m[k]) : null; sel[k] = o; if(o){ totT += o.preco; if(!jtOn(k)) tot += o.preco; } }
+  const jaTem = MM_SECS.slice(1).filter(([k]) => jtOn(k) && sel[k]);
   const g = m.gpu && m.gpu!=='iGPU' ? GPU[m.gpu] : null, ok = [], alerta = [], dica = [];
   let nota = 10;
   if(C && g){
@@ -1303,30 +1345,35 @@ function mmAvalia(){
     else if(C.g > .3*g.i + 85){ alerta.push(`Processador forte demais pra essa placa: dá pra economizar no processador e subir a placa de vídeo.`); nota -= 1; }
     else ok.push(`Processador e placa de vídeo equilibrados, sem gargalo.`);
     if(am4oct && g.i >= 165 && !topo) dica.push(`O ${m.cpu} roda bem a ${m.gpu}. Mas se o foco for jogo de FPS (competitivo, muito FPS), ele começa a segurar: o <b>Ryzen 7 5800X3D</b> cospe bem mais FPS com essa placa.`);
-    const pcie3 = m.cpu==='Ryzen 5 5500' || (sel.mobo && /A520|B450/.test(sel.mobo.it.a.Chipset||''));
+    const pcie3 = m.cpu==='Ryzen 5 5500' || (sel.mobo && sel.mobo.it && /A520|B450/.test(sel.mobo.it.a.Chipset||''));
     if(GPU_NAO.test(m.gpu)){ alerta.push(`Hoje eu não recomendo a <b>${m.gpu}</b>: o preço de placa de vídeo tá fora da curva e ela não compensa. Pra jogar, a <b>RX 9070 XT</b> (ou a RX 9070) entrega muito por bem menos, e o que sobra vai pra um processador octa-core.`); nota -= .5; }
     if(pcie3 && g.x8){ dica.push(`A <b>${m.gpu}</b> usa 8 linhas (x8). Numa plataforma PCIe 3.0 a perda é pequena, <b>1 a 2% na média</b>, e só pesa mais se o jogo passar dos ${g.v||8}GB de memória da placa. Se der, uma placa-mãe B550 (PCIe 4.0) aproveita ela inteira.`); }
   }
   if(m.gpu==='iGPU') ok.push(C && C.apu ? `Vídeo integrado ${C.apu}: joga leve agora, e a placa entra depois.` : `Vídeo básico: o PC liga e funciona, mas pra jogar precisa da placa de vídeo.`);
-  if(C && sel.mobo){ const entrada = /B650M-H|Gigabyte B650M$|HDV|A520/.test(sel.mobo.it.n); if((C.c>=8 || C.x3d) && entrada){ alerta.push(`Placa-mãe de entrada com um processador forte (${m.cpu}). Funciona, mas eu iria de uma placa com VRM melhor.`); nota -= 1; } else ok.push(`Placa-mãe à altura do processador.`); }
-  if(sel.ram){ ok.push(`Memória em dois pentes (dual channel).`);
-    const cap32 = m.f.ramcap==='32';
-    if(!cap32 && (tot >= 7500 || (g && g.i >= 170))){ alerta.push('Num PC desse nível eu iria de 32GB (2x16): jogo novo e multitarefa já passam dos 16GB.'); nota -= .5; }
-    if(cap32 && tot < 4500){ alerta.push('32GB num PC desse valor tira dinheiro do processador ou da placa de vídeo. Aqui eu ficaria nos 16GB (2x8) e subiria a placa.'); nota -= .5; } }
-  const pcie3 = m.cpu==='Ryzen 5 5500' || (sel.mobo && /A520|B450/.test(sel.mobo.it.a.Chipset||''));
-  if(sel.ssd && pcie3 && /Gen4/.test(sel.ssd.it.a.Interface||'')) alerta.push('Nessa plataforma (PCIe 3.0) o SSD Gen4 roda como 3.0. Um NVMe 3.0 supre e sai mais barato: a diferença no dia a dia não é gritante.');
+  if(C && sel.mobo && sel.mobo.it){ const entrada = /B650M-H|Gigabyte B650M$|HDV|A520/.test(sel.mobo.it.n); if((C.c>=8 || C.x3d) && entrada){ alerta.push(`Placa-mãe de entrada com um processador forte (${m.cpu}). Funciona, mas eu iria de uma placa com VRM melhor.`); nota -= 1; } else ok.push(`Placa-mãe à altura do processador.`); }
+  if(sel.ram && sel.ram.jtx && sel.ram.pentes===1){ alerta.push(`Você tem a memória num pente só (${sel.ram.cap}GB). Compra <b>mais um pente igual</b> (mesma marca, tamanho e frequência) pra rodar em dual channel: em jogo isso faz diferença.`); nota -= .5; }
+  else if(sel.ram) ok.push(`Memória em dois pentes (dual channel).`);
+  if(sel.ram){
+    const cap32 = sel.ram.jtx ? sel.ram.cap >= 32 : m.f.ramcap==='32';
+    if(sel.ram.jtx && sel.ram.cap <= 8){ alerta.push('8GB hoje é pouco pra jogar: o ideal é 16GB (2x8).'); nota -= 1; }
+    else if(!cap32 && (totT >= 7500 || (g && g.i >= 170))){ alerta.push('Num PC desse nível eu iria de 32GB (2x16): jogo novo e multitarefa já passam dos 16GB.'); nota -= .5; }
+    if(cap32 && !jtOn('ram') && totT < 4500){ alerta.push('32GB num PC desse valor tira dinheiro do processador ou da placa de vídeo. Aqui eu ficaria nos 16GB (2x8) e subiria a placa.'); nota -= .5; } }
+  const pcie3 = m.cpu==='Ryzen 5 5500' || (sel.mobo && sel.mobo.it && /A520|B450/.test(sel.mobo.it.a.Chipset||''));
+  if(sel.ssd && sel.ssd.it && !jtOn('ssd') && pcie3 && /Gen4/.test(sel.ssd.it.a.Interface||'')) alerta.push('Nessa plataforma (PCIe 3.0) o SSD Gen4 roda como 3.0. Um NVMe 3.0 supre e sai mais barato: a diferença no dia a dia não é gritante.');
   if(g && g.v <= 8) ok.push(`A ${m.gpu} tem 8GB: perfeita pra Full HD. Se a ideia for QHD ou 4K, eu iria de uma placa de 16GB (RX 9060 XT 16GB, RTX 5070, RX 9070).`);
   if(m.gpu==='iGPU' && C && !C.apu) alerta.push(`O ${m.cpu} tem vídeo básico: liga e usa o PC, mas não roda jogo. Pra começar sem placa de vídeo eu iria de um série G (8600G).`);
-  if(sel.ssd && sel.ssd.it.a.Capacidade==='500GB'){ alerta.push('SSD de 500GB enche rápido com jogo. Se der, vai de 1TB.'); nota -= .5; }
-  if(sel.psu && g){ const w = watts(sel.psu.it); if(w >= g.w + 100) ok.push(`Fonte de ${w}W com folga pra upgrade.`); if(sel.psu.it.a['Certificação']!=='Gold' && g.i>=170){ alerta.push('Pra uma placa desse nível eu iria de fonte Gold.'); nota -= .5; } }
-  if(C && sel.co){ const air = sel.co.id==='box' || (sel.co.it && !/Water/.test(sel.co.it.n)); if(sel.co.it && radMm(sel.co.it)===240 && QUENTE.test(m.cpu)){ alerta.push(`Pro ${m.cpu} eu iria de radiador 360mm: o 240 segura, mas trabalha mais quente.`); nota -= .5; } else if(air && QUENTE.test(m.cpu)){ alerta.push(`O ${m.cpu} esquenta: com ele eu uso water cooler 360mm, não air cooler.`); nota -= 1.5; } else if(!air && !QUENTE.test(m.cpu) && C.c < 8 && !C.x3d){ alerta.push(`Se o water cooler não for pela estética, ele é exagero pro ${m.cpu}: um air cooler (ou o box) segura tranquilo, e essa diferença rende mais na placa de vídeo.`); nota -= .5; } else ok.push('Refrigeração adequada pro processador.'); }
-  if(sel.ca && tot>=7000 && sel.ca.spec.tier<3){ alerta.push('Num PC desse valor eu não colocaria um gabinete tão simples: vale um aquário mid tower que caiba tudo com folga.'); nota -= 1; }
+  if(sel.ssd && sel.ssd.it && sel.ssd.it.a.Capacidade==='500GB'){ alerta.push('SSD de 500GB enche rápido com jogo. Se der, vai de 1TB.'); nota -= .5; }
+  if(sel.psu && g){ const w = sel.psu.jtx ? sel.psu.w : watts(sel.psu.it); if(w >= g.w + 100) ok.push(`Fonte de ${w}W com folga pra upgrade.`); if(sel.psu.it && sel.psu.it.a['Certificação']!=='Gold' && g.i>=170){ alerta.push('Pra uma placa desse nível eu iria de fonte Gold.'); nota -= .5; } }
+  if(C && sel.co){ const air = sel.co.id==='box' || (sel.co.jtx ? !sel.co.rad : sel.co.it && !/Water/.test(sel.co.it.n)); if(((sel.co.it && radMm(sel.co.it)) || sel.co.rad)===240 && QUENTE.test(m.cpu)){ alerta.push(`Pro ${m.cpu} eu iria de radiador 360mm: o 240 segura, mas trabalha mais quente.`); nota -= .5; } else if(air && QUENTE.test(m.cpu)){ alerta.push(`O ${m.cpu} esquenta: com ele eu uso water cooler 360mm, não air cooler.`); nota -= 1.5; } else if(!air && !QUENTE.test(m.cpu) && C.c < 8 && !C.x3d){ alerta.push(`Se o water cooler não for pela estética, ele é exagero pro ${m.cpu}: um air cooler (ou o box) segura tranquilo, e essa diferença rende mais na placa de vídeo.`); nota -= .5; } else ok.push('Refrigeração adequada pro processador.'); }
+  if(sel.ca && !jtOn('ca') && totT>=7000 && sel.ca.spec.tier<3){ alerta.push('Num PC desse valor eu não colocaria um gabinete tão simples: vale um aquário mid tower que caiba tudo com folga.'); nota -= 1; }
   // comparação com o PC que eu montaria com o mesmo dinheiro
   let meu = null;
-  if(tot > 2500 && MM_SECS.slice(1).every(([k]) => m[k])){
+  if(!jaTem.length && tot > 2500 && MM_SECS.slice(1).every(([k]) => m[k])){
     meu = monta({orc: tot, pag:'pix', jogo:'mix', mon:'fhd', plat:'auto', vis:'perf', net: sel.mobo && sel.mobo.it.a['Wi-Fi']==='Com Wi-Fi' ? 'wifi' : 'cabo', gmodo: m.gpu==='iGPU' ? 'igpu' : 'auto'}); window.__pciMeu = meu && {cpu:meu.cpu, gpu:meu.gpu, tot:meu.tot};
   }
-  return {sel, tot, ok, alerta, dica, nota: Math.max(0, Math.round(nota*2)/2), meu};
+  jaTem.forEach(([k, n]) => { const r = (k==='psu' || k==='ca') && mmBloq(k, sel[k], true); if(r){ alerta.unshift(`${k==='psu'?'A sua fonte':'O seu gabinete'} não serve nesse PC: ${r}. ${k==='psu'?'Essa vai precisar trocar.':'Vai precisar de outro gabinete.'}`); nota -= 1.5; } });
+  if(jaTem.length) ok.unshift(`Você já tem: <b>${jaTem.map(([k]) => JTL[k]).join(', ')}</b>. ${jaTem.length>1?'Essas peças não entraram':'Essa peça não entrou'} na conta, e eu conferi a compatibilidade com o resto.`);
+  return {sel, tot, totT, jaTem, ok, alerta, dica, nota: Math.max(0, Math.round(nota*2)/2), meu};
 }
 
 // texto peça por peça do modo manual: o que é, pra que serve e o veredito do Brunão
@@ -1438,14 +1485,21 @@ function montar(){
       const esc_ = m[sec] && opts.find(o=>o.id===m[sec]);
       const aberto = m.open===sec || !esc_;
       const tem = i===0 || MM_SECS.slice(1, i+1).every(([k]) => m[k]);
-      h += `<div class="mmsec ${esc_?'feito':''}" id="mm_${sec}"><div class="mmt"><b>${i+2}. ${nome}</b>${esc_?`<span class="mmsel">${esc(esc_.nome)} · <b>${R2(esc_.preco)}</b></span><button class="lnk mmtroca" data-s="${sec}">trocar</button>`:''}</div>`;
+      const jt = jtOn(sec);
+      h += `<div class="mmsec ${esc_?'feito':''} ${jt?'jt':''}" id="mm_${sec}"><div class="mmt"><b>${i+2}. ${nome}</b>${esc_?`<span class="mmsel">${jt?'✓ Já tenho: ':''}${esc(esc_.nome)} · <b>${jt?'não entra na conta':R2(esc_.preco)}</b></span><button class="lnk mmtroca" data-s="${sec}">trocar</button>`:''}${tem?`<button class="mmjt ${jt?'on':''}" data-s="${sec}" aria-pressed="${jt}"><i>${jt?'✓':''}</i>Já tenho</button>`:''}</div>`;
+      if(jt && aberto && tem){
+        const q = JTQ[sec];
+        h += `<p class="jtx">Ela <b>não entra na conta</b>. Escolhe a sua na lista abaixo (aí eu confiro a compatibilidade com o resto)${q ? ' ou, se não estiver nela, marca aqui:' : `. Se não estiver, clica em "${JTN[sec]}".`}</p>`;
+        if(q) h += `<div class="its">${q[1].map(([v,l]) => `<button class="it mmjq ${(m.f['jt_'+sec]||q[1][Math.min(1,q[1].length-1)][0])===v?'on':''}" data-s="${sec}" data-v="${v}"><i>${(m.f['jt_'+sec]||q[1][Math.min(1,q[1].length-1)][0])===v?'✓':''}</i>${l}</button>`).join('')}</div>`;
+        h += `<input class="mmjtt" data-s="${sec}" maxlength="80" placeholder="Qual é? (opcional, ex.: ${({cpu:'Ryzen 5 3600',mobo:'Asus Prime B450M',ram:'Kingston Fury 2x8 3200',ssd:'Kingston NV2 1TB',gpu:'RX 6600',psu:'Corsair CV650',co:'Cooler box',ca:'Gabinete que eu já tenho'})[sec]})" value="${esc(m.jtt[sec]||'')}">`;
+      }
       if(aberto && tem){
-        if(FILT[sec]) h += `<div class="its">${FILT[sec].map(c=>chip(...c)).join('')}</div>`;
+        if(FILT[sec] && !(jt && sec==='ram')) h += `<div class="its">${FILT[sec].map(c=>chip(...c)).join('')}</div>`;
         if(sec==='ssd') h += `<p class="old" style="margin:-6px 0 8px">SATA não passou no canal no último mês, por isso só aparece NVMe.</p>`;
         if(sec==='ca' && incomp.length && m.incomp!==sec){ const co = (P.cooler||[]).find(x=>x.n===m.co), mob = (P.mobo||[]).find(x=>x.n===m.mobo), g = GPU[m.gpu];
           h += `<p class="old" style="margin:-6px 0 8px">✔ Só gabinetes que cabem ${[mob&&'placa-mãe '+moboTam(mob), co&&radMm(co)&&'water cooler '+radMm(co)+'mm', g&&g.i>=175&&'a '+m.gpu].filter(Boolean).join(', ')}.</p>`; }
         const vis = m.mais===sec ? opts : opts.slice(0, 8);
-        h += `<div class="mml">${vis.map(o => { const bl = mmBloq(sec, o); return `<div class="mow"><button class="mo ${m[sec]===o.id?'on':''} ${bl?'bl':''}" data-s="${sec}" data-id="${esc(o.id)}" ${bl?'disabled':''}>${o.it && o.it.img ? `<img class="moi" src="${esc(o.it.img)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">` : `<span class="moi"></span>`}<span class="mon">${esc(o.nome)}<small>${bl?'⚠ '+bl:o.sub}</small>${!bl && o.it && o.it.fc ? `<small class="fco">${fcTxt(o.it)} · realista: ${R(o.preco/(o.qtd||1))}${o.qtd===2?' cada':''}</small>` : ''}</span><span class="mop">${o.preco?R2(o.preco):'R$ 0'}${o.it?`<small>${esc(o.it.loja||'')} · ${idade(o.it)===0?'hoje':idade(o.it)===1?'ontem':'há '+idade(o.it)+' dias'}</small>`:''}</span></button>${o.it && o.it.rid ? `<a class="mocv" href="https://grapetec.com.br/radar/#${esc(o.it.rid)}" target="_blank" rel="noopener" data-rcv="${esc(o.it.rid)}" data-img="${esc(o.it.img||'')}" title="Ver a curva de preço"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg><span>curva</span></a>` : ''}</div>`; }).join('') || '<p class="old">Nada passou no canal com esse filtro no último mês.</p>'}</div>`;
+        h += `<div class="mml">${vis.map(o => { const bl = mmBloq(sec, o); return `<div class="mow"><button class="mo ${m[sec]===o.id?'on':''} ${bl?'bl':''}" data-s="${sec}" data-id="${esc(o.id)}" ${bl?'disabled':''}>${o.it && o.it.img ? `<img class="moi" src="${esc(o.it.img)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">` : o.jtx ? `<span class="moi moj">✓</span>` : `<span class="moi"></span>`}<span class="mon">${esc(o.nome)}<small>${bl?'⚠ '+bl:o.sub}</small>${!bl && o.it && o.it.fc ? `<small class="fco">${fcTxt(o.it)} · realista: ${R(o.preco/(o.qtd||1))}${o.qtd===2?' cada':''}</small>` : ''}</span><span class="mop">${o.jtx?'já tenho':o.preco?R2(o.preco):'R$ 0'}${o.it?`<small>${esc(o.it.loja||'')} · ${idade(o.it)===0?'hoje':idade(o.it)===1?'ontem':'há '+idade(o.it)+' dias'}</small>`:''}</span></button>${o.it && o.it.rid ? `<a class="mocv" href="https://grapetec.com.br/radar/#${esc(o.it.rid)}" target="_blank" rel="noopener" data-rcv="${esc(o.it.rid)}" data-img="${esc(o.it.img||'')}" title="Ver a curva de preço"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg><span>curva</span></a>` : ''}</div>`; }).join('') || '<p class="old">Nada passou no canal com esse filtro no último mês.</p>'}</div>`;
         if(opts.length > 8 && m.mais!==sec) h += `<button class="lnk mmmais" data-s="${sec}">ver mais ${opts.length-8} opções ▾</button>`;
         if(incomp.length && m.incomp!==sec) h += `<button class="lnk mminc" data-s="${sec}" style="margin-left:14px">ver ${incomp.length} que não ${incomp.length>1?'são compatíveis':'é compatível'} ▾</button>`;
       } else if(!tem) h += `<p class="old">Escolhe a peça anterior primeiro.</p>`;
@@ -1453,18 +1507,18 @@ function montar(){
     });
   }
   const completo = m.pl && MM_SECS.slice(1).every(([k]) => m[k]);
-  h += `<div class="barra mmbar"><div><small>Seu PC até agora</small><b>${R(av.tot)}</b></div>${completo?`<button class="btn mmav" id="pciMMok"><img src="${FOTO_BRUNO}" alt=""><span>Pedir pro Brunão avaliar<small>com as regras das minhas consultorias</small></span></button>`:''}</div>`;
+  h += `<div class="barra mmbar"><div><small>${av.jaTem.length?'Falta comprar':'Seu PC até agora'}</small><b>${R(av.tot)}</b>${av.jaTem.length?`<small>sem contar o que você já tem</small>`:''}</div>${completo?`<button class="btn mmav" id="pciMMok"><img src="${FOTO_BRUNO}" alt=""><span>Pedir pro Brunão avaliar<small>com as regras das minhas consultorias</small></span></button>`:''}</div>`;
   if(completo && m.ver){
     const S = av.sel;
-    h += `<div class="hero" id="mmres"><div class="sub">Seu PC, montado por você</div><div class="tot">${R(av.tot)}</div><div class="mapa">${m.cpu} + ${m.gpu==='iGPU'?'vídeo integrado':m.gpu} + ${S.ram.nome.replace(/^2x /,'2x ')} + ${S.ssd.nome}</div>
+    h += `<div class="hero" id="mmres"><div class="sub">Seu PC, montado por você</div><div class="tot">${R(av.tot)}</div><div class="mapa">${S.cpu.nome} + ${m.gpu==='iGPU'?'vídeo integrado':S.gpu.nome} + ${S.ram.nome.replace(/^2x /,'2x ')} + ${S.ssd.nome}</div>${av.jaTem.length?`<div class="sub" style="margin-top:6px">Sem contar o que você já tem (${av.jaTem.map(([k,n])=>JTL[k]).join(', ')}).</div>`:''}
       <div class="nota"><b>${String(av.nota).replace('.',',')}</b><span>nota do Brunão</span></div>
       <div class="sv"><button class="btn" id="pciPdf">📄 Salvar em PDF</button><button class="btn" id="pciLink">🔗 Copiar link do meu PC</button></div><div class="pdate">Montado em ${new Date().toLocaleDateString('pt-BR')} · grapetec.com.br</div></div>`;
     h += mapaHTML(true);
     h += `<div class="raio"><div class="mmah"><img src="${FOTO_BRUNO}" alt="Brunão"><div><h3>A avaliação do Brunão</h3><span>Com base nas regras que eu uso nas minhas consultorias</span></div></div>${av.alerta.length?`<ul class="ck no">${av.alerta.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}${av.ok.length?`<ul class="ck" style="margin-top:8px">${av.ok.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}${av.dica.length?`<ul class="ck dica" style="margin-top:8px">${av.dica.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}
-      ${(() => { const fr = fcRaio(MM_SECS.slice(1).map(([k,n]) => [({cpu:'o processador',mobo:'a placa-mãe',ram:'a memória',ssd:'o SSD',gpu:'a placa de vídeo',psu:'a fonte',co:'o cooler',ca:'o gabinete'})[k], av.sel[k] && av.sel[k].it])); return fr ? `<p style="margin-top:10px">${fr}</p>` : ''; })()}
+      ${(() => { const fr = fcRaio(MM_SECS.slice(1).map(([k,n]) => [({cpu:'o processador',mobo:'a placa-mãe',ram:'a memória',ssd:'o SSD',gpu:'a placa de vídeo',psu:'a fonte',co:'o cooler',ca:'o gabinete'})[k], av.sel[k] && !jtOn(k) && av.sel[k].it])); return fr ? `<p style="margin-top:10px">${fr}</p>` : ''; })()}
       ${mmCompara(av, m)}
       <p class="foot" style="margin-top:10px">Esses são os melhores preços que passaram no meu canal no último mês, depois de uma leitura minuciosa de todas as ofertas. É esse o alvo: entra nos canais e vai pegando cada peça quando ela bater esse preço.</p></div>`;
-    h += `<div class="parts">${MM_SECS.slice(1).map(([k, nome]) => { const o = S[k]; if(!o || !o.it) return cardSem(nome, o ? o.nome : '-', o ? o.sub : '', k==='gpu' ? (CPU[m.cpu]&&CPU[m.cpu].apu ? `O ${CPU[m.cpu].apu} roda os competitivos leves (CS2, Valorant, LoL) no gráfico baixo. A placa de vídeo entra depois, sem trocar nada.` : 'Esse vídeo é só pra ligar a tela e usar o PC. Pra jogar, a placa de vídeo precisa vir logo.') : 'O cooler que vem na caixa segura esse processador sem overclock. Confere se a oferta é a versão box (com cooler).', o && o.id==='box' ? 'já incluso' : 'vem no processador');
+    h += `<div class="parts">${MM_SECS.slice(1).map(([k, nome]) => { const o = S[k]; if(o && jtOn(k)) return cardSem(nome, o.nome + (m.jtt[k] ? ' · ' + m.jtt[k] : ''), 'Você já tem essa peça.', o.jtx ? 'Não está na minha lista, então eu considerei o que você marcou pra conferir a compatibilidade.' : 'Conferi a compatibilidade dela com o resto do PC.', 'já tenho'); if(!o || !o.it) return cardSem(nome, o ? o.nome : '-', o ? o.sub : '', k==='gpu' ? (CPU[m.cpu]&&CPU[m.cpu].apu ? `O ${CPU[m.cpu].apu} roda os competitivos leves (CS2, Valorant, LoL) no gráfico baixo. A placa de vídeo entra depois, sem trocar nada.` : 'Esse vídeo é só pra ligar a tela e usar o PC. Pra jogar, a placa de vídeo precisa vir logo.') : 'O cooler que vem na caixa segura esse processador sem overclock. Confere se a oferta é a versão box (com cooler).', o && o.id==='box' ? 'já incluso' : 'vem no processador');
       const [why, specs, mtr] = mmPeca(k, o, av);
       return card(nome, o.nome, o.preco, o.it, `até <b>${R(o.preco)}</b> tá bom. Faixa normal no mês: ${faixa(o.it.p25*(o.qtd||1), o.it.p75*(o.qtd||1))}.`, why, o.qtd===2 ? `2 pentes × ${R2(o.it.p)}` : '', '', specs, mtr); }).join('')}</div>`;
     h += `<a class="me" href="https://jobrufe.kpages.online/montageminteligente" target="_blank" rel="noopener" id="pciCta"><div class="foto"><img src="${FOTO_BRUNO}" alt="Brunão"></div><div><small>Quer que eu revise pessoalmente?</small><b>ME <u>AJUDA</u>, BRUNÃO</b><span>Essa é a avaliação automática. Na consultoria eu olho o seu caso e te entrego a configuração certinha <b>em até 24h</b>.</span><em>Quero a consultoria →</em></div></a>` + canaisHTML() + `<button class="opt go novo" id="pciMMnovo"><b>↺ Montar outro do zero</b></button>`;
@@ -1476,14 +1530,17 @@ function montar(){
   app.querySelectorAll('.mmf').forEach(b => b.onclick = () => { const k = b.dataset.k, v = b.dataset.v; m.f[k] = m.f[k]===v && v ? '' : v; render(); });
   app.querySelectorAll('.mo').forEach(b => b.onclick = () => { const s = b.dataset.s; m[s] = b.dataset.id; m.open = ''; m.ver = false; m.mais = ''; m.incomp = '';
     // trocou algo antes: limpa o que pode ter ficado incompatível
-    if(s==='cpu'){ if(m.co==='box') m.co = ''; if(m.gpu==='iGPU' && !(CPU[m.cpu].apu||CPU[m.cpu].igb)) m.gpu = ''; }
+    if(s==='cpu'){ const Cc = CPU[m.cpu] || {}; if(m.co==='box') m.co = ''; if(m.gpu==='iGPU' && !(Cc.apu||Cc.igb)) m.gpu = ''; }
     ['psu','ca'].forEach(k => { if(m[k]){ const o = mmOpts(k).find(x=>x.id===m[k]); if(o && mmBloq(k,o)) m[k] = ''; } });
     render(); const nx = MM_SECS.find(([k]) => k!=='pl' && !m[k]); const el = nx && document.getElementById('mm_'+nx[0]); if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); });
   app.querySelectorAll('.mmtroca').forEach(b => b.onclick = () => { m.open = b.dataset.s; render(); });
+  app.querySelectorAll('.mmjt').forEach(b => b.onclick = () => { const s = b.dataset.s; if(m.jt[s]){ delete m.jt[s]; if(m[s]==='JTX') m[s] = ''; } else { m.jt[s] = 1; m.open = s; fire('PCIdeal_ja_tenho'); } m.ver = false; render(); });
+  app.querySelectorAll('.mmjq').forEach(b => b.onclick = () => { m.f['jt_'+b.dataset.s] = b.dataset.v; if(m[b.dataset.s]!=='JTX'){ m[b.dataset.s] = 'JTX'; m.open = ''; } ['psu','ca'].forEach(k => { if(m[k]){ const o = mmOpts(k).find(x=>x.id===m[k]); if(o && mmBloq(k,o)) m[k] = ''; } }); m.ver = false; render(); });
+  app.querySelectorAll('.mmjtt').forEach(inp => inp.addEventListener('input', () => { m.jtt[inp.dataset.s] = inp.value.slice(0,80); mmSalva(); }));
   app.querySelectorAll('.mocv').forEach(a => a.addEventListener('click', () => { fire('PCIdeal_manual_curva'); coleta('clique_curva', {modo:'manual'}); }));
   app.querySelectorAll('.mminc').forEach(b => b.onclick = () => { m.incomp = b.dataset.s; render(); });
   app.querySelectorAll('.mmmais').forEach(b => b.onclick = () => { m.mais = b.dataset.s; render(); });
-  const okb = document.getElementById('pciMMok'); if(okb) okb.onclick = () => { m.ver = true; fire('PCIdeal_Manual'); coleta('manual', {total: Math.round(av.tot), nota: av.nota, plataforma: m.pl, cpu: m.cpu, placa_mae: m.mobo, memoria: m.ram, ssd: m.ssd, gpu: m.gpu, fonte: m.psu, cooler: m.co, gabinete: m.ca, alertas: av.alerta.map(x => x.replace(/<[^>]+>/g,'').slice(0,60)).join(' | ')});; render(); const r = document.getElementById('mmres'); if(r) r.scrollIntoView({behavior:'smooth'}); };
+  const okb = document.getElementById('pciMMok'); if(okb) okb.onclick = () => { m.ver = true; fire('PCIdeal_Manual'); coleta('manual', {total: Math.round(av.tot), nota: av.nota, plataforma: m.pl, cpu: m.cpu, placa_mae: m.mobo, memoria: m.ram, ssd: m.ssd, gpu: m.gpu, fonte: m.psu, cooler: m.co, gabinete: m.ca, ja_tenho: av.jaTem.map(([k]) => k + (m[k]==='JTX' ? ':' + (m.f['jt_'+k]||'') : '') + (m.jtt[k] ? ' (' + m.jtt[k] + ')' : '')).join(', '), alertas: av.alerta.map(x => x.replace(/<[^>]+>/g,'').slice(0,60)).join(' | ')});; render(); const r = document.getElementById('mmres'); if(r) r.scrollIntoView({behavior:'smooth'}); };
   const vm = document.getElementById('pciVerMeu'); if(vm) vm.onclick = () => { st = {itens:{}, parc:30, orc: Math.max(4000, Math.ceil(av.tot/1000)*1000), pag:'pix', jogo:'mix', mres:'fhd', mhz:'144', mon:'fhd', plat:'auto', vis:'perf', net:'cabo', gmodo: m.gpu==='iGPU'?'igpu':'auto'}; step = Q.length; render(); };
   const nv = document.getElementById('pciMMnovo'); if(nv) nv.onclick = () => { st.mm = {pl:'', f:{}}; render(); scrollTo({top: app.getBoundingClientRect().top + scrollY - 80, behavior:'smooth'}); };
   app.querySelectorAll('.mais').forEach(bt => bt.onclick = () => { const pt = bt.closest('.part'); pt.classList.toggle('aberto'); bt.textContent = pt.classList.contains('aberto') ? 'menos detalhes ▴' : 'mais detalhes ▾'; });
@@ -1496,9 +1553,9 @@ function montar(){
 
 // salva o PC montado à mão no link (#mm=) — só os nomes das peças
 const MM_K = ['pl','cpu','mobo','ram','ssd','gpu','psu','co','ca'];
-function mmSalva(){ const m = mmGet(), o = {}; MM_K.forEach(k => { if(m[k]) o[k] = m[k]; }); if(m.f && m.f.ramcap) o.rc = m.f.ramcap;
+function mmSalva(){ const m = mmGet(), o = {}; MM_K.forEach(k => { if(m[k]) o[k] = m[k]; }); if(m.f && m.f.ramcap) o.rc = m.f.ramcap; const jk = Object.keys(m.jt||{}); if(jk.length){ o.jt = jk; o.jq = {}; jk.forEach(k => { if(m.f['jt_'+k]) o.jq[k] = m.f['jt_'+k]; }); o.jtt = m.jtt; }
   try { history.replaceState(null, '', location.pathname + location.search + (o.pl ? '#mm=' + btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/=+$/,'') : '#montar')); } catch(_){} }
-function mmLe(c){ try { const o = JSON.parse(decodeURIComponent(escape(atob(c)))); if(!o || !o.pl) return null; const m = {f:{ramcap:o.rc||'16'}}; MM_K.forEach(k => { if(o[k]) m[k] = o[k]; });
+function mmLe(c){ try { const o = JSON.parse(decodeURIComponent(escape(atob(c)))); if(!o || !o.pl) return null; const m = {f:{ramcap:o.rc||'16'}, jt:{}, jtt:o.jtt||{}}; MM_K.forEach(k => { if(o[k]) m[k] = o[k]; }); (o.jt||[]).forEach(k => { m.jt[k] = 1; if(o.jq && o.jq[k]) m.f['jt_'+k] = o.jq[k]; });
   // se alguma peça sumiu do banco (oferta saiu dos 30 dias), deixa em branco pra escolher de novo
   st.mm = m; MM_K.slice(1).forEach(k => { if(m[k] && !mmOpts(k).some(x => x.id===m[k])) delete m[k]; }); m.ver = MM_K.slice(1).every(k => m[k]); return m; } catch(_){ return null; } }
 

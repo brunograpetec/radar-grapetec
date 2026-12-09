@@ -254,7 +254,8 @@
     "1V7bEAkJ5u2KgwK4ZLi3TTA1zT-Nk9dKitWqO9KYRQqY",
     "1Mdm147Oduc0_6MPS4HaEndafgJ3asqjk96ujd8_zCNc",
     "1t4pPuWxWepQjX9d6hrgWGCPWQO7yM0F0lLUqwvT3L0A",
-    "1NSHSMjPZg7LXamljgPDDm6KJYef_0CSunYP1NT6jmlM"
+    "1NSHSMjPZg7LXamljgPDDm6KJYef_0CSunYP1NT6jmlM",
+    "1wD35hO5_u-Y64U4Yrd1jp13KACn16IgeyxOQHcbemog"
   ],
   "contagem": {
     "Ryzen 7 5700X": 52,
@@ -274,20 +275,20 @@
     "SSD SanDisk Plus 1TB": 6,
     "SSD Kingston NV3 1TB": 64,
     "Memória Juhor DDR4 8GB 3200MHz": 3,
-    "Ryzen 7 5800X3D": 6,
+    "Ryzen 7 5800X3D": 7,
     "SSD WD SN350 1TB": 34,
     "Memória XPG DDR5 16GB 6000MHz": 8,
     "Placa-mãe ASUS TUF Gaming B650M-E WiFi": 42,
     "Fonte XPG Kyber 850W": 15,
     "Placa-mãe ASUS TUF Gaming B550M Plus": 13,
-    "Gabinete Kalkan Asgard": 24,
+    "Gabinete Kalkan Asgard": 25,
     "Placa-mãe ASUS Prime B550M-A": 12,
     "Monitor Samsung Odyssey G5 (QHD 27\")": 8,
     "Memória Rise Mode DDR4 8GB 3200MHz": 7,
     "Ryzen 5 8600G": 4,
     "SSD Kootion X15 1TB": 1,
     "RX 9060 XT 8GB": 1,
-    "Placa-mãe Gigabyte Aorus Elite B550M": 10,
+    "Placa-mãe Gigabyte Aorus Elite B550M": 11,
     "Water cooler DeepCool LE360": 29,
     "Memória Hiksemi DDR4 16GB 3200MHz": 2,
     "Monitor Philips 27M2N3200NF": 1,
@@ -347,7 +348,7 @@
     "Air cooler Gamdias E1-410": 1,
     "Placa-mãe Pichau B550M-CR": 1,
     "Monitor AOC Q27G4F": 5,
-    "RTX 5060 Ti 16GB": 10,
+    "RTX 5060 Ti 16GB": 11,
     "Fonte Gamemax GS600": 4,
     "Placa-mãe Gigabyte B760M": 1,
     "Intel Core i5-14600KF": 2,
@@ -384,6 +385,7 @@
     "Placa-mãe ASRock HDV B650M": 1,
     "Memória Fury Beast DDR4 2x16GB 3200MHz": 1,
     "Ryzen 5 5500": 3,
-    "Mouse Redragon K1NG 1K": 1
+    "Mouse Redragon K1NG 1K": 1,
+    "Water cooler Thermalright TR-CMV-360-WH-ARGB": 1
   }
 }

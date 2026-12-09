@@ -89,7 +89,9 @@
     "A placa tem <b>codificação por hardware</b>: dá pra fazer live no OBS sem jogar todo o peso no processador.",
     "Modelo de linha premium é bonito, mas <b>o chip é o mesmo</b>: real gasto em enfeite na placa é real que não vira FPS.",
     "Jogo e live na mesma placa é viável; só pode ser preciso <b>transmitir em Full HD</b> pra live ficar estável.",
-    "Não conta com dinheiro futuro pra corrigir uma placa fraca agora: <b>nada garante</b> que vai dar pra um upgrade que valha a pena."
+    "Não conta com dinheiro futuro pra corrigir uma placa fraca agora: <b>nada garante</b> que vai dar pra um upgrade que valha a pena.",
+    "Não adianta processador muito potente se a <b>placa de vídeo</b> continuar sendo o limitador da máquina.",
+    "Sua placa atual ainda tem <b>bom valor de revenda</b>: vendendo depois do upgrade, o dinheiro abate o PC ou vira um monitor novo."
   ],
   "why_mobo": [
     "Evitei placa-mãe básica demais só pra baixar o total: a base fica pronta pra um processador melhor depois.",
@@ -201,7 +203,9 @@
     "A diferença do X3D mais novo pro anterior foi <b>irrelevante</b>, muito pequenininha. Ou seja: eu iria no que estiver mais barato.",
     "Esse X3D entrega praticamente o mesmo desempenho do mais novo por um valor <b>bem menor</b>.",
     "É um <b>cuspidor de FPS</b>, mas em jogo pesado quem limita é a placa de vídeo, então ele brilha mais no competitivo.",
-    "Entre as duas gerações de X3D a diferença real é mínima: <b>vale a que estiver mais barata</b>."
+    "Entre as duas gerações de X3D a diferença real é mínima: <b>vale a que estiver mais barata</b>.",
+    "Mesmo no AM4, o X3D ainda <b>briga de igual</b> com muito processador AM5 em jogo.",
+    "Apareceu abaixo do preço de referência? É <b>oportunidade de compra</b>: X3D bom de preço some rápido."
   ],
   "why_ram32": [
     "Pra quem pensa em upgrade só daqui a muitos anos, faz mais sentido já sair com 32GB do que economizar justo na memória.",
@@ -222,7 +226,8 @@
     "Coloquei 32GB porque, no DDR5, o 2x16 tá saindo quase no preço do 2x8. Além de <b>mais longevidade</b>, a velocidade é bem maior.",
     "Pra navegador e muitas abas o que faz diferença é <b>quantidade</b>, não frequência absurda.",
     "Pra edição, <b>32GB em dois módulos</b> é o ideal. Se apertar, começa com 2x8 e sobe depois, mas sempre em dual channel.",
-    "Editando em 4K sem muito efeito pesado, 32GB já é mais que suficiente; aqui <b>a quantidade importa mais que a frequência</b>."
+    "Editando em 4K sem muito efeito pesado, 32GB já é mais que suficiente; aqui <b>a quantidade importa mais que a frequência</b>.",
+    "Já tem 32GB de DDR4? Não gasta em memória agora: é <b>capacidade de sobra</b> pra jogo, live e multitarefa."
   ],
   "why_ca_simples": [
     "Gabinete apertado esquenta tudo. Um maior melhora a ventilação e a organização dos cabos.",
@@ -316,7 +321,9 @@
     "Se a DDR5 baratear até a hora da compra, vale reavaliar: aí o <b>AM5</b> pode passar a fazer mais sentido.",
     "Nem sempre a plataforma mais nova é o <b>computador mais potente</b>: com DDR5 cara, o AM4 entrega mais jogo pelo mesmo dinheiro.",
     "Não compra uma plataforma, <b>compra desempenho</b>: o que importa é a máquina inteira atender o que você precisa.",
-    "Pagar quase o triplo na DDR5 pelos mesmos 16GB tira dinheiro justamente da <b>placa de vídeo</b>, que é o que dá FPS."
+    "Pagar quase o triplo na DDR5 pelos mesmos 16GB tira dinheiro justamente da <b>placa de vídeo</b>, que é o que dá FPS.",
+    "Pagar bem mais na plataforma pra ficar com <b>metade da memória</b> e a mesma placa de vídeo não fecha a conta.",
+    "Melhor um AM4 forte com a placa certa do que um AM5 caprichado segurado por uma <b>placa de vídeo fraca</b>."
   ],
   "why_per": [
     "Periférico já resolvido? Então nenhum centavo vai pra isso agora.",
@@ -380,7 +387,8 @@
     "Esse processador nem é tão quente, mas <b>não colocaria nada menor</b> que um water cooler 360.",
     "Se o orçamento apertar, deixa o water cooler pra depois: o processador <b>já vem com cooler box</b>.",
     "Custo-benefício muito bom e segura o processador com folga. Se trocar por estética, <b>não desça de nível</b>.",
-    "Água no gabinete pede marca reconhecida: em water cooler <b>não vale ir de marca barata</b>."
+    "Água no gabinete pede marca reconhecida: em water cooler <b>não vale ir de marca barata</b>.",
+    "Processador eficiente não precisa de water cooler caro: dá pra ir num 360mm <b>mais econômico</b> sem perder refrigeração nem estética."
   ],
   "why_mon_qhd": [
     "Não compre monitor só porque tem <b>4K</b> na caixa: olha resolução, taxa, painel, tamanho e preço juntos.",
@@ -398,7 +406,8 @@
     "Se fosse eu, pegaria monitor Quad HD com esse PC. Em Full HD ia sobrar, mas no Quad HD você ganha nitidez, e isso ajuda até em design e edição.",
     "Quad HD entrega visual incrível mantendo FPS alto; o 4K pediria <b>subir muito</b> o investimento na placa de vídeo.",
     "Monitor é a peça que te conecta ao jogo: <b>não vale economizar nela</b>.",
-    "Uma boa é ter um <b>Quad HD pra campanha</b> e deixar o Full HD de taxa alta pros competitivos."
+    "Uma boa é ter um <b>Quad HD pra campanha</b> e deixar o Full HD de taxa alta pros competitivos.",
+    "Vendeu a placa antiga? Esse dinheiro já paga um bom <b>monitor Quad HD de 27\"</b> em promoção."
   ],
   "why_cpu_8": [
     "8 núcleos fazem sentido pra quem também edita, modela e deixa vários programas abertos.",

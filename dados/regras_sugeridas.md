@@ -255,3 +255,18 @@ Observações tiradas das consultorias que contradizem ou não estão em regras_
 
 ### Observação sobre os dados
 - Contei só a opção recomendada (AM4). Todas as peças dela têm modelo no site.
+
+
+## 09/12/2026 (consultoria 255)
+
+### Processador e plataforma
+- 255 (upgrade de ~R$ 8.000, AAA em QHD futuro + lives, cliente já tem fonte 850W, SSD 1TB e 32GB DDR4): montou AM4 (**Ryzen 7 5800X3D** + B550M Aorus Elite + RTX 5060 Ti 16GB, reaproveitando os 32GB DDR4) e AM5 (Ryzen 7 9700X + B650M + 16GB DDR5 + mesma GPU) e recomendou o **AM4**. O AM5 saía quase R$ 1.000 mais caro, estourava o orçamento e ficava com metade da RAM. Terceira consultoria seguida confirmando: com DDR5 cara, AM4 ganha até uns R$ 8 mil, ainda mais quando o cliente já tem DDR4. Vale o site considerar o AM4 com X3D nessa faixa quando o usuário informa que já tem memória DDR4.
+- Preferiu trocar a placa de vídeo (RX 7600 8GB → RTX 5060 Ti 16GB) em vez de montar um AM5 mais forte (até com 9800X3D) mantendo a GPU antiga: pra AAA em QHD, GPU primeiro.
+- No AM5 com Ryzen 7 9700X, usou water cooler 360mm mais barato (eficiência do processador); no 5800X3D, um 360mm um pouco melhor.
+
+### Placa de vídeo
+- Pra live, preferiu NVIDIA (NVENC) à RX 9060 XT 16GB, a não ser que a AMD esteja bem mais barata.
+- Sugere vender a placa antiga depois do upgrade e usar o dinheiro num monitor QHD 27" (citou Samsung Odyssey G5 e AOC Q27G4F).
+
+### Observação sobre os dados
+- Contei só a opção recomendada (AM4): 5800X3D, Gigabyte Aorus Elite B550M, RTX 5060 Ti 16GB, Thermalright TR-CMV-360-WH-ARGB e Kalkan Asgard. Monitores citados só como "pra acompanhar" não foram contados.

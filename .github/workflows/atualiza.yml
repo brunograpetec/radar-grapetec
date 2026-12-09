@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: atualiza
   cancel-in-progress: false
@@ -42,3 +43,8 @@ jobs:
             dorme=$(( 300 - ($(date +%s) - ini) ))
             [ $dorme -gt 0 ] && sleep $dorme
           done
+      - name: Emenda a próxima rodada (o agendamento do GitHub atrasa ou pula horas)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run atualiza.yml --ref main || true

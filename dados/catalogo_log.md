@@ -144,3 +144,8 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Headsets e fones** (2): Headset Redragon H270-RGB, Headset Havit TW982
 - **Monitores** (1): Monitor LG 34U620B
 - **Teclados** (1): Teclado SuperFrame Striker
+
+## 09/12/2026: 3 produtos novos
+- **Gabinetes** (1): Gabinete Redragon Strafe Flow
+- **Headsets e fones** (1): Headset Havit Fuxi H7SE
+- **Teclados** (1): Teclado Akko Tri-mode

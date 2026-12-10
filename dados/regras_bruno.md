@@ -142,3 +142,7 @@ Regras que o Bruno passou e que o algoritmo segue. Anotar aqui cada regra nova (
 ## "Já tenho" no Eu sei montar (07/12)
 - Cada peça tem o botão "Já tenho": a peça não entra na conta. Ele escolhe a dele na lista (o site confere compatibilidade) ou marca "não está na lista" com 1 pergunta rápida (memória: GB e pentes; fonte: watts; cooler: tipo; gabinete: radiador; placa-mãe: tamanho) e um campo opcional "qual é?".
 - Avaliação: memória em 1 pente -> comprar outro igual (dual channel); 8GB é pouco; fonte/gabinete que ele tem e não servem -> alerta "vai precisar trocar". Sem comparação "com esse dinheiro eu iria de..." quando ele já tem peças.
+
+## Pix x cartão no Eu sei montar (10/12)
+- Resultado tem a chave "⚡ Pix / à vista | 💳 No cartão". No cartão: total estimado por loja + "em até 10x" + quanto a mais que no Pix.
+- Acréscimo por loja (pesquisa 12/2026): KaBuM +15%, Pichau e Terabyte +17,6% (15% off no Pix), Amazon/Mercado Livre/Shopee +5%, AliExpress +8%, outras +10%.

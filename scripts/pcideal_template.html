@@ -162,6 +162,21 @@
 #pci .sei + .tema{margin-left:6px}
 #pci .mmtop{margin:8px 0 18px}#pci .mmh{font-size:26px;margin:0 0 6px}
 #pci .mmsec{border:1px solid var(--bd);background:var(--s1);border-radius:16px;padding:14px 16px;margin-bottom:12px}
+#pci .pgsw{display:inline-flex;gap:4px;padding:4px;margin:8px 0 6px;border-radius:999px;background:rgba(10,10,12,.45);border:1px solid var(--bd)}
+#pci .pgb{all:unset;cursor:pointer;font-size:13.5px;font-weight:700;padding:7px 14px;border-radius:999px;color:var(--mut);transition:background .2s,color .2s}
+#pci .pgb:hover{color:var(--ink)}
+#pci .pgb.on{background:var(--ac);color:var(--onac);box-shadow:0 4px 16px rgba(199,125,255,.35)}
+#pci .pgb[data-pg=cartao].on{background:linear-gradient(135deg,#ffb020,#ff7a00);color:#2a1200;box-shadow:0 4px 18px rgba(255,140,0,.35)}
+#pci .pgb:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+#pci #mmTot.anim{color:#ffd27a}
+#pci .pginfo{font-size:14px;color:var(--mut);margin:2px 0 4px}
+#pci .pginfo b{color:var(--ink);font-family:var(--mono)}
+#pci .pginfo .pgmais{color:#ffb35c;font-weight:600}
+#pci .pginfo small{display:block;margin-top:6px;font-size:11.5px;color:var(--dim);max-width:560px}
+#pci .pginfo .pgver{font-size:14px;color:var(--act);font-weight:600}
+#pci.claro .pginfo .pgmais{color:#b45309}
+#pci.claro .pgsw{background:rgba(0,0,0,.05)}
+@media print{#pci .pgsw,#pci .pgver{display:none!important}}
 #pci .mmt .mmjt{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;margin-left:auto;font-size:12.5px;font-weight:600;border:1px dashed var(--bd);border-radius:999px;padding:4px 11px 4px 6px;color:var(--mut)}
 #pci .mmt .mmjt i{font-style:normal;width:16px;height:16px;border-radius:5px;border:1px solid var(--dim);display:grid;place-items:center;font-size:11px}
 #pci .mmt .mmjt:hover{border-color:var(--ok);color:var(--ink)}
@@ -1269,6 +1284,12 @@ const JTQ = {   // pergunta rápida do "não está na lista": [chave, [valor, r�
   co: ['co', [['air','Air cooler / box'],['240','Water cooler 240'],['360','Water cooler 360']]],
   ca: ['rad', [['0','Pequeno, sem water'],['240','Cabe water 240'],['360','Cabe water 360']]]
 };
+// Pix x cartão (Eu sei montar): quanto a mais fica no cartão, por loja (pesquisa 12/2026; estimativa).
+// KaBuM, Pichau e Terabyte dão até 15% de desconto no Pix (no cartão fica ~15-18% mais caro).
+// Amazon, Mercado Livre e Shopee quase sempre parcelam sem juros com preço próximo (~5%). AliExpress parcela com juros (~8%).
+const CARTAO = {KaBuM:1.15, Pichau:1.176, Terabyte:1.176, Amazon:1.05, 'Mercado Livre':1.05, Shopee:1.05, AliExpress:1.08};
+const cartaoMult = l => CARTAO[l] || 1.10;
+function mmCartao(av){ let c = 0; for(const k in av.sel){ const o = av.sel[k]; if(!o || jtOn(k)) continue; c += o.preco * cartaoMult(o.it && o.it.loja); } return c; }
 const JTL = {cpu:'processador', mobo:'placa-mãe', ram:'memória', ssd:'SSD', gpu:'placa de vídeo', psu:'fonte', co:'cooler', ca:'gabinete'};
 const JTN = {cpu:'Outro processador', mobo:'Outra placa-mãe', ram:'Minha memória', ssd:'Meu SSD', gpu:'Outra placa de vídeo', psu:'Minha fonte', co:'Meu cooler', ca:'Meu gabinete'};
 function jtGen(sec){
@@ -1510,7 +1531,10 @@ function montar(){
   h += `<div class="barra mmbar"><div><small>${av.jaTem.length?'Falta comprar':'Seu PC até agora'}</small><b>${R(av.tot)}</b>${av.jaTem.length?`<small>sem contar o que você já tem</small>`:''}</div>${completo?`<button class="btn mmav" id="pciMMok"><img src="${FOTO_BRUNO}" alt=""><span>Pedir pro Brunão avaliar<small>com as regras das minhas consultorias</small></span></button>`:''}</div>`;
   if(completo && m.ver){
     const S = av.sel;
-    h += `<div class="hero" id="mmres"><div class="sub">Seu PC, montado por você</div><div class="tot">${R(av.tot)}</div><div class="mapa">${S.cpu.nome} + ${m.gpu==='iGPU'?'vídeo integrado':S.gpu.nome} + ${S.ram.nome.replace(/^2x /,'2x ')} + ${S.ssd.nome}</div>${av.jaTem.length?`<div class="sub" style="margin-top:6px">Sem contar o que você já tem (${av.jaTem.map(([k,n])=>JTL[k]).join(', ')}).</div>`:''}
+    h += `<div class="hero" id="mmres"><div class="sub">Seu PC, montado por você</div>${(() => { const cart = mmCartao(av), noC = m.pag==='cartao', extra = cart - av.tot;
+        return `<div class="pgsw" role="group" aria-label="Forma de pagamento"><button class="pgb ${noC?'':'on'}" data-pg="pix" aria-pressed="${!noC}">⚡ Pix / à vista</button><button class="pgb ${noC?'on':''}" data-pg="cartao" aria-pressed="${noC}">💳 No cartão</button></div>
+        <div class="tot" id="mmTot" data-v="${Math.round(noC?cart:av.tot)}">${R(noC?cart:av.tot)}</div>
+        <div class="pginfo ${noC?'on':''}">${noC?`em até <b>10x de ${R(cart/10)}</b> · <span class="pgmais">+${R(extra)} (${Math.round(extra/av.tot*100)}%) a mais que no Pix</span><small>Estimativa pela loja de cada oferta: KaBuM, Pichau e Terabyte dão até 15% de desconto no Pix; Amazon, Mercado Livre e Shopee parcelam quase sem diferença.</small>`:`no Pix, com o preço das ofertas · <button class="lnk pgver" data-pg="cartao">e no cartão, quanto fica? →</button>`}</div>`; })()}<div class="mapa">${S.cpu.nome} + ${m.gpu==='iGPU'?'vídeo integrado':S.gpu.nome} + ${S.ram.nome.replace(/^2x /,'2x ')} + ${S.ssd.nome}</div>${av.jaTem.length?`<div class="sub" style="margin-top:6px">Sem contar o que você já tem (${av.jaTem.map(([k,n])=>JTL[k]).join(', ')}).</div>`:''}
       <div class="nota"><b>${String(av.nota).replace('.',',')}</b><span>nota do Brunão</span></div>
       <div class="sv"><button class="btn" id="pciPdf">📄 Salvar em PDF</button><button class="btn" id="pciLink">🔗 Copiar link do meu PC</button></div><div class="pdate">Montado em ${new Date().toLocaleDateString('pt-BR')} · grapetec.com.br</div></div>`;
     h += mapaHTML(true);
@@ -1534,6 +1558,7 @@ function montar(){
     ['psu','ca'].forEach(k => { if(m[k]){ const o = mmOpts(k).find(x=>x.id===m[k]); if(o && mmBloq(k,o)) m[k] = ''; } });
     render(); const nx = MM_SECS.find(([k]) => k!=='pl' && !m[k]); const el = nx && document.getElementById('mm_'+nx[0]); if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); });
   app.querySelectorAll('.mmtroca').forEach(b => b.onclick = () => { m.open = b.dataset.s; render(); });
+  app.querySelectorAll('[data-pg]').forEach(b => b.onclick = () => { const de = +((document.getElementById('mmTot')||{}).dataset||{}).v || 0; m.pag = b.dataset.pg; if(m.pag==='cartao') fire('PCIdeal_cartao'); const y = window.scrollY; render(); window.scrollTo(0, y); const el = document.getElementById('mmTot'); if(!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return; const ate = +el.dataset.v, t0 = performance.now(); el.classList.add('anim'); const f = now => { const k = Math.min(1, (now - t0)/650), e = 1 - Math.pow(1-k, 3); el.textContent = R(de + (ate - de)*e); if(k < 1) requestAnimationFrame(f); else el.classList.remove('anim'); }; requestAnimationFrame(f); });
   app.querySelectorAll('.mmjt').forEach(b => b.onclick = () => { const s = b.dataset.s; if(m.jt[s]){ delete m.jt[s]; if(m[s]==='JTX') m[s] = ''; } else { m.jt[s] = 1; m.open = s; fire('PCIdeal_ja_tenho'); } m.ver = false; render(); });
   app.querySelectorAll('.mmjq').forEach(b => b.onclick = () => { m.f['jt_'+b.dataset.s] = b.dataset.v; if(m[b.dataset.s]!=='JTX'){ m[b.dataset.s] = 'JTX'; m.open = ''; } ['psu','ca'].forEach(k => { if(m[k]){ const o = mmOpts(k).find(x=>x.id===m[k]); if(o && mmBloq(k,o)) m[k] = ''; } }); m.ver = false; render(); });
   app.querySelectorAll('.mmjtt').forEach(inp => inp.addEventListener('input', () => { m.jtt[inp.dataset.s] = inp.value.slice(0,80); mmSalva(); }));

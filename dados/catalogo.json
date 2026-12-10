@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-09",
+ "ultimo": "2026-12-10",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -1998,6 +1998,36 @@
    "desde": "2026-12-09",
    "posts": 2,
    "exemplo": "Gabinete Gamer Redragon Strafe Flow RGB Infernal Dragon Preto e Vermelho ATX Mid Tower Sem Fans"
+  },
+  "Headset HyperX 25H": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-10",
+   "posts": 4,
+   "exemplo": "Headset Gamer Sem Fio HyperX Cloud Jet Bluetooth 5.3, Até 25h, Preto AJ0T1AA"
+  },
+  "Teclado Akko TAC75": {
+   "cat": "Teclados",
+   "desde": "2026-12-10",
+   "posts": 2,
+   "exemplo": "Teclado mecânico Akko TAC75 HE, 75 ARGB 8K"
+  },
+  "Headset JBL 40H": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-10",
+   "posts": 2,
+   "exemplo": "Fone de Ouvido Intra-Auricular Sem Fio JBL Wave Buds 2, Branco Até 40h de Bateria, Sem Fio, Intra-Auricular, Bluetooth, "
+  },
+  "Mouse PCYes Malus White": {
+   "cat": "Mouses",
+   "desde": "2026-12-10",
+   "posts": 2,
+   "exemplo": "Mouse Gamer PCYes Malus White Ghost 12400 DPI"
+  },
+  "Intel Core i3-14100F": {
+   "cat": "Processadores",
+   "desde": "2026-12-10",
+   "posts": 2,
+   "exemplo": "Processador Intel Core i3 14100F Box LGA 1700/4 Cores / 8 Threads / 12 MB Cache - S/Vídeo"
   }
  }
 }

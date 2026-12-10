@@ -149,3 +149,9 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Gabinetes** (1): Gabinete Redragon Strafe Flow
 - **Headsets e fones** (1): Headset Havit Fuxi H7SE
 - **Teclados** (1): Teclado Akko Tri-mode
+
+## 10/12/2026: 5 produtos novos
+- **Headsets e fones** (2): Headset HyperX 25H, Headset JBL 40H
+- **Mouses** (1): Mouse PCYes Malus White
+- **Processadores** (1): Intel Core i3-14100F
+- **Teclados** (1): Teclado Akko TAC75

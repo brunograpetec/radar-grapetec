@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-10",
+ "ultimo": "2026-12-11",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -2028,6 +2028,30 @@
    "desde": "2026-12-10",
    "posts": 2,
    "exemplo": "Processador Intel Core i3 14100F Box LGA 1700/4 Cores / 8 Threads / 12 MB Cache - S/Vídeo"
+  },
+  "Air cooler Pichau PG-SGEWH-WH-V02": {
+   "cat": "Coolers",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Cooler Para Processador Pichau Sage V2 White Edition, 120mm, PG-SGEWH-WH-V02"
+  },
+  "Mouse Redragon M999": {
+   "cat": "Mouses",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Mouse sem fio Redragon King Ultra M999 preto com base de carregamento Tri-mode"
+  },
+  "Teclado Ajazz NK61": {
+   "cat": "Teclados",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Teclado mecânico para jogos AJAZZ NK61 com fio, com switches hot-swappable em todas as teclas e iluminação RGB com mistu"
+  },
+  "Headset Attack Shark L90": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Headset Gamer Sem Fio Attack Shark L90, Bluetooth, High Fidelity, Preto - L90"
   }
  }
 }

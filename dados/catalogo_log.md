@@ -155,3 +155,9 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Mouses** (1): Mouse PCYes Malus White
 - **Processadores** (1): Intel Core i3-14100F
 - **Teclados** (1): Teclado Akko TAC75
+
+## 11/12/2026: 4 produtos novos
+- **Coolers** (1): Air cooler Pichau PG-SGEWH-WH-V02
+- **Headsets e fones** (1): Headset Attack Shark L90
+- **Mouses** (1): Mouse Redragon M999
+- **Teclados** (1): Teclado Ajazz NK61

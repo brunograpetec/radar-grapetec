@@ -2052,6 +2052,739 @@
    "desde": "2026-12-11",
    "posts": 2,
    "exemplo": "Headset Gamer Sem Fio Attack Shark L90, Bluetooth, High Fidelity, Preto - L90"
+  },
+  "Notebook Asus Vivobook": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 69,
+   "exemplo": "Notebook ASUS Vivobook 15 AMD Ryzen 7, 8GB, 512GB SSD, KeepOS/Linux, 15.6'' FHD, Cool Silver - M1502YA-NJ611"
+  },
+  "Notebook Positivo Vision": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 50,
+   "exemplo": "Notebook Positivo Vision R15M AMD Ryzen 5-5625U Linux 8GB RAM 256GB SSD Wi-Fi 6 Tela 15” Full HD IPS Antirreflexo - Mini"
+  },
+  "Notebook Acer Aspire Go": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 39,
+   "exemplo": "Notebook Acer Aspire Go 15 AG15-71P-5939 - Intel Core i5-13420H 13ª Geração 8GB DDR5 256GB SSD NVMe Tela 15,6' Windows 1"
+  },
+  "Notebook HP 200/250": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 31,
+   "exemplo": "Notebook HP 200 G2i Intel Core 5-120U 16\" Intel Graphics RAM 8GB 1x8GB DDR5 5200 SSD 512GB PCIe4x4 Windows 11 Home SL - "
+  },
+  "Notebook Acer Nitro V16": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 26,
+   "exemplo": "Notebook Acer Nitro V16 ANV16-I31-58MM Intel Core 5 210H 8GB RAM 512GB SSD RTX 5060 Linux 16\" WUXGA"
+  },
+  "Notebook Lenovo IdeaPad Slim": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 22,
+   "exemplo": "Notebook Lenovo Ideapad Slim 3 Amd Ryzen 5 7535Hs 8GB Amd Radeon Graphics Ssd 512GB 15 3 Wuxga 1920X1200 Linux 83Mms0030"
+  },
+  "Notebook Asus Vivobook S": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 14,
+   "exemplo": "Notebook ASUS Vivobook S14 OLED S5406SA Intel Core Ultra 7 256V 16GB Ram 512GB SSD Win11 Home 14\" FHD 120Hz Blue -PP218W"
+  },
+  "Monitor Gigabyte CO49DQ": {
+   "cat": "Monitores",
+   "desde": "2026-12-11",
+   "posts": 12,
+   "exemplo": "Monitor Gamer Gigabyte Aorus Qd Oled 49 Dual Qhd 144Hz 0 03Ms Freesync Premium Pro Hdr 400 Usb C Altura Ajustavel Som In"
+  },
+  "Headset HyperX 727A9AA": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-11",
+   "posts": 8,
+   "exemplo": "Headset Gamer HyperX Cloud III Compatível com PC, PS5, Xbox Series X S, Drivers Angulados de 53mm, Áudio DTS, Microfone "
+  },
+  "Notebook Asus ROG Strix": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 7,
+   "exemplo": "Notebook ASUS ROG Strix G16 NVIDIA GeForce RTX 5060 Intel Core i9 14900HX 2,2 GHz 16GB Ram 512GB SSD Windows 11 Home Tel"
+  },
+  "Gabinete Montech X3 Glass": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 7,
+   "exemplo": "Gabinete Montech X3 Glass Mid Tower White ATX 6 Fans"
+  },
+  "Gabinete Gamdias GC11": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 7,
+   "exemplo": "Gabinete Gamer Gamdias Aura GC11 ARGB Preto com 4 Fans"
+  },
+  "Water cooler TGT TGT-SPLV120-BK01": {
+   "cat": "Coolers",
+   "desde": "2026-12-11",
+   "posts": 7,
+   "exemplo": "Water Cooler TGT Spartel V3, Rainbow, 120mm, Preto, TGT-SPLV120-BK01"
+  },
+  "Monitor Philips 221V8LB3": {
+   "cat": "Monitores",
+   "desde": "2026-12-11",
+   "posts": 7,
+   "exemplo": "Monitor Philips 22\" 120Hz 1ms Gaming 221V8LB3"
+  },
+  "Notebook Asus TUF Gaming": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 7,
+   "exemplo": "Notebook ASUS TUF Gaming F16 RTX 5060 VERSÃO COM 16GB RAM + W11 LIVE NO APP"
+  },
+  "SSD Kootion X15LITE 500GB": {
+   "cat": "SSD",
+   "desde": "2026-12-11",
+   "posts": 6,
+   "exemplo": "KOOTION X15Lite SSD NVMe 512GB"
+  },
+  "Gabinete Redragon CA-609B": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 6,
+   "exemplo": "Gabinete Gamer Redragon Deflect Preto Sem fans CA-609B"
+  },
+  "Gabinete Acegeek Omniview": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 6,
+   "exemplo": "Gabinete Gamer Acegeek Omniview, Mid-Tower, Lateral de Vidro, Preto, AG-OMNIVIEW-BK"
+  },
+  "Air cooler Husky HAC500PT": {
+   "cat": "Coolers",
+   "desde": "2026-12-11",
+   "posts": 6,
+   "exemplo": "Air Cooler ARGB com Display Husky Alisius 500, AMD/INTEL, 90mm, 95W - HAC500PT"
+  },
+  "Fonte Pichau PG-G1200-BK01": {
+   "cat": "Fontes",
+   "desde": "2026-12-11",
+   "posts": 6,
+   "exemplo": "Fonte Pichau Genesis, 1200W, PCIe 5.0, Full Modular, Cybenetics Platinum, Preto, PG-G1200-BK01"
+  },
+  "Notebook Acer Predator": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 6,
+   "exemplo": "Notebook Gamer Acer Predator Helios Neo 16 IA com Placa NVIDIA GeForce RTX 5070 8GB Processador Intel Core Ultra 7 32GB "
+  },
+  "Air cooler Mach1 P50I": {
+   "cat": "Coolers",
+   "desde": "2026-12-11",
+   "posts": 5,
+   "exemplo": "Air Cooler MACH1 ECHO DIGITAL Digital, ARGB, AMD e Intel, 120mm, Preto - P50i DIG ARGB"
+  },
+  "Gabinete PCYes Forcefield Mini": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 5,
+   "exemplo": "GABINETE GAMER PCYES FORCEFIELD MINI BLACK VULCAN - GFFMNBV"
+  },
+  "Gabinete Bluecase BG-066": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 5,
+   "exemplo": "Gabinete Gamer Bluecase BG-066 Life, Mini-Tower, Lateral de Vidro, Preto, BG-066-LIFE-BK"
+  },
+  "Gabinete Mancer Mugen": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 5,
+   "exemplo": "Gabinete Gamer Mancer Mugen, Full-Tower, Lateral de Vidro, Preto, MCR-MGN-BK"
+  },
+  "Headset Philips TAT1209BK": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-11",
+   "posts": 5,
+   "exemplo": "Fone de ouvido sem fio TWS Philips TAT1209BK/00 na cor preto, com bluetooth, microfone, tecnologia IPX4 e 18 horas de re"
+  },
+  "Notebook Lenovo IdeaPad": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 5,
+   "exemplo": "Notebook Lenovo Ideapad Ryzen 7 8GB 256GB Ssd 15 3 Linux"
+  },
+  "Monitor Husky HMG00524PT": {
+   "cat": "Monitores",
+   "desde": "2026-12-11",
+   "posts": 5,
+   "exemplo": "Monitor Gamer Curvo Husky Boreal 24 Fhd 240Hz 1Ms Adaptive Sync Va Displayport E Hdmi Hdr Hmg00524Pt"
+  },
+  "Headset Fifine H9 Som": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-11",
+   "posts": 5,
+   "exemplo": "Headset Gamer Fifine H9 Som Surround 7 1 Usb Console E Pc Preto H9"
+  },
+  "Notebook Samsung Galaxy Book": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 5,
+   "exemplo": "Notebook Samsung Galaxy Book4 Windows 11 Home Intel Core I5 16GB 512GB Ssd 15 6 Full Hd Led 1 55 Kg"
+  },
+  "Notebook Apple MacBook": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 5,
+   "exemplo": "Notebook MacBook Neo Apple CPO 13\" Chip A18 Pro CPU de 6 núcleos GPU de 5 núcleos 8GB RAM 256GB"
+  },
+  "Notebook Acer Aspire": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 5,
+   "exemplo": "Notebook Acer Aspire 5 A515-45-R478, AMD Ryzen 5-5500U, 16GB RAM, 512GB SSD, 15.6\" FHD LED, IPS, 60Hz, Linux Gutta - NX."
+  },
+  "Fonte NZXT C750": {
+   "cat": "Fontes",
+   "desde": "2026-12-11",
+   "posts": 4,
+   "exemplo": "Fonte NZXT C750 Bronze, 750W, 80 Plus Bronze, PFC Ativo, ATX 3.1, Preto, PA-7B3BB-US"
+  },
+  "Teclado TGT TGT-SHRC-BR01": {
+   "cat": "Teclados",
+   "desde": "2026-12-11",
+   "posts": 4,
+   "exemplo": "Teclado Mecanico TGT Sherman V3 C1, Rainbow, ABNT2, Switch Marrom, Preto, TGT-SHRC-BR01"
+  },
+  "Gabinete Lian Li V100": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 4,
+   "exemplo": "Gabinete Gamer Lian Li Vector V100 Preto Sem Fans V100X"
+  },
+  "Mouse Logitech G305 Lightspeed": {
+   "cat": "Mouses",
+   "desde": "2026-12-11",
+   "posts": 4,
+   "exemplo": "Mouse Gamer Sem Fio Logitech G305 LIGHTSPEED com 6 Botões Programáveis e Até 12.000 DPI - Preto"
+  },
+  "Monitor ASUS VA259HGA": {
+   "cat": "Monitores",
+   "desde": "2026-12-11",
+   "posts": 4,
+   "exemplo": "Monitor Gamer Asus VA259HGA, 24.5 Pol, Full HD, 120Hz, IPS, 1ms, 99 sRGB, HDMI/VGA, 90LM0AS1-B021X1"
+  },
+  "Headset Corsair Void": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-11",
+   "posts": 4,
+   "exemplo": "Headset Corsair VOID RGB ELITE 7.1 Wireless White"
+  },
+  "Headset Fifine H16": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-11",
+   "posts": 4,
+   "exemplo": "Headset Gamer Fifine AmpliGame H16, 7.1 Surround, RGB, USB, Pink"
+  },
+  "GTX 1660 Super": {
+   "cat": "Placas de vídeo",
+   "desde": "2026-12-11",
+   "posts": 4,
+   "exemplo": "Placa De Vídeo Gamer Ninja Gtx 1660 Super Ronin 6GB"
+  },
+  "Monitor ASUS VG259Q5A": {
+   "cat": "Monitores",
+   "desde": "2026-12-11",
+   "posts": 4,
+   "exemplo": "Monitor Gamer Asus Tuf 245 Full Hd 200Hz 03Ms Fast Ips Vrr G Sync Comp Freesync Premium Hdr10 Som Integrado Preto Vg259Q"
+  },
+  "Air cooler DeepCool AG620": {
+   "cat": "Coolers",
+   "desde": "2026-12-11",
+   "posts": 4,
+   "exemplo": "Air Cooler Ag620 Digital Com Monitoramento Deepcool Preto"
+  },
+  "Monitor AOC 24G42HE": {
+   "cat": "Monitores",
+   "desde": "2026-12-11",
+   "posts": 4,
+   "exemplo": "Monitor Gamer AOC AGON G42 24\" 200Hz 0,3ms IPS HDR10 NVIDIA G-Sync 24G42HE"
+  },
+  "Monitor Samsung LS24D300GALMZD": {
+   "cat": "Monitores",
+   "desde": "2026-12-11",
+   "posts": 4,
+   "exemplo": "Monitor Gamer Samsung S3 24\" FHD, IPS, 100Hz, HDMI e VGA, Preto - LS24D300GALMZD"
+  },
+  "Notebook Asus Vivobook Go": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Notebook ASUS Vivobook Go 15 E1504FA AMD Ryzen 5 7520U 8Gb Ram 256Gb Ssd Linux 15,6\" FHD"
+  },
+  "Placa-mãe ASUS B650M-E WiFi": {
+   "cat": "Placas-mãe",
+   "desde": "2026-12-11",
+   "igual": "Placa-mãe ASUS TUF Gaming B650M-E WiFi"
+  },
+  "Gabinete Redragon CA-607B": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Gabinete Gamer Redragon Reflect Pro Preto Sem Fans Mid Tower CA-607B"
+  },
+  "Mouse Attack Shark PAW3395PRO": {
+   "cat": "Mouses",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Mouse Gamer Sem Fio Attack Shark X8PRO, 40000 DPI, Sensor PAW3395PRO, Switch Omron, 8K, Tri-Mode, Black - X8 PRO Black"
+  },
+  "Teclado Redragon K568R": {
+   "cat": "Teclados",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Teclado Mecânico Redragon Dark Avenger Preto Iluminação Rainbow Switch Azul K568R"
+  },
+  "Notebook VAIO FE16": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Notebook VAIO FE16 AMD Ryzen 7-5825U Linux 16GB RAM 256GB SSD 16\" IPS WUXGA Antirreflexo - Cinza"
+  },
+  "Headset Pichau PCH-VGAP-BL01": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Headset Gamer Pichau Vega Pro 7.1, Drivers 50mm, Preto, PCH-VGAP-BL01"
+  },
+  "Fonte Mancer MCR-THR600-BL01": {
+   "cat": "Fontes",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Fonte Mancer Thunder 600W 80 Plus Bronze, MCR-THR600-BL01"
+  },
+  "Gabinete MSI M110A": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Gabinete Gamer MSI PAG Pano M110A, Mid Tower, Vidro Temperado, MATX, Com 3 Fans RGB, Sem Fonte, Preto"
+  },
+  "Teclado Logitech K380S": {
+   "cat": "Teclados",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Teclado sem fio Logitech Pebble Keys 2 K380s com Conexão Bluetooth Easy-Switch e Pilha Inclusa - Compatível com PC, Mac,"
+  },
+  "Headset Pichau PCH-VGA-BL01": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Headset Gamer Pichau Vega, Drivers 50mm, Preto, PCH-VGA-BL01"
+  },
+  "Fonte PCYes FM600WBV": {
+   "cat": "Fontes",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Fonte Gamer Pcyes Shocker Full Modular 600w 80 Plus White - Black Vulcan - FM600WBV"
+  },
+  "SSD Crucial P510 2TB": {
+   "cat": "SSD",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Crucial SSD NVMe P510 2TB Gen5, até 10.000 MB/s, SSD PCIe 5.0 M.2 2280, unidade de estado sólido interna, compatível com"
+  },
+  "Gabinete SuperFrame Vhagar Atx": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Gabinete SuperFrame Vhagar Mid Tower ATX Branco"
+  },
+  "Mouse Machenike JJ02G3006": {
+   "cat": "Mouses",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Mouse Gamer Machenike L8 Pro Rgb Support 8K 2 4Ghz Wireles Dock Rgb Carregamento Sem Fio Branco Jj02G3006"
+  },
+  "Headset Rise Mode Surround 7.1": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Headset Gamer Rise Mode Nova 02 Surround 7.1 Preto"
+  },
+  "Monitor LG 27U511SB": {
+   "cat": "Monitores",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Monitor LG Smart, Tela IPS de 27”, FHD, WebOS 26, HDR10, ThinQ, Wi-fi, AirPlay, Bluetooth, 5ms GtG , 120Hz, 2X USB, 2X H"
+  },
+  "Air cooler Mach1 B60T-ARGB": {
+   "cat": "Coolers",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Air Cooler Mach1 Vortex Pro, Argb, Amd e Intel, 120mm, Preto - B60t-argb V2"
+  },
+  "Mouse Redragon Invader Pro": {
+   "cat": "Mouses",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Mouse sem fio Redragon Invader Pro Branco"
+  },
+  "Headset Pichau PCH-AZRS-BL01": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Headset Gamer Pichau Azuris, Drivers 50mm, Preto, PCH-AZRS-BL01"
+  },
+  "Monitor BenQ EX3410R": {
+   "cat": "Monitores",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Monitor Gamer BenQ MOBIUZ Curvo EX3410R 34\" 1ms 144Hz Ultra Wide"
+  },
+  "Intel Core Ultra 7 265KF": {
+   "cat": "Processadores",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Processador Intel Core Ultra 7 265Kf 3 9Ghz 5 5Ghz Turbo Cache 30 MB 20 Nucleos 20 Threads Lga 1851 Sem Video Integrado "
+  },
+  "Gabinete Mancer CV300": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Gabinete Gamer Mancer CV300 Purple Edition, Mid-Tower, Lateral de Vidro,Branco e Roxo,MCR-CV300-PEWH"
+  },
+  "Gabinete Lian Li O11": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Gabinete Gamer Lian Li Dynamic Mini O11 Branco Snow Branco"
+  },
+  "Notebook Acer Nitro": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Notebook Acer Nitro 58mm C5 8GB Ram 512GB Ssd RTX 5060 Linux Preto"
+  },
+  "Notebook Lenovo Yoga": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Notebook Lenovo Yoga Slim 7 14Imh9 Intel Core I5 Ultra 16GB Ram Ssd 512GB 14 Wuxga Placa De Video Integrada Hdr 500 Wind"
+  },
+  "Notebook Dell Alienware": {
+   "cat": "Notebooks",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Notebook Gamer Dell Alienware 15 Intel Core I5 8GB Ram Ssd 512GB 15 3 Wuxga Nvidia Geforce Rtx 4050 Windows 11 Preto Da1"
+  },
+  "Headset HyperX Cloud Iii": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-11",
+   "posts": 3,
+   "exemplo": "Headset Gamer Hyperx Cloud III Preto Vermelho Drivers 53MM"
+  },
+  "Ryzen 9 9900X3D": {
+   "cat": "Processadores",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Processador Amd Ryzen 9 9900X3D 4 4 Ghz Max Boos Clock Ate 5 5 Ghz Cache 140 MB 12 Nucleos Threads 24 Am5 100 100001368W"
+  },
+  "Teclado Logitech G515": {
+   "cat": "Teclados",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Teclado Sem Fio Mecanico Gamer Logitech G515 Rgb Bluetooth Com Design Tkl Tecnologia Lightspeed Preto 920"
+  },
+  "Monitor Mancer MCR-HZ3N24-BL1": {
+   "cat": "Monitores",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Monitor Gamer Mancer Horizon Z3, 23.8 Pol, IPS, FHD, 1ms, 100Hz, HDMI/VGA, MCR-HZ3N24-BL1"
+  },
+  "Monitor LG 24G411A-B": {
+   "cat": "Monitores",
+   "desde": "2026-12-11",
+   "igual": "Monitor LG UltraGear 24G411 (FHD 24\")"
+  },
+  "Fonte Rise Mode RM-PSU-ELK-650-B": {
+   "cat": "Fontes",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Fonte Rise Mode Elektra 650w Rm-psu-elk-650-b Para Pc Preto"
+  },
+  "Water cooler Rise Mode Frost 360mm": {
+   "cat": "Coolers",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Water Cooler Gamer Rise Mode Frost Argb Rainbow 360mm Branco"
+  },
+  "Gabinete Rise Mode Crystal Glass": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Rise Mode Crystal Glass"
+  },
+  "Fonte PCYes FM600WWG": {
+   "cat": "Fontes",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Fonte Gamer Pcyes Shocker Full Modular 600w 80 Plus White - White Ghost - FM600WWG"
+  },
+  "Gabinete PCYes Kauri Black": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "GABINETE GAMER PCYES KAURI BLACK VULCAN - GKRIBV"
+  },
+  "Gabinete PCYes Velyr Black": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "GABINETE GAMER PCYES VELYR BLACK VULCAN - GVLYBV"
+  },
+  "Monitor Samsung UJ59": {
+   "cat": "Monitores",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Monitor UHD Samsung 32\", 4K, HDMI, Display Port, Freesync, Preto, Série UJ59"
+  },
+  "Water cooler Kalkan Iota V2 240mm": {
+   "cat": "Coolers",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Water Cooler Kalkan Iota V2 240 RGB 240mm TDP 250W"
+  },
+  "Monitor Concórdia CZ238F": {
+   "cat": "Monitores",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Monitor Concórdia Gamer Curvo CZ238F 23.8\" 100hz LED Full HD HDMI VGA"
+  },
+  "Water cooler NZXT KR24E 240mm": {
+   "cat": "Coolers",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Water Cooler Nzxt Kraken Elite 240 Rgb 240Mm Amd Intel Branco Rl Kr24E W1"
+  },
+  "Teclado Attack Shark X82": {
+   "cat": "Teclados",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Teclado Magnetico Gamer Attack Shark X82 He 75 Rapid Trigger 8000Hz 0 01Ms White Contour Line Branco E Cinza As X82He Wc"
+  },
+  "Fonte Montech Century Ii 1050W": {
+   "cat": "Fontes",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Fonte Montech Century II 1050W 80 Plus Gold Full Modular"
+  },
+  "Teclado Redragon K648GG-RGB": {
+   "cat": "Teclados",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Teclado Mecânico Gamer Redragon Olaf RGB Cinza Compacto Switch Brown K648GG-RGB PT-BROWN"
+  },
+  "Teclado Akko 3061S": {
+   "cat": "Teclados",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Teclado Mecânico Akko 3061s RGB 60 ABNT2 Pink"
+  },
+  "Fonte Gamemax GP650": {
+   "cat": "Fontes",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Fonte Gamemax GP650 650W, 80 Plus Bronze, PFC Ativo, Black"
+  },
+  "Mouse Logitech M650": {
+   "cat": "Mouses",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Mouse Sem Fio Logitech Signature M650 L com Design de Tamanho Padrão, Clique Silencioso, Botões Laterais Personalizáveis"
+  },
+  "Fonte Cooler Master Mwe 750W": {
+   "cat": "Fontes",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Fonte Cooler Master Mwe 750 V3 750w Atx 3.1 Preto"
+  },
+  "Mouse Logitech G203 Lightsync": {
+   "cat": "Mouses",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Mouse Gamer Logitech G203 LIGHTSYNC RGB, Efeito de Ondas de Cores, 6 Botões Programáveis e Até 8.000 DPI - Preto"
+  },
+  "Gabinete Acegeek Icecube": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Acegeek Icecube, Mid-Tower, Lateral de Vidro, Branco, AG-ICECUBE-WH"
+  },
+  "Gabinete Kalkan KLK00080": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Kalkan Hakon Preto Micro-ATX Sem Fans Vidro Temperado Duplo USB 3.0 Vista Panorâmica KLK00080"
+  },
+  "Teclado Machenike K500": {
+   "cat": "Teclados",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Teclado Machenike K500 - B61 Teclado mecânico RGB 60 com fio"
+  },
+  "Gabinete Pichau Cypher": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Pichau Cypher, Mid-Tower, Lateral de Vidro, Preto, PCH-CPH-BK"
+  },
+  "Mouse Ajazz AJ139": {
+   "cat": "Mouses",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Mouse Ajazz AJ139 V2 MC PAW 3311 + DOCK Selecione a primeira opção na aba de Moedas ou na aba \"BRASIL\" somente pelo APP"
+  },
+  "Teclado Husky HTG200PTMA": {
+   "cat": "Teclados",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Teclado Mecanico Gamer Husky Anchorage Full Size Rgb Switch Gateron Ef Brown Abnt2 Preto Htg200Ptma"
+  },
+  "Fonte Husky HFN550PT": {
+   "cat": "Fontes",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Fonte Husky Sledger 550W 80 Plus White Pfc Ativo Bivolt Hfn550Pt"
+  },
+  "Headset Redragon H260RGB": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Headset Gamer Redragon Hylas Preto RGB H260RGB, Único"
+  },
+  "Headset Xiaomi Redmi Buds": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Fone De Ouvido Bluetooth Xiaomi Redmi Buds 6 Play Preto Preto"
+  },
+  "Air cooler PCYes ACTBKA120": {
+   "cat": "Coolers",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Cooler Para Processador PCYES Tundra 120 Black Vulcan, Rainbow, 120mm, Intel-AMD, Preto, ACTBKA120"
+  },
+  "Gabinete Ninja Tessen M-atx": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Ninja Tessen Mid Tower M-ATX 3 Fans"
+  },
+  "Gabinete Kalkan KLK00088": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Kalkan Alfern Lite Preto ATX Mid Tower Sem Fans Janela Lateral Acrílico USB 3.0 Painel Frontal Mesh KLK00"
+  },
+  "Water cooler Mach1 GK120": {
+   "cat": "Coolers",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Water Cooler Mach1 Logic Rgb 120Mm Amd E Intel Preto Gk120"
+  },
+  "Intel Core i3-10100F": {
+   "cat": "Processadores",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "PROCESSADOR INTEL CORE I3-10100F 3.6.0Ghz MAX TURBO 4.3.0Ghz DDR4 CACHE 6 MB LGA1200 COMET LAKE 10"
+  },
+  "Mouse Attack Shark G3PRO": {
+   "cat": "Mouses",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Mouse Gamer ATTACK SHARK G3PRO com Base de Carregamento Magnética, Sensor Gamer PixArt PAW3311, Conexões Bluetooth/2.4GH"
+  },
+  "Teclado Redragon Lakshmi Laranja": {
+   "cat": "Teclados",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "TECLADO GAMER REDRAGON LAKSHMI LARANJA+CINZA+ PRETO COM SWITCH MARROM"
+  },
+  "Headset Redragon H858": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Headset Gamer Redragon Arrow Preto 7.1 Surround Virtual USB Tipo-C Microfone Removível Drivers 53mm H858"
+  },
+  "Monitor MSI 276CXF": {
+   "cat": "Monitores",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Monitor MSI MAG 276CXF 27"
+  },
+  "Headset Havit H2015": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Fone de Ouvido Headset Havit H2015 Pro, Black"
+  },
+  "SSD Ediloca ES106 500GB": {
+   "cat": "SSD",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "SSD Sata Ediloca ES106 512GB 550 MB/s"
+  },
+  "SSD Ediloca ES580E 500GB": {
+   "cat": "SSD",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "SSD Sata Ediloca ES580E 512GB 450 MB/s, NAND 3D QLC"
+  },
+  "Gabinete Redragon CA-613B": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Redragon Eternal Pro Preto Sem Fans com Tela LCD CA-613B"
+  },
+  "Gabinete Geometric Future MODEL-5 Redragon": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-11",
+   "igual": "Gabinete Geometric Future MODEL-5"
+  },
+  "Placa-mãe MSI PRO B760M-E": {
+   "cat": "Placas-mãe",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Placa Mãe MSI PRO B760M-E DDR4"
+  },
+  "Mouse Redragon PAW3311M815-STD": {
+   "cat": "Mouses",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Mouse Gamer Redragon Neva Standard Preto 12000 DPI PAW3311M815-STD"
+  },
+  "SSD Hiksemi 1024G 1024GB": {
+   "cat": "SSD",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "SSD NVMe Gen4 Hiksemi Future Lite 1024GB M.2 2280, Leitura 7000 MB/s - HS-SSD-FUTURE LITE 1024G"
+  },
+  "Mouse Attack Shark G3 Bluetooth": {
+   "cat": "Mouses",
+   "desde": "2026-12-11",
+   "posts": 2,
+   "exemplo": "Mouse Gamer Sem Fio Attack Shark G3 1000 Hz 25000 Dpi Bluetooth Preto G3 Black"
+  },
+  "SSD Kootion X15LITE 1TB": {
+   "cat": "SSD",
+   "desde": "2026-12-11",
+   "igual": "SSD Kootion X15LITE 500GB"
+  },
+  "Fonte MSI A650BNL": {
+   "cat": "Fontes",
+   "desde": "2026-12-11",
+   "igual": "Fonte MSI MAG A650BN 650W"
   }
  }
 }

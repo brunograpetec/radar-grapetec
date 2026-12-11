@@ -37,8 +37,8 @@ for k, v in {'logitech': 'Logitech', 'razer': 'Razer', 'havit': 'Havit', 'fifine
         AT.MARCA[k] = v
 AT._MK = sorted(AT.MARCA, key=len, reverse=True)
 
-FORA = re.compile(r'usad[oa]|seminov|recondicion|vitrine|open ?box|\bkit\b|combo|\bcupom\b|^cupom|notebook|laptop|pc gamer|computador|'
-                  r'mini ?pc|\+\s*(processador|placa|water|mem|ssd|cooler|fonte)|sodimm|so-dimm|para notebook|capa |pel[ií]cula|suporte|'
+FORA = re.compile(r'usad[oa]|seminov|recondicion|vitrine|open ?box|\bkit\b|combo|\bcupom\b|^cupom|pc gamer|computador|'
+                  r'mini ?pc|\+\s*(processador|placa|water|mem|ssd|cooler|fonte)|sodimm|so-dimm|para notebook|p/ ?notebook|base (refrigerada |para )?notebook|mochila|maleta|capa |pel[ií]cula|suporte|'
                   r'mousepad|mouse ?pad|desk ?pad|pasta t[eé]rmica|ventoinha|cooler fan|^fan |kit fan|controladora|adaptador|cabo |playstation|\\bps5\\b', re.I)
 MULTI = re.compile(r'(\d{3})\s?gb\s*[/,e]?\s*(\d{3}\s?gb|1\s?tb|2\s?tb)|1\s?tb\s*[/,e]?\s*2\s?tb|2\s?tb\s*[/,e]?\s*4\s?tb', re.I)
 DROP = {'Ryzen 3 2200G', 'Ryzen 5 2600X', 'RTX 3070', 'RTX 3050', 'RTX 3060', 'RTX 3060 Ti', 'RTX 2060 Super', 'RTX 4050', 'RX 5500 XT',
@@ -107,12 +107,44 @@ def gstorm(t):
     return None
 
 
+# NOTEBOOK (Bruno 11/12): linha por marca; a config (processador + placa) vem do refina() do atributos.py
+NB_LINHAS = [
+    (r'vivobook go', 'Asus Vivobook Go'), (r'vivobook s\s?1[46]|vivobook s\b', 'Asus Vivobook S'), (r'vivobook', 'Asus Vivobook'),
+    (r'rog strix|\bstrix\b', 'Asus ROG Strix'), (r'\brog\b', 'Asus ROG'), (r'\btuf\b', 'Asus TUF Gaming'), (r'zenbook', 'Asus Zenbook'),
+    (r'ideapad gaming', 'Lenovo IdeaPad Gaming'), (r'ideapad slim|lenovo slim\s?\d|\bslim\s?3\b|ideapad s\d', 'Lenovo IdeaPad Slim'),
+    (r'ideapad', 'Lenovo IdeaPad'), (r'\bloq\b', 'Lenovo LOQ'), (r'legion', 'Lenovo Legion'), (r'yoga', 'Lenovo Yoga'),
+    (r'thinkpad', 'Lenovo ThinkPad'), (r'thinkbook', 'Lenovo ThinkBook'),
+    (r'nitro v ?15|anv15', 'Acer Nitro V15'), (r'nitro v ?16|anv16', 'Acer Nitro V16'), (r'nitro', 'Acer Nitro'),
+    (r'aspire go', 'Acer Aspire Go'), (r'aspire', 'Acer Aspire'), (r'predator', 'Acer Predator'), (r'swift', 'Acer Swift'),
+    (r'vaio fe ?16', 'VAIO FE16'), (r'vaio fe ?15', 'VAIO FE15'), (r'vaio fe ?14', 'VAIO FE14'), (r'\bvaio\b', 'VAIO'),
+    (r'victus', 'HP Victus'), (r'omen', 'HP Omen'), (r'pavilion', 'HP Pavilion'), (r'\bhp 2[05]\d', 'HP 200/250'), (r'\bhp 15', 'HP 15'),
+    (r'positivo vision', 'Positivo Vision'), (r'positivo', 'Positivo'),
+    (r'galaxy book\s?\d?', 'Samsung Galaxy Book'),
+    (r'macbook air', 'Apple MacBook Air'), (r'macbook pro', 'Apple MacBook Pro'), (r'macbook', 'Apple MacBook'),
+    (r'alienware', 'Dell Alienware'), (r'inspiron', 'Dell Inspiron'), (r'dell g1[56]', 'Dell G15'), (r'vostro', 'Dell Vostro'),
+    (r'avell', 'Avell'), (r'\bmsi\b.*(thin|cyborg|katana|sword|bravo)|(thin|cyborg|katana|sword|bravo).*\bmsi\b', 'MSI Gaming'),
+]
+
+
+def notebook(t):
+    if not re.match(r'(notebook|laptop|macbook|chromebook)\b', t):
+        return None
+    if re.search(r'usad[oa]|seminov|recondicion|vitrine|open ?box|\bkit\b|combo|capa|pel[ií]cula|mochila|suporte|base ', t):
+        return None
+    for r, n in NB_LINHAS:
+        if re.search(r, t):
+            return ('Notebooks', 'Notebook ' + n)
+    return None
+
+
 def nome(titulo):
     """(categoria, nome do produto) pra um título de post, ou None se não der pra ter certeza."""
     t0 = titulo.strip()
     t = re.sub(r'^[^\w]+', '', t0.lower())
     gs = gstorm(t)
     if gs: return gs
+    nb = notebook(t)
+    if nb: return nb
     if not t or FORA.search(t):
         return None
     # placa-mãe
@@ -241,7 +273,7 @@ def carrega():
 def cadastra():
     C = carrega()
     hoje = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=3)).date()
-    desde = (hoje - dt.timedelta(days=30)).isoformat()
+    desde = os.environ.get('CADASTRA_DESDE') or (hoje - dt.timedelta(days=30)).isoformat()
     ja = ja_classificados()
     existentes = set()
     if os.path.exists('base/resumo_produtos.csv'):

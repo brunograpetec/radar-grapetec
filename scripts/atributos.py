@@ -233,6 +233,20 @@ def attrs(cat, produto, titulos):
     elif cat == 'Cadeiras':
         A['Tipo'] = 'Gamer' if 'gamer' in p or sum(1 for t in T if 'gamer' in t) * 2 > len(T) else 'Escritório'
         if 'mais bar' not in produto: A['Marca'] = mk
+    elif cat == 'Notebooks':
+        g = re.search(r'(rtx|gtx|rx)\s?(\d{4})', p)
+        A['Uso'] = 'Gamer' if g else 'Dia a dia'
+        A['Placa de vídeo'] = (g.group(1).upper() + ' ' + g.group(2)) if g else 'Integrada'
+        c = p.split('·')[1] if '·' in p else ''
+        A['Processador'] = ('Ryzen ' + re.search(r'ryzen (\d)', c).group(1)) if re.search(r'ryzen (\d)', c) else \
+            ('Intel i' + re.search(r'\bi(\d)\b|\bi(\d)-', c).group(1 if re.search(r'\bi(\d)\b', c) else 2)) if re.search(r'\bi(\d)\b|\bi(\d)-', c) else \
+            ('Intel Core ' + re.search(r'core (\d)', c).group(1)) if re.search(r'core (\d)', c) else \
+            'Intel N' if re.search(r'intel n\d', c) else 'Apple M' if re.search(r'\bm\d', c) else None
+        ram = _moda([(lambda m: int(m.group(1)) if m else None)(re.search(r'\b(4|8|12|16|24|32|64)\s?gb\s*(?:de\s)?(?:ram|ddr|mem|lpddr|,|\s\d)', t)) for t in T])
+        if ram: A['RAM'] = f'{ram}GB'
+        tela = _moda([(lambda m: m.group(1).replace('.', ',') if m else None)(re.search(r'\b(13[,.]3|14|15[,.]3|15[,.]6|16|17[,.]3)\s?(?:"|”|pol|polegadas|\'\')', t)) for t in T])
+        if tela: A['Tela'] = tela + '"'
+        A['Marca'] = (produto.split()[1] if len(produto.split()) > 1 else None)
     elif cat == 'TVs':
         m = re.match(r'smart tv (.+?) (\d+)" (\S+) · ?(4k|full hd|hd)? ?(.*)$', p)
         if m:

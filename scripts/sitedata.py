@@ -76,6 +76,9 @@ if _o.path.exists('modelos_series.json'):
         PM.append(dict(id=v['id'],n=k,c=v['c'],cat_bucket=False,s=sr,mo=mo,mn=mn,v=var,lo=lo[1],lod=(D0+dt.timedelta(lo[0])).isoformat(),los=inv.get(lo[2],'?'),
             u=last[1],ud=ud,ul=inv.get(last[2],'?'),posts=len(sr),dias=len(sr),alvo=alvo,selo=selo,f=False))
 data['PM']=PM
+# filtros por categoria lidos pelo site (dá pra mudar filtro sem mexer no WordPress)
+data['FORD']={'Notebooks':['Uso','Placa de vídeo','Processador','RAM','Tela','Marca']}
+data['VORD']={'Uso':['Dia a dia','Gamer'],'RAM':['4GB','8GB','12GB','16GB','24GB','32GB','64GB'],'Placa de vídeo':['Integrada','RTX 2050','RTX 3050','RTX 4050','RTX 4060','RTX 4070','RTX 5050','RTX 5060','RTX 5070']}
 s=json.dumps(data,ensure_ascii=False,separators=(',',':'))
 open('site_data.json','w').write(s); print(len(s),'bytes',len(P),'produtos'); print([ (a['n'],a['post']) for a in ach])
 import collections; print(collections.Counter(p['selo'] for p in P)); print(therm)

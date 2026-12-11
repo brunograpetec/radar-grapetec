@@ -161,3 +161,17 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Headsets e fones** (1): Headset Attack Shark L90
 - **Mouses** (1): Mouse Redragon M999
 - **Teclados** (1): Teclado Ajazz NK61
+
+## 11/12/2026: 118 produtos novos
+- **Coolers** (10): Water cooler TGT TGT-SPLV120-BK01, Air cooler Husky HAC500PT, Air cooler Mach1 P50I, Air cooler DeepCool AG620, Air cooler Mach1 B60T-ARGB, Water cooler Rise Mode Frost 360mm, Water cooler Kalkan Iota V2 240mm, Water cooler NZXT KR24E 240mm, Air cooler PCYes ACTBKA120, Water cooler Mach1 GK120
+- **Fontes** (10): Fonte Pichau PG-G1200-BK01, Fonte NZXT C750, Fonte Mancer MCR-THR600-BL01, Fonte PCYes FM600WBV, Fonte Rise Mode RM-PSU-ELK-650-B, Fonte PCYes FM600WWG, Fonte Montech Century Ii 1050W, Fonte Gamemax GP650, Fonte Cooler Master Mwe 750W, Fonte Husky HFN550PT
+- **Gabinetes** (22): Gabinete Montech X3 Glass, Gabinete Gamdias GC11, Gabinete Redragon CA-609B, Gabinete Acegeek Omniview, Gabinete PCYes Forcefield Mini, Gabinete Bluecase BG-066, Gabinete Mancer Mugen, Gabinete Lian Li V100, Gabinete Redragon CA-607B, Gabinete MSI M110A, Gabinete SuperFrame Vhagar Atx, Gabinete Mancer CV300, Gabinete Lian Li O11, Gabinete Rise Mode Crystal Glass, Gabinete PCYes Kauri Black, Gabinete PCYes Velyr Black, Gabinete Acegeek Icecube, Gabinete Kalkan KLK00080, Gabinete Pichau Cypher, Gabinete Ninja Tessen M-atx, Gabinete Kalkan KLK00088, Gabinete Redragon CA-613B
+- **Headsets e fones** (14): Headset HyperX 727A9AA, Headset Philips TAT1209BK, Headset Fifine H9 Som, Headset Corsair Void, Headset Fifine H16, Headset Pichau PCH-VGAP-BL01, Headset Pichau PCH-VGA-BL01, Headset Rise Mode Surround 7.1, Headset Pichau PCH-AZRS-BL01, Headset HyperX Cloud Iii, Headset Redragon H260RGB, Headset Xiaomi Redmi Buds, Headset Redragon H858, Headset Havit H2015
+- **Monitores** (13): Monitor Gigabyte CO49DQ, Monitor Philips 221V8LB3, Monitor Husky HMG00524PT, Monitor ASUS VA259HGA, Monitor ASUS VG259Q5A, Monitor AOC 24G42HE, Monitor Samsung LS24D300GALMZD, Monitor LG 27U511SB, Monitor BenQ EX3410R, Monitor Mancer MCR-HZ3N24-BL1, Monitor Samsung UJ59, Monitor Concórdia CZ238F, Monitor MSI 276CXF
+- **Mouses** (10): Mouse Logitech G305 Lightspeed, Mouse Attack Shark PAW3395PRO, Mouse Machenike JJ02G3006, Mouse Redragon Invader Pro, Mouse Logitech M650, Mouse Logitech G203 Lightsync, Mouse Ajazz AJ139, Mouse Attack Shark G3PRO, Mouse Redragon PAW3311M815-STD, Mouse Attack Shark G3 Bluetooth
+- **Notebooks** (19): Notebook Asus Vivobook, Notebook Positivo Vision, Notebook Acer Aspire Go, Notebook HP 200/250, Notebook Acer Nitro V16, Notebook Lenovo IdeaPad Slim, Notebook Asus Vivobook S, Notebook Asus ROG Strix, Notebook Asus TUF Gaming, Notebook Acer Predator, Notebook Lenovo IdeaPad, Notebook Samsung Galaxy Book, Notebook Apple MacBook, Notebook Acer Aspire, Notebook Asus Vivobook Go, Notebook VAIO FE16, Notebook Acer Nitro, Notebook Lenovo Yoga, Notebook Dell Alienware
+- **Placas de vídeo** (1): GTX 1660 Super
+- **Placas-mãe** (1): Placa-mãe MSI PRO B760M-E
+- **Processadores** (3): Intel Core Ultra 7 265KF, Ryzen 9 9900X3D, Intel Core i3-10100F
+- **SSD** (5): SSD Kootion X15LITE 500GB, SSD Crucial P510 2TB, SSD Ediloca ES106 500GB, SSD Ediloca ES580E 500GB, SSD Hiksemi 1024G 1024GB
+- **Teclados** (10): Teclado TGT TGT-SHRC-BR01, Teclado Redragon K568R, Teclado Logitech K380S, Teclado Logitech G515, Teclado Attack Shark X82, Teclado Redragon K648GG-RGB, Teclado Akko 3061S, Teclado Machenike K500, Teclado Husky HTG200PTMA, Teclado Redragon Lakshmi Laranja

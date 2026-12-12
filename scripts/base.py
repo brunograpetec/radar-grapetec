@@ -118,7 +118,8 @@ for x in clean:
     else:
         c['n']+=1
         if x['p']<c['p']: dd[x['d']].update({kk:x[kk] for kk in ('p','s','id','t')})
-keep={k:v for k,v in daily.items() if len(v)>=6 or 'G-Storm' in k}   # G-Storm (parceiro): todos os produtos, mesmo com poucos dias
+MIN_DIAS=int(os.environ.get('MIN_DIAS','1'))   # Bruno (11/12): todo produto que passou no canal entra no Radar
+keep={k:v for k,v in daily.items() if len(v)>=MIN_DIAS or 'G-Storm' in k}   # G-Storm (parceiro): todos os produtos, mesmo com poucos dias
 import os
 _last=max(d for v in daily.values() for d in v)
 _D0=dt.date.fromisoformat(os.environ.get('D0','2026-10-01'));MA=os.environ.get('MA','2026-10-01');MB=os.environ.get('MB','2026-11-01')

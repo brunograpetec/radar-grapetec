@@ -21,6 +21,10 @@ MARCA = {'asus': 'ASUS', 'gigabyte': 'Gigabyte', 'aorus': 'Gigabyte', 'msi': 'MS
          'philco': 'Philco', 'hisense': 'Hisense', 'semp': 'Semp', 'toshiba': 'Toshiba', 'aiwa': 'Aiwa', 'sony': 'Sony', 'mibao': 'Mibao',
          'ktrok': 'Ktrok', 'superpc': 'SuperPC',
          'spectrum': 'Spectrum', 'up gamer': 'Up Gamer', 'kllisre': 'Kllisre', 'gmog': 'GMOG',
+         'phillips': 'Philips', 'haiz': 'Haiz', 'gamdias': 'Gamdias', 'arzopa': 'Arzopa', 'aitefeir': 'AiteFeir', 'movespeed': 'Movespeed',
+         'obsid': 'Obsid', 'colorfire': 'Colorful', 'alienware': 'Alienware', 'darkplayer': 'Darkplayer', 'ioway': 'Ioway', 'fanxiang': 'Fanxiang',
+         'alphec': 'Alphec', 'be quiet': 'be quiet!', 'jginyue': 'Jginyue', 'soyo': 'Soyo', 'concórdia': 'Concórdia', 'concordia': 'Concórdia',
+         'silicon power': 'Silicon Power', 'inland': 'Inland', 'odyssey': 'Samsung', 'evnia': 'Philips', 'machenike': 'Machenike', 'teamgroup': 'TeamGroup',
          'gbt': 'GBT', 'macrovip': 'Macrovip', 'synex': 'Synex', 'next-bit': 'Next-Bit', 'puskill': 'Puskill', 'cusu': 'CUSU', 'memtech': 'Memtech',
          'juhor': 'Juhor', 'kingfast': 'Kingfast', 'ceamere': 'CeaMere', 'keepdata': 'KeepData', 'gudga': 'Gudga'}
 _MK = sorted(MARCA, key=len, reverse=True)
@@ -72,7 +76,7 @@ def _palavras(t, mk):
     rest = t[i + len(mk):] if i >= 0 else t
     out = []
     for w in re.findall(r"[a-z0-9][a-z0-9\-\.]*", rest):
-        if w in _STOP or re.fullmatch(r'\d+(gb|tb|w|mhz|hz|mm|cm|kg|v)?', w): 
+        if w in _STOP or w in ('tb','gb','hdmi','phillips','philips','ms','mbs','fhd','qhd','uhd','ips','gamer','monitor','ssd','nvme') or re.fullmatch(r'\d+(gb|tb|w|mhz|hz|mm|cm|kg|v)?|\d+[.,]?\d*ms', w): 
             if out: break
             continue
         out.append(w)
@@ -110,14 +114,15 @@ def modelo(produto, titulo):
         if not cod:
             m2 = re.search(r'\b(?=[a-z]*\d)(?=\d*[a-z])[a-z0-9]{2,8}\b', t[t.find(mk.lower()) + len(mk):] if mk.lower() in t else t)
             cod = m2.group(0).upper() if m2 and not NOISE.match(m2.group(0)) else _palavras(t, mk)
-        if not cod: return None
-        return f'SSD {mk} {cod}' + (f' {cap.group(1)}{cap.group(2).upper()}' if cap else '')
+        cod = cod or ''
+        if cod and re.match(r'(?i)^(mb\b|mbs\b|gen\b|ssd\b|nvme\b|pcie\b|m\.?2\b|oem\b|pro gamer)', cod): cod = ''
+        return (f'SSD {mk} {cod}'.rstrip() + (f' {cap.group(1)}{cap.group(2).upper()}' if cap else '')).replace('  ',' ')
     cod0 = _codigo(t, mk)
     cod = cod0 or _palavras(t, mk)
     if not cod: return None
     if produto.startswith('Monitor'):
         if not cod0:
-            sz = re.search(r'\b(2[1-9]|3[0-4])(?:[\.,]\d)?\s?(?:"|”|pol|polegadas|\'\'| ,)', t)
+            sz = re.search(r'\b(2[1-9]|3[0-4])(?:[\.,]\d)?\s?(?:"|”|pol|polegadas|\'\'| ,|\s(?:fhd|qhd|uhd|full|quad|wqhd|ips|va|curvo|polegadas|gamer|4k|2k|1080|1440))', t)
             if not sz: return None
             cod += f' {sz.group(1)}"'
         return f'Monitor {mk} {cod}'

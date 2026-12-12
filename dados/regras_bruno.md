@@ -146,3 +146,7 @@ Regras que o Bruno passou e que o algoritmo segue. Anotar aqui cada regra nova (
 ## Pix x cartão no Eu sei montar (10/12)
 - Resultado tem a chave "⚡ Pix / à vista | 💳 No cartão". No cartão: total estimado por loja + "em até 10x" + quanto a mais que no Pix.
 - Acréscimo por loja (pesquisa 12/2026): KaBuM +15%, Pichau e Terabyte +17,6% (15% off no Pix), Amazon/Mercado Livre/Shopee +5%, AliExpress +8%, outras +10%.
+
+## Radar com todos os produtos (11/12)
+- Antes o Radar só mostrava produto com 6+ dias de post. Agora entra todo produto que passou no canal (1 dia já basta).
+- SSD SATA passou a ser lido (antes só NVMe ou lista fixa). Marcas novas: Movespeed, Darkplayer, Silicon Power, Inland, Haiz, Gamdias, Arzopa, Philips Evnia, Alienware, be quiet!, Soyo, Jginyue etc.

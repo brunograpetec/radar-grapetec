@@ -175,3 +175,8 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Processadores** (3): Intel Core Ultra 7 265KF, Ryzen 9 9900X3D, Intel Core i3-10100F
 - **SSD** (5): SSD Kootion X15LITE 500GB, SSD Crucial P510 2TB, SSD Ediloca ES106 500GB, SSD Ediloca ES580E 500GB, SSD Hiksemi 1024G 1024GB
 - **Teclados** (10): Teclado TGT TGT-SHRC-BR01, Teclado Redragon K568R, Teclado Logitech K380S, Teclado Logitech G515, Teclado Attack Shark X82, Teclado Redragon K648GG-RGB, Teclado Akko 3061S, Teclado Machenike K500, Teclado Husky HTG200PTMA, Teclado Redragon Lakshmi Laranja
+
+## 12/12/2026: 4 produtos novos
+- **Coolers** (1): Air cooler be quiet! BK040
+- **Monitores** (2): Monitor Arzopa 400CD, Monitor Arzopa 300CD
+- **Placas-mãe** (1): Placa-mãe Colorful B760M WiFi

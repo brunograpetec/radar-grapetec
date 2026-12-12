@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-11",
+ "ultimo": "2026-12-12",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -2785,6 +2785,35 @@
    "cat": "Fontes",
    "desde": "2026-12-11",
    "igual": "Fonte MSI MAG A650BN 650W"
+  },
+  "Monitor Arzopa 400CD": {
+   "cat": "Monitores",
+   "desde": "2026-12-12",
+   "posts": 7,
+   "exemplo": "Monitor Portátil Qhd Arzopa Z3fc 16,1 polegadas 2,5 K 180 Hz 2560x1440 16 9 107 sRGB 400cd/m2 Z3 Fc Quad Hd 2k"
+  },
+  "Placa-mãe Colorful B760M WiFi": {
+   "cat": "Placas-mãe",
+   "desde": "2026-12-12",
+   "posts": 4,
+   "exemplo": "Placa-Mãe ColorFire B760M- MEOW WIFI D5 Orange"
+  },
+  "Monitor Arzopa 300CD": {
+   "cat": "Monitores",
+   "desde": "2026-12-12",
+   "posts": 3,
+   "exemplo": "Monitor Portátil Arzopa Z1c 16,1\" Ips Full Hd 1080p, 60Hz, 100 sRGB, 300cd/m2, Usb-C/Mini Hdmi, Hdr10"
+  },
+  "SSD Lexar NM610 500GB": {
+   "cat": "SSD",
+   "desde": "2026-12-12",
+   "igual": "SSD Lexar NM610 1TB"
+  },
+  "Air cooler be quiet! BK040": {
+   "cat": "Coolers",
+   "desde": "2026-12-12",
+   "posts": 2,
+   "exemplo": "Air Cooler/Cooler para processador be quiet Pure Rock 3 LX 120MM AMD/Intel - ARGB- Silencioso - Preto - BK040"
   }
  }
 }

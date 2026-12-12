@@ -16437,6 +16437,126 @@
   {
    "id": "aviso_premio",
    "texto": "Mas atenção: esse campeonato vale prêmio! Os prêmios são surpresa, e muita gente vai ser premiada. Mas é claro: quem chegar no topo leva os melhores! Então nada de moleza. Cada pergunta, cada mímica, cada duelo vale ouro. Quero ver todo mundo com sangue nos olhos! Que vença o melhor!"
+  },
+  {
+   "id": "cd_abre2",
+   "texto": "Atenção, família! Hora do jogo das cordinhas! Tirou a cor da lata? Abre a caixa da mesma cor!"
+  },
+  {
+   "id": "cd_fim2",
+   "texto": "Acabaram as caixas! Feliz Natal!"
+  },
+  {
+   "id": "cd_cx_laranja",
+   "texto": "Caixa laranja! Vamos ver o que tem aqui dentro?"
+  },
+  {
+   "id": "cd_pr_laranja",
+   "texto": "É... chocolates e vinho!"
+  },
+  {
+   "id": "cd_cx_vermelho",
+   "texto": "Caixa vermelho! Vamos ver o que tem aqui dentro?"
+  },
+  {
+   "id": "cd_pr_vermelho",
+   "texto": "É... uma mochila térmica!"
+  },
+  {
+   "id": "cd_cx_preto",
+   "texto": "Caixa preto! Vamos ver o que tem aqui dentro?"
+  },
+  {
+   "id": "cd_pr_preto",
+   "texto": "É... canecas de Natal!"
+  },
+  {
+   "id": "cd_cx_branco",
+   "texto": "Caixa branco! Vamos ver o que tem aqui dentro?"
+  },
+  {
+   "id": "cd_pr_branco",
+   "texto": "É... uma frigideira!"
+  },
+  {
+   "id": "cd_cx_verde",
+   "texto": "Caixa verde! Vamos ver o que tem aqui dentro?"
+  },
+  {
+   "id": "cd_pr_verde",
+   "texto": "É... uma toalha de praia!"
+  },
+  {
+   "id": "cd_cx_marrom",
+   "texto": "Caixa marrom! Vamos ver o que tem aqui dentro?"
+  },
+  {
+   "id": "cd_pr_marrom",
+   "texto": "É... um par de Havaianas!"
+  },
+  {
+   "id": "cd_cx_amarelo",
+   "texto": "Caixa amarelo! Vamos ver o que tem aqui dentro?"
+  },
+  {
+   "id": "cd_pr_amarelo",
+   "texto": "É... uma garrafa térmica!"
+  },
+  {
+   "id": "cd_cx_roxo",
+   "texto": "Caixa roxo! Vamos ver o que tem aqui dentro?"
+  },
+  {
+   "id": "cd_pr_roxo",
+   "texto": "É... vinho Cabernet Sauvignon e alfajor!"
+  },
+  {
+   "id": "cd_cx_azul",
+   "texto": "Caixa azul! Vamos ver o que tem aqui dentro?"
+  },
+  {
+   "id": "cd_pr_azul",
+   "texto": "É... um espumante!"
+  },
+  {
+   "id": "cd_cx_quadriculado",
+   "texto": "Caixa quadriculado! Vamos ver o que tem aqui dentro?"
+  },
+  {
+   "id": "cd_pr_quadriculado",
+   "texto": "É... um fone sem fio!"
+  },
+  {
+   "id": "cd_cx_cinza",
+   "texto": "Caixa cinza! Vamos ver o que tem aqui dentro?"
+  },
+  {
+   "id": "cd_pr_cinza",
+   "texto": "É... uma caixa de som!"
+  },
+  {
+   "id": "cd_cx_azulclaro",
+   "texto": "Caixa azul-claro! Vamos ver o que tem aqui dentro?"
+  },
+  {
+   "id": "cd_pr_azulclaro",
+   "texto": "É... um protetor solar!"
+  },
+  {
+   "id": "cd_cx_rosa",
+   "texto": "Caixa rosa! Vamos ver o que tem aqui dentro?"
+  },
+  {
+   "id": "cd_pr_rosa",
+   "texto": "É... uma camisa da Centauro!"
+  },
+  {
+   "id": "cd_cx_julia",
+   "texto": "Olha só! A caixa da Júlia, a nenê da família! Vamos ver o que tem pra ela?"
+  },
+  {
+   "id": "cd_pr_julia",
+   "texto": "É... um pote térmico, pra papinha da Júlia!"
   }
  ],
  "tom": "+4Hz"

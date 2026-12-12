@@ -1535,10 +1535,10 @@ async function cdRevela(id){const c=CORDAS.find(x=>x.id===id);if(!c||CD_USO[id])
   pr.innerHTML=c.itens.map(i=>`<div class="cd-item">${ICO[i.ico]}<b>${i.nome}</b></div>`).join('<div class="cd-mais">+</div>');
   pr.classList.remove("on");ok.hidden=true;ct.innerHTML="";gift.className="gift";gift.hidden=false;rv.hidden=false;
   await fala(c.bebe?"Olha só! A caixa da Júlia, a nenê da família! Vamos ver o que tem pra ela?":"Caixa "+c.cor.toLowerCase()+"! Vamos ver o que tem aqui dentro?","cd_cx_"+id);if(me!==sessao)return;
-  gift.classList.add("treme");const fim=performance.now()+3200;
+  gift.classList.add("treme");const fim=performance.now()+1600;
   while(performance.now()<fim){if(me!==sessao)return;cdToc();cdFaiscas(gift,10);await cdEspera(260)}
   gift.classList.add("forte");
-  for(const n of [5,4,3,2,1]){if(me!==sessao)return;ct.innerHTML=`<span>${n}</span><span>${n}</span>`;SOM.tique(n===1?1320:880);cdToc();cdFaiscas(gift,16+(6-n)*6);await cdEspera(900)}
+  for(const n of [3,2,1]){if(me!==sessao)return;ct.innerHTML=`<span>${n}</span><span>${n}</span>`;SOM.tique(n===1?1320:880);cdToc();cdFaiscas(gift,16+(4-n)*10);await cdEspera(1000)}
   if(me!==sessao)return;ct.innerHTML="";
   gift.classList.remove("treme","forte");gift.classList.add("aberto");SOM.explosao();cdFaiscas(gift,90);fogos(5000);confete(240);SOM.aplausos(3);
   CD_USO[id]=1;lsSet("natal26caixas",CD_USO);await cdEspera(500);if(me!==sessao)return;gift.hidden=true;pr.classList.add("on");

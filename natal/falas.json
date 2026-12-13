@@ -16617,6 +16617,2914 @@
   {
    "id": "rg_s5c",
    "texto": "São quarenta e cinco segundos por pergunta. E aqui não tem VAR: a resposta certa é a resposta certa! É o último jogo, e é aqui que se decide o campeão! Preparados? Então, vai começar o Show do Milhão!"
+  },
+  {
+   "id": "acerto250_catharina",
+   "texto": "Acertou! Duzentos e cinquenta pontos para a Catharina!"
+  },
+  {
+   "id": "acerto250_daniela",
+   "texto": "Acertou! Duzentos e cinquenta pontos para a Dani!"
+  },
+  {
+   "id": "acerto250_arthur",
+   "texto": "Acertou! Duzentos e cinquenta pontos para o Arthur!"
+  },
+  {
+   "id": "acerto250_lucca",
+   "texto": "Acertou! Duzentos e cinquenta pontos para o Lucca!"
+  },
+  {
+   "id": "acerto250_fatima",
+   "texto": "Acertou! Duzentos e cinquenta pontos para a Fátima!"
+  },
+  {
+   "id": "acerto250_junior",
+   "texto": "Acertou! Duzentos e cinquenta pontos para o Júnior!"
+  },
+  {
+   "id": "acerto250_felipe",
+   "texto": "Acertou! Duzentos e cinquenta pontos para o Felipe!"
+  },
+  {
+   "id": "acerto250_juliana",
+   "texto": "Acertou! Duzentos e cinquenta pontos para a Juliana!"
+  },
+  {
+   "id": "acerto250_amanda",
+   "texto": "Acertou! Duzentos e cinquenta pontos para a Amanda!"
+  },
+  {
+   "id": "acerto250_leo",
+   "texto": "Acertou! Duzentos e cinquenta pontos para o Léo!"
+  },
+  {
+   "id": "acerto250_angela",
+   "texto": "Acertou! Duzentos e cinquenta pontos para a Ângela!"
+  },
+  {
+   "id": "acerto250_otto",
+   "texto": "Acertou! Duzentos e cinquenta pontos para o Otto!"
+  },
+  {
+   "id": "q_g_fut401",
+   "texto": "Em qual clube o Ronaldo Fenômeno jogava quando ganhou a Copa de 2002?"
+  },
+  {
+   "id": "q_g_fut401_0",
+   "texto": "Inter de Milão."
+  },
+  {
+   "id": "q_g_fut401_1",
+   "texto": "Real Madrid."
+  },
+  {
+   "id": "q_g_fut401_2",
+   "texto": "Barcelona."
+  },
+  {
+   "id": "q_g_fut401_3",
+   "texto": "PSV."
+  },
+  {
+   "id": "q_g_fut402",
+   "texto": "Quem marcou os dois gols do Brasil na final da Copa de 2002, contra a Alemanha?"
+  },
+  {
+   "id": "q_g_fut402_0",
+   "texto": "Ronaldo."
+  },
+  {
+   "id": "q_g_fut402_1",
+   "texto": "Rivaldo."
+  },
+  {
+   "id": "q_g_fut402_2",
+   "texto": "Ronaldinho Gaúcho."
+  },
+  {
+   "id": "q_g_fut402_3",
+   "texto": "Edmílson."
+  },
+  {
+   "id": "q_g_fut403",
+   "texto": "Qual país sediou a Copa do Mundo de 1998?"
+  },
+  {
+   "id": "q_g_fut403_0",
+   "texto": "França."
+  },
+  {
+   "id": "q_g_fut403_1",
+   "texto": "Estados Unidos."
+  },
+  {
+   "id": "q_g_fut403_2",
+   "texto": "Itália."
+  },
+  {
+   "id": "q_g_fut403_3",
+   "texto": "Coreia do Sul."
+  },
+  {
+   "id": "q_g_fut404",
+   "texto": "Quem é o maior artilheiro da história das Copas do Mundo?"
+  },
+  {
+   "id": "q_g_fut404_0",
+   "texto": "Miroslav Klose."
+  },
+  {
+   "id": "q_g_fut404_1",
+   "texto": "Ronaldo Fenômeno."
+  },
+  {
+   "id": "q_g_fut404_2",
+   "texto": "Pelé."
+  },
+  {
+   "id": "q_g_fut404_3",
+   "texto": "Messi."
+  },
+  {
+   "id": "q_g_fut405",
+   "texto": "Em que ano o Vasco ganhou o seu primeiro Campeonato Brasileiro?"
+  },
+  {
+   "id": "q_g_fut405_0",
+   "texto": "1974."
+  },
+  {
+   "id": "q_g_fut405_1",
+   "texto": "1989."
+  },
+  {
+   "id": "q_g_fut405_2",
+   "texto": "1997."
+  },
+  {
+   "id": "q_g_fut405_3",
+   "texto": "2000."
+  },
+  {
+   "id": "q_g_fut406",
+   "texto": "Contra qual seleção o Brasil venceu a final da Copa de 1970?"
+  },
+  {
+   "id": "q_g_fut406_0",
+   "texto": "Itália."
+  },
+  {
+   "id": "q_g_fut406_1",
+   "texto": "Alemanha."
+  },
+  {
+   "id": "q_g_fut406_2",
+   "texto": "Uruguai."
+  },
+  {
+   "id": "q_g_fut406_3",
+   "texto": "Holanda."
+  },
+  {
+   "id": "q_g_fut407",
+   "texto": "Quantos gols o Pelé marcou em Copas do Mundo?"
+  },
+  {
+   "id": "q_g_fut407_0",
+   "texto": "12."
+  },
+  {
+   "id": "q_g_fut407_1",
+   "texto": "8."
+  },
+  {
+   "id": "q_g_fut407_2",
+   "texto": "10."
+  },
+  {
+   "id": "q_g_fut407_3",
+   "texto": "15."
+  },
+  {
+   "id": "q_g_fut408",
+   "texto": "Qual foi o primeiro clube brasileiro campeão da Libertadores?"
+  },
+  {
+   "id": "q_g_fut408_0",
+   "texto": "Santos."
+  },
+  {
+   "id": "q_g_fut408_1",
+   "texto": "Cruzeiro."
+  },
+  {
+   "id": "q_g_fut408_2",
+   "texto": "Flamengo."
+  },
+  {
+   "id": "q_g_fut408_3",
+   "texto": "Grêmio."
+  },
+  {
+   "id": "q_g_fut409",
+   "texto": "Qual brasileiro ganhou a Bola de Ouro da revista France Football em 2005?"
+  },
+  {
+   "id": "q_g_fut409_0",
+   "texto": "Ronaldinho Gaúcho."
+  },
+  {
+   "id": "q_g_fut409_1",
+   "texto": "Kaká."
+  },
+  {
+   "id": "q_g_fut409_2",
+   "texto": "Ronaldo."
+  },
+  {
+   "id": "q_g_fut409_3",
+   "texto": "Rivaldo."
+  },
+  {
+   "id": "q_g_fut410",
+   "texto": "Quem era o goleiro titular do Brasil no tetra de 1994?"
+  },
+  {
+   "id": "q_g_fut410_0",
+   "texto": "Taffarel."
+  },
+  {
+   "id": "q_g_fut410_1",
+   "texto": "Dida."
+  },
+  {
+   "id": "q_g_fut410_2",
+   "texto": "Zetti."
+  },
+  {
+   "id": "q_g_fut410_3",
+   "texto": "Marcos."
+  },
+  {
+   "id": "q_g_fut411",
+   "texto": "Em que ano o Fluminense ganhou a sua primeira Libertadores?"
+  },
+  {
+   "id": "q_g_fut411_0",
+   "texto": "2023."
+  },
+  {
+   "id": "q_g_fut411_1",
+   "texto": "2008."
+  },
+  {
+   "id": "q_g_fut411_2",
+   "texto": "2012."
+  },
+  {
+   "id": "q_g_fut411_3",
+   "texto": "2019."
+  },
+  {
+   "id": "q_g_fut412",
+   "texto": "Contra qual time o Botafogo venceu a final da Libertadores de 2024?"
+  },
+  {
+   "id": "q_g_fut412_0",
+   "texto": "Atlético Mineiro."
+  },
+  {
+   "id": "q_g_fut412_1",
+   "texto": "River Plate."
+  },
+  {
+   "id": "q_g_fut412_2",
+   "texto": "Flamengo."
+  },
+  {
+   "id": "q_g_fut412_3",
+   "texto": "Peñarol."
+  },
+  {
+   "id": "q_g_tv401",
+   "texto": "Na versão original de 'Vale Tudo', de 1988, quem matou Odete Roitman?"
+  },
+  {
+   "id": "q_g_tv401_0",
+   "texto": "Leila."
+  },
+  {
+   "id": "q_g_tv401_1",
+   "texto": "Maria de Fátima."
+  },
+  {
+   "id": "q_g_tv401_2",
+   "texto": "Raquel."
+  },
+  {
+   "id": "q_g_tv401_3",
+   "texto": "Marco Aurélio."
+  },
+  {
+   "id": "q_g_tv402",
+   "texto": "Qual era o nome verdadeiro do Chacrinha?"
+  },
+  {
+   "id": "q_g_tv402_0",
+   "texto": "Abelardo Barbosa."
+  },
+  {
+   "id": "q_g_tv402_1",
+   "texto": "José Abelardo Silva."
+  },
+  {
+   "id": "q_g_tv402_2",
+   "texto": "Antônio Barbosa."
+  },
+  {
+   "id": "q_g_tv402_3",
+   "texto": "Abelardo Figueiredo."
+  },
+  {
+   "id": "q_g_tv403",
+   "texto": "Qual é o nome verdadeiro do apresentador Silvio Santos?"
+  },
+  {
+   "id": "q_g_tv403_0",
+   "texto": "Senor Abravanel."
+  },
+  {
+   "id": "q_g_tv403_1",
+   "texto": "Sílvio de Abreu."
+  },
+  {
+   "id": "q_g_tv403_2",
+   "texto": "Samuel Abravanel."
+  },
+  {
+   "id": "q_g_tv403_3",
+   "texto": "Silvio Abrantes."
+  },
+  {
+   "id": "q_g_tv404",
+   "texto": "Em que ano estreou o Big Brother Brasil?"
+  },
+  {
+   "id": "q_g_tv404_0",
+   "texto": "2002."
+  },
+  {
+   "id": "q_g_tv404_1",
+   "texto": "1999."
+  },
+  {
+   "id": "q_g_tv404_2",
+   "texto": "2000."
+  },
+  {
+   "id": "q_g_tv404_3",
+   "texto": "2004."
+  },
+  {
+   "id": "q_g_tv405",
+   "texto": "Quem venceu a primeira edição do Big Brother Brasil?"
+  },
+  {
+   "id": "q_g_tv405_0",
+   "texto": "Kleber Bambam."
+  },
+  {
+   "id": "q_g_tv405_1",
+   "texto": "Dhomini."
+  },
+  {
+   "id": "q_g_tv405_2",
+   "texto": "Grazi Massafera."
+  },
+  {
+   "id": "q_g_tv405_3",
+   "texto": "Jean Wyllys."
+  },
+  {
+   "id": "q_g_tv406",
+   "texto": "Qual novela tinha o personagem Tufão, vivido por Murilo Benício?"
+  },
+  {
+   "id": "q_g_tv406_0",
+   "texto": "Avenida Brasil."
+  },
+  {
+   "id": "q_g_tv406_1",
+   "texto": "Amor à Vida."
+  },
+  {
+   "id": "q_g_tv406_2",
+   "texto": "Fina Estampa."
+  },
+  {
+   "id": "q_g_tv406_3",
+   "texto": "A Favorita."
+  },
+  {
+   "id": "q_g_tv407",
+   "texto": "Qual ator mexicano criou e interpretou o Chaves?"
+  },
+  {
+   "id": "q_g_tv407_0",
+   "texto": "Roberto Gómez Bolaños."
+  },
+  {
+   "id": "q_g_tv407_1",
+   "texto": "Ramón Valdés."
+  },
+  {
+   "id": "q_g_tv407_2",
+   "texto": "Carlos Villagrán."
+  },
+  {
+   "id": "q_g_tv407_3",
+   "texto": "Rubén Aguirre."
+  },
+  {
+   "id": "q_g_tv408",
+   "texto": "Em qual cidade mora a família Simpson?"
+  },
+  {
+   "id": "q_g_tv408_0",
+   "texto": "Springfield."
+  },
+  {
+   "id": "q_g_tv408_1",
+   "texto": "Shelbyville."
+  },
+  {
+   "id": "q_g_tv408_2",
+   "texto": "Quahog."
+  },
+  {
+   "id": "q_g_tv408_3",
+   "texto": "South Park."
+  },
+  {
+   "id": "q_g_tv409",
+   "texto": "Em 'Friends', qual é o nome do café onde a turma se encontra?"
+  },
+  {
+   "id": "q_g_tv409_0",
+   "texto": "Central Perk."
+  },
+  {
+   "id": "q_g_tv409_1",
+   "texto": "Monk's Café."
+  },
+  {
+   "id": "q_g_tv409_2",
+   "texto": "Luke's."
+  },
+  {
+   "id": "q_g_tv409_3",
+   "texto": "Coffee Bean."
+  },
+  {
+   "id": "q_g_tv410",
+   "texto": "Qual série tem o professor de química Walter White?"
+  },
+  {
+   "id": "q_g_tv410_0",
+   "texto": "Breaking Bad."
+  },
+  {
+   "id": "q_g_tv410_1",
+   "texto": "Ozark."
+  },
+  {
+   "id": "q_g_tv410_2",
+   "texto": "Dexter."
+  },
+  {
+   "id": "q_g_tv410_3",
+   "texto": "Narcos."
+  },
+  {
+   "id": "q_g_tv411",
+   "texto": "Qual humorista criou o personagem Didi Mocó, dos Trapalhões?"
+  },
+  {
+   "id": "q_g_tv411_0",
+   "texto": "Renato Aragão."
+  },
+  {
+   "id": "q_g_tv411_1",
+   "texto": "Dedé Santana."
+  },
+  {
+   "id": "q_g_tv411_2",
+   "texto": "Mussum."
+  },
+  {
+   "id": "q_g_tv411_3",
+   "texto": "Zacarias."
+  },
+  {
+   "id": "q_g_tv412",
+   "texto": "Em 'Mulheres de Areia', como se chamavam as gêmeas vividas por Glória Pires?"
+  },
+  {
+   "id": "q_g_tv412_0",
+   "texto": "Ruth e Raquel."
+  },
+  {
+   "id": "q_g_tv412_1",
+   "texto": "Maria e Marta."
+  },
+  {
+   "id": "q_g_tv412_2",
+   "texto": "Júlia e Joana."
+  },
+  {
+   "id": "q_g_tv412_3",
+   "texto": "Helena e Heloísa."
+  },
+  {
+   "id": "q_g_mus401",
+   "texto": "Quem gravou 'Sina', com o verso 'Pai e mãe, ouro de mina'?"
+  },
+  {
+   "id": "q_g_mus401_0",
+   "texto": "Djavan."
+  },
+  {
+   "id": "q_g_mus401_1",
+   "texto": "Caetano Veloso."
+  },
+  {
+   "id": "q_g_mus401_2",
+   "texto": "Milton Nascimento."
+  },
+  {
+   "id": "q_g_mus401_3",
+   "texto": "Gilberto Gil."
+  },
+  {
+   "id": "q_g_mus402",
+   "texto": "Quem compôs 'Aquarela do Brasil'?"
+  },
+  {
+   "id": "q_g_mus402_0",
+   "texto": "Ary Barroso."
+  },
+  {
+   "id": "q_g_mus402_1",
+   "texto": "Noel Rosa."
+  },
+  {
+   "id": "q_g_mus402_2",
+   "texto": "Pixinguinha."
+  },
+  {
+   "id": "q_g_mus402_3",
+   "texto": "Cartola."
+  },
+  {
+   "id": "q_g_mus403",
+   "texto": "Qual banda gravou 'Hotel California'?"
+  },
+  {
+   "id": "q_g_mus403_0",
+   "texto": "Eagles."
+  },
+  {
+   "id": "q_g_mus403_1",
+   "texto": "Fleetwood Mac."
+  },
+  {
+   "id": "q_g_mus403_2",
+   "texto": "The Doors."
+  },
+  {
+   "id": "q_g_mus403_3",
+   "texto": "Creedence."
+  },
+  {
+   "id": "q_g_mus404",
+   "texto": "Qual cantora gravou 'Rolling in the Deep' e 'Hello'?"
+  },
+  {
+   "id": "q_g_mus404_0",
+   "texto": "Adele."
+  },
+  {
+   "id": "q_g_mus404_1",
+   "texto": "Amy Winehouse."
+  },
+  {
+   "id": "q_g_mus404_2",
+   "texto": "Beyoncé."
+  },
+  {
+   "id": "q_g_mus404_3",
+   "texto": "Rihanna."
+  },
+  {
+   "id": "q_g_mus405",
+   "texto": "Qual banda tinha o vocalista Kurt Cobain?"
+  },
+  {
+   "id": "q_g_mus405_0",
+   "texto": "Nirvana."
+  },
+  {
+   "id": "q_g_mus405_1",
+   "texto": "Pearl Jam."
+  },
+  {
+   "id": "q_g_mus405_2",
+   "texto": "Foo Fighters."
+  },
+  {
+   "id": "q_g_mus405_3",
+   "texto": "Guns N' Roses."
+  },
+  {
+   "id": "q_g_mus406",
+   "texto": "Qual sambista é conhecido como 'o Poeta da Vila'?"
+  },
+  {
+   "id": "q_g_mus406_0",
+   "texto": "Noel Rosa."
+  },
+  {
+   "id": "q_g_mus406_1",
+   "texto": "Cartola."
+  },
+  {
+   "id": "q_g_mus406_2",
+   "texto": "Martinho da Vila."
+  },
+  {
+   "id": "q_g_mus406_3",
+   "texto": "Paulinho da Viola."
+  },
+  {
+   "id": "q_g_mus407",
+   "texto": "De que país é o grupo ABBA?"
+  },
+  {
+   "id": "q_g_mus407_0",
+   "texto": "Suécia."
+  },
+  {
+   "id": "q_g_mus407_1",
+   "texto": "Noruega."
+  },
+  {
+   "id": "q_g_mus407_2",
+   "texto": "Dinamarca."
+  },
+  {
+   "id": "q_g_mus407_3",
+   "texto": "Holanda."
+  },
+  {
+   "id": "q_g_mus408",
+   "texto": "Quem compôs e gravou 'Construção', de 1971?"
+  },
+  {
+   "id": "q_g_mus408_0",
+   "texto": "Chico Buarque."
+  },
+  {
+   "id": "q_g_mus408_1",
+   "texto": "Caetano Veloso."
+  },
+  {
+   "id": "q_g_mus408_2",
+   "texto": "Tom Jobim."
+  },
+  {
+   "id": "q_g_mus408_3",
+   "texto": "Vinicius de Moraes."
+  },
+  {
+   "id": "q_g_mus409",
+   "texto": "Qual banda gravou 'Lanterna dos Afogados'?"
+  },
+  {
+   "id": "q_g_mus409_0",
+   "texto": "Os Paralamas do Sucesso."
+  },
+  {
+   "id": "q_g_mus409_1",
+   "texto": "Titãs."
+  },
+  {
+   "id": "q_g_mus409_2",
+   "texto": "Barão Vermelho."
+  },
+  {
+   "id": "q_g_mus409_3",
+   "texto": "Kid Abelha."
+  },
+  {
+   "id": "q_g_mus410",
+   "texto": "Qual cantora tinha o apelido de 'Pimentinha'?"
+  },
+  {
+   "id": "q_g_mus410_0",
+   "texto": "Elis Regina."
+  },
+  {
+   "id": "q_g_mus410_1",
+   "texto": "Gal Costa."
+  },
+  {
+   "id": "q_g_mus410_2",
+   "texto": "Maria Bethânia."
+  },
+  {
+   "id": "q_g_mus410_3",
+   "texto": "Rita Lee."
+  },
+  {
+   "id": "q_g_mus411",
+   "texto": "Qual compositor escreveu a ópera 'A Flauta Mágica'?"
+  },
+  {
+   "id": "q_g_mus411_0",
+   "texto": "Mozart."
+  },
+  {
+   "id": "q_g_mus411_1",
+   "texto": "Beethoven."
+  },
+  {
+   "id": "q_g_mus411_2",
+   "texto": "Bach."
+  },
+  {
+   "id": "q_g_mus411_3",
+   "texto": "Verdi."
+  },
+  {
+   "id": "q_g_mus412",
+   "texto": "Qual banda mineira gravou 'Garota Nacional'?"
+  },
+  {
+   "id": "q_g_mus412_0",
+   "texto": "Skank."
+  },
+  {
+   "id": "q_g_mus412_1",
+   "texto": "Jota Quest."
+  },
+  {
+   "id": "q_g_mus412_2",
+   "texto": "Pato Fu."
+  },
+  {
+   "id": "q_g_mus412_3",
+   "texto": "Biquini Cavadão."
+  },
+  {
+   "id": "q_g_geo401",
+   "texto": "Qual é a capital da Turquia?"
+  },
+  {
+   "id": "q_g_geo401_0",
+   "texto": "Ancara."
+  },
+  {
+   "id": "q_g_geo401_1",
+   "texto": "Istambul."
+  },
+  {
+   "id": "q_g_geo401_2",
+   "texto": "Esmirna."
+  },
+  {
+   "id": "q_g_geo401_3",
+   "texto": "Antália."
+  },
+  {
+   "id": "q_g_geo402",
+   "texto": "Qual é a capital da Nova Zelândia?"
+  },
+  {
+   "id": "q_g_geo402_0",
+   "texto": "Wellington."
+  },
+  {
+   "id": "q_g_geo402_1",
+   "texto": "Auckland."
+  },
+  {
+   "id": "q_g_geo402_2",
+   "texto": "Christchurch."
+  },
+  {
+   "id": "q_g_geo402_3",
+   "texto": "Sydney."
+  },
+  {
+   "id": "q_g_geo403",
+   "texto": "Qual é o rio mais longo da Europa?"
+  },
+  {
+   "id": "q_g_geo403_0",
+   "texto": "Volga."
+  },
+  {
+   "id": "q_g_geo403_1",
+   "texto": "Danúbio."
+  },
+  {
+   "id": "q_g_geo403_2",
+   "texto": "Reno."
+  },
+  {
+   "id": "q_g_geo403_3",
+   "texto": "Tejo."
+  },
+  {
+   "id": "q_g_geo404",
+   "texto": "Palmas é a capital de qual estado?"
+  },
+  {
+   "id": "q_g_geo404_0",
+   "texto": "Tocantins."
+  },
+  {
+   "id": "q_g_geo404_1",
+   "texto": "Goiás."
+  },
+  {
+   "id": "q_g_geo404_2",
+   "texto": "Mato Grosso."
+  },
+  {
+   "id": "q_g_geo404_3",
+   "texto": "Piauí."
+  },
+  {
+   "id": "q_g_geo405",
+   "texto": "Qual é a capital do Marrocos?"
+  },
+  {
+   "id": "q_g_geo405_0",
+   "texto": "Rabat."
+  },
+  {
+   "id": "q_g_geo405_1",
+   "texto": "Marrakech."
+  },
+  {
+   "id": "q_g_geo405_2",
+   "texto": "Casablanca."
+  },
+  {
+   "id": "q_g_geo405_3",
+   "texto": "Fez."
+  },
+  {
+   "id": "q_g_geo406",
+   "texto": "Em qual país fica a cidade antiga de Petra, esculpida na pedra?"
+  },
+  {
+   "id": "q_g_geo406_0",
+   "texto": "Jordânia."
+  },
+  {
+   "id": "q_g_geo406_1",
+   "texto": "Egito."
+  },
+  {
+   "id": "q_g_geo406_2",
+   "texto": "Israel."
+  },
+  {
+   "id": "q_g_geo406_3",
+   "texto": "Turquia."
+  },
+  {
+   "id": "q_g_geo407",
+   "texto": "Qual é o país mais populoso da África?"
+  },
+  {
+   "id": "q_g_geo407_0",
+   "texto": "Nigéria."
+  },
+  {
+   "id": "q_g_geo407_1",
+   "texto": "Egito."
+  },
+  {
+   "id": "q_g_geo407_2",
+   "texto": "Etiópia."
+  },
+  {
+   "id": "q_g_geo407_3",
+   "texto": "África do Sul."
+  },
+  {
+   "id": "q_g_geo408",
+   "texto": "Qual é a capital do Rio Grande do Norte?"
+  },
+  {
+   "id": "q_g_geo408_0",
+   "texto": "Natal."
+  },
+  {
+   "id": "q_g_geo408_1",
+   "texto": "Mossoró."
+  },
+  {
+   "id": "q_g_geo408_2",
+   "texto": "João Pessoa."
+  },
+  {
+   "id": "q_g_geo408_3",
+   "texto": "Fortaleza."
+  },
+  {
+   "id": "q_g_geo409",
+   "texto": "Qual é o ponto mais alto de Portugal?"
+  },
+  {
+   "id": "q_g_geo409_0",
+   "texto": "Montanha do Pico, nos Açores."
+  },
+  {
+   "id": "q_g_geo409_1",
+   "texto": "Serra da Estrela."
+  },
+  {
+   "id": "q_g_geo409_2",
+   "texto": "Pico Ruivo, na Madeira."
+  },
+  {
+   "id": "q_g_geo409_3",
+   "texto": "Serra do Gerês."
+  },
+  {
+   "id": "q_g_geo410",
+   "texto": "O Canal do Panamá liga quais oceanos?"
+  },
+  {
+   "id": "q_g_geo410_0",
+   "texto": "Atlântico e Pacífico."
+  },
+  {
+   "id": "q_g_geo410_1",
+   "texto": "Atlântico e Índico."
+  },
+  {
+   "id": "q_g_geo410_2",
+   "texto": "Pacífico e Índico."
+  },
+  {
+   "id": "q_g_geo410_3",
+   "texto": "Ártico e Atlântico."
+  },
+  {
+   "id": "q_g_geo411",
+   "texto": "Qual é a capital do Acre?"
+  },
+  {
+   "id": "q_g_geo411_0",
+   "texto": "Rio Branco."
+  },
+  {
+   "id": "q_g_geo411_1",
+   "texto": "Porto Velho."
+  },
+  {
+   "id": "q_g_geo411_2",
+   "texto": "Boa Vista."
+  },
+  {
+   "id": "q_g_geo411_3",
+   "texto": "Macapá."
+  },
+  {
+   "id": "q_g_geo412",
+   "texto": "Depois do Brasil, qual é o maior país da América do Sul?"
+  },
+  {
+   "id": "q_g_geo412_0",
+   "texto": "Argentina."
+  },
+  {
+   "id": "q_g_geo412_1",
+   "texto": "Peru."
+  },
+  {
+   "id": "q_g_geo412_2",
+   "texto": "Colômbia."
+  },
+  {
+   "id": "q_g_geo412_3",
+   "texto": "Bolívia."
+  },
+  {
+   "id": "q_g_his401",
+   "texto": "Em que ano foi promulgada a Constituição brasileira que está em vigor hoje?"
+  },
+  {
+   "id": "q_g_his401_0",
+   "texto": "1988."
+  },
+  {
+   "id": "q_g_his401_1",
+   "texto": "1985."
+  },
+  {
+   "id": "q_g_his401_2",
+   "texto": "1991."
+  },
+  {
+   "id": "q_g_his401_3",
+   "texto": "1967."
+  },
+  {
+   "id": "q_g_his402",
+   "texto": "Qual presidente criou a CLT, a lei dos direitos trabalhistas?"
+  },
+  {
+   "id": "q_g_his402_0",
+   "texto": "Getúlio Vargas."
+  },
+  {
+   "id": "q_g_his402_1",
+   "texto": "Juscelino Kubitschek."
+  },
+  {
+   "id": "q_g_his402_2",
+   "texto": "Dutra."
+  },
+  {
+   "id": "q_g_his402_3",
+   "texto": "João Goulart."
+  },
+  {
+   "id": "q_g_his403",
+   "texto": "Em que ano começou a Segunda Guerra Mundial?"
+  },
+  {
+   "id": "q_g_his403_0",
+   "texto": "1939."
+  },
+  {
+   "id": "q_g_his403_1",
+   "texto": "1935."
+  },
+  {
+   "id": "q_g_his403_2",
+   "texto": "1941."
+  },
+  {
+   "id": "q_g_his403_3",
+   "texto": "1945."
+  },
+  {
+   "id": "q_g_his404",
+   "texto": "Qual rei da França foi executado na guilhotina durante a Revolução Francesa?"
+  },
+  {
+   "id": "q_g_his404_0",
+   "texto": "Luís XVI."
+  },
+  {
+   "id": "q_g_his404_1",
+   "texto": "Luís XIV."
+  },
+  {
+   "id": "q_g_his404_2",
+   "texto": "Napoleão."
+  },
+  {
+   "id": "q_g_his404_3",
+   "texto": "Carlos X."
+  },
+  {
+   "id": "q_g_his405",
+   "texto": "Qual era o antigo nome de Ouro Preto, em Minas Gerais?"
+  },
+  {
+   "id": "q_g_his405_0",
+   "texto": "Vila Rica."
+  },
+  {
+   "id": "q_g_his405_1",
+   "texto": "Vila Real."
+  },
+  {
+   "id": "q_g_his405_2",
+   "texto": "São João del-Rei."
+  },
+  {
+   "id": "q_g_his405_3",
+   "texto": "Mariana."
+  },
+  {
+   "id": "q_g_his406",
+   "texto": "Entre 1808 e 1821, qual cidade foi a sede do reino de Portugal?"
+  },
+  {
+   "id": "q_g_his406_0",
+   "texto": "Rio de Janeiro."
+  },
+  {
+   "id": "q_g_his406_1",
+   "texto": "Lisboa."
+  },
+  {
+   "id": "q_g_his406_2",
+   "texto": "Salvador."
+  },
+  {
+   "id": "q_g_his406_3",
+   "texto": "Porto."
+  },
+  {
+   "id": "q_g_his407",
+   "texto": "Quem foi o primeiro presidente eleito pelo voto direto depois da ditadura militar?"
+  },
+  {
+   "id": "q_g_his407_0",
+   "texto": "Fernando Collor."
+  },
+  {
+   "id": "q_g_his407_1",
+   "texto": "Tancredo Neves."
+  },
+  {
+   "id": "q_g_his407_2",
+   "texto": "José Sarney."
+  },
+  {
+   "id": "q_g_his407_3",
+   "texto": "Itamar Franco."
+  },
+  {
+   "id": "q_g_his408",
+   "texto": "Em que ano o Plano Real criou a moeda real?"
+  },
+  {
+   "id": "q_g_his408_0",
+   "texto": "1994."
+  },
+  {
+   "id": "q_g_his408_1",
+   "texto": "1990."
+  },
+  {
+   "id": "q_g_his408_2",
+   "texto": "1986."
+  },
+  {
+   "id": "q_g_his408_3",
+   "texto": "1998."
+  },
+  {
+   "id": "q_g_his409",
+   "texto": "Qual civilização construiu Machu Picchu?"
+  },
+  {
+   "id": "q_g_his409_0",
+   "texto": "Incas."
+  },
+  {
+   "id": "q_g_his409_1",
+   "texto": "Maias."
+  },
+  {
+   "id": "q_g_his409_2",
+   "texto": "Astecas."
+  },
+  {
+   "id": "q_g_his409_3",
+   "texto": "Olmecas."
+  },
+  {
+   "id": "q_g_his410",
+   "texto": "Quem foi a primeira mulher a ganhar um Prêmio Nobel?"
+  },
+  {
+   "id": "q_g_his410_0",
+   "texto": "Marie Curie."
+  },
+  {
+   "id": "q_g_his410_1",
+   "texto": "Florence Nightingale."
+  },
+  {
+   "id": "q_g_his410_2",
+   "texto": "Madre Teresa."
+  },
+  {
+   "id": "q_g_his410_3",
+   "texto": "Rosalind Franklin."
+  },
+  {
+   "id": "q_g_his411",
+   "texto": "Qual país enfrentou o Brasil, a Argentina e o Uruguai na guerra do século 19?"
+  },
+  {
+   "id": "q_g_his411_0",
+   "texto": "Paraguai."
+  },
+  {
+   "id": "q_g_his411_1",
+   "texto": "Bolívia."
+  },
+  {
+   "id": "q_g_his411_2",
+   "texto": "Chile."
+  },
+  {
+   "id": "q_g_his411_3",
+   "texto": "Peru."
+  },
+  {
+   "id": "q_g_his412",
+   "texto": "Qual navegador português foi o primeiro a contornar o Cabo da Boa Esperança?"
+  },
+  {
+   "id": "q_g_his412_0",
+   "texto": "Bartolomeu Dias."
+  },
+  {
+   "id": "q_g_his412_1",
+   "texto": "Vasco da Gama."
+  },
+  {
+   "id": "q_g_his412_2",
+   "texto": "Pedro Álvares Cabral."
+  },
+  {
+   "id": "q_g_his412_3",
+   "texto": "Fernão de Magalhães."
+  },
+  {
+   "id": "q_g_cie401",
+   "texto": "Qual é o símbolo químico do ferro?"
+  },
+  {
+   "id": "q_g_cie401_0",
+   "texto": "Fe."
+  },
+  {
+   "id": "q_g_cie401_1",
+   "texto": "Fr."
+  },
+  {
+   "id": "q_g_cie401_2",
+   "texto": "Ir."
+  },
+  {
+   "id": "q_g_cie401_3",
+   "texto": "F."
+  },
+  {
+   "id": "q_g_cie402",
+   "texto": "Qual é o menor osso do corpo humano?"
+  },
+  {
+   "id": "q_g_cie402_0",
+   "texto": "Estribo, no ouvido."
+  },
+  {
+   "id": "q_g_cie402_1",
+   "texto": "Falange do dedinho."
+  },
+  {
+   "id": "q_g_cie402_2",
+   "texto": "Rótula."
+  },
+  {
+   "id": "q_g_cie402_3",
+   "texto": "Cóccix."
+  },
+  {
+   "id": "q_g_cie403",
+   "texto": "Qual vitamina o corpo produz quando a pele toma sol?"
+  },
+  {
+   "id": "q_g_cie403_0",
+   "texto": "Vitamina D."
+  },
+  {
+   "id": "q_g_cie403_1",
+   "texto": "Vitamina C."
+  },
+  {
+   "id": "q_g_cie403_2",
+   "texto": "Vitamina A."
+  },
+  {
+   "id": "q_g_cie403_3",
+   "texto": "Vitamina B12."
+  },
+  {
+   "id": "q_g_cie404",
+   "texto": "Qual planeta tem mais luas conhecidas?"
+  },
+  {
+   "id": "q_g_cie404_0",
+   "texto": "Saturno."
+  },
+  {
+   "id": "q_g_cie404_1",
+   "texto": "Júpiter."
+  },
+  {
+   "id": "q_g_cie404_2",
+   "texto": "Netuno."
+  },
+  {
+   "id": "q_g_cie404_3",
+   "texto": "Urano."
+  },
+  {
+   "id": "q_g_cie405",
+   "texto": "Qual é a unidade de medida de força?"
+  },
+  {
+   "id": "q_g_cie405_0",
+   "texto": "Newton."
+  },
+  {
+   "id": "q_g_cie405_1",
+   "texto": "Joule."
+  },
+  {
+   "id": "q_g_cie405_2",
+   "texto": "Watt."
+  },
+  {
+   "id": "q_g_cie405_3",
+   "texto": "Pascal."
+  },
+  {
+   "id": "q_g_cie406",
+   "texto": "Qual tipo de sangue é chamado de doador universal?"
+  },
+  {
+   "id": "q_g_cie406_0",
+   "texto": "O negativo."
+  },
+  {
+   "id": "q_g_cie406_1",
+   "texto": "AB positivo."
+  },
+  {
+   "id": "q_g_cie406_2",
+   "texto": "A negativo."
+  },
+  {
+   "id": "q_g_cie406_3",
+   "texto": "O positivo."
+  },
+  {
+   "id": "q_g_cie407",
+   "texto": "Quantas cavidades tem o coração humano?"
+  },
+  {
+   "id": "q_g_cie407_0",
+   "texto": "4."
+  },
+  {
+   "id": "q_g_cie407_1",
+   "texto": "2."
+  },
+  {
+   "id": "q_g_cie407_2",
+   "texto": "3."
+  },
+  {
+   "id": "q_g_cie407_3",
+   "texto": "6."
+  },
+  {
+   "id": "q_g_cie408",
+   "texto": "Qual é o gás mais abundante no ar que respiramos?"
+  },
+  {
+   "id": "q_g_cie408_0",
+   "texto": "Nitrogênio."
+  },
+  {
+   "id": "q_g_cie408_1",
+   "texto": "Oxigênio."
+  },
+  {
+   "id": "q_g_cie408_2",
+   "texto": "Gás carbônico."
+  },
+  {
+   "id": "q_g_cie408_3",
+   "texto": "Hidrogênio."
+  },
+  {
+   "id": "q_g_cie409",
+   "texto": "Qual é o maior felino do mundo?"
+  },
+  {
+   "id": "q_g_cie409_0",
+   "texto": "Tigre."
+  },
+  {
+   "id": "q_g_cie409_1",
+   "texto": "Leão."
+  },
+  {
+   "id": "q_g_cie409_2",
+   "texto": "Onça-pintada."
+  },
+  {
+   "id": "q_g_cie409_3",
+   "texto": "Leopardo."
+  },
+  {
+   "id": "q_g_cie410",
+   "texto": "Qual cientista organizou a primeira tabela periódica?"
+  },
+  {
+   "id": "q_g_cie410_0",
+   "texto": "Mendeleiev."
+  },
+  {
+   "id": "q_g_cie410_1",
+   "texto": "Lavoisier."
+  },
+  {
+   "id": "q_g_cie410_2",
+   "texto": "Newton."
+  },
+  {
+   "id": "q_g_cie410_3",
+   "texto": "Darwin."
+  },
+  {
+   "id": "q_g_cie411",
+   "texto": "A água congela a quantos graus na escala Fahrenheit?"
+  },
+  {
+   "id": "q_g_cie411_0",
+   "texto": "32."
+  },
+  {
+   "id": "q_g_cie411_1",
+   "texto": "0."
+  },
+  {
+   "id": "q_g_cie411_2",
+   "texto": "10."
+  },
+  {
+   "id": "q_g_cie411_3",
+   "texto": "100."
+  },
+  {
+   "id": "q_g_cie412",
+   "texto": "Em qual parte da célula fica guardado o DNA?"
+  },
+  {
+   "id": "q_g_cie412_0",
+   "texto": "No núcleo."
+  },
+  {
+   "id": "q_g_cie412_1",
+   "texto": "Na membrana."
+  },
+  {
+   "id": "q_g_cie412_2",
+   "texto": "No citoplasma."
+  },
+  {
+   "id": "q_g_cie412_3",
+   "texto": "No ribossomo."
+  },
+  {
+   "id": "q_g_cin401",
+   "texto": "Qual filme ganhou o primeiro Oscar de Melhor Animação, em 2002?"
+  },
+  {
+   "id": "q_g_cin401_0",
+   "texto": "Shrek."
+  },
+  {
+   "id": "q_g_cin401_1",
+   "texto": "Monstros S.A."
+  },
+  {
+   "id": "q_g_cin401_2",
+   "texto": "Procurando Nemo."
+  },
+  {
+   "id": "q_g_cin401_3",
+   "texto": "A Era do Gelo."
+  },
+  {
+   "id": "q_g_cin402",
+   "texto": "Em 'Titanic', qual é o sobrenome do Jack?"
+  },
+  {
+   "id": "q_g_cin402_0",
+   "texto": "Dawson."
+  },
+  {
+   "id": "q_g_cin402_1",
+   "texto": "Hockley."
+  },
+  {
+   "id": "q_g_cin402_2",
+   "texto": "Smith."
+  },
+  {
+   "id": "q_g_cin402_3",
+   "texto": "Brown."
+  },
+  {
+   "id": "q_g_cin403",
+   "texto": "Qual ator interpretou o Forrest Gump?"
+  },
+  {
+   "id": "q_g_cin403_0",
+   "texto": "Tom Hanks."
+  },
+  {
+   "id": "q_g_cin403_1",
+   "texto": "Robin Williams."
+  },
+  {
+   "id": "q_g_cin403_2",
+   "texto": "Kevin Costner."
+  },
+  {
+   "id": "q_g_cin403_3",
+   "texto": "Jim Carrey."
+  },
+  {
+   "id": "q_g_cin404",
+   "texto": "Em 'Harry Potter', qual é o nome da coruja do Harry?"
+  },
+  {
+   "id": "q_g_cin404_0",
+   "texto": "Edwiges."
+  },
+  {
+   "id": "q_g_cin404_1",
+   "texto": "Perebas."
+  },
+  {
+   "id": "q_g_cin404_2",
+   "texto": "Bichento."
+  },
+  {
+   "id": "q_g_cin404_3",
+   "texto": "Fawkes."
+  },
+  {
+   "id": "q_g_cin405",
+   "texto": "Qual diretor fez 'Interestelar' e 'Oppenheimer'?"
+  },
+  {
+   "id": "q_g_cin405_0",
+   "texto": "Christopher Nolan."
+  },
+  {
+   "id": "q_g_cin405_1",
+   "texto": "Steven Spielberg."
+  },
+  {
+   "id": "q_g_cin405_2",
+   "texto": "James Cameron."
+  },
+  {
+   "id": "q_g_cin405_3",
+   "texto": "Ridley Scott."
+  },
+  {
+   "id": "q_g_cin406",
+   "texto": "Em 'Toy Story 3', qual é o nome do urso que cheira a morango?"
+  },
+  {
+   "id": "q_g_cin406_0",
+   "texto": "Lotso."
+  },
+  {
+   "id": "q_g_cin406_1",
+   "texto": "Bala no Alvo."
+  },
+  {
+   "id": "q_g_cin406_2",
+   "texto": "Tostines."
+  },
+  {
+   "id": "q_g_cin406_3",
+   "texto": "Bear."
+  },
+  {
+   "id": "q_g_cin407",
+   "texto": "Qual ator interpretou o capitão Jack Sparrow?"
+  },
+  {
+   "id": "q_g_cin407_0",
+   "texto": "Johnny Depp."
+  },
+  {
+   "id": "q_g_cin407_1",
+   "texto": "Orlando Bloom."
+  },
+  {
+   "id": "q_g_cin407_2",
+   "texto": "Brad Pitt."
+  },
+  {
+   "id": "q_g_cin407_3",
+   "texto": "Keanu Reeves."
+  },
+  {
+   "id": "q_g_cin408",
+   "texto": "Em 'Up: Altas Aventuras', como se chama o velhinho da casa de balões?"
+  },
+  {
+   "id": "q_g_cin408_0",
+   "texto": "Carl."
+  },
+  {
+   "id": "q_g_cin408_1",
+   "texto": "Russell."
+  },
+  {
+   "id": "q_g_cin408_2",
+   "texto": "Charles."
+  },
+  {
+   "id": "q_g_cin408_3",
+   "texto": "Frederico."
+  },
+  {
+   "id": "q_g_cin409",
+   "texto": "Em 'O Mágico de Oz', qual é o nome da menina?"
+  },
+  {
+   "id": "q_g_cin409_0",
+   "texto": "Dorothy."
+  },
+  {
+   "id": "q_g_cin409_1",
+   "texto": "Alice."
+  },
+  {
+   "id": "q_g_cin409_2",
+   "texto": "Wendy."
+  },
+  {
+   "id": "q_g_cin409_3",
+   "texto": "Matilda."
+  },
+  {
+   "id": "q_g_cin410",
+   "texto": "Qual filme da Pixar tem um robozinho que limpa o lixo da Terra?"
+  },
+  {
+   "id": "q_g_cin410_0",
+   "texto": "WALL-E."
+  },
+  {
+   "id": "q_g_cin410_1",
+   "texto": "Robôs."
+  },
+  {
+   "id": "q_g_cin410_2",
+   "texto": "Operação Big Hero."
+  },
+  {
+   "id": "q_g_cin410_3",
+   "texto": "Eva."
+  },
+  {
+   "id": "q_g_cin411",
+   "texto": "Qual atriz interpretou a Hermione em 'Harry Potter'?"
+  },
+  {
+   "id": "q_g_cin411_0",
+   "texto": "Emma Watson."
+  },
+  {
+   "id": "q_g_cin411_1",
+   "texto": "Emma Stone."
+  },
+  {
+   "id": "q_g_cin411_2",
+   "texto": "Keira Knightley."
+  },
+  {
+   "id": "q_g_cin411_3",
+   "texto": "Kristen Stewart."
+  },
+  {
+   "id": "q_g_cin412",
+   "texto": "Em 'Os Incríveis', como se chama a estilista baixinha que faz os uniformes?"
+  },
+  {
+   "id": "q_g_cin412_0",
+   "texto": "Edna Moda."
+  },
+  {
+   "id": "q_g_cin412_1",
+   "texto": "Mirage."
+  },
+  {
+   "id": "q_g_cin412_2",
+   "texto": "Flora."
+  },
+  {
+   "id": "q_g_cin412_3",
+   "texto": "Helena."
+  },
+  {
+   "id": "q_g_nat401",
+   "texto": "São Nicolau, que inspirou o Papai Noel, foi bispo numa cidade que hoje fica em qual país?"
+  },
+  {
+   "id": "q_g_nat401_0",
+   "texto": "Turquia."
+  },
+  {
+   "id": "q_g_nat401_1",
+   "texto": "Finlândia."
+  },
+  {
+   "id": "q_g_nat401_2",
+   "texto": "Alemanha."
+  },
+  {
+   "id": "q_g_nat401_3",
+   "texto": "Grécia."
+  },
+  {
+   "id": "q_g_nat402",
+   "texto": "A música 'Bate o sino pequenino, sino de Belém' é a versão brasileira de qual canção?"
+  },
+  {
+   "id": "q_g_nat402_0",
+   "texto": "Jingle Bells."
+  },
+  {
+   "id": "q_g_nat402_1",
+   "texto": "Noite Feliz."
+  },
+  {
+   "id": "q_g_nat402_2",
+   "texto": "White Christmas."
+  },
+  {
+   "id": "q_g_nat402_3",
+   "texto": "We Wish You a Merry Christmas."
+  },
+  {
+   "id": "q_g_nat403",
+   "texto": "Quais são os nomes dos três Reis Magos?"
+  },
+  {
+   "id": "q_g_nat403_0",
+   "texto": "Belchior, Gaspar e Baltasar."
+  },
+  {
+   "id": "q_g_nat403_1",
+   "texto": "Mateus, Marcos e Lucas."
+  },
+  {
+   "id": "q_g_nat403_2",
+   "texto": "Pedro, Tiago e João."
+  },
+  {
+   "id": "q_g_nat403_3",
+   "texto": "Gaspar, Daniel e Elias."
+  },
+  {
+   "id": "q_g_nat404",
+   "texto": "Em que dia se comemora o Dia de Reis?"
+  },
+  {
+   "id": "q_g_nat404_0",
+   "texto": "6 de janeiro."
+  },
+  {
+   "id": "q_g_nat404_1",
+   "texto": "1º de janeiro."
+  },
+  {
+   "id": "q_g_nat404_2",
+   "texto": "24 de dezembro."
+  },
+  {
+   "id": "q_g_nat404_3",
+   "texto": "2 de fevereiro."
+  },
+  {
+   "id": "q_g_nat405",
+   "texto": "Qual destes presentes os Reis Magos NÃO levaram ao menino Jesus?"
+  },
+  {
+   "id": "q_g_nat405_0",
+   "texto": "Prata."
+  },
+  {
+   "id": "q_g_nat405_1",
+   "texto": "Ouro."
+  },
+  {
+   "id": "q_g_nat405_2",
+   "texto": "Incenso."
+  },
+  {
+   "id": "q_g_nat405_3",
+   "texto": "Mirra."
+  },
+  {
+   "id": "q_g_nat406",
+   "texto": "Segundo a Bíblia, em qual cidade Jesus nasceu?"
+  },
+  {
+   "id": "q_g_nat406_0",
+   "texto": "Belém."
+  },
+  {
+   "id": "q_g_nat406_1",
+   "texto": "Nazaré."
+  },
+  {
+   "id": "q_g_nat406_2",
+   "texto": "Jerusalém."
+  },
+  {
+   "id": "q_g_nat406_3",
+   "texto": "Galileia."
+  },
+  {
+   "id": "q_g_nat407",
+   "texto": "Qual compositor escreveu o famoso 'Aleluia', do oratório 'O Messias'?"
+  },
+  {
+   "id": "q_g_nat407_0",
+   "texto": "Händel."
+  },
+  {
+   "id": "q_g_nat407_1",
+   "texto": "Bach."
+  },
+  {
+   "id": "q_g_nat407_2",
+   "texto": "Mozart."
+  },
+  {
+   "id": "q_g_nat407_3",
+   "texto": "Vivaldi."
+  },
+  {
+   "id": "q_g_nat408",
+   "texto": "Em que ano foi lançado o filme 'Esqueceram de Mim'?"
+  },
+  {
+   "id": "q_g_nat408_0",
+   "texto": "1990."
+  },
+  {
+   "id": "q_g_nat408_1",
+   "texto": "1985."
+  },
+  {
+   "id": "q_g_nat408_2",
+   "texto": "1994."
+  },
+  {
+   "id": "q_g_nat408_3",
+   "texto": "1998."
+  },
+  {
+   "id": "q_g_nat409",
+   "texto": "Como se chama o cachorro do Grinch?"
+  },
+  {
+   "id": "q_g_nat409_0",
+   "texto": "Max."
+  },
+  {
+   "id": "q_g_nat409_1",
+   "texto": "Rex."
+  },
+  {
+   "id": "q_g_nat409_2",
+   "texto": "Bob."
+  },
+  {
+   "id": "q_g_nat409_3",
+   "texto": "Toby."
+  },
+  {
+   "id": "q_g_nat410",
+   "texto": "A palavra 'Natal' quer dizer o quê?"
+  },
+  {
+   "id": "q_g_nat410_0",
+   "texto": "Nascimento."
+  },
+  {
+   "id": "q_g_nat410_1",
+   "texto": "Presente."
+  },
+  {
+   "id": "q_g_nat410_2",
+   "texto": "Família."
+  },
+  {
+   "id": "q_g_nat410_3",
+   "texto": "Estrela."
+  },
+  {
+   "id": "q_g_nat411",
+   "texto": "Qual é o nome do vinho quente com especiarias, típico das feiras de Natal da Alemanha?"
+  },
+  {
+   "id": "q_g_nat411_0",
+   "texto": "Glühwein."
+  },
+  {
+   "id": "q_g_nat411_1",
+   "texto": "Sangria."
+  },
+  {
+   "id": "q_g_nat411_2",
+   "texto": "Eggnog."
+  },
+  {
+   "id": "q_g_nat411_3",
+   "texto": "Quentão."
+  },
+  {
+   "id": "q_g_nat412",
+   "texto": "Em Portugal, onde as crianças deixam algo para receber presentes no Natal?"
+  },
+  {
+   "id": "q_g_nat412_0",
+   "texto": "O sapatinho, junto à lareira."
+  },
+  {
+   "id": "q_g_nat412_1",
+   "texto": "Uma meia na janela."
+  },
+  {
+   "id": "q_g_nat412_2",
+   "texto": "Um prato na mesa."
+  },
+  {
+   "id": "q_g_nat412_3",
+   "texto": "Um copo de leite na porta."
+  },
+  {
+   "id": "q_g_mat401",
+   "texto": "Quanto é 15 x 15?"
+  },
+  {
+   "id": "q_g_mat401_0",
+   "texto": "225."
+  },
+  {
+   "id": "q_g_mat401_1",
+   "texto": "215."
+  },
+  {
+   "id": "q_g_mat401_2",
+   "texto": "250."
+  },
+  {
+   "id": "q_g_mat401_3",
+   "texto": "205."
+  },
+  {
+   "id": "q_g_mat402",
+   "texto": "Quanto é 3 elevado a 4?"
+  },
+  {
+   "id": "q_g_mat402_0",
+   "texto": "81."
+  },
+  {
+   "id": "q_g_mat402_1",
+   "texto": "12."
+  },
+  {
+   "id": "q_g_mat402_2",
+   "texto": "64."
+  },
+  {
+   "id": "q_g_mat402_3",
+   "texto": "27."
+  },
+  {
+   "id": "q_g_mat403",
+   "texto": "Quanto é 25% de 80?"
+  },
+  {
+   "id": "q_g_mat403_0",
+   "texto": "20."
+  },
+  {
+   "id": "q_g_mat403_1",
+   "texto": "25."
+  },
+  {
+   "id": "q_g_mat403_2",
+   "texto": "16."
+  },
+  {
+   "id": "q_g_mat403_3",
+   "texto": "40."
+  },
+  {
+   "id": "q_g_mat404",
+   "texto": "Qual é o próximo número: 3, 6, 11, 18, 27, ...?"
+  },
+  {
+   "id": "q_g_mat404_0",
+   "texto": "38."
+  },
+  {
+   "id": "q_g_mat404_1",
+   "texto": "36."
+  },
+  {
+   "id": "q_g_mat404_2",
+   "texto": "35."
+  },
+  {
+   "id": "q_g_mat404_3",
+   "texto": "40."
+  },
+  {
+   "id": "q_g_mat405",
+   "texto": "Quantos segundos tem um dia inteiro?"
+  },
+  {
+   "id": "q_g_mat405_0",
+   "texto": "86.400."
+  },
+  {
+   "id": "q_g_mat405_1",
+   "texto": "3.600."
+  },
+  {
+   "id": "q_g_mat405_2",
+   "texto": "24.000."
+  },
+  {
+   "id": "q_g_mat405_3",
+   "texto": "60.000."
+  },
+  {
+   "id": "q_g_mat406",
+   "texto": "Qual ano está escrito em números romanos como MMXXVI?"
+  },
+  {
+   "id": "q_g_mat406_0",
+   "texto": "2026."
+  },
+  {
+   "id": "q_g_mat406_1",
+   "texto": "2016."
+  },
+  {
+   "id": "q_g_mat406_2",
+   "texto": "2024."
+  },
+  {
+   "id": "q_g_mat406_3",
+   "texto": "1526."
+  },
+  {
+   "id": "q_g_mat407",
+   "texto": "Um carro a 60 km/h leva quanto tempo para andar 150 km?"
+  },
+  {
+   "id": "q_g_mat407_0",
+   "texto": "2 horas e meia."
+  },
+  {
+   "id": "q_g_mat407_1",
+   "texto": "2 horas."
+  },
+  {
+   "id": "q_g_mat407_2",
+   "texto": "3 horas."
+  },
+  {
+   "id": "q_g_mat407_3",
+   "texto": "1 hora e meia."
+  },
+  {
+   "id": "q_g_mat408",
+   "texto": "Quantos lados tem um dodecágono?"
+  },
+  {
+   "id": "q_g_mat408_0",
+   "texto": "12."
+  },
+  {
+   "id": "q_g_mat408_1",
+   "texto": "10."
+  },
+  {
+   "id": "q_g_mat408_2",
+   "texto": "20."
+  },
+  {
+   "id": "q_g_mat408_3",
+   "texto": "8."
+  },
+  {
+   "id": "q_g_mat409",
+   "texto": "Dois números somam 20 e a diferença entre eles é 4. Qual é o maior?"
+  },
+  {
+   "id": "q_g_mat409_0",
+   "texto": "12."
+  },
+  {
+   "id": "q_g_mat409_1",
+   "texto": "14."
+  },
+  {
+   "id": "q_g_mat409_2",
+   "texto": "16."
+  },
+  {
+   "id": "q_g_mat409_3",
+   "texto": "10."
+  },
+  {
+   "id": "q_g_mat410",
+   "texto": "Quanto é 0,5 x 0,5?"
+  },
+  {
+   "id": "q_g_mat410_0",
+   "texto": "0,25."
+  },
+  {
+   "id": "q_g_mat410_1",
+   "texto": "1."
+  },
+  {
+   "id": "q_g_mat410_2",
+   "texto": "0,5."
+  },
+  {
+   "id": "q_g_mat410_3",
+   "texto": "2,5."
+  },
+  {
+   "id": "q_g_mat411",
+   "texto": "Uma pizza de 8 pedaços: 3 pessoas comeram 2 pedaços cada. Que fração sobrou?"
+  },
+  {
+   "id": "q_g_mat411_0",
+   "texto": "1/4."
+  },
+  {
+   "id": "q_g_mat411_1",
+   "texto": "1/8."
+  },
+  {
+   "id": "q_g_mat411_2",
+   "texto": "3/8."
+  },
+  {
+   "id": "q_g_mat411_3",
+   "texto": "1/2."
+  },
+  {
+   "id": "q_g_mat412",
+   "texto": "Quantos números primos existem entre 1 e 20?"
+  },
+  {
+   "id": "q_g_mat412_0",
+   "texto": "8."
+  },
+  {
+   "id": "q_g_mat412_1",
+   "texto": "6."
+  },
+  {
+   "id": "q_g_mat412_2",
+   "texto": "7."
+  },
+  {
+   "id": "q_g_mat412_3",
+   "texto": "10."
+  },
+  {
+   "id": "q_g_com401",
+   "texto": "A paella é um prato típico de qual país?"
+  },
+  {
+   "id": "q_g_com401_0",
+   "texto": "Espanha."
+  },
+  {
+   "id": "q_g_com401_1",
+   "texto": "Itália."
+  },
+  {
+   "id": "q_g_com401_2",
+   "texto": "México."
+  },
+  {
+   "id": "q_g_com401_3",
+   "texto": "Portugal."
+  },
+  {
+   "id": "q_g_com402",
+   "texto": "Qual é o ingrediente principal do guacamole?"
+  },
+  {
+   "id": "q_g_com402_0",
+   "texto": "Abacate."
+  },
+  {
+   "id": "q_g_com402_1",
+   "texto": "Tomate."
+  },
+  {
+   "id": "q_g_com402_2",
+   "texto": "Pimentão."
+  },
+  {
+   "id": "q_g_com402_3",
+   "texto": "Pepino."
+  },
+  {
+   "id": "q_g_com403",
+   "texto": "Qual prato do Pará leva tucupi, jambu e camarão?"
+  },
+  {
+   "id": "q_g_com403_0",
+   "texto": "Tacacá."
+  },
+  {
+   "id": "q_g_com403_1",
+   "texto": "Vatapá."
+  },
+  {
+   "id": "q_g_com403_2",
+   "texto": "Moqueca."
+  },
+  {
+   "id": "q_g_com403_3",
+   "texto": "Baião de dois."
+  },
+  {
+   "id": "q_g_com404",
+   "texto": "O acarajé é frito em qual óleo?"
+  },
+  {
+   "id": "q_g_com404_0",
+   "texto": "Azeite de dendê."
+  },
+  {
+   "id": "q_g_com404_1",
+   "texto": "Azeite de oliva."
+  },
+  {
+   "id": "q_g_com404_2",
+   "texto": "Óleo de coco."
+  },
+  {
+   "id": "q_g_com404_3",
+   "texto": "Banha de porco."
+  },
+  {
+   "id": "q_g_com405",
+   "texto": "Qual é o ingrediente principal do homus?"
+  },
+  {
+   "id": "q_g_com405_0",
+   "texto": "Grão-de-bico."
+  },
+  {
+   "id": "q_g_com405_1",
+   "texto": "Lentilha."
+  },
+  {
+   "id": "q_g_com405_2",
+   "texto": "Ervilha."
+  },
+  {
+   "id": "q_g_com405_3",
+   "texto": "Feijão-branco."
+  },
+  {
+   "id": "q_g_com406",
+   "texto": "Qual tempero dá a cor amarela à paella?"
+  },
+  {
+   "id": "q_g_com406_0",
+   "texto": "Açafrão."
+  },
+  {
+   "id": "q_g_com406_1",
+   "texto": "Páprica."
+  },
+  {
+   "id": "q_g_com406_2",
+   "texto": "Cominho."
+  },
+  {
+   "id": "q_g_com406_3",
+   "texto": "Urucum."
+  },
+  {
+   "id": "q_g_com407",
+   "texto": "O feijão-tropeiro é típico de qual estado?"
+  },
+  {
+   "id": "q_g_com407_0",
+   "texto": "Minas Gerais."
+  },
+  {
+   "id": "q_g_com407_1",
+   "texto": "Bahia."
+  },
+  {
+   "id": "q_g_com407_2",
+   "texto": "Rio Grande do Sul."
+  },
+  {
+   "id": "q_g_com407_3",
+   "texto": "Pará."
+  },
+  {
+   "id": "q_g_com408",
+   "texto": "O que quer dizer cozinhar o macarrão 'al dente'?"
+  },
+  {
+   "id": "q_g_com408_0",
+   "texto": "Cozido, mas ainda firme."
+  },
+  {
+   "id": "q_g_com408_1",
+   "texto": "Bem molinho."
+  },
+  {
+   "id": "q_g_com408_2",
+   "texto": "Cru por dentro."
+  },
+  {
+   "id": "q_g_com408_3",
+   "texto": "Frito depois de cozido."
+  },
+  {
+   "id": "q_g_com409",
+   "texto": "Qual é a erva principal do molho pesto?"
+  },
+  {
+   "id": "q_g_com409_0",
+   "texto": "Manjericão."
+  },
+  {
+   "id": "q_g_com409_1",
+   "texto": "Salsinha."
+  },
+  {
+   "id": "q_g_com409_2",
+   "texto": "Coentro."
+  },
+  {
+   "id": "q_g_com409_3",
+   "texto": "Hortelã."
+  },
+  {
+   "id": "q_g_com410",
+   "texto": "O tiramisù é uma sobremesa de qual país?"
+  },
+  {
+   "id": "q_g_com410_0",
+   "texto": "Itália."
+  },
+  {
+   "id": "q_g_com410_1",
+   "texto": "França."
+  },
+  {
+   "id": "q_g_com410_2",
+   "texto": "Áustria."
+  },
+  {
+   "id": "q_g_com410_3",
+   "texto": "Espanha."
+  },
+  {
+   "id": "q_g_com411",
+   "texto": "Qual destes queijos é francês?"
+  },
+  {
+   "id": "q_g_com411_0",
+   "texto": "Camembert."
+  },
+  {
+   "id": "q_g_com411_1",
+   "texto": "Gorgonzola."
+  },
+  {
+   "id": "q_g_com411_2",
+   "texto": "Parmesão."
+  },
+  {
+   "id": "q_g_com411_3",
+   "texto": "Cheddar."
+  },
+  {
+   "id": "q_g_com412",
+   "texto": "O pastel de Belém, o famoso pastel de nata, nasceu em qual cidade?"
+  },
+  {
+   "id": "q_g_com412_0",
+   "texto": "Lisboa."
+  },
+  {
+   "id": "q_g_com412_1",
+   "texto": "Porto."
+  },
+  {
+   "id": "q_g_com412_2",
+   "texto": "Coimbra."
+  },
+  {
+   "id": "q_g_com412_3",
+   "texto": "Braga."
+  },
+  {
+   "id": "q_g_atu401",
+   "texto": "Em que cidade foram os Jogos Olímpicos de 2024?"
+  },
+  {
+   "id": "q_g_atu401_0",
+   "texto": "Paris."
+  },
+  {
+   "id": "q_g_atu401_1",
+   "texto": "Los Angeles."
+  },
+  {
+   "id": "q_g_atu401_2",
+   "texto": "Tóquio."
+  },
+  {
+   "id": "q_g_atu401_3",
+   "texto": "Londres."
+  },
+  {
+   "id": "q_g_atu402",
+   "texto": "Qual ginasta brasileira ganhou o ouro no solo nas Olimpíadas de Paris 2024?"
+  },
+  {
+   "id": "q_g_atu402_0",
+   "texto": "Rebeca Andrade."
+  },
+  {
+   "id": "q_g_atu402_1",
+   "texto": "Flávia Saraiva."
+  },
+  {
+   "id": "q_g_atu402_2",
+   "texto": "Daiane dos Santos."
+  },
+  {
+   "id": "q_g_atu402_3",
+   "texto": "Jade Barbosa."
+  },
+  {
+   "id": "q_g_atu403",
+   "texto": "Qual cidade brasileira sediou a COP30, a conferência do clima da ONU, em 2025?"
+  },
+  {
+   "id": "q_g_atu403_0",
+   "texto": "Belém."
+  },
+  {
+   "id": "q_g_atu403_1",
+   "texto": "Manaus."
+  },
+  {
+   "id": "q_g_atu403_2",
+   "texto": "Rio de Janeiro."
+  },
+  {
+   "id": "q_g_atu403_3",
+   "texto": "Brasília."
+  },
+  {
+   "id": "q_g_atu404",
+   "texto": "Qual país sediou a reunião do G20 de 2024?"
+  },
+  {
+   "id": "q_g_atu404_0",
+   "texto": "Brasil."
+  },
+  {
+   "id": "q_g_atu404_1",
+   "texto": "Índia."
+  },
+  {
+   "id": "q_g_atu404_2",
+   "texto": "Argentina."
+  },
+  {
+   "id": "q_g_atu404_3",
+   "texto": "África do Sul."
+  },
+  {
+   "id": "q_g_atu405",
+   "texto": "Qual empresa criou o ChatGPT?"
+  },
+  {
+   "id": "q_g_atu405_0",
+   "texto": "OpenAI."
+  },
+  {
+   "id": "q_g_atu405_1",
+   "texto": "Google."
+  },
+  {
+   "id": "q_g_atu405_2",
+   "texto": "Microsoft."
+  },
+  {
+   "id": "q_g_atu405_3",
+   "texto": "Meta."
+  },
+  {
+   "id": "q_g_atu406",
+   "texto": "Qual nome escolheu o papa eleito em maio de 2025?"
+  },
+  {
+   "id": "q_g_atu406_0",
+   "texto": "Leão XIV."
+  },
+  {
+   "id": "q_g_atu406_1",
+   "texto": "Francisco II."
+  },
+  {
+   "id": "q_g_atu406_2",
+   "texto": "João XXIV."
+  },
+  {
+   "id": "q_g_atu406_3",
+   "texto": "Pio XIII."
+  },
+  {
+   "id": "q_g_atu407",
+   "texto": "Qual seleção ganhou a Copa América de 2024?"
+  },
+  {
+   "id": "q_g_atu407_0",
+   "texto": "Argentina."
+  },
+  {
+   "id": "q_g_atu407_1",
+   "texto": "Colômbia."
+  },
+  {
+   "id": "q_g_atu407_2",
+   "texto": "Uruguai."
+  },
+  {
+   "id": "q_g_atu407_3",
+   "texto": "Brasil."
+  },
+  {
+   "id": "q_g_atu408",
+   "texto": "Em qual cidade serão os Jogos Olímpicos de 2028?"
+  },
+  {
+   "id": "q_g_atu408_0",
+   "texto": "Los Angeles."
+  },
+  {
+   "id": "q_g_atu408_1",
+   "texto": "Brisbane."
+  },
+  {
+   "id": "q_g_atu408_2",
+   "texto": "Roma."
+  },
+  {
+   "id": "q_g_atu408_3",
+   "texto": "Madri."
+  },
+  {
+   "id": "q_g_atu409",
+   "texto": "A Copa do Mundo de 2026 foi organizada por Estados Unidos, México e qual outro país?"
+  },
+  {
+   "id": "q_g_atu409_0",
+   "texto": "Canadá."
+  },
+  {
+   "id": "q_g_atu409_1",
+   "texto": "Costa Rica."
+  },
+  {
+   "id": "q_g_atu409_2",
+   "texto": "Colômbia."
+  },
+  {
+   "id": "q_g_atu409_3",
+   "texto": "Cuba."
+  },
+  {
+   "id": "q_g_atu410",
+   "texto": "Qual rede social mudou de nome para X?"
+  },
+  {
+   "id": "q_g_atu410_0",
+   "texto": "Twitter."
+  },
+  {
+   "id": "q_g_atu410_1",
+   "texto": "Facebook."
+  },
+  {
+   "id": "q_g_atu410_2",
+   "texto": "Instagram."
+  },
+  {
+   "id": "q_g_atu410_3",
+   "texto": "TikTok."
+  },
+  {
+   "id": "q_g_atu411",
+   "texto": "Qual cantora fez um show gratuito gigante na praia de Copacabana em maio de 2025?"
+  },
+  {
+   "id": "q_g_atu411_0",
+   "texto": "Lady Gaga."
+  },
+  {
+   "id": "q_g_atu411_1",
+   "texto": "Madonna."
+  },
+  {
+   "id": "q_g_atu411_2",
+   "texto": "Beyoncé."
+  },
+  {
+   "id": "q_g_atu411_3",
+   "texto": "Taylor Swift."
+  },
+  {
+   "id": "q_g_atu412",
+   "texto": "Qual judoca brasileira ganhou a medalha de ouro em Paris 2024?"
+  },
+  {
+   "id": "q_g_atu412_0",
+   "texto": "Beatriz Souza."
+  },
+  {
+   "id": "q_g_atu412_1",
+   "texto": "Mayra Aguiar."
+  },
+  {
+   "id": "q_g_atu412_2",
+   "texto": "Rafaela Silva."
+  },
+  {
+   "id": "q_g_atu412_3",
+   "texto": "Sarah Menezes."
+  },
+  {
+   "id": "q_g_esp402",
+   "texto": "Qual tenista tem mais títulos de Grand Slam no masculino?"
+  },
+  {
+   "id": "q_g_esp402_0",
+   "texto": "Novak Djokovic."
+  },
+  {
+   "id": "q_g_esp402_1",
+   "texto": "Rafael Nadal."
+  },
+  {
+   "id": "q_g_esp402_2",
+   "texto": "Roger Federer."
+  },
+  {
+   "id": "q_g_esp402_3",
+   "texto": "Pete Sampras."
+  },
+  {
+   "id": "q_g_esp403",
+   "texto": "Em que país foi inventado o vôlei?"
+  },
+  {
+   "id": "q_g_esp403_0",
+   "texto": "Estados Unidos."
+  },
+  {
+   "id": "q_g_esp403_1",
+   "texto": "Brasil."
+  },
+  {
+   "id": "q_g_esp403_2",
+   "texto": "Japão."
+  },
+  {
+   "id": "q_g_esp403_3",
+   "texto": "Itália."
+  },
+  {
+   "id": "q_g_esp404",
+   "texto": "Quantos sets um time precisa vencer para ganhar uma partida de vôlei?"
+  },
+  {
+   "id": "q_g_esp404_0",
+   "texto": "3."
+  },
+  {
+   "id": "q_g_esp404_1",
+   "texto": "2."
+  },
+  {
+   "id": "q_g_esp404_2",
+   "texto": "4."
+  },
+  {
+   "id": "q_g_esp404_3",
+   "texto": "5."
+  },
+  {
+   "id": "q_g_esp405",
+   "texto": "Qual é a distância oficial de uma maratona?"
+  },
+  {
+   "id": "q_g_esp405_0",
+   "texto": "42,195 km."
+  },
+  {
+   "id": "q_g_esp405_1",
+   "texto": "40 km."
+  },
+  {
+   "id": "q_g_esp405_2",
+   "texto": "21,1 km."
+  },
+  {
+   "id": "q_g_esp405_3",
+   "texto": "50 km."
+  },
+  {
+   "id": "q_g_esp406",
+   "texto": "Quantas vezes o Guga venceu o torneio de Roland Garros?"
+  },
+  {
+   "id": "q_g_esp406_0",
+   "texto": "3."
+  },
+  {
+   "id": "q_g_esp406_1",
+   "texto": "1."
+  },
+  {
+   "id": "q_g_esp406_2",
+   "texto": "2."
+  },
+  {
+   "id": "q_g_esp406_3",
+   "texto": "4."
+  },
+  {
+   "id": "q_g_esp407",
+   "texto": "Qual nadador tem o recorde de medalhas de ouro olímpicas?"
+  },
+  {
+   "id": "q_g_esp407_0",
+   "texto": "Michael Phelps."
+  },
+  {
+   "id": "q_g_esp407_1",
+   "texto": "Mark Spitz."
+  },
+  {
+   "id": "q_g_esp407_2",
+   "texto": "César Cielo."
+  },
+  {
+   "id": "q_g_esp407_3",
+   "texto": "Ian Thorpe."
+  },
+  {
+   "id": "q_g_esp408",
+   "texto": "No tênis, depois de 15, qual é a próxima pontuação de um game?"
+  },
+  {
+   "id": "q_g_esp408_0",
+   "texto": "30."
+  },
+  {
+   "id": "q_g_esp408_1",
+   "texto": "20."
+  },
+  {
+   "id": "q_g_esp408_2",
+   "texto": "25."
+  },
+  {
+   "id": "q_g_esp408_3",
+   "texto": "40."
+  },
+  {
+   "id": "q_g_esp409",
+   "texto": "Em qual país surgiu o judô?"
+  },
+  {
+   "id": "q_g_esp409_0",
+   "texto": "Japão."
+  },
+  {
+   "id": "q_g_esp409_1",
+   "texto": "China."
+  },
+  {
+   "id": "q_g_esp409_2",
+   "texto": "Coreia do Sul."
+  },
+  {
+   "id": "q_g_esp409_3",
+   "texto": "Brasil."
+  },
+  {
+   "id": "q_g_esp410",
+   "texto": "Qual piloto brasileiro foi campeão da Fórmula 1 em 1972 e 1974?"
+  },
+  {
+   "id": "q_g_esp410_0",
+   "texto": "Emerson Fittipaldi."
+  },
+  {
+   "id": "q_g_esp410_1",
+   "texto": "Nelson Piquet."
+  },
+  {
+   "id": "q_g_esp410_2",
+   "texto": "Ayrton Senna."
+  },
+  {
+   "id": "q_g_esp410_3",
+   "texto": "Rubens Barrichello."
+  },
+  {
+   "id": "q_g_esp411",
+   "texto": "Qual skatista brasileira ganhou o apelido de 'Fadinha'?"
+  },
+  {
+   "id": "q_g_esp411_0",
+   "texto": "Rayssa Leal."
+  },
+  {
+   "id": "q_g_esp411_1",
+   "texto": "Pâmela Rosa."
+  },
+  {
+   "id": "q_g_esp411_2",
+   "texto": "Letícia Bufoni."
+  },
+  {
+   "id": "q_g_esp411_3",
+   "texto": "Dora Varella."
+  },
+  {
+   "id": "q_g_esp412",
+   "texto": "Quantos minutos tem o tempo regulamentar de um jogo da NBA?"
+  },
+  {
+   "id": "q_g_esp412_0",
+   "texto": "48."
+  },
+  {
+   "id": "q_g_esp412_1",
+   "texto": "40."
+  },
+  {
+   "id": "q_g_esp412_2",
+   "texto": "60."
+  },
+  {
+   "id": "q_g_esp412_3",
+   "texto": "45."
   }
  ],
  "tom": "+4Hz"

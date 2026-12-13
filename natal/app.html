@@ -868,7 +868,7 @@ function sorteiaGeral(j,tema){
   return livres[Math.random()*livres.length|0];
 }
 function PTS(){return {familia:50,mimica:150,milhao:MS.etapa>=3?250:MS.etapa===2?150:100,passa:150}[JOGO]||100}
-const EXT={50:"Cinquenta",100:"Cem",150:"Cento e cinquenta",200:"Duzentos"};
+const EXT={50:"Cinquenta",75:"Setenta e cinco",100:"Cem",125:"Cento e vinte e cinco",150:"Cento e cinquenta",200:"Duzentos",250:"Duzentos e cinquenta"};
 const NF=n=>n==="Daniella"?"Dani":n;
 let GANHO=[];
 function darPonto(n,v){if(MODO!=="campeonato")return;pts[n]+=v;GANHO.push([n,v]);ganhou=true;if(JOGO==="passa"&&TIMEDE[n])TP[TIMEDE[n]]+=v;renderPeople();pintaTP()}
@@ -940,7 +940,7 @@ function avancar(){if(!respondeu||Date.now()<travaProx)return;travaProx=Date.now
 const TEMPO=45;
 let voz=null;
 function pegaVoz(){try{const v=speechSynthesis.getVoices().filter(v=>/pt[-_]BR/i.test(v.lang));let salva=null;try{salva=localStorage.getItem("voz")}catch(e){}
-voz=(salva&&v.find(x=>x.name===salva))||v.find(x=>/Antonio.*(Natural|Online)/i.test(x.name))||v.find(x=>/Francisca.*(Natural|Online)/i.test(x.name))||v.find(x=>/(Natural|Online|Neural)/i.test(x.name))||v.find(x=>/Google/i.test(x.name))||v[0]||null;
+voz=(salva&&v.find(x=>x.name===salva))||v.find(x=>/Antonio/i.test(x.name))||v.find(x=>/Daniel|Donato|Fabio|Humberto|Julio|Nicolau|Valerio|male|masculin/i.test(x.name))||v.find(x=>/(Natural|Online|Neural)/i.test(x.name)&&!/Francisca|Thalita|Maria|Brenda|Elza|Giovanna|Leila|Leticia|Manuela|Yara/i.test(x.name))||v.find(x=>!/Francisca|Thalita|Maria|Brenda|Elza|Giovanna|Leila|Leticia|Manuela|Yara|Luciana|female|feminin/i.test(x.name))||v[0]||null;
 const b=document.getElementById("t-voz");if(b&&voz)b.textContent="🎙️ "+voz.name.replace(/Microsoft |Google | - Portuguese.*| \(Brazil\)|Online |\(Natural\)/g,"").trim().slice(0,28);
 const av=document.getElementById("vozaviso");if(av)av.hidden=!!(voz&&/(Natural|Online|Neural)/i.test(voz.name))}catch(e){}}
 try{pegaVoz();speechSynthesis.onvoiceschanged=pegaVoz}catch(e){}
@@ -964,7 +964,7 @@ async function setupQ(manter){
   if(!manter&&JOGO==="familia"&&BANCO.length){const q=sorteiaPergunta(JOG);if(q)carregaPergunta(q)}
   else if(!manter&&(JOGO==="milhao"||JOGO==="passa")&&GERAL.length){const q=sorteiaGeral(JOG,JOGO==="milhao"?MS.tema:null);if(q)carregaPergunta(q)}
   tvans.innerHTML=A.map(([k,t,c],i)=>`<div class="ans hide" role="button" tabindex="0" data-i="${i}" style="--c:${c}"><span class="k">${k}</span>${t}</div>`).join("");
-  tvans.querySelectorAll(".ans").forEach(el=>{const go=()=>{if(!done)answer(+el.dataset.i)};el.onclick=go;el.onkeydown=ev=>{if(ev.key==="Enter"||ev.key===" ")go()}});
+  tvans.querySelectorAll(".ans").forEach(el=>{const go=()=>{if(!done&&performance.now()>TRAVA_TV)answer(+el.dataset.i)};el.onclick=go;el.onkeydown=ev=>{if(ev.key==="Enter"||ev.key===" ")go()}});
   pb.innerHTML=A.map(([k,t,c],i)=>`<button id="pa${i}" style="--c:${c}" data-i="${i}" disabled><span class="k">${k}</span>${t}</button>`).join("");
   pb.querySelectorAll("button").forEach(b=>b.onclick=()=>answer(+b.dataset.i));
   RT.estado("lendo");
@@ -1016,7 +1016,7 @@ document.getElementById("btnprox").onclick=avancar;
 /* ===== VAR ===== */
 const VARBOX=document.getElementById("var");
 document.getElementById("btnvar").onclick=()=>{if(JOGO!=="familia")return;paraVoz();if(!respondeu&&!done)PAUSA=true;VARBOX.hidden=false;SOM.apito();fala("Atenção! O VAR está revisando o lance.","var")};
-document.getElementById("var-volta").onclick=()=>{VARBOX.hidden=true;if(respondeu)document.getElementById("btnprox").hidden=false;else PAUSA=false};
+document.getElementById("var-volta").onclick=()=>{travaTV();VARBOX.hidden=true;if(respondeu)document.getElementById("btnprox").hidden=false;else PAUSA=false};
 function contesta(){if(Q&&!CONTEST.includes(Q.id)){CONTEST.push(Q.id);lsSet("natal26contest",CONTEST)}}
 document.getElementById("var-anula").onclick=async()=>{contesta();desfazPontos();VARBOX.hidden=true;await fala("Pergunta anulada! Vem uma nova.","var_anulada");setupQ()};
 document.getElementById("var-valida").onclick=()=>{contesta();VARBOX.hidden=true;
@@ -1029,16 +1029,16 @@ const PULQ=document.getElementById("pularq");
 function atualizaPularDemo(){if(!document.body.classList.contains("modo-celular")){PULQ.hidden=false;PULQ.disabled=pulosRest(JOG)<=0;PULQ.textContent=pulosRest(JOG)>0?"⏭ Pular pergunta ("+pulosRest(JOG)+")":"⏭ Sem pulos"}}
 PULQ.onclick=()=>{if(!document.body.classList.contains("modo-celular"))pular()};
 function ajudasTV(){const bp=document.getElementById("btnpula"),bc=document.getElementById("btncartas"),ba=document.getElementById("btnajuda");bp.hidden=done||pulosRest(JOG)<=0;bc.hidden=done||cartasRest(JOG)<=0||ELIM.length>0;ba.hidden=done||ajudaRest(JOG)<=0||!!AJUDANTE}
-let AJUDANTE=null,AJ_EXTRA=0;
+let AJUDANTE=null,AJ_EXTRA=0,TRAVA_TV=0;const travaTV=()=>{TRAVA_TV=performance.now()+1000};
 function estadoValendo(){RT.estado("valendo",{tempo:+timerEl.textContent||TEMPO,pulos:pulosRest(JOG),cartas:cartasRest(JOG),elim:ELIM,ajudas:AJUDANTE?0:ajudaRest(JOG),ajudante:AJUDANTE})}
 function ajudaAbre(){if(done||ajudaRest(JOG)<=0||AJUDANTE)return;PAUSA=true;paraVoz();const outros=P.map(p=>p[0]).filter(n=>n!==JOG);
   const g=document.getElementById("aj-grid");g.innerHTML=outros.map(n=>`<button class="mm-p" data-n="${n}">${av(n,color(n))}<span>${n}</span></button>`).join("");
   g.querySelectorAll(".mm-p").forEach(b=>b.onclick=()=>ajudaQuem(b.dataset.n));document.getElementById("ajbox").hidden=false;SOM.sorteio();
   RT.estado("a_escolhe",{lista:outros.map(n=>({n,foto:FOTO[n]?new URL(FOTO[n],location.href).href:""}))});
   fala("Ajuda da família! Quem você escolhe pra te ajudar?","ajuda_abre")}
-function ajudaFecha(){document.getElementById("ajbox").hidden=true;PAUSA=false;if(!done)estadoValendo()}
+function ajudaFecha(){travaTV();document.getElementById("ajbox").hidden=true;PAUSA=false;if(!done)estadoValendo()}
 function ajudaQuem(n){if(document.getElementById("ajbox").hidden||n===JOG||!(n in pts))return;const k=KJ(JOG);AJUDAS[k]=(AJUDAS[k]||0)+1;lsSet("natal26ajudas",AJUDAS);
-  AJUDANTE=n;AJ_EXTRA=30;document.getElementById("ajbox").hidden=true;const t=document.getElementById("ajtag");t.textContent="👨‍👩‍👧 AJUDA: "+n.toUpperCase()+" · pontos divididos";t.hidden=false;
+  AJUDANTE=n;AJ_EXTRA=30;travaTV();document.getElementById("ajbox").hidden=true;const t=document.getElementById("ajtag");t.textContent="👨‍👩‍👧 AJUDA: "+n.toUpperCase()+" · pontos divididos";t.hidden=false;
   SOM.acerto();ajudasTV();PAUSA=false;estadoValendo();fala("Ajuda da família! Quem vai ajudar é "+artigo(n)+" "+NF(n)+"! Mais trinta segundos, e se acertar, os pontos são divididos!","ajudb_"+SLUG[n])}
 document.getElementById("btnajuda").onclick=ajudaAbre;document.getElementById("aj-volta").onclick=ajudaFecha;
 document.getElementById("btnpula").onclick=()=>pular();
@@ -1739,7 +1739,7 @@ document.getElementById("t-full").onclick=telaCheia;document.getElementById("fsb
     if(e.fase==="t_tema"){pq.textContent="🎰 Sorteando o tema...";h='<div class="mword" style="font-size:1.6rem">Pergunta '+(e.nivel||"").toLowerCase()+'</div>';pmsg.textContent="Olha pra TV!";}
     else{pq.textContent=e.perg;h='<div class="mword" style="font-size:1.4rem">'+e.vez+': responde ou '+(e.passes===0?"passa":"repassa")+'?</div><button class="mbtn go" data-a="p_resp">✋ RESPONDE</button><button class="mbtn" data-a="p_passa">'+(e.passes===0?"👉 PASSA":"🔁 REPASSA")+' pro '+e.outro+'</button>';pmsg.textContent="Dupla: +150 cada · resto do time: +50"}
     pb.innerHTML=h;
-    pb.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{const bs=[...pb.querySelectorAll("button")];bs.forEach(x=>x.disabled=true);setTimeout(()=>bs.forEach(x=>{if(!x.hasAttribute("data-off"))x.disabled=false}),4000);enviar(b.dataset.k?{t:b.dataset.a,k:b.dataset.k}:{t:b.dataset.a});if(navigator.vibrate)try{navigator.vibrate(60)}catch(x){}});
+    pb.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{const bs=[...pb.querySelectorAll("button")];bs.forEach(x=>x.disabled=true);setTimeout(()=>bs.forEach(x=>{if(!x.hasAttribute("data-off"))x.disabled=false}),4000);enviar(b.dataset.k?{t:b.dataset.a,k:b.dataset.k}:b.dataset.n?{t:b.dataset.a,n:b.dataset.n}:{t:b.dataset.a});if(navigator.vibrate)try{navigator.vibrate(60)}catch(x){}});
     pb.querySelectorAll("button[disabled]").forEach(x=>x.setAttribute("data-off",""));
   }
   function desenhaMim(e){

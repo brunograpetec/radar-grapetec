@@ -1022,5 +1022,26 @@
    "Juvevê"
   ],
   "c": 0
+ },
+ {
+  "id": "f90",
+  "sobre": "Amanda",
+  "lado": "dani",
+  "nivel": 2,
+  "p": "Quem da família já praticou stand-up paddle, aquele esporte em que a pessoa rema em pé em cima de uma prancha?",
+  "a": [
+   "Amanda",
+   "Ângela",
+   "Léo",
+   "Dani"
+  ],
+  "c": 0,
+  "para": [
+   "Fátima",
+   "Júnior",
+   "Catharina",
+   "Felipe",
+   "Juliana"
+  ]
  }
 ]

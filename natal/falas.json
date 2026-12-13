@@ -19549,6 +19549,26 @@
   {
    "id": "pausa_volta",
    "texto": "Bora voltar, família! O jogo vai recomeçar!"
+  },
+  {
+   "id": "q_f90",
+   "texto": "Quem da família já praticou stand-up paddle, aquele esporte em que a pessoa rema em pé em cima de uma prancha?"
+  },
+  {
+   "id": "q_f90_0",
+   "texto": "Amanda."
+  },
+  {
+   "id": "q_f90_1",
+   "texto": "Ângela."
+  },
+  {
+   "id": "q_f90_2",
+   "texto": "Léo."
+  },
+  {
+   "id": "q_f90_3",
+   "texto": "Dani."
   }
  ],
  "tom": "+4Hz"

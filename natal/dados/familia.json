@@ -719,7 +719,15 @@
    "Suíço, mora em Portugal",
    "Italiano, mora na Suíça"
   ],
-  "c": 0
+  "c": 0,
+  "para": [
+   "Amanda",
+   "Léo",
+   "Ângela",
+   "Otto",
+   "Arthur",
+   "Lucca"
+  ]
  },
  {
   "id": "s09",

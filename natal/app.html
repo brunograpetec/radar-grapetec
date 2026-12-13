@@ -101,6 +101,14 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .chamada[hidden]{display:none!important}
 .ch-left{display:flex;flex-direction:column;align-items:flex-start;gap:1cqw;max-width:42cqw}
 .ch-av{width:13cqw;aspect-ratio:1;border-radius:50%;background:center/cover;border:.5cqw solid var(--gold);box-shadow:0 0 4cqw #f4c24f66}
+.ch-av.duelo{width:auto;aspect-ratio:auto;border:none;border-radius:0;box-shadow:none;background:none!important;display:flex;align-items:center;gap:1cqw;margin-top:1.2cqw}
+.ch-av.duelo .dd{display:flex;align-items:flex-end;gap:.6cqw;padding:.6cqw 1cqw .4cqw;border-radius:2cqw;background:#ffffff0d;border:.2cqw solid var(--tc,#fff3)}
+.ch-av.duelo .dd i{display:block;aspect-ratio:1;border-radius:50%;background:center/cover;border:.4cqw solid var(--tc,var(--gold));box-shadow:0 0 2.4cqw color-mix(in srgb,var(--tc,#f4c24f) 55%,transparent)}
+.ch-av.duelo .dd.comeca i{width:9cqw}.ch-av.duelo .dd.espera i{width:6cqw;opacity:.85}
+.ch-av.duelo .dd span{display:block;text-align:center;font:400 1.3cqw var(--display);color:#fff;margin-top:.3cqw}
+.ch-av.duelo .dd.comeca::before{content:"▶ COMEÇA";position:absolute;left:50%;top:-1.3cqw;transform:translateX(-50%);padding:.15cqw .9cqw;border-radius:99cqw;background:var(--gold);color:#1b1305;font:400 1cqw var(--display);letter-spacing:.1em;white-space:nowrap}
+.ch-av.duelo .dd{position:relative}
+.ch-av.duelo b{font:400 4cqw var(--display);color:var(--gold);text-shadow:0 .3cqw 0 #0008}
 .ch-left small{font-size:1.2cqw;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
 .ch-left b{font:400 5cqw var(--display);color:var(--gold);line-height:1}
 .ch-left p{margin:0;font-size:1.7cqw;line-height:1.35}
@@ -1403,7 +1411,10 @@ async function chamar(forcar){
   clearInterval(tick);done=true;res.hidden=true;again.hidden=true;
   chamada.hidden=false;pscan.hidden=false;pok.hidden=true;
   chst.className="ch-status";chst.innerHTML='<span class="dot"></span>Aguardando o celular d'+artigo(JOG)+' '+JOG+'…';
-  chmsg.textContent=JOGO==="passa"&&PAR?"Duelo de duplas! "+PAR.split("|").map(d=>TIC[timeD(d)]+" "+nomeD(d)).join("  ×  "):"Passa o tablet pr"+(artigo(JOG)==="a"?"a ":"o ")+JOG+"!";
+  const chv=document.getElementById("chav");document.getElementById("btnvar").hidden=JOGO!=="familia";
+  if(JOGO==="passa"&&PAR){chmsg.textContent="";chmsg.hidden=true;chv.classList.add("duelo");
+    chv.innerHTML=PAR.split("|").map((d,i)=>`<div class="dd ${i?"espera":"comeca"}" style="--tc:${TCOR[timeD(d)]}">${mem(d).map(n=>`<div><i style="background-image:url(${FOTO[n]})"></i><span>${NF(n)}</span></div>`).join("")}</div>`).join("<b>×</b>")}
+  else{chmsg.hidden=false;chv.classList.remove("duelo");chv.innerHTML="";chmsg.textContent="Passa o tablet pr"+(artigo(JOG)==="a"?"a ":"o ")+JOG+"!"}
   document.body.classList.toggle("jogo-mimica",JOGO==="mimica");document.body.classList.toggle("jogo-passa",JOGO==="passa");if(JOGO!=="mimica")mimbox.hidden=true;clearInterval(mimTick);const nomeJogo={familia:"Quiz da Família",milhao:"Show do Milhão",mimica:"Mímica",passa:"Passa ou Repassa"}[JOGO]||"";document.getElementById("chjogo").textContent=nomeJogo+(MODO==="livre"?" · modo livre":"");document.getElementById("qjogo").textContent=nomeJogo;
   SOM.sorteio();
   if(JOGO==="passa"&&PAR)await fala("Próximo duelo! Duplas, venham pra frente!","ps_chamada");else await fala("Atenção! É a vez d"+artigo(JOG)+" "+JOG+"! Passa o tablet!","chamada_"+SLUG[JOG]);
@@ -1619,7 +1630,10 @@ document.getElementById("ps-passa").onclick=()=>psPassa();
 
 /* ===== SORTEIO DOS TIMES (Passa ou Repassa) ===== */
 function montaTimes(){
-  const ord=ordem(),seq="ABBAABBAABBA",t={rena:[],duende:[]};ord.forEach((n,i)=>t[seq[i]==="A"?"rena":"duende"].push(n));
+  // equilibrado + aleatório: empates embaralhados e, a cada par da classificação, cara ou coroa decide o lado
+  const sorte=new Map(P.map(p=>[p[0],Math.random()]));
+  const ord=P.map(p=>p[0]).sort((a,b)=>(pts[b]-pts[a])||(sorte.get(a)-sorte.get(b))),t={rena:[],duende:[]};
+  for(let i=0;i<ord.length;i+=2){const par=ord.slice(i,i+2);if(Math.random()<.5)par.reverse();t.rena.push(par[0]);if(par[1])t.duende.push(par[1])}
   const lado=n=>t.rena.includes(n)?"rena":"duende";
   if(lado("Arthur")===lado("Lucca")){const a=lado("Lucca"),b=a==="rena"?"duende":"rena",iL=ord.indexOf("Lucca");
     const cand=t[b].filter(n=>n!=="Arthur").sort((x,y)=>Math.abs(ord.indexOf(x)-iL)-Math.abs(ord.indexOf(y)-iL))[0];

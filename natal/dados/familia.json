@@ -1085,5 +1085,28 @@
    "Juliana",
    "Catharina"
   ]
+ },
+ {
+  "id": "f93",
+  "sobre": "Ângela",
+  "lado": "dani",
+  "nivel": 3,
+  "p": "Verdade ou mentira? Três destas histórias da Ângela são verdadeiras e uma é pura invenção. Qual é a MENTIRA?",
+  "a": [
+   "Desfilou na União da Ilha do Governador",
+   "Trabalhou como instrumentadora cirúrgica",
+   "Estudou Direito na faculdade",
+   "Já morou no bairro de Ramos"
+  ],
+  "c": 0,
+  "para": [
+   "Léo",
+   "Fátima",
+   "Júnior",
+   "Felipe",
+   "Juliana",
+   "Catharina",
+   "Arthur"
+  ]
  }
 ]

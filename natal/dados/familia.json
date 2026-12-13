@@ -277,7 +277,8 @@
    "Assunção",
    "Lima"
   ],
-  "c": 0
+  "c": 0,
+  "fora": true
  },
  {
   "id": "f24",

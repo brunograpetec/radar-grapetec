@@ -1108,5 +1108,28 @@
    "Catharina",
    "Arthur"
   ]
+ },
+ {
+  "id": "f94",
+  "sobre": "Otto",
+  "lado": "dani",
+  "nivel": 3,
+  "p": "Verdade ou mentira? Três destas histórias do seu Otto são verdadeiras e uma é pura invenção. Qual é a MENTIRA?",
+  "a": [
+   "É descendente de portugueses",
+   "Foi administrador do Hospital Balbino",
+   "Nasceu prematuro, de sete meses",
+   "Tem carteira de carro e de moto"
+  ],
+  "c": 0,
+  "para": [
+   "Léo",
+   "Fátima",
+   "Júnior",
+   "Felipe",
+   "Juliana",
+   "Catharina",
+   "Arthur"
+  ]
  }
 ]

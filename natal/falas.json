@@ -19629,6 +19629,26 @@
   {
    "id": "q_f93_3",
    "texto": "Já morou no bairro de Ramos."
+  },
+  {
+   "id": "q_f94",
+   "texto": "Verdade ou mentira? Três destas histórias do seu Otto são verdadeiras e uma é pura invenção. Qual é a mentira?"
+  },
+  {
+   "id": "q_f94_0",
+   "texto": "É descendente de portugueses."
+  },
+  {
+   "id": "q_f94_1",
+   "texto": "Foi administrador do Hospital Balbino."
+  },
+  {
+   "id": "q_f94_2",
+   "texto": "Nasceu prematuro, de sete meses."
+  },
+  {
+   "id": "q_f94_3",
+   "texto": "Tem carteira de carro e de moto."
   }
  ],
  "tom": "+4Hz"

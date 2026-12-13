@@ -329,7 +329,8 @@
    "Arquiteta",
    "Professora de inglês"
   ],
-  "c": 0
+  "c": 0,
+  "fora": true
  },
  {
   "id": "b03",
@@ -1304,6 +1305,27 @@
    "Catharina",
    "Arthur",
    "Lucca"
+  ]
+ },
+ {
+  "id": "b35",
+  "sobre": "Juliana",
+  "lado": "bruno",
+  "nivel": 3,
+  "p": "Hoje a Juliana trabalha com grandes eventos, mas a faculdade dela foi outra. Em qual curso a Juliana é formada?",
+  "a": [
+   "Fisioterapia",
+   "Turismo",
+   "Educação Física",
+   "Publicidade"
+  ],
+  "c": 0,
+  "para": [
+   "Daniella",
+   "Amanda",
+   "Léo",
+   "Ângela",
+   "Otto"
   ]
  }
 ]

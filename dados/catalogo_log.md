@@ -180,3 +180,8 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Coolers** (1): Air cooler be quiet! BK040
 - **Monitores** (2): Monitor Arzopa 400CD, Monitor Arzopa 300CD
 - **Placas-mãe** (1): Placa-mãe Colorful B760M WiFi
+
+## 13/12/2026: 5 produtos novos
+- **Monitores** (1): Monitor Rise Mode 27F752K
+- **Mouses** (2): Mouse Rise Mode Bot Es, Mouse Redragon ID711
+- **Teclados** (2): Teclado Redragon K613-KBS, Teclado Redragon K718GB-R

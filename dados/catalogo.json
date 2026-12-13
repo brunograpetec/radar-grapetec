@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-12",
+ "ultimo": "2026-12-13",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -2814,6 +2814,36 @@
    "desde": "2026-12-12",
    "posts": 2,
    "exemplo": "Air Cooler/Cooler para processador be quiet Pure Rock 3 LX 120MM AMD/Intel - ARGB- Silencioso - Preto - BK040"
+  },
+  "Teclado Redragon K613-KBS": {
+   "cat": "Teclados",
+   "desde": "2026-12-13",
+   "posts": 2,
+   "exemplo": "Teclado Mecânico Gamer Sem Fio Redragon Jax Pro 3 mode RGB Preto 60 Switch Marrom K613-KBS"
+  },
+  "Teclado Redragon K718GB-R": {
+   "cat": "Teclados",
+   "desde": "2026-12-13",
+   "posts": 2,
+   "exemplo": "Teclado Mecânico Gamer Redragon Caesura ABNT2 Roda de Volume Switch Marrom Preto Branco Azul K718GB-R"
+  },
+  "Mouse Rise Mode Bot Es": {
+   "cat": "Mouses",
+   "desde": "2026-12-13",
+   "posts": 2,
+   "exemplo": "Mouse Gamer Rise Mode Nova 02 RGB 7200 DPI 6 Botões"
+  },
+  "Mouse Redragon ID711": {
+   "cat": "Mouses",
+   "desde": "2026-12-13",
+   "posts": 2,
+   "exemplo": "Mouse Gamer Redragon Infernal RYU, 16000 DPI, 8 Botões, RGB, ID711"
+  },
+  "Monitor Rise Mode 27F752K": {
+   "cat": "Monitores",
+   "desde": "2026-12-13",
+   "posts": 2,
+   "exemplo": "Monitor Gamer Rise Mode Essential 27 Qhd 4Ms Ips Freesync Hdr 400 Freesync Hdmi E Displayport Srgb 99 Preto Rm Mog 27F75"
   }
  }
 }

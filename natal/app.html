@@ -397,6 +397,9 @@ body.modo-celular .fsbtn{display:none}
 .tb-card:hover:not(:disabled){border-color:var(--gold);transform:translateY(-.3cqw);box-shadow:0 0 2cqw #f4c24f55}
 .tb-card:disabled{opacity:.25;cursor:default;text-decoration:line-through}
 .tb-card.esc{border-color:var(--gold);background:var(--gold);color:#1b1305;transform:scale(1.06)}
+.tb-card.roda{border-color:#fff;background:#f4c24f;color:#1b1305;transform:scale(1.05);box-shadow:0 0 3cqw #f4c24faa;transition:none}
+.temabox.girando .tb-card{pointer-events:none}
+.rg-card.roda{background:#f4c24f!important;color:#1b1305;transform:scale(1.08)}
 /* ajuda da família */
 .ajbox{position:absolute;inset:0;z-index:9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.6cqw;background:#081a10f2;animation:rgbub .3s both}
 .ajbox[hidden]{display:none!important}.ajbox>b{font:400 3.4cqw var(--display);color:var(--gold)}
@@ -773,7 +776,7 @@ document.getElementById("bulbs").innerHTML="<i></i>".repeat(30);
 const G=[["❓","Quiz da Família","Curiosidades sobre a gente. Quem conhece mais a família?","Individual"],
 ["🎭","Mímica","A palavra aparece só no tablet. 1 minuto, sem falar!","Individual"],
 ["🔁","Passa ou Repassa","Time Rena × Time Duende, dupla contra dupla. Responde, passa ou repassa!","Times"],
-["💰","Show do Milhão","3 perguntas seguidas: 100, 150 e a da maldade valendo 250!","Individual · final"]];
+["💰","Show do Milhão","Tema na roleta e 3 perguntas: fácil 100, média 150 e difícil 250!","Individual · final"]];
 document.getElementById("games").innerHTML=G.map((g,i)=>`<button class="game" data-g="${i}"><span class="tag">${g[3]}</span><span class="ic" aria-hidden="true">${g[0]}</span><b>${g[1]}</b><span>${g[2]}</span></button>`).join("");
 
 function renderPeople(){try{salvaJogo()}catch(e){}
@@ -856,7 +859,8 @@ function sorteiaGeral(j,tema){
   if(!livres.length&&pool.length){USADAS=USADAS.filter(id=>!pool.some(q=>q.id===id));lsSet("natal26usadas",USADAS);livres=pool}
   if(!livres.length)return null;
   const acima=P.filter(p=>pts[p[0]]>pts[j]).length,fr=acima/(P.length-1);let alvo;
-  if(j==="Lucca")alvo=acima===0&&MODO==="campeonato"&&pts[j]>0?2:1;
+  if(JOGO==="milhao")alvo=(j==="Lucca"?[1,1,2]:[1,2,3])[Math.min(3,MS.etapa||1)-1];
+  else if(j==="Lucca")alvo=acima===0&&MODO==="campeonato"&&pts[j]>0?2:1;
   else if(j==="Arthur"||j==="Catharina")alvo=fr<.34?3:2;
   else alvo=MODO==="livre"?3:(fr<.67?3:2);
   for(const dist of [0,1,2]){const c=livres.filter(q=>Math.abs(q.nivel-alvo)===dist);if(c.length)return c[Math.random()*c.length|0]}
@@ -1361,27 +1365,32 @@ function mimCorrige(){if(MIM.fase!=="fim")return;if(MIM.premio){pts[MIM.premio.m
 
 
 /* ===== SHOW DO MILHÃO: escolha do tema ===== */
+const NIVMS=[["FÁCIL","🟢"],["MÉDIA","🟡"],["DIFÍCIL","🔴"]];
 function msTema(){
-  ++sessao;paraVoz();clearInterval(tick);done=true;respondeu=false;pendente=JOG;
-  const r3=MS.etapa>=3;const ri=document.getElementById("rodinfo");if(ri)ri.textContent="Pergunta "+MS.etapa+" de 3";
-  if(r3){const outros=P.map(p=>p[0]).filter(n=>n!==JOG);MS.quem=outros[Math.random()*outros.length|0]}else MS.quem=JOG;
+  const me=++sessao;paraVoz();clearInterval(tick);done=true;respondeu=false;pendente=JOG;MS.quem=JOG;
+  const nv=NIVMS[Math.min(3,MS.etapa)-1];const ri=document.getElementById("rodinfo");if(ri)ri.textContent="Pergunta "+MS.etapa+" de 3 · "+nv[0];
   if(MS.etapa===1)MS.usados[JOG]=[];
   const us=MS.usados[JOG]||[],ks=Object.keys(TEMAS);let livres=ks.filter(k=>!us.includes(k));if(!livres.length)livres=ks;
-  const a=artigo(JOG),q=MS.quem;
-  document.getElementById("tb-av").outerHTML=av(q,color(q)).replace('class="av"','class="av" id="tb-av"');
+  const a=artigo(JOG);
+  document.getElementById("tb-av").outerHTML=av(JOG,color(JOG)).replace('class="av"','class="av" id="tb-av"');
   document.getElementById("tb-sub").textContent="SHOW DO MILHÃO · PERGUNTA "+MS.etapa+" DE 3"+(MODO==="livre"?" · MODO LIVRE":"")+" · PR"+(a==="a"?"A ":"O ")+JOG.toUpperCase();
-  document.getElementById("tb-tit").textContent=r3?`😈 ${q.toUpperCase()} ESCOLHE O TEMA PR${a==="a"?"A":"O"} ${JOG.toUpperCase()}!`:`${JOG.toUpperCase()}, ESCOLHA O SEU TEMA!`;
-  const vl=document.getElementById("tb-vale");vl.textContent=MODO==="campeonato"?"VALE "+PTS():(r3?"😈 PERGUNTA DA MALDADE":"MODO LIVRE");vl.classList.toggle("mal",r3);
-  const g=document.getElementById("tb-grid");
-  g.innerHTML=ks.map((k,i)=>`<button class="tb-card" data-k="${k}" ${livres.includes(k)?"":"disabled"} style="animation-delay:${i*.05}s"><span class="ic">${TEMAS[k][0]}</span>${TEMAS[k][1]}</button>`).join("");
-  g.querySelectorAll(".tb-card").forEach(b=>b.onclick=()=>msEscolhe(b.dataset.k));
-  document.getElementById("temabox").hidden=false;
-  RT.estado("t_tema",{temas:ks.map(k=>({k,ic:TEMAS[k][0],nome:TEMAS[k][1],ok:livres.includes(k)})),quem:q,para:JOG,vale:PTS(),r3});
-  SOM.sorteio();
-  if(r3)fala("Pergunta da maldade! Quem escolhe o tema agora é "+NF(q)+"!","maldad2_"+SLUG[q]);else fala("Escolha o seu tema!","escolha_tema");
+  document.getElementById("tb-tit").textContent=`🎰 SORTEANDO O TEMA DA PERGUNTA ${nv[0]}...`;
+  const vl=document.getElementById("tb-vale");vl.textContent=nv[1]+" "+nv[0]+(MODO==="campeonato"?" · VALE "+PTS():"");vl.classList.toggle("mal",MS.etapa>=3);
+  const tb=document.getElementById("temabox"),g=document.getElementById("tb-grid");
+  g.innerHTML=ks.map((k,i)=>`<button class="tb-card" data-k="${k}" ${livres.includes(k)?"":"disabled"} style="animation-delay:${i*.03}s"><span class="ic">${TEMAS[k][0]}</span>${TEMAS[k][1]}</button>`).join("");
+  tb.classList.add("girando");tb.hidden=false;
+  const escolhido=livres[Math.random()*livres.length|0];
+  RT.estado("t_tema",{sorteio:true,jog:JOG,nivel:nv[0],vale:PTS()});
+  fala(["Pergunta fácil!","Pergunta média!","Pergunta difícil!"][Math.min(3,MS.etapa)-1]+(MODO==="campeonato"?" Valendo "+["cem","cento e cinquenta","duzentos e cinquenta"][Math.min(3,MS.etapa)-1]+" pontos!":""),"ms_niv"+Math.min(3,MS.etapa)+(MODO==="campeonato"?"":"l"));
+  // roleta: passa pelos temas livres, desacelerando, ~3 s
+  const cards=livres.map(k=>g.querySelector(`.tb-card[data-k="${k}"]`));let i=Math.random()*cards.length|0,t=0;const passos=[];
+  let d=55;while(t<2600){passos.push(d);t+=d;d=Math.min(330,d*1.09)}
+  const alvoIdx=livres.indexOf(escolhido);i=((alvoIdx-passos.length)%cards.length+cards.length)%cards.length;
+  let p=0;(function passo(){if(me!==sessao)return;cards.forEach(c=>c.classList.remove("roda"));i=(i+1)%cards.length;cards[i].classList.add("roda");SOM.tique(p%2?1040:880);
+    if(++p<passos.length)setTimeout(passo,passos[p-1]);else setTimeout(()=>{if(me!==sessao)return;cards[i].classList.remove("roda");tb.classList.remove("girando");msEscolhe(livres[i],me)},450)})();
 }
-function msEscolhe(k){const tb=document.getElementById("temabox");if(tb.hidden||!TEMAS[k])return;const b=tb.querySelector(`.tb-card[data-k="${k}"]`);if(!b||b.disabled)return;
-  MS.tema=k;(MS.usados[JOG]=MS.usados[JOG]||[]).push(k);salvaJogo();b.classList.add("esc");SOM.acerto();paraVoz();
+function msEscolhe(k,me){if(me===undefined)return;const tb=document.getElementById("temabox");if(tb.hidden||!TEMAS[k])return;const b=tb.querySelector(`.tb-card[data-k="${k}"]`);if(!b||b.disabled)return;
+  MS.tema=k;(MS.usados[JOG]=MS.usados[JOG]||[]).push(k);salvaJogo();b.classList.add("esc");SOM.acerto();document.getElementById("tb-tit").textContent="TEMA: "+TEMAS[k][1].toUpperCase()+"!";
   setTimeout(()=>{tb.hidden=true;setupQ()},1100)}
 
 /* ===== PASSA OU REPASSA ===== */
@@ -1577,12 +1586,11 @@ const REGRAS={
    on:()=>setTimeout(()=>{confete(120)},1500)}
  ]},
  milhao:{nome:"SHOW DO MILHÃO",go:"▶ ABRIR O SHOW DO MILHÃO",cenas:[
-  {t:"ESCOLHA O TEMA",leg:"Na sua vez, você escolhe o tema: futebol, novela, música, história e muito mais!",id:"rg_s1",txt:"No Show do Milhão, as perguntas são de conhecimentos gerais. Na sua vez, você escolhe o tema: futebol, novela, música, história, e muito mais!",
-   html:()=>'<div class="rg-cards" style="left:24%;right:24%;top:8%;grid-template-columns:1fr 1fr 1fr">'+[["⚽","Futebol"],["📺","Novelas"],["🎵","Música"],["📜","História"],["🎬","Cinema"],["🧮","Matemática"]].map((x,i)=>`<div class="rg-card" style="--c:#2a2208;border:.2cqw solid #f4c24f88;animation-delay:${.2+i*.25}s"><i>${x[0]}</i>${x[1]}</div>`).join("")+'</div>'+mini("Catharina",4,4,9)+bub("Futebol!",8,68,2)},
-  {t:"3 PERGUNTAS SEGUIDAS",leg:"Na sua vez, você joga 3 perguntas seguidas, sem repetir tema. A 1ª vale 100 e a 2ª vale 150!",id:"rg_s2c",txt:"Na sua vez, você joga três perguntas seguidas, sem repetir o tema. A primeira vale cem pontos, e a segunda vale cento e cinquenta!",
-   html:()=>'<div class="rg-rods" style="left:8%"><span style="animation-delay:.2s">1ª ⚽ ✅</span><span style="animation-delay:.8s">2ª 🧮 ✅</span><span style="animation-delay:1.4s">3ª ⚽ ❌</span></div>'+mini("Arthur",60,4,9)+'<div class="rg-badge" style="left:40%;top:30%">+100 · +150</div>'},
-  {t:"A PERGUNTA DA MALDADE",leg:"Na 3ª pergunta, o sorteio escolhe OUTRA pessoa pra escolher o seu tema. Vale 250!",id:"rg_s3c",txt:"E agora, a pergunta da maldade: na sua terceira pergunta, o sorteio escolhe outra pessoa pra escolher o tema pra você! E essa vale duzentos e cinquenta pontos!",
-   html:()=>mini("Felipe",8,4,9)+bub("😈 Matemática pra você!",4,70,.4)+mini("Catharina",70,4,9)+bub("😱",74,72,1.6)+'<div class="rg-badge b" style="left:44%;top:24%">+250</div>'},
+  {t:"TEMA NA ROLETA",leg:"Na sua vez, a roleta sorteia o tema: futebol, novela, música, história e muito mais!",id:"rg_s1b",txt:"No Show do Milhão, as perguntas são de conhecimentos gerais. Na sua vez, a roleta gira e sorteia o tema: futebol, novela, música, história, e muito mais!",
+   html:()=>'<div class="rg-cards" style="left:24%;right:24%;top:8%;grid-template-columns:1fr 1fr 1fr">'+[["⚽","Futebol"],["📺","Novelas"],["🎵","Música"],["📜","História"],["🎬","Cinema"],["🧮","Matemática"]].map((x,i)=>`<div class="rg-card" style="--c:#2a2208;border:.2cqw solid #f4c24f88;animation-delay:${.1+i*.1}s"><i>${x[0]}</i>${x[1]}</div>`).join("")+'</div>'+mini("Catharina",4,4,9)+bub("🎰 Roda, roda!",2,70,.6),
+   on:(pc,me)=>{const cs=[...pc.querySelectorAll(".rg-card")];let i=0,d=70;(function f(){if(me!==sessao||!pc.isConnected)return;cs.forEach(c=>c.classList.remove("roda"));cs[i%cs.length].classList.add("roda");SOM.tique(i%2?1040:880);i++;d*=1.12;if(d<420)setTimeout(f,d)})()}},
+  {t:"FÁCIL, MÉDIA E DIFÍCIL",leg:"3 perguntas seguidas: 1ª fácil vale 100, 2ª média vale 150 e a 3ª difícil vale 250!",id:"rg_s2d",txt:"Na sua vez, você joga três perguntas seguidas. A primeira é fácil e vale cem pontos. A segunda é média e vale cento e cinquenta. E a terceira é difícil, e vale duzentos e cinquenta pontos!",
+   html:()=>'<div class="rg-rods" style="left:8%"><span style="animation-delay:.2s">1ª 🟢 FÁCIL · +100</span><span style="animation-delay:1s">2ª 🟡 MÉDIA · +150</span><span style="animation-delay:1.8s">3ª 🔴 DIFÍCIL · +250</span></div>'+mini("Arthur",60,4,9)+'<div class="rg-badge b" style="left:44%;top:24%;animation-delay:2.4s">+250</div>'},
   {t:"AS AJUDAS",leg:"Uma vez cada no jogo: 🃏 Cartas tiram 2 erradas, 👨‍👩‍👧 Ajuda da família (você escolhe quem ajuda e os pontos são divididos meio a meio) e ⏭ Pular.",id:"rg_s4c",txt:"Tá difícil? Você tem três ajudas, uma vez cada no jogo inteiro: as cartas, que tiram duas respostas erradas; a ajuda da família, em que você escolhe uma pessoa pra te ajudar, ganha mais trinta segundos, e se acertar, os pontos são divididos meio a meio com ela; e o pulo, que troca a pergunta.",
    html:()=>'<div class="rg-cards" style="left:22%;right:22%;top:6%">'+["A","B","C","D"].map((k,i)=>`<div class="rg-card ${i===1?"certo":i===3?"":"dim"}" style="--c:${CORES[i]};animation-delay:${.2+i*.2}s"><i>${k}</i>${["Saturno","Júpiter","Marte","Vênus"][i]}</div>`).join("")+'</div><div class="rg-1x" style="left:5%;right:auto;top:8%">🃏</div><div class="rg-1x" style="right:5%;top:8%;animation-delay:.3s">⏭</div>'+mini("Fátima",22,2,7.5)+mini("Otto",62,2,7.5)+bub("👨‍👩‍👧 Me ajuda, Otto?",14,52,1.2)+bub("É Júpiter! +30s",56,52,2.4)},
   {t:"VALENDO!",leg:"45 segundos por pergunta. Tem VAR também! É o jogo que decide o campeão!",id:"rg_s5b",txt:"São quarenta e cinco segundos por pergunta, e o VAR continua valendo. É o último jogo, e é aqui que se decide o campeão! Preparados? Então, vai começar o Show do Milhão!",
@@ -1642,7 +1650,7 @@ document.getElementById("rg-go").onclick=fechaRegras;document.getElementById("rg
 
 /* ===== TRANSIÇÃO ENTRE JOGOS: cortina de teatro ===== */
 const ICJ={familia:"👨‍👩‍👧‍👦",mimica:"🎭",milhao:"💰",passa:"🔁"};
-const TRANS={familia:["PRIMEIRO JOGO","Primeiro jogo da noite: Quiz da Família! Vamos ver quem conhece mais a família!"],mimica:["PRÓXIMO JOGO","Fim do Quiz da Família! Agora prepara o corpo, porque chegou a hora da Mímica!"],passa:["PRÓXIMO JOGO","Fim da Mímica! Agora é em equipe: forma os times, porque chegou a hora do Passa ou Repassa!"],milhao:["O GRANDE FINAL","Atenção, família! Pra fechar a noite, o jogo que decide o campeão: Show do Milhão! A pergunta da maldade vale duzentos e cinquenta pontos!"]};
+const TRANS={familia:["PRIMEIRO JOGO","Primeiro jogo da noite: Quiz da Família! Vamos ver quem conhece mais a família!"],mimica:["PRÓXIMO JOGO","Fim do Quiz da Família! Agora prepara o corpo, porque chegou a hora da Mímica!"],passa:["PRÓXIMO JOGO","Fim da Mímica! Agora é em equipe: forma os times, porque chegou a hora do Passa ou Repassa!"],milhao:["O GRANDE FINAL","Atenção, família! Pra fechar a noite, o jogo que decide o campeão: Show do Milhão! Fácil, média e difícil, e a difícil vale duzentos e cinquenta pontos!"]};
 async function transicao(jogo){
   const ct=document.getElementById("cortina");const me=++sessao;paraVoz();
   const TR=TRANS[jogo]||["PRÓXIMO JOGO",NOMEJ[jogo]||""];document.getElementById("ct-sub").textContent=TR[0];document.getElementById("ct-ic").textContent=ICJ[jogo]||"🎄";document.getElementById("ct-nome").textContent=NOMEJ[jogo]||"";
@@ -1725,8 +1733,7 @@ document.getElementById("t-full").onclick=telaCheia;document.getElementById("fsb
     pokE.hidden=true;pul.hidden=true;document.getElementById("cartasq").hidden=true;document.getElementById("ajudaq").hidden=true;document.getElementById("proxq").hidden=true;pb.classList.add("mim");let h="";
     if(e.fase==="a_escolhe"){fase="a_escolhe";pq.textContent="👨‍👩‍👧 Quem vai te ajudar?";h='<div class="mgrid">'+e.lista.map(x=>'<button class="mp" data-a="ajuda_quem" data-n="'+x.n+'"><i style="background-image:url('+x.foto+')"></i>'+x.n+'</button>').join("")+'</div><button class="mbtn" data-a="ajuda_volta">↩ Cancelar</button>';pmsg.textContent="Escolha uma pessoa";}
     else
-    if(e.fase==="t_tema"){pq.textContent=e.r3?`😈 ${e.quem} escolhe o tema pr${e.art==="a"?"a":"o"} ${e.jog}!`:`${e.jog}, escolha o seu tema!`;
-      h='<div class="mgrid">'+e.temas.map(t=>'<button class="mp" data-a="t_tema" data-k="'+t.k+'" '+(t.ok?"":"disabled")+'><span style="font-size:1.8rem">'+t.ic+'</span>'+t.nome+'</button>').join("")+'</div>';pmsg.textContent="Vale "+e.vale+" pontos";}
+    if(e.fase==="t_tema"){pq.textContent="🎰 Sorteando o tema...";h='<div class="mword" style="font-size:1.6rem">Pergunta '+(e.nivel||"").toLowerCase()+'</div>';pmsg.textContent="Olha pra TV!";}
     else{pq.textContent=e.perg;h='<div class="mword" style="font-size:1.4rem">'+e.vez+': responde ou '+(e.passes===0?"passa":"repassa")+'?</div><button class="mbtn go" data-a="p_resp">✋ RESPONDE</button><button class="mbtn" data-a="p_passa">'+(e.passes===0?"👉 PASSA":"🔁 REPASSA")+' pro '+e.outro+'</button>';pmsg.textContent="Dupla: +150 cada · resto do time: +50"}
     pb.innerHTML=h;
     pb.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{const bs=[...pb.querySelectorAll("button")];bs.forEach(x=>x.disabled=true);setTimeout(()=>bs.forEach(x=>{if(!x.hasAttribute("data-off"))x.disabled=false}),4000);enviar(b.dataset.k?{t:b.dataset.a,k:b.dataset.k}:{t:b.dataset.a});if(navigator.vibrate)try{navigator.vibrate(60)}catch(x){}});

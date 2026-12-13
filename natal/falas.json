@@ -2472,7 +2472,7 @@
   },
   {
    "id": "trans_milhao",
-   "texto": "Atenção, família! Pra fechar a noite, o jogo que decide o campeão: Show do Milhão! A pergunta da maldade vale duzentos e cinquenta pontos!"
+   "texto": "Atenção, família! Pra fechar a noite, o jogo que decide o campeão: Show do Milhão! Fácil, média e difícil, e a difícil vale duzentos e cinquenta pontos!"
   },
   {
    "id": "trans_passa",
@@ -16581,6 +16581,38 @@
   {
    "id": "fim_noite2",
    "texto": "Fim do Show do Milhão! E agora, o momento mais esperado da noite..."
+  },
+  {
+   "id": "rg_s1b",
+   "texto": "No Show do Milhão, as perguntas são de conhecimentos gerais. Na sua vez, a roleta gira e sorteia o tema: futebol, novela, música, história, e muito mais!"
+  },
+  {
+   "id": "rg_s2d",
+   "texto": "Na sua vez, você joga três perguntas seguidas. A primeira é fácil e vale cem pontos. A segunda é média e vale cento e cinquenta. E a terceira é difícil, e vale duzentos e cinquenta pontos!"
+  },
+  {
+   "id": "ms_niv1",
+   "texto": "Pergunta fácil! Valendo cem pontos!"
+  },
+  {
+   "id": "ms_niv2",
+   "texto": "Pergunta média! Valendo cento e cinquenta pontos!"
+  },
+  {
+   "id": "ms_niv3",
+   "texto": "Pergunta difícil! Valendo duzentos e cinquenta pontos!"
+  },
+  {
+   "id": "ms_niv1l",
+   "texto": "Pergunta fácil!"
+  },
+  {
+   "id": "ms_niv2l",
+   "texto": "Pergunta média!"
+  },
+  {
+   "id": "ms_niv3l",
+   "texto": "Pergunta difícil!"
   }
  ],
  "tom": "+4Hz"

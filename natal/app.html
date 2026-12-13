@@ -38,6 +38,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.bulbs i{animation:none}.spin{animation:none!important}}
 .screen{position:absolute;inset:2.4cqw 0 0;padding:2cqw 3cqw 2.5cqw;display:flex;flex-direction:column;gap:1.6cqw}
 .screen[hidden]{display:none!important}
+#btnvar[hidden]{display:none!important}
 
 /* Tela inicial */
 .logo{text-align:center}
@@ -958,7 +959,7 @@ async function setupQ(manter){
   const me=++sessao;
   paraVoz();
   done=true;clearInterval(tick);res.hidden=true;again.hidden=true;
-  document.getElementById("btnprox").hidden=true;document.getElementById("var").hidden=true;ganhou=false;GANHO=[];ELIM=[];AJUDANTE=null;AJ_EXTRA=0;PAUSA=false;document.getElementById("ajbox").hidden=true;document.getElementById("ajtag").hidden=true;respondeu=false;pendente=(JOGO==="passa"&&PAR)?PAR:JOG;["btnpula","btncartas","btnajuda"].forEach(id=>document.getElementById(id).hidden=true);document.getElementById("psbar").hidden=true;
+  document.getElementById("btnprox").hidden=true;document.getElementById("var").hidden=true;document.getElementById("btnvar").hidden=JOGO!=="familia";ganhou=false;GANHO=[];ELIM=[];AJUDANTE=null;AJ_EXTRA=0;PAUSA=false;document.getElementById("ajbox").hidden=true;document.getElementById("ajtag").hidden=true;respondeu=false;pendente=(JOGO==="passa"&&PAR)?PAR:JOG;["btnpula","btncartas","btnajuda"].forEach(id=>document.getElementById(id).hidden=true);document.getElementById("psbar").hidden=true;
   if(JOGO==="passa"&&PAR){PS={a:PAR.split("|")[0],b:PAR.split("|")[1],vez:PAR.split("|")[0],passes:0,fase:"lendo"};JOG=mem(PS.vez)[0];poeNomes();pintaTP()}
   if(!manter&&JOGO==="familia"&&BANCO.length){const q=sorteiaPergunta(JOG);if(q)carregaPergunta(q)}
   else if(!manter&&(JOGO==="milhao"||JOGO==="passa")&&GERAL.length){const q=sorteiaGeral(JOG,JOGO==="milhao"?MS.tema:null);if(q)carregaPergunta(q)}
@@ -1014,7 +1015,7 @@ again.onclick=avancar;
 document.getElementById("btnprox").onclick=avancar;
 /* ===== VAR ===== */
 const VARBOX=document.getElementById("var");
-document.getElementById("btnvar").onclick=()=>{paraVoz();if(!respondeu&&!done)PAUSA=true;VARBOX.hidden=false;SOM.apito();fala("Atenção! O VAR está revisando o lance.","var")};
+document.getElementById("btnvar").onclick=()=>{if(JOGO!=="familia")return;paraVoz();if(!respondeu&&!done)PAUSA=true;VARBOX.hidden=false;SOM.apito();fala("Atenção! O VAR está revisando o lance.","var")};
 document.getElementById("var-volta").onclick=()=>{VARBOX.hidden=true;if(respondeu)document.getElementById("btnprox").hidden=false;else PAUSA=false};
 function contesta(){if(Q&&!CONTEST.includes(Q.id)){CONTEST.push(Q.id);lsSet("natal26contest",CONTEST)}}
 document.getElementById("var-anula").onclick=async()=>{contesta();desfazPontos();VARBOX.hidden=true;await fala("Pergunta anulada! Vem uma nova.","var_anulada");setupQ()};
@@ -1594,7 +1595,7 @@ const REGRAS={
    html:()=>'<div class="rg-rods" style="left:8%"><span style="animation-delay:.2s">1ª 🟢 FÁCIL · +100</span><span style="animation-delay:1s">2ª 🟡 MÉDIA · +150</span><span style="animation-delay:1.8s">3ª 🔴 DIFÍCIL · +250</span></div>'+mini("Arthur",60,4,9)+mini("Juliana",80,4,9)+'<div class="rg-badge b" style="left:44%;top:24%;animation-delay:2.4s">+250</div>'},
   {t:"AS AJUDAS",leg:"Uma vez cada no jogo: 🃏 Cartas tiram 2 erradas, 👨‍👩‍👧 Ajuda da família (você escolhe quem ajuda e os pontos são divididos meio a meio) e ⏭ Pular.",id:"rg_s4c",txt:"Tá difícil? Você tem três ajudas, uma vez cada no jogo inteiro: as cartas, que tiram duas respostas erradas; a ajuda da família, em que você escolhe uma pessoa pra te ajudar, ganha mais trinta segundos, e se acertar, os pontos são divididos meio a meio com ela; e o pulo, que troca a pergunta.",
    html:()=>'<div class="rg-cards" style="left:22%;right:22%;top:6%">'+["A","B","C","D"].map((k,i)=>`<div class="rg-card ${i===1?"certo":i===3?"":"dim"}" style="--c:${CORES[i]};animation-delay:${.2+i*.2}s"><i>${k}</i>${["Saturno","Júpiter","Marte","Vênus"][i]}</div>`).join("")+'</div><div class="rg-1x" style="left:5%;right:auto;top:8%">🃏</div><div class="rg-1x" style="right:5%;top:8%;animation-delay:.3s">⏭</div>'+mini("Fátima",22,2,7.5)+mini("Otto",62,2,7.5)+bub("👨‍👩‍👧 Me ajuda, Otto?",14,52,1.2)+bub("É Júpiter! +30s",56,52,2.4)},
-  {t:"VALENDO!",leg:"45 segundos por pergunta. Tem VAR também! É o jogo que decide o campeão!",id:"rg_s5b",txt:"São quarenta e cinco segundos por pergunta, e o VAR continua valendo. É o último jogo, e é aqui que se decide o campeão! Preparados? Então, vai começar o Show do Milhão!",
+  {t:"VALENDO!",leg:"45 segundos por pergunta. Aqui a resposta é a resposta: sem VAR! É o jogo que decide o campeão!",id:"rg_s5c",txt:"São quarenta e cinco segundos por pergunta. E aqui não tem VAR: a resposta certa é a resposta certa! É o último jogo, e é aqui que se decide o campeão! Preparados? Então, vai começar o Show do Milhão!",
    html:()=>'<div class="rg-rel" style="left:12%;top:6%"><span>45</span></div><div class="rg-chip" style="top:16%;left:62%">💰 SHOW DO MILHÃO</div>'+TODOS(),on:(pc,me)=>relogio(pc.querySelector(".rg-rel"),45,me,90)}
  ]},
  passa:{nome:"PASSA OU REPASSA",go:"▶ SORTEAR OS TIMES",cenas:[

@@ -19709,6 +19709,26 @@
   {
    "id": "q_f97_3",
    "texto": "Desfilou pela Imperatriz Leopoldinense."
+  },
+  {
+   "id": "q_f98",
+   "texto": "Antes das pedaladas, a Amanda já foi nadadora de clube. Por qual dos quatro grandes do Rio ela nadou?"
+  },
+  {
+   "id": "q_f98_0",
+   "texto": "Fluminense."
+  },
+  {
+   "id": "q_f98_1",
+   "texto": "Vasco."
+  },
+  {
+   "id": "q_f98_2",
+   "texto": "Flamengo."
+  },
+  {
+   "id": "q_f98_3",
+   "texto": "Botafogo."
   }
  ],
  "tom": "+4Hz"

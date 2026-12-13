@@ -1200,5 +1200,28 @@
    "Catharina",
    "Lucca"
   ]
+ },
+ {
+  "id": "f98",
+  "sobre": "Amanda",
+  "lado": "dani",
+  "nivel": 2,
+  "p": "Antes das pedaladas, a Amanda já foi nadadora de clube. Por qual dos quatro grandes do Rio ela nadou?",
+  "a": [
+   "Fluminense",
+   "Vasco",
+   "Flamengo",
+   "Botafogo"
+  ],
+  "c": 0,
+  "para": [
+   "Fátima",
+   "Júnior",
+   "Felipe",
+   "Juliana",
+   "Catharina",
+   "Arthur",
+   "Lucca"
+  ]
  }
 ]

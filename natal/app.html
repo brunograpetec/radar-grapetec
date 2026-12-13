@@ -224,6 +224,75 @@ body.modo-celular .phs .pq{font-size:1.15rem}
 @keyframes acenaE{0%{transform:rotate(-25deg)}100%{transform:rotate(20deg)}}
 @keyframes acenaD{0%{transform:rotate(25deg)}100%{transform:rotate(-20deg)}}
 @media (prefers-reduced-motion:reduce){.boneco,.boneco .be,.boneco .bd{animation:none}}
+/* ===== BONECO V2 ===== */
+.boneco.v2{animation:none!important}
+.boneco.v2 svg.bn{display:block;width:150%;margin:0 -25%;height:auto;overflow:visible;filter:drop-shadow(0 .5cqw .6cqw #0007) drop-shadow(0 0 .25cqw #ffe6b455)}
+.boneco.v2 .bn *{transform-box:view-box}
+.boneco.v2 .nm{margin-top:-.4cqw}
+/* --- PARADO (vivo): respiração, peso, cabeça, braços --- */
+.bn-sup{animation:bnResp 3.4s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.bn-quad{animation:bnPeso 4.6s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.bn-cab{animation:bnCab 3.1s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.bn-om.bE{animation:bnOmE 3.4s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.bn-om.bD{animation:bnOmD 3.6s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.bn-om .bn-ant{animation:bnCot 3.4s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.bn-om.bD .bn-ant{animation-name:bnCotD}
+.bn-cx.pE{animation:bnPerE 4.6s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.bn-cx.pD{animation:bnPerD 4.6s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.bn-cx .bn-ca{animation:bnJoe 4.6s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+@keyframes bnResp{from{transform:scale(1,1)}to{transform:scale(1.012,1.022)}}
+@keyframes bnPeso{from{transform:translateX(-6px) rotate(-1deg)}to{transform:translateX(6px) rotate(1deg)}}
+@keyframes bnCab{0%{transform:rotate(-3deg) translateY(0)}60%{transform:rotate(2deg) translateY(-2px)}100%{transform:rotate(3.5deg) translateY(1px)}}
+@keyframes bnOmE{from{transform:rotate(7deg)}to{transform:rotate(12deg)}}
+@keyframes bnOmD{from{transform:rotate(-8deg)}to{transform:rotate(-12deg)}}
+@keyframes bnCot{from{transform:rotate(-8deg)}to{transform:rotate(-16deg)}}
+@keyframes bnCotD{from{transform:rotate(9deg)}to{transform:rotate(17deg)}}
+@keyframes bnPerE{from{transform:rotate(2deg)}to{transform:rotate(-1deg)}}
+@keyframes bnPerD{from{transform:rotate(-1deg)}to{transform:rotate(3deg)}}
+@keyframes bnJoe{from{transform:rotate(0)}to{transform:rotate(2deg)}}
+/* --- FESTA: pulo com antecipação, estica e amortece --- */
+.boneco.v2.pulo .bn-tudo{animation:fTudo .95s cubic-bezier(.4,0,.3,1) infinite;animation-delay:var(--d,0s)}
+.boneco.v2.pulo .bn-sombra{animation:fSombra .95s cubic-bezier(.4,0,.3,1) infinite;animation-delay:var(--d,0s)}
+.boneco.v2.pulo .bn-quad{animation:none}
+.boneco.v2.pulo .bn-sup{animation:fSup .95s ease-in-out infinite;animation-delay:var(--d,0s)}
+.boneco.v2.pulo .bn-cab{animation:fCab .95s ease-in-out infinite;animation-delay:var(--d,0s)}
+.boneco.v2.pulo .bn-om.bE{animation:fOmE .95s cubic-bezier(.4,0,.3,1) infinite;animation-delay:var(--d,0s)}
+.boneco.v2.pulo .bn-om.bD{animation:fOmD .95s cubic-bezier(.4,0,.3,1) infinite;animation-delay:var(--d,0s)}
+.boneco.v2.pulo .bn-om.bE .bn-ant{animation:fAntE .95s ease-in-out infinite;animation-delay:var(--d,0s)}
+.boneco.v2.pulo .bn-om.bD .bn-ant{animation:fAntD .95s ease-in-out infinite;animation-delay:var(--d,0s)}
+.boneco.v2.pulo .bn-mao{animation:fMao .32s ease-in-out infinite alternate}
+.boneco.v2.pulo .bn-cx.pE{animation:fPerE .95s ease-in-out infinite;animation-delay:var(--d,0s)}
+.boneco.v2.pulo .bn-cx.pD{animation:fPerD .95s ease-in-out infinite;animation-delay:var(--d,0s)}
+.boneco.v2.pulo .bn-cx.pE .bn-ca{animation:fJoeE .95s ease-in-out infinite;animation-delay:var(--d,0s)}
+.boneco.v2.pulo .bn-cx.pD .bn-ca{animation:fJoeD .95s ease-in-out infinite;animation-delay:var(--d,0s)}
+.boneco.v2.pulo .bn-pe{animation:fPe .95s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes fTudo{0%{transform:translateY(0) scale(1.06,.9)}18%{transform:translateY(0) scale(.97,1.05)}48%{transform:translateY(-150px) scale(.98,1.03)}78%{transform:translateY(0) scale(1.07,.9)}88%{transform:translateY(0) scale(.99,1.01)}100%{transform:translateY(0) scale(1.06,.9)}}
+@keyframes fSombra{0%,78%,100%{transform:scale(1.1);opacity:1}48%{transform:scale(.55);opacity:.45}}
+@keyframes fSup{0%,78%,100%{transform:rotate(0) translateY(10px)}48%{transform:rotate(0) translateY(-6px)}}
+@keyframes fCab{0%,100%{transform:rotate(-4deg) translateY(6px)}48%{transform:rotate(5deg) translateY(-8px)}78%{transform:rotate(-2deg) translateY(8px)}}
+@keyframes fOmE{0%,100%{transform:rotate(24deg)}20%{transform:rotate(60deg)}48%{transform:rotate(150deg)}70%{transform:rotate(120deg)}}
+@keyframes fOmD{0%,100%{transform:rotate(-24deg)}20%{transform:rotate(-60deg)}48%{transform:rotate(-150deg)}70%{transform:rotate(-120deg)}}
+@keyframes fAntE{0%,100%{transform:rotate(-30deg)}48%{transform:rotate(-12deg)}70%{transform:rotate(-38deg)}}
+@keyframes fAntD{0%,100%{transform:rotate(30deg)}48%{transform:rotate(12deg)}70%{transform:rotate(38deg)}}
+@keyframes fMao{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}
+@keyframes fPerE{0%,78%,100%{transform:rotate(14deg)}48%{transform:rotate(-6deg)}}
+@keyframes fPerD{0%,78%,100%{transform:rotate(-14deg)}48%{transform:rotate(6deg)}}
+@keyframes fJoeE{0%,78%,100%{transform:rotate(-26deg)}48%{transform:rotate(18deg)}}
+@keyframes fJoeD{0%,78%,100%{transform:rotate(26deg)}48%{transform:rotate(-18deg)}}
+@keyframes fPe{0%,78%,100%{transform:rotate(0)}48%{transform:rotate(0) translateY(-4px)}}
+/* --- ACENO: braço direito levantado, antebraço e mão acenando --- */
+.boneco.v2.aceno .bn-om.bD{animation:aOm 2.4s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.boneco.v2.aceno .bn-om.bD .bn-ant{animation:aAnt .42s ease-in-out infinite alternate}
+.boneco.v2.aceno .bn-om.bD .bn-mao{animation:fMao .21s ease-in-out infinite alternate}
+@keyframes aOm{from{transform:rotate(-128deg)}to{transform:rotate(-140deg)}}
+@keyframes aAnt{from{transform:rotate(-38deg)}to{transform:rotate(18deg)}}
+@media (prefers-reduced-motion:reduce){.boneco.v2 .bn *{animation:none!important}}
+
+.boneco.v2.doido .bn *{animation-duration:.6s!important}
+.boneco.v2.tras{filter:brightness(.82)}
+.bonecos .boneco.v2 svg.bn{width:118%;margin:0 -9%}
+.pr-plateia .boneco.v2 svg.bn,.pr-bon .boneco.v2 svg.bn{width:130%;margin:0 -15%}
+
 
 .pausa[hidden]{display:none!important}
 .pausa{position:absolute;inset:0;z-index:13;overflow:hidden;display:flex;flex-direction:column;align-items:center;padding:1.6cqw 2cqw;background:radial-gradient(ellipse at 50% 10%,var(--pz1,#3b2a12),#0b1d16 75%)}
@@ -1163,11 +1232,79 @@ function corpo(c){return `<svg class="corpo" viewBox="0 0 100 110" aria-hidden="
  <path d="M27 62 l6 -5 l6 5 l6 -5 l6 5 l6 -5 l6 5 l6 -5 l6 5" stroke="#fff" stroke-width="3" fill="none" opacity=".85"/>
  <path d="M27 72 l6 -5 l6 5 l6 -5 l6 5 l6 -5 l6 5 l6 -5 l6 5" stroke="#f4c24f" stroke-width="3" fill="none" opacity=".85"/>
 </svg>`}
+/* ===== BONECO V2 — articulado (cabeça, tronco, ombro, cotovelo, mão, quadril, joelho, pé) ===== */
+const BMETA={"daniella":{"w":420,"h":306,"topo":28,"cx":209.6,"queixo":215.9,"olhos":125.9,"rostoW":150,"ombro":[67,287,340,287],"base":[50,357],"pele":"#dd9481","sueter":"#a00711"},"junior":{"w":420,"h":328,"topo":28,"cx":209.5,"queixo":220.8,"olhos":130.8,"rostoW":150,"ombro":[54,292,366,292],"base":[29,390],"pele":"#dd916f","sueter":"#a10915"},"fatima":{"w":420,"h":336,"topo":28,"cx":209.5,"queixo":228.9,"olhos":138.9,"rostoW":150,"ombro":[63,300,358,300],"base":[34,384],"pele":"#c57761","sueter":"#92030c"},"amanda":{"w":420,"h":324,"topo":26,"cx":209.0,"queixo":216.3,"olhos":126.3,"rostoW":150,"ombro":[63,288,349,288],"base":[40,371],"pele":"#fcab81","sueter":"#9e0512"},"felipe":{"w":420,"h":318,"topo":28,"cx":209.7,"queixo":226.1,"olhos":136.1,"rostoW":150,"ombro":[66,298,364,298],"base":[51,378],"pele":"#dd9379","sueter":"#a00813"},"lucca":{"w":420,"h":316,"topo":27,"cx":209.7,"queixo":212.4,"olhos":122.4,"rostoW":150,"ombro":[79,284,342,284],"base":[58,363],"pele":"#db9175","sueter":"#a20e18"},"catharina":{"w":420,"h":354,"topo":28,"cx":210.0,"queixo":247.0,"olhos":157.0,"rostoW":150,"ombro":[59,318,362,318],"base":[38,382],"pele":"#d29a78","sueter":"#86020b"},"angela":{"w":420,"h":329,"topo":18,"cx":209.2,"queixo":221.1,"olhos":131.1,"rostoW":150,"ombro":[61,293,366,293],"base":[37,388],"pele":"#e7945c","sueter":"#a41016"},"leo":{"w":420,"h":311,"topo":21,"cx":209.3,"queixo":203.6,"olhos":113.6,"rostoW":150,"ombro":[64,275,358,275],"base":[43,379],"pele":"#a05a42","sueter":"#9c0f1e"},"bruno":{"w":420,"h":321,"topo":18,"cx":209.6,"queixo":213.1,"olhos":123.1,"rostoW":150,"ombro":[60,285,365,285],"base":[42,380],"pele":"#d97f63","sueter":"#99040d"},"juliana":{"w":420,"h":338,"topo":28,"cx":209.8,"queixo":230.4,"olhos":140.4,"rostoW":150,"ombro":[54,302,346,302],"base":[33,367],"pele":"#e39c7a","sueter":"#ac0412"},"arthur":{"w":420,"h":352,"topo":28,"cx":209.3,"queixo":244.9,"olhos":154.9,"rostoW":150,"ombro":[47,316,364,316],"base":[25,386],"pele":"#d59e87","sueter":"#92030d"},"otto":{"w":420,"h":311,"topo":28,"cx":209.5,"queixo":203.7,"olhos":113.7,"rostoW":150,"ombro":[53,275,371,275],"base":[38,386],"pele":"#c2654c","sueter":"#9e010c"}};
+const BSLUG={"Bruno":"bruno","Catharina":"catharina","Daniella":"daniella","Arthur":"arthur","Lucca":"lucca","Fátima":"fatima","Júnior":"junior","Felipe":"felipe","Juliana":"juliana","Amanda":"amanda","Léo":"leo","Ângela":"angela","Otto":"otto"};
+let BN_ID=0;
+function bonecoSVG(n){
+  const s=BSLUG[n],m=BMETA[s];if(!m)return "";const id="b"+(++BN_ID);
+  const W=420,h=m.h,cx=m.cx,q=m.queixo,su=m.sueter,pele=m.pele;
+  const sd="#"+[1,3,5].map(i=>Math.max(0,Math.round(parseInt(su.substr(i,2),16)*.62)).toString(16).padStart(2,"0")).join("");  // suéter sombra
+  const sl="#"+[1,3,5].map(i=>Math.min(255,Math.round(parseInt(su.substr(i,2),16)*1.18+12)).toString(16).padStart(2,"0")).join("");
+  const [bL,bR]=m.base,[oLx,oLy,oRx,oRy]=m.ombro;
+  const top=h-26,cint=h+74,quad=cint+4;                       // barriga do suéter
+  const tL=Math.max(bL+8,cx-150),tR=Math.min(bR-8,cx+150),wL=cx-108,wR=cx+108;
+  const hipL=cx-50,hipR=cx+50,coxa=80,canela=76,sapY=quad+coxa+canela;
+  const H=sapY+40;
+  const img=`${ASSET}bustos/${s}.png`;
+  const braco=(lado)=>{const e=lado<0,x=e?oLx+16:oRx-16,y=(e?oLy:oRy)-22;   // ombro
+    return `<g class="bn-om ${e?"bE":"bD"}" style="transform-origin:${x}px ${y}px">
+      <path d="M${x-25} ${y} Q${x} ${y-14} ${x+25} ${y} L${x+21} ${y+92} Q${x} ${y+100} ${x-21} ${y+92}Z" fill="url(#${id}s)"/>
+      <path d="M${x-22} ${y+20} L${x-19} ${y+88}" stroke="${sd}" stroke-width="5" opacity=".35"/>
+      <g class="bn-ant" style="transform-origin:${x}px ${y+88}px">
+        <path d="M${x-23} ${y+84} L${x+23} ${y+84} L${x+20} ${y+160} L${x-20} ${y+160}Z" fill="url(#${id}s)"/>
+        <rect x="${x-22}" y="${y+151}" width="44" height="18" rx="6" fill="${sd}"/><path d="M${x-18} ${y+154} v11 M${x-9} ${y+154} v11 M${x} ${y+154} v11 M${x+9} ${y+154} v11 M${x+18} ${y+154} v11" stroke="${su}" stroke-width="2.4" opacity=".6"/>
+        <g class="bn-mao" style="transform-origin:${x}px ${y+171}px">
+          <ellipse cx="${x}" cy="${y+190}" rx="18" ry="22" fill="${pele}"/>
+          <ellipse cx="${x+(e?13:-13)}" cy="${y+179}" rx="7" ry="13" transform="rotate(${e?-28:28} ${x+(e?13:-13)} ${y+179})" fill="${pele}"/>
+          <path d="M${x-12} ${y+203} q12 8 24 0" stroke="#0003" stroke-width="2.5" fill="none"/>
+          <ellipse cx="${x-6}" cy="${y+183}" rx="7" ry="10" fill="#fff" opacity=".16"/>
+        </g></g></g>`};
+  const perna=(lado)=>{const e=lado<0,x=e?hipL:hipR;
+    return `<g class="bn-cx ${e?"pE":"pD"}" style="transform-origin:${x}px ${quad}px">
+      <path d="M${x-29} ${quad-10} L${x+29} ${quad-10} L${x+25} ${quad+coxa+4} L${x-25} ${quad+coxa+4}Z" fill="url(#${id}c)"/>
+      <g class="bn-ca" style="transform-origin:${x}px ${quad+coxa}px">
+        <path d="M${x-25} ${quad+coxa-6} L${x+25} ${quad+coxa-6} L${x+22} ${sapY} L${x-22} ${sapY}Z" fill="url(#${id}c)"/>
+        <path d="M${x+(e?-10:10)} ${quad+coxa+6} L${x+(e?-8:8)} ${sapY-6}" stroke="#ffffff" stroke-width="3" opacity=".08"/>
+        <g class="bn-pe" style="transform-origin:${x}px ${sapY}px">
+          <path d="M${x-30} ${sapY+18} Q${x-32} ${sapY-6} ${x} ${sapY-8} Q${x+(e?-44:44)} ${sapY-4} ${x+(e?-46:46)} ${sapY+18}Z" fill="#2b1d14"/>
+          <rect x="${x-(e?48:30)}" y="${sapY+14}" width="78" height="9" rx="4" fill="#e9e2d6"/>
+        </g></g></g>`};
+  return `<svg class="bn" viewBox="-70 -110 ${W+140} ${H+130}" overflow="visible" aria-hidden="true">
+  <defs>
+    <linearGradient id="${id}s" x1="0" x2="1"><stop offset="0" stop-color="${sd}"/><stop offset=".35" stop-color="${su}"/><stop offset=".6" stop-color="${sl}"/><stop offset="1" stop-color="${sd}"/></linearGradient>
+    <linearGradient id="${id}c" x1="0" x2="1"><stop offset="0" stop-color="#141b2b"/><stop offset=".45" stop-color="#2a3550"/><stop offset="1" stop-color="#121826"/></linearGradient>
+    <pattern id="${id}k" width="12" height="14" patternUnits="userSpaceOnUse"><path d="M3 0 L6 7 L9 0 M3 7 L6 14 L9 7" stroke="${sd}" stroke-width="1.6" fill="none" opacity=".55"/></pattern>
+    <linearGradient id="${id}f" x1="0" y1="0" x2="0" y2="1"><stop offset="${((q+10)/h).toFixed(3)}" stop-color="#fff"/><stop offset="${((q+40)/h).toFixed(3)}" stop-color="#000"/></linearGradient>
+    <mask id="${id}mc" maskUnits="userSpaceOnUse" x="-80" y="-80" width="${W+160}" height="${h+80}"><rect x="-80" y="-80" width="${W+160}" height="${h+80}" fill="url(#${id}f)"/></mask>
+    <linearGradient id="${id}g" x1="0" y1="0" x2="0" y2="1"><stop offset="${((q-40)/h).toFixed(3)}" stop-color="#000"/><stop offset="${((q-10)/h).toFixed(3)}" stop-color="#fff"/></linearGradient>
+    <mask id="${id}mt" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${h}"><rect width="${W}" height="${h}" fill="url(#${id}g)"/></mask>
+    <radialGradient id="${id}sh"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse class="bn-sombra" cx="${cx}" cy="${sapY+22}" rx="150" ry="20" fill="url(#${id}sh)" style="transform-origin:${cx}px ${sapY+22}px"/>
+  <g class="bn-tudo" style="transform-origin:${cx}px ${sapY+22}px">
+    <g class="bn-quad" style="transform-origin:${cx}px ${quad}px">
+      ${perna(-1)}${perna(1)}
+      <g class="bn-sup" style="transform-origin:${cx}px ${cint}px">
+        <path d="M${tL} ${top} Q${cx} ${top-10} ${tR} ${top} Q${tR+8} ${top+70} ${wR} ${cint} L${wL} ${cint} Q${tL-8} ${top+70} ${tL} ${top}Z" fill="url(#${id}s)"/>
+        <path d="M${tL} ${top} Q${cx} ${top-10} ${tR} ${top} Q${tR+8} ${top+70} ${wR} ${cint} L${wL} ${cint} Q${tL-8} ${top+70} ${tL} ${top}Z" fill="url(#${id}k)"/>
+        <rect x="${wL-4}" y="${cint-18}" width="${wR-wL+8}" height="28" rx="10" fill="${sd}"/>
+        <path d="${Array.from({length:22},(_,i)=>`M${wL+6+i*((wR-wL-4)/21)} ${cint-15} v22`).join(" ")}" stroke="${su}" stroke-width="3" opacity=".55"/>
+        <path d="M${cx-60} ${top+40} q-14 40 -6 70 M${cx+70} ${top+46} q10 36 2 64" stroke="${sd}" stroke-width="5" fill="none" opacity=".35"/>
+        ${braco(-1)}${braco(1)}
+        <image href="${img}" x="0" y="0" width="${W}" height="${h}" mask="url(#${id}mt)"/>
+        <g class="bn-cab" style="transform-origin:${cx}px ${q+14}px"><g transform="translate(${cx} ${q+24}) scale(1.32) translate(${-cx} ${-(q+24)})">
+          <image href="${img}" x="0" y="0" width="${W}" height="${h}" mask="url(#${id}mc)"/>
+          <g transform="translate(${cx-10} ${m.topo-34}) rotate(12) scale(1.08)"><path d="M-78 78 Q-38 -14 70 -6 Q48 30 66 80Z" fill="#c8102e"/><path d="M-78 78 Q-38 -14 70 -6 Q48 30 66 80Z" fill="url(#${id}k)" opacity=".4"/><path d="M70 -6 Q98 16 92 40" stroke="#c8102e" stroke-width="24" fill="none" stroke-linecap="round"/><circle cx="92" cy="46" r="17" fill="#fff"/><rect x="-92" y="64" width="174" height="30" rx="15" fill="#fbfbf7"/><rect x="-92" y="64" width="174" height="12" rx="6" fill="#fff" opacity=".7"/></g>
+        </g></g>
+      </g>
+    </g>
+  </g></svg>`}
+
 function montaBonecos(){
   const box=document.getElementById("bonecos");const ord=shuf(P.map(p=>p[0]));
   box.innerHTML=ord.map((n,i)=>{const tras=i<6,col=tras?i:i-6,left=tras?(10+col*14.2):(3+col*16.2),top=tras?0:34;
-    return `<div class="boneco${tras?" tras":""}" style="left:${left}%;top:${top}%;z-index:${tras?1:2};animation-delay:-${(Math.random()*.55).toFixed(2)}s;animation-duration:${(.45+Math.random()*.25).toFixed(2)}s">
-      <div class="cabw"><img class="cab" src="${ASSET}cabecas/${CABECA[n]}.png" alt="">${GORRO}</div>${corpo(color(n))}<span class="nm">${n}</span></div>`}).join("");
+    return `<div class="boneco v2 pulo${tras?" tras":""}" style="left:${left}%;top:${top}%;z-index:${tras?1:2};--d:-${(Math.random()*.9).toFixed(2)}s">${bonecoSVG(n)}<span class="nm">${n==="Daniella"?"Dani":n}</span></div>`}).join("");
 }
 async function aberturaCampeonato(){
   paraVoz();const f=document.getElementById("festa");montaBonecos();f.hidden=false;
@@ -1507,7 +1644,7 @@ function trofeu(i){const c=[["#fff1b0","#f4c24f","#a87400"],["#ffffff","#cfd6dd"
   <path d="M24 8h52v28c0 20-12 34-26 34S24 56 24 36z" fill="url(#tg${i})"/><path d="M33 14v20c0 10 5 18 12 22" stroke="#fff8" stroke-width="4" fill="none" stroke-linecap="round"/>
   <rect x="44" y="68" width="12" height="20" fill="url(#tg${i})"/><rect x="30" y="86" width="40" height="9" rx="3" fill="url(#tg${i})"/>
   <rect x="22" y="95" width="56" height="30" rx="4" fill="#2a1d08"/><text x="50" y="117" text-anchor="middle" font-family="Bungee,Impact,sans-serif" font-size="20" fill="${c[0]}">${i+1}º</text></svg>`}
-const bon=n=>`<div class="boneco" style="animation-delay:-${(Math.random()*.5).toFixed(2)}s"><div class="cabw"><img class="cab" src="${ASSET}cabecas/${CABECA[n]}.png" alt="">${GORRO}</div>${corpo(color(n))}<span class="nm">${n==="Daniella"?"Dani":n}</span></div>`;
+const bon=n=>`<div class="boneco v2 pulo" style="--d:-${(Math.random()*.9).toFixed(2)}s">${bonecoSVG(n)}<span class="nm">${n==="Daniella"?"Dani":n}</span></div>`;
 async function premiacao(){
   const me=++sessao;paraVoz();const ov=document.getElementById("premio"),ord=ordem(),top=ord.slice(0,3),resto=ord.slice(3);const espera=t=>new Promise(r=>setTimeout(r,t));
   document.getElementById("pr-podio").innerHTML=[1,0,2].map(i=>`<div class="pr-col p${i+1}" id="prc${i}"><div class="pr-trof">${trofeu(i)}</div><div class="pr-bon">${bon(top[i])}</div><div class="pr-nm">${top[i]}<small>${pts[top[i]]} pontos</small></div><div class="pr-bloco">${i+1}º</div></div>`).join("");
@@ -1617,8 +1754,8 @@ document.getElementById("cd-volta").onclick=()=>{sessao++;paraVoz();document.bod
   clearTimeout(arm);arm=null;b.textContent="♻️ Recomeçar";CD_USO={};lsSet("natal26caixas",CD_USO);cdEmbaralha();cdGrade();toast("🎁 Caixas fechadas e embaralhadas!")}})();
 
 /* ===== REGRAS ANIMADAS (explicação de cada jogo) ===== */
-function mini(n,l,b,w,cls){return `<div class="boneco ${cls||""}" style="left:${l}%;bottom:${b==null?4:b}%;top:auto;width:${w||7.5}cqw;animation-delay:-${(Math.random()*.5).toFixed(2)}s"><div class="cabw"><img class="cab" src="${ASSET}cabecas/${CABECA[n]}.png" alt="">${GORRO}</div>${corpo(color(n))}<span class="nm">${n==="Daniella"?"Dani":n}</span></div>`}
-const TODOS=()=>{const L=["Catharina","Daniella","Arthur","Lucca","Fátima","Júnior","Bruno","Felipe","Juliana","Amanda","Léo","Ângela","Otto"];return L.map((n,i)=>mini(n,.5+i*7.6,4,n==="Bruno"?7.4:6.2)).join("")};
+function mini(n,l,b,w,cls){cls=cls||"";if(/doido/.test(cls))cls+=" pulo";return `<div class="boneco v2 ${cls}" style="left:${l}%;bottom:${b==null?4:b}%;top:auto;width:${w||7.5}cqw;--d:-${(Math.random()*3).toFixed(2)}s">${bonecoSVG(n)}<span class="nm">${n==="Daniella"?"Dani":n}</span></div>`}
+const TODOS=()=>{const L=["Catharina","Daniella","Arthur","Lucca","Fátima","Júnior","Bruno","Felipe","Juliana","Amanda","Léo","Ângela","Otto"];return L.map((n,i)=>mini(n,.5+i*7.6,4,n==="Bruno"?7.4:6.6,"pulo")).join("")};
 const bub=(t,l,b,d)=>`<div class="rg-bub" style="left:${l}%;bottom:${b}%;animation-delay:${d||0}s,${(d||0)+.5}s">${t}</div>`;
 const avf=n=>`<div class="av" style="background:${color(n)} url(${FOTO[n]}) center/cover"></div>`;
 function relogio(el,de,me,passo){let s=de;const sp=el.querySelector("span");const h=setInterval(()=>{if(me!==sessao||!el.isConnected){clearInterval(h);return}s=s<=0?de:s-1;sp.textContent=s;el.style.setProperty("--p",(s/de*100)+"%")},passo||110)}

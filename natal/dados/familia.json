@@ -1154,5 +1154,27 @@
    "Arthur",
    "Juliana"
   ]
+ },
+ {
+  "id": "f96",
+  "sobre": "Daniella",
+  "lado": "dani",
+  "nivel": 3,
+  "p": "Verdade ou mentira? Três destas histórias da Dani são verdadeiras e uma é pura invenção. Qual é a MENTIRA?",
+  "a": [
+   "Já pintou o cabelo de loiro",
+   "Já teve um coelho de estimação",
+   "Já levou um tiro no carro",
+   "Já morou em Salvador e Curitiba"
+  ],
+  "c": 0,
+  "para": [
+   "Felipe",
+   "Juliana",
+   "Catharina",
+   "Júnior",
+   "Fátima",
+   "Léo"
+  ]
  }
 ]

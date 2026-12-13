@@ -19669,6 +19669,26 @@
   {
    "id": "q_f95_3",
    "texto": "Foi professor numa academia."
+  },
+  {
+   "id": "q_f96",
+   "texto": "Verdade ou mentira? Três destas histórias da Dani são verdadeiras e uma é pura invenção. Qual é a mentira?"
+  },
+  {
+   "id": "q_f96_0",
+   "texto": "Já pintou o cabelo de loiro."
+  },
+  {
+   "id": "q_f96_1",
+   "texto": "Já teve um coelho de estimação."
+  },
+  {
+   "id": "q_f96_2",
+   "texto": "Já levou um tiro no carro."
+  },
+  {
+   "id": "q_f96_3",
+   "texto": "Já morou em Salvador e Curitiba."
   }
  ],
  "tom": "+4Hz"

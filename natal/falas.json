@@ -19533,6 +19533,22 @@
   {
    "id": "mim_pontos150_v",
    "texto": "Cento e cinquenta pontos pro mímico, e cinquenta pra cada um que acertou!"
+  },
+  {
+   "id": "pausa1",
+   "texto": "Hora da pausa, família! Quinze minutinhos pra pegar uma bebida, um petisco e ir ao banheiro. Na volta tem Mímica e Passa ou Repassa!"
+  },
+  {
+   "id": "pausa2",
+   "texto": "Hora da ceia! Bom apetite, família! Aproveitem, porque depois da ceia vem o grande final: o Show do Milhão, que decide o campeão!"
+  },
+  {
+   "id": "pausa_fim",
+   "texto": "Acabou o tempo da pausa! Bora voltar, família?"
+  },
+  {
+   "id": "pausa_volta",
+   "texto": "Bora voltar, família! O jogo vai recomeçar!"
   }
  ],
  "tom": "+4Hz"

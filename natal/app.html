@@ -225,6 +225,26 @@ body.modo-celular .phs .pq{font-size:1.15rem}
 @keyframes acenaD{0%{transform:rotate(25deg)}100%{transform:rotate(-20deg)}}
 @media (prefers-reduced-motion:reduce){.boneco,.boneco .be,.boneco .bd{animation:none}}
 
+.pausa{position:absolute;inset:0;z-index:13;overflow:hidden;display:flex;flex-direction:column;align-items:center;padding:1.6cqw 2cqw;background:radial-gradient(ellipse at 50% 10%,var(--pz1,#3b2a12),#0b1d16 75%)}
+.pausa .pz-tag{font:400 1.4cqw var(--display);letter-spacing:.2em;color:var(--gold);opacity:.9}
+.pausa .pz-tit{font:400 5.4cqw var(--display);color:#fff;text-shadow:0 .5cqw 0 #0008,0 0 3cqw #f4c24f55;line-height:1;margin:.4cqw 0 .2cqw;animation:pzPulsa 2.4s ease-in-out infinite}
+.pausa .pz-sub{font:500 1.6cqw var(--body);color:#ffffffcc}
+.pausa .pz-mid{display:flex;align-items:center;gap:4cqw;margin-top:1.2cqw}
+.pausa .pz-ic{font-size:11cqw;filter:drop-shadow(0 1cqw 1.4cqw #000a);animation:pzBalanca 3s ease-in-out infinite;position:relative}
+.pausa .pz-ic .vapor{position:absolute;left:30%;top:-10%;font-size:2.6cqw;opacity:0;animation:pzVapor 2.4s ease-out infinite}
+.pausa .pz-ic .vapor:nth-child(2){left:52%;animation-delay:.8s}.pausa .pz-ic .vapor:nth-child(3){left:42%;animation-delay:1.6s}
+.pausa .pz-rel{text-align:center}
+.pausa .pz-rel b{display:block;font:400 9cqw var(--display);color:var(--gold);text-shadow:0 .6cqw 0 #8a5a00;line-height:1;font-variant-numeric:tabular-nums}
+.pausa .pz-rel small{font:500 1.2cqw var(--body);color:#ffffff99}
+.pausa .pz-rel.zerou b{color:#ff6b6b;animation:pzPulsa .8s ease-in-out infinite}
+.pausa .pz-info{display:flex;gap:2cqw;margin-top:1cqw}
+.pausa .pz-card{background:#ffffff12;border:.15cqw solid #ffffff22;border-radius:1.2cqw;padding:.8cqw 1.6cqw;text-align:center;font:500 1.3cqw var(--body);color:#fff}
+.pausa .pz-card b{display:block;font:400 1.9cqw var(--display);color:var(--gold)}
+.pausa .pz-palco{position:absolute;left:0;right:0;bottom:0;height:34%;pointer-events:none}
+.pausa .pz-go{position:absolute;right:2.4cqw;top:52%;z-index:3;font-size:1.6cqw}
+@keyframes pzPulsa{50%{transform:scale(1.04)}}
+@keyframes pzBalanca{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg) translateY(-.6cqw)}}
+@keyframes pzVapor{0%{opacity:0;transform:translateY(0) scale(.6)}30%{opacity:.8}100%{opacity:0;transform:translateY(-3cqw) scale(1.1)}}
 .classif{position:absolute;inset:0;z-index:12;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:.6cqw;padding:1.2cqw 2cqw 1.2cqw;background:radial-gradient(ellipse at 50% 0%,#24553a,#0b1d16 70%)}
 .classif[hidden]{display:none!important}
 .cl-t{text-align:center;line-height:1}
@@ -575,6 +595,15 @@ body.emcordas .modotag{display:none}
           <div class="cl-t"><small id="cl-sub">CLASSIFICAÇÃO</small><b id="cl-tit">RODADA 1</b></div>
           <div class="cl-lista" id="cl-lista"></div>
           <button class="big mega" id="cl-go">▶ PRÓXIMA RODADA</button>
+        </div>
+        <div class="pausa" id="pausa" hidden>
+          <div class="pz-tag" id="pz-tag">CAMPEONATO · PAUSA</div>
+          <div class="pz-tit" id="pz-tit">PAUSA!</div>
+          <div class="pz-sub" id="pz-sub"></div>
+          <div class="pz-mid"><div class="pz-ic" id="pz-ic"></div><div class="pz-rel" id="pz-rel"><b>15:00</b><small>tempo sugerido (é só de enfeite 😉)</small></div></div>
+          <div class="pz-info" id="pz-info"></div>
+          <div class="pz-palco" id="pz-palco"></div>
+          <button class="big mega pz-go" id="pz-go">▶ BORA CONTINUAR!</button>
         </div>
         <div class="regras" id="regras" hidden>
           <div class="rg-top"><small id="rg-jogo">QUIZ DA FAMÍLIA · COMO FUNCIONA</small><b id="rg-t">CADA UM NA SUA VEZ</b></div>
@@ -1065,7 +1094,23 @@ function aplicaSave(g){FEAT=g.FEAT||[];Object.assign(pts,g.pts||{});Object.keys(
 function resetCamp(){["natal26jogo","natal26pulos","natal26cartas","natal26ajudas"].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});
   Object.keys(pts).forEach(k=>pts[k]=0);filaJog=[];rodada=0;SNAP=null;ultimo=null;pendente=null;PULOS={};CARTAS={};AJUDAS={};MS.usados={};MS.cont={};lsSet("natal26temacont",{});PAR=null;PARES=[];TIMES=null;TIMEDE={};TP={rena:0,duende:0};JOGO="familia";CAMP={ativo:false,fim:false};FEAT=[];renderPeople();marcaCamp()}
 function marcaCamp(){const em=MODO==="campeonato"&&CAMP.ativo&&!CAMP.fim;document.body.classList.toggle("emcamp",em);const b=document.getElementById("btncamp");if(b&&!b.classList.contains("armado"))b.textContent=CAMP.ativo&&!CAMP.fim?"▶ Continuar campeonato":(CAMP.fim?"🏆 Novo campeonato":"▶ Começar o campeonato")}
-function continuarCamp(g){paraVoz();clearInterval(tick);done=true;["festa","milhao","pareia","var","regras","cortina","mm-espia","sorteio","classif","premio"].forEach(id=>{const e=document.getElementById(id);if(e)e.hidden=true});
+const PAUSAS={1:{tag:"FIM DO QUIZ DA FAMÍLIA",tit:"☕ PAUSA PRO CAFEZINHO",sub:"Banheiro, bebida, petisco… e volta logo, que a festa continua!",ic:"☕",min:15,cor:"#3b2a12",prox:"🎭 Mímica e 🔁 Passa ou Repassa",
+   fala:["Hora da pausa, família! Quinze minutinhos pra pegar uma bebida, um petisco e ir ao banheiro. Na volta tem Mímica e Passa ou Repassa!","pausa1"]},
+  2:{tag:"FIM DO PASSA OU REPASSA",tit:"🍽️ PAUSA PRA CEIA",sub:"Bom apetite, família! Depois da ceia vem o grande final.",ic:"🦃",min:40,cor:"#3a1218",prox:"💰 O GRANDE FINAL: Show do Milhão",
+   fala:["Hora da ceia! Bom apetite, família! Aproveitem, porque depois da ceia vem o grande final: o Show do Milhão, que decide o campeão!","pausa2"]}};
+let pzTick=null;
+function pausa(n,depois){const c=PAUSAS[n],el=document.getElementById("pausa");paraVoz();
+  el.style.setProperty("--pz1",c.cor);document.getElementById("pz-tag").textContent="CAMPEONATO · "+c.tag;document.getElementById("pz-tit").textContent=c.tit;document.getElementById("pz-sub").textContent=c.sub;
+  document.getElementById("pz-ic").innerHTML=c.ic+(n===1?'<span class="vapor">💨</span><span class="vapor">💨</span><span class="vapor">💨</span>':"");
+  const ord=[...P].map(p=>p[0]).sort((a,b)=>pts[b]-pts[a]),med=["🥇","🥈","🥉"];
+  document.getElementById("pz-info").innerHTML=`<div class="pz-card"><b>NA FRENTE</b>${ord.slice(0,3).map((x,i)=>med[i]+" "+NF(x)+" · "+pts[x]).join("<br>")}</div><div class="pz-card"><b>NA VOLTA</b>${c.prox}</div>`;
+  const pal=document.getElementById("pz-palco");pal.innerHTML=TODOS();
+  const rel=document.getElementById("pz-rel");rel.classList.remove("zerou");let t=c.min*60;const fmt=x=>String(Math.floor(x/60)).padStart(2,"0")+":"+String(x%60).padStart(2,"0");
+  rel.querySelector("b").textContent=fmt(t);clearInterval(pzTick);
+  pzTick=setInterval(()=>{if(el.hidden){clearInterval(pzTick);return}t--;rel.querySelector("b").textContent=t>0?fmt(t):"BORA!";if(t===0){rel.classList.add("zerou");rel.querySelector("small").textContent="o tempo sugerido acabou! 😄";SOM.abertura();fala("Acabou o tempo da pausa! Bora voltar, família?","pausa_fim")}},1000);
+  el.hidden=false;SOM.abertura();setTimeout(()=>fala(c.fala[0],c.fala[1]),800);
+  document.getElementById("pz-go").onclick=()=>{clearInterval(pzTick);paraVoz();el.hidden=true;pal.innerHTML="";fala("Bora voltar, família! O jogo vai recomeçar!","pausa_volta");setTimeout(depois,600)}}
+function continuarCamp(g){paraVoz();clearInterval(tick);done=true;["festa","milhao","pareia","var","regras","cortina","mm-espia","sorteio","classif","premio","pausa"].forEach(id=>{const e=document.getElementById(id);if(e)e.hidden=true});
   MODO="campeonato";aplicaSave(g);poeModo("campeonato");toast("🏆 Voltando pro campeonato…");
   if(g.emJogo&&g.JOG&&g.vezOk&&JOGO==="milhao"&&MS.etapa<3){MS.etapa++;JOG=g.JOG;RETOMAR=true;setTimeout(()=>show("quiz"),500)}else if(g.emJogo&&g.JOG&&!g.vezOk){JOG=g.JOG;RETOMAR=true;setTimeout(()=>show("quiz"),500)}else if(g.emJogo&&JOGO==="milhao")MS.etapa=1
   else if(!rodada&&!filaJog.length){setTimeout(()=>transicao(JOGO),500)}
@@ -1158,7 +1203,7 @@ function mostraClassif(){
     if(finalNoite){fogos(12000);setTimeout(()=>confete(300),2500);setTimeout(()=>{fogos(8000);confete(300)},9000)}
     setTimeout(async()=>{if(finalNoite){await fala("Fim do Show do Milhão! E agora, o momento mais esperado da noite...","fim_noite2");fala("Chegou a hora da premiação!","hora_premiacao")}else if(fim&&JOGO==="passa"&&MODO==="campeonato"){await fala(TP.rena===TP.duende?"Empate entre os times!":"O "+(TP.rena>TP.duende?"Time Rena":"Time Duende")+" venceu o Passa ou Repassa!",TP.rena===TP.duende?"ps_empate":"ps_venceu_"+(TP.rena>TP.duende?"rena":"duende"));fala("Olha a classificação! Quem lidera agora é "+lider+"!","lider_"+SLUG[lider])}else if(fim&&JOGO==="milhao"){await fala("Fim do Show do Milhão!","fim_milhao");fala("Olha a classificação! Quem lidera agora é "+lider+"!","lider_"+SLUG[lider])}else if(fim&&JOGO==="familia")fala("E o grande campeão do Quiz da Família é "+lider+"!","campeao_familia_"+SLUG[lider]);else{if(fim&&JOGO==="mimica")await fala("Fim da Mímica! Que show de gestos!","fim_mimica");fala("Olha a classificação! Quem lidera agora é "+lider+"!","lider_"+SLUG[lider])}},900);
   },1500);
-  go.onclick=()=>{paraVoz();ov.hidden=true;if(fim){filaJog=[];rodada=0;SNAP=null;if(prox){JOGO=prox;pendente=null;salvaJogo();transicao(prox)}else if(JOGO==="milhao"&&MODO==="campeonato"){salvaJogo();premiacao()}else{salvaJogo();show("home")}}else chamar(true)};
+  go.onclick=()=>{paraVoz();ov.hidden=true;if(fim){filaJog=[];rodada=0;SNAP=null;if(prox){JOGO=prox;pendente=null;salvaJogo();if(MODO==="campeonato"&&(prox==="mimica"||prox==="milhao"))pausa(prox==="mimica"?1:2,()=>transicao(prox));else transicao(prox)}else if(JOGO==="milhao"&&MODO==="campeonato"){salvaJogo();premiacao()}else{salvaJogo();show("home")}}else chamar(true)};
 }
 function verPlacar(){
   if(!document.getElementById("classif").hidden)return;

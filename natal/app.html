@@ -1075,8 +1075,8 @@ async function setupQ(manter){
   if(JOGO==="passa"&&PAR){PS={a:PAR.split("|")[0],b:PAR.split("|")[1],vez:PAR.split("|")[0],passes:0,fase:"lendo"};JOG=mem(PS.vez)[0];poeNomes();pintaTP()}
   if(!manter&&JOGO==="familia"&&BANCO.length){const q=sorteiaPergunta(JOG);if(q)carregaPergunta(q)}
   else if(!manter&&(JOGO==="milhao"||JOGO==="passa")&&GERAL.length){const q=sorteiaGeral(JOG,JOGO==="milhao"?MS.tema:null);if(q)carregaPergunta(q)}
-  tvans.innerHTML=A.map(([k,t,c],i)=>`<div class="ans hide" role="button" tabindex="0" data-i="${i}" style="--c:${c}"><span class="k">${k}</span>${t}</div>`).join("");
-  tvans.querySelectorAll(".ans").forEach(el=>{const go=ev=>{if(ev&&ev.detail>1)return;if(!done&&performance.now()>TRAVA_TV)answer(+el.dataset.i)};el.onclick=go;el.ondblclick=ev=>ev.preventDefault();el.onkeydown=ev=>{if(ev.key==="Enter"||ev.key===" ")go()}});
+  tvans.innerHTML=A.map(([k,t,c],i)=>`<div class="ans hide" role="button" data-i="${i}" style="--c:${c}"><span class="k">${k}</span>${t}</div>`).join("");
+  tvans.querySelectorAll(".ans").forEach(el=>{const go=ev=>{if(ev&&ev.detail>1)return;if(!done&&performance.now()>TRAVA_TV)answer(+el.dataset.i)};el.onclick=go;el.ondblclick=ev=>ev.preventDefault()});
   travaTV();
   pb.innerHTML=A.map(([k,t,c],i)=>`<button id="pa${i}" style="--c:${c}" data-i="${i}" disabled><span class="k">${k}</span>${t}</button>`).join("");
   pb.querySelectorAll("button").forEach(b=>b.onclick=()=>answer(+b.dataset.i));
@@ -1105,7 +1105,7 @@ async function valendo(me){
   tick=setInterval(()=>{if(done||PAUSA)return;if(AJ_EXTRA){s+=AJ_EXTRA;AJ_EXTRA=0}s--;timerEl.textContent=s;if(s===10)fala("Dez segundos!","dez_segundos");if(s<=5&&s>0)SOM.tique(s<=3?1175:880);if(s<=0){clearInterval(tick);answer(-1)}},1000);
 }
 function answer(i){
-  if(done||ELIM.includes(i))return;done=true;clearInterval(tick);PAUSA=false;VARBOX.hidden=true;document.getElementById("ajbox").hidden=true;["btnpula","btncartas","btnajuda"].forEach(id=>document.getElementById(id).hidden=true);
+  if(done||ELIM.includes(i))return;if(JOGO==="passa"&&PS&&PS.fase!=="resp"&&i>=0)return;done=true;clearInterval(tick);PAUSA=false;VARBOX.hidden=true;document.getElementById("ajbox").hidden=true;["btnpula","btncartas","btnajuda"].forEach(id=>document.getElementById(id).hidden=true);
   const tv=[...tvans.children],pbs=[...pb.children];
   pbs.forEach((b,j)=>{b.disabled=true;if(j===i)b.classList.add("sel")});
   if(i>=0){tv.forEach((e,j)=>{if(j!==i)e.classList.add("dim")});tv[i].classList.add("pick")}
@@ -1626,6 +1626,10 @@ async function psPassa(){if(!PS||PS.fase!=="decide"||PS.passes>=2)return;clearIn
   else psDecide(sessao)}
 function psResponde(forcado){if(!PS||(PS.fase!=="decide"&&PS.fase!=="forcado"))return;clearInterval(psTick);PS.fase="resp";JOG=mem(PS.vez)[0];poeNomes();document.getElementById("psbar").hidden=true;
   timerEl.classList.add("lendo");timerEl.textContent="🔊";valendo(sessao)}
+/* teclado não aciona nada na TV (print do Mac, espaço, Enter) */
+document.addEventListener("keydown",ev=>{const t=ev.target,tag=t&&t.tagName;if(tag==="INPUT"||tag==="TEXTAREA"||(t&&t.isContentEditable))return;if(ev.key==="Enter"||ev.key===" "||ev.key==="Spacebar"){ev.preventDefault();ev.stopPropagation()}},true);
+document.addEventListener("keyup",ev=>{const t=ev.target,tag=t&&t.tagName;if(tag==="INPUT"||tag==="TEXTAREA")return;if(ev.key===" "||ev.key==="Enter"){ev.preventDefault();ev.stopPropagation()}},true);
+document.addEventListener("click",ev=>{const a=document.activeElement;if(a&&a!==document.body&&a.tagName!=="INPUT"&&a.tagName!=="TEXTAREA"&&a.blur)setTimeout(()=>a.blur(),0)},true);
 let PS_TRAVA=0;document.getElementById("ps-resp").onclick=ev=>{if(ev.detail>1||performance.now()<PS_TRAVA)return;PS_TRAVA=performance.now()+1000;travaTV();psResponde()};
 document.getElementById("ps-passa").onclick=ev=>{if(ev.detail>1||performance.now()<PS_TRAVA)return;PS_TRAVA=performance.now()+1000;travaTV();psPassa()};
 

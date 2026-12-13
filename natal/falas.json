@@ -2472,11 +2472,11 @@
   },
   {
    "id": "trans_milhao",
-   "texto": "Fim da Mímica! Agora segura o coração, porque chegou a hora do Show do Milhão!"
+   "texto": "Atenção, família! Pra fechar a noite, o jogo que decide o campeão: Show do Milhão! A pergunta da maldade vale duzentos e cinquenta pontos!"
   },
   {
    "id": "trans_passa",
-   "texto": "Atenção, família! Chegou o divisor de águas: Passa ou Repassa! Cada pergunta vale duzentos pontos!"
+   "texto": "Fim da Mímica! Agora é em equipe: forma os times, porque chegou a hora do Passa ou Repassa!"
   },
   {
    "id": "acerto50_bruno",
@@ -16561,6 +16561,26 @@
   {
    "id": "cd_abre3",
    "texto": "Atenção, família! Hora do Presente Oculto! Tirou a cor da lata? Abre a caixa da mesma cor!"
+  },
+  {
+   "id": "rg_s2c",
+   "texto": "Na sua vez, você joga três perguntas seguidas, sem repetir o tema. A primeira vale cem pontos, e a segunda vale cento e cinquenta!"
+  },
+  {
+   "id": "rg_s3c",
+   "texto": "E agora, a pergunta da maldade: na sua terceira pergunta, o sorteio escolhe outra pessoa pra escolher o tema pra você! E essa vale duzentos e cinquenta pontos!"
+  },
+  {
+   "id": "rg_s5b",
+   "texto": "São quarenta e cinco segundos por pergunta, e o VAR continua valendo. É o último jogo, e é aqui que se decide o campeão! Preparados? Então, vai começar o Show do Milhão!"
+  },
+  {
+   "id": "rg_t6b",
+   "texto": "São duas rodadas de duelos, com o placar dos times ali em cima. No final, a gente descobre qual time venceu. E depois, o Show do Milhão decide o campeão da noite!"
+  },
+  {
+   "id": "fim_noite2",
+   "texto": "Fim do Show do Milhão! E agora, o momento mais esperado da noite..."
   }
  ],
  "tom": "+4Hz"

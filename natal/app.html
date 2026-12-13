@@ -772,8 +772,8 @@ document.getElementById("bulbs").innerHTML="<i></i>".repeat(30);
 
 const G=[["❓","Quiz da Família","Curiosidades sobre a gente. Quem conhece mais a família?","Individual"],
 ["🎭","Mímica","A palavra aparece só no tablet. 1 minuto, sem falar!","Individual"],
-["💰","Show do Milhão","Você escolhe o tema em 2 rodadas. Na 3ª, outra pessoa escolhe por você!","Individual"],
-["🔁","Passa ou Repassa","Time Rena × Time Duende, dupla contra dupla. Responde, passa ou repassa!","Times"]];
+["🔁","Passa ou Repassa","Time Rena × Time Duende, dupla contra dupla. Responde, passa ou repassa!","Times"],
+["💰","Show do Milhão","3 perguntas seguidas: 100, 150 e a da maldade valendo 250!","Individual · final"]];
 document.getElementById("games").innerHTML=G.map((g,i)=>`<button class="game" data-g="${i}"><span class="tag">${g[3]}</span><span class="ic" aria-hidden="true">${g[0]}</span><b>${g[1]}</b><span>${g[2]}</span></button>`).join("");
 
 function renderPeople(){try{salvaJogo()}catch(e){}
@@ -862,7 +862,7 @@ function sorteiaGeral(j,tema){
   for(const dist of [0,1,2]){const c=livres.filter(q=>Math.abs(q.nivel-alvo)===dist);if(c.length)return c[Math.random()*c.length|0]}
   return livres[Math.random()*livres.length|0];
 }
-function PTS(){return {familia:50,mimica:150,milhao:(MS.etapa>=3&&MODO==="campeonato")?150:100,passa:150}[JOGO]||100}
+function PTS(){return {familia:50,mimica:150,milhao:MS.etapa>=3?250:MS.etapa===2?150:100,passa:150}[JOGO]||100}
 const EXT={50:"Cinquenta",100:"Cem",150:"Cento e cinquenta",200:"Duzentos"};
 const NF=n=>n==="Daniella"?"Dani":n;
 let GANHO=[];
@@ -1132,9 +1132,9 @@ document.getElementById("festa-go").onclick=()=>{paraVoz();document.getElementBy
 function mostraClassif(){
   paraVoz();clearInterval(tick);done=true;
   const ov=document.getElementById("classif"),lista=document.getElementById("cl-lista"),fim=rodada>=(RODADAS[JOGO]||4);
-  document.getElementById("cl-sub").textContent=fim?(JOGO==="passa"&&MODO==="campeonato"?(TP.rena===TP.duende?"🦌🧝 EMPATE ENTRE OS TIMES":(TP.rena>TP.duende?"🦌 TIME RENA":"🧝 TIME DUENDE")+" VENCEU ("+Math.max(TP.rena,TP.duende)+" × "+Math.min(TP.rena,TP.duende)+")")+" · 🏆 CLASSIFICAÇÃO FINAL":"RESULTADO FINAL"):"CLASSIFICAÇÃO";
+  document.getElementById("cl-sub").textContent=fim?(JOGO==="passa"&&MODO==="campeonato"?(TP.rena===TP.duende?"🦌🧝 EMPATE ENTRE OS TIMES":(TP.rena>TP.duende?"🦌 TIME RENA":"🧝 TIME DUENDE")+" VENCEU ("+Math.max(TP.rena,TP.duende)+" × "+Math.min(TP.rena,TP.duende)+")"):(JOGO==="milhao"&&MODO==="campeonato"?"🏆 CLASSIFICAÇÃO FINAL":"RESULTADO FINAL")):"CLASSIFICAÇÃO";
   document.getElementById("cl-tit").textContent=fim?(NOMEJ[JOGO]||"FIM"):"DEPOIS DA RODADA "+rodada;const prox=fim?SEQ[SEQ.indexOf(JOGO)+1]:null;
-  const go=document.getElementById("cl-go");go.textContent=fim?(prox?"▶ PRÓXIMO JOGO: "+NOMEJ[prox]:(JOGO==="passa"&&MODO==="campeonato"?"🏆 IR PARA A PREMIAÇÃO!":"🏠 VOLTAR PRO INÍCIO")):"▶ RODADA "+(rodada+1);
+  const go=document.getElementById("cl-go");go.textContent=fim?(prox?"▶ PRÓXIMO JOGO: "+NOMEJ[prox]:(JOGO==="milhao"&&MODO==="campeonato"?"🏆 IR PARA A PREMIAÇÃO!":"🏠 VOLTAR PRO INÍCIO")):"▶ RODADA "+(rodada+1);
   const antes=(SNAP&&SNAP.ord)||ordem(),depois=ordem(),pa=(SNAP&&SNAP.pts)||{},H=3.2;
   lista.innerHTML=antes.map(n=>`<div class="cl-row" data-n="${n}" style="top:${antes.indexOf(n)*H}cqw"><span class="pos">${antes.indexOf(n)+1}º</span>${av(n,color(n))}<span class="nm">${n}</span><span class="mv"></span><span class="pt">${pa[n]||0}</span></div>`).join("");
   ov.hidden=false;SOM.tambor(1.6);
@@ -1144,11 +1144,11 @@ function mostraClassif(){
       const mv=r.querySelector(".mv");mv.className="mv "+(d>0?"up":d<0?"down":"eq");mv.textContent=d>0?"▲"+d:d<0?"▼"+(-d):"=";r.classList.add("mexeu");
       const el=r.querySelector(".pt"),de=pa[n]||0,ate=pts[n];if(ate!==de){const t0=performance.now();(function f(){const k=Math.min(1,(performance.now()-t0)/1200);el.textContent=Math.round(de+(ate-de)*k);if(k<1)requestAnimationFrame(f)})()}});
     SOM.explosao();if(fim){fogos(6000);confete(260);SOM.aplausos(4)}
-    const lider=depois[0];const finalNoite=fim&&!prox&&JOGO==="passa"&&MODO==="campeonato";
+    const lider=depois[0];const finalNoite=fim&&!prox&&JOGO==="milhao"&&MODO==="campeonato";
     if(finalNoite){fogos(12000);setTimeout(()=>confete(300),2500);setTimeout(()=>{fogos(8000);confete(300)},9000)}
-    setTimeout(async()=>{if(finalNoite){await fala(TP.rena===TP.duende?"Empate entre os times!":"O "+(TP.rena>TP.duende?"Time Rena":"Time Duende")+" venceu o Passa ou Repassa!",TP.rena===TP.duende?"ps_empate":"ps_venceu_"+(TP.rena>TP.duende?"rena":"duende"));await fala("Fim do Passa ou Repassa! E agora, o momento mais esperado da noite...","fim_noite");fala("Chegou a hora da premiação!","hora_premiacao")}else if(fim&&JOGO==="milhao"){await fala("Fim do Show do Milhão!","fim_milhao");fala("Olha a classificação! Quem lidera agora é "+lider+"!","lider_"+SLUG[lider])}else if(fim&&JOGO==="familia")fala("E o grande campeão do Quiz da Família é "+lider+"!","campeao_familia_"+SLUG[lider]);else{if(fim&&JOGO==="mimica")await fala("Fim da Mímica! Que show de gestos!","fim_mimica");fala("Olha a classificação! Quem lidera agora é "+lider+"!","lider_"+SLUG[lider])}},900);
+    setTimeout(async()=>{if(finalNoite){await fala("Fim do Show do Milhão! E agora, o momento mais esperado da noite...","fim_noite2");fala("Chegou a hora da premiação!","hora_premiacao")}else if(fim&&JOGO==="passa"&&MODO==="campeonato"){await fala(TP.rena===TP.duende?"Empate entre os times!":"O "+(TP.rena>TP.duende?"Time Rena":"Time Duende")+" venceu o Passa ou Repassa!",TP.rena===TP.duende?"ps_empate":"ps_venceu_"+(TP.rena>TP.duende?"rena":"duende"));fala("Olha a classificação! Quem lidera agora é "+lider+"!","lider_"+SLUG[lider])}else if(fim&&JOGO==="milhao"){await fala("Fim do Show do Milhão!","fim_milhao");fala("Olha a classificação! Quem lidera agora é "+lider+"!","lider_"+SLUG[lider])}else if(fim&&JOGO==="familia")fala("E o grande campeão do Quiz da Família é "+lider+"!","campeao_familia_"+SLUG[lider]);else{if(fim&&JOGO==="mimica")await fala("Fim da Mímica! Que show de gestos!","fim_mimica");fala("Olha a classificação! Quem lidera agora é "+lider+"!","lider_"+SLUG[lider])}},900);
   },1500);
-  go.onclick=()=>{paraVoz();ov.hidden=true;if(fim){filaJog=[];rodada=0;SNAP=null;if(prox){JOGO=prox;pendente=null;salvaJogo();transicao(prox)}else if(JOGO==="passa"&&MODO==="campeonato"){salvaJogo();premiacao()}else{salvaJogo();show("home")}}else chamar(true)};
+  go.onclick=()=>{paraVoz();ov.hidden=true;if(fim){filaJog=[];rodada=0;SNAP=null;if(prox){JOGO=prox;pendente=null;salvaJogo();transicao(prox)}else if(JOGO==="milhao"&&MODO==="campeonato"){salvaJogo();premiacao()}else{salvaJogo();show("home")}}else chamar(true)};
 }
 function verPlacar(){
   if(!document.getElementById("classif").hidden)return;
@@ -1169,7 +1169,7 @@ document.getElementById("chav").style.backgroundImage=`url(${FOTO[JOG]})`;docume
 const ART={"Daniella":"a","Catharina":"a","Fátima":"a","Juliana":"a","Amanda":"a","Ângela":"a"};
 const artigo=n=>ART[n]||"o";
 let filaJog=[],rodada=0,ultimo=null;
-let SNAP=null;const RODADAS={familia:3,milhao:1,mimica:1,passa:2};const SEQ=["familia","mimica","milhao","passa"];const NOMEJ={familia:"QUIZ DA FAMÍLIA",mimica:"MÍMICA",milhao:"SHOW DO MILHÃO",passa:"PASSA OU REPASSA"};
+let SNAP=null;const RODADAS={familia:3,milhao:1,mimica:1,passa:2};const SEQ=["familia","mimica","passa","milhao"];const NOMEJ={familia:"QUIZ DA FAMÍLIA",mimica:"MÍMICA",milhao:"SHOW DO MILHÃO",passa:"PASSA OU REPASSA"};
 function ordem(){return P.map(p=>p[0]).sort((a,b)=>pts[b]-pts[a]||P.findIndex(p=>p[0]===a)-P.findIndex(p=>p[0]===b))}
 function novaRodada(){SNAP={ord:ordem(),pts:{...pts}};MS.etapa=1;
   if(JOGO==="passa"){if(!TIMES)poeTimes(montaTimes());const key=d=>mem(d).sort().join("+");let melhor=null;
@@ -1223,7 +1223,7 @@ document.getElementById("pular").onclick=conectou;
 document.getElementById("games").addEventListener("click",e=>{const b=e.target.closest(".game");if(!b)return;const g=+b.dataset.g;
   if(MODO!=="livre"){toast("🔒 No campeonato os jogos seguem a ordem. Vire a chave pro MODO LIVRE!");return}
   poeModo("livre");const entra=j=>{JOGO=j;FEAT=[];filaJog=[];rodada=0;SNAP=null;pendente=null;PAR=null;MS.usados={};MS.etapa=1;if(j==="passa")TIMES=null};
-  if(g===2){regras("milhao",()=>{entra("milhao");abreMilhao()})}else if(g===3){regras("passa",()=>{entra("passa");iniciaPassa()})}else if(g===0){regras("familia",()=>{entra("familia");show("quiz")})}else if(g===1){regras("mimica",()=>{entra("mimica");show("quiz")})}});
+  if(g===3){regras("milhao",()=>{entra("milhao");abreMilhao()})}else if(g===2){regras("passa",()=>{entra("passa");iniciaPassa()})}else if(g===0){regras("familia",()=>{entra("familia");show("quiz")})}else if(g===1){regras("mimica",()=>{entra("mimica");show("quiz")})}});
 function show(v){if(v!=="home"){const m=document.getElementById("milhao");if(m&&!m.hidden){m.hidden=true;paraTema()}}
   tabs.forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));
   ["home","times","quiz"].forEach(x=>document.getElementById("v-"+x).hidden=x!==v);
@@ -1579,13 +1579,13 @@ const REGRAS={
  milhao:{nome:"SHOW DO MILHÃO",go:"▶ ABRIR O SHOW DO MILHÃO",cenas:[
   {t:"ESCOLHA O TEMA",leg:"Na sua vez, você escolhe o tema: futebol, novela, música, história e muito mais!",id:"rg_s1",txt:"No Show do Milhão, as perguntas são de conhecimentos gerais. Na sua vez, você escolhe o tema: futebol, novela, música, história, e muito mais!",
    html:()=>'<div class="rg-cards" style="left:24%;right:24%;top:8%;grid-template-columns:1fr 1fr 1fr">'+[["⚽","Futebol"],["📺","Novelas"],["🎵","Música"],["📜","História"],["🎬","Cinema"],["🧮","Matemática"]].map((x,i)=>`<div class="rg-card" style="--c:#2a2208;border:.2cqw solid #f4c24f88;animation-delay:${.2+i*.25}s"><i>${x[0]}</i>${x[1]}</div>`).join("")+'</div>'+mini("Catharina",4,4,9)+bub("Futebol!",8,68,2)},
-  {t:"3 PERGUNTAS SEGUIDAS",leg:"Na sua vez, você joga 3 perguntas seguidas, sem repetir tema. As duas primeiras valem 100!",id:"rg_s2b",txt:"Na sua vez, você joga três perguntas seguidas, sem repetir o tema. As duas primeiras valem cem pontos cada!",
-   html:()=>'<div class="rg-rods" style="left:8%"><span style="animation-delay:.2s">1ª ⚽ ✅</span><span style="animation-delay:.8s">2ª 🧮 ✅</span><span style="animation-delay:1.4s">3ª ⚽ ❌</span></div>'+mini("Arthur",60,4,9)+'<div class="rg-badge" style="left:40%;top:30%">+100</div>'},
-  {t:"A PERGUNTA DA MALDADE",leg:"Na 3ª pergunta, o sorteio escolhe OUTRA pessoa pra escolher o seu tema. Vale 150!",id:"rg_s3b",txt:"E agora, a pergunta da maldade: na sua terceira pergunta, o sorteio escolhe outra pessoa pra escolher o tema pra você! E essa vale cento e cinquenta pontos.",
-   html:()=>mini("Felipe",8,4,9)+bub("😈 Matemática pra você!",4,70,.4)+mini("Catharina",70,4,9)+bub("😱",74,72,1.6)+'<div class="rg-badge b" style="left:44%;top:24%">+150</div>'},
+  {t:"3 PERGUNTAS SEGUIDAS",leg:"Na sua vez, você joga 3 perguntas seguidas, sem repetir tema. A 1ª vale 100 e a 2ª vale 150!",id:"rg_s2c",txt:"Na sua vez, você joga três perguntas seguidas, sem repetir o tema. A primeira vale cem pontos, e a segunda vale cento e cinquenta!",
+   html:()=>'<div class="rg-rods" style="left:8%"><span style="animation-delay:.2s">1ª ⚽ ✅</span><span style="animation-delay:.8s">2ª 🧮 ✅</span><span style="animation-delay:1.4s">3ª ⚽ ❌</span></div>'+mini("Arthur",60,4,9)+'<div class="rg-badge" style="left:40%;top:30%">+100 · +150</div>'},
+  {t:"A PERGUNTA DA MALDADE",leg:"Na 3ª pergunta, o sorteio escolhe OUTRA pessoa pra escolher o seu tema. Vale 250!",id:"rg_s3c",txt:"E agora, a pergunta da maldade: na sua terceira pergunta, o sorteio escolhe outra pessoa pra escolher o tema pra você! E essa vale duzentos e cinquenta pontos!",
+   html:()=>mini("Felipe",8,4,9)+bub("😈 Matemática pra você!",4,70,.4)+mini("Catharina",70,4,9)+bub("😱",74,72,1.6)+'<div class="rg-badge b" style="left:44%;top:24%">+250</div>'},
   {t:"AS AJUDAS",leg:"Uma vez cada no jogo: 🃏 Cartas tiram 2 erradas, 👨‍👩‍👧 Ajuda da família (você escolhe quem ajuda e os pontos são divididos meio a meio) e ⏭ Pular.",id:"rg_s4c",txt:"Tá difícil? Você tem três ajudas, uma vez cada no jogo inteiro: as cartas, que tiram duas respostas erradas; a ajuda da família, em que você escolhe uma pessoa pra te ajudar, ganha mais trinta segundos, e se acertar, os pontos são divididos meio a meio com ela; e o pulo, que troca a pergunta.",
    html:()=>'<div class="rg-cards" style="left:22%;right:22%;top:6%">'+["A","B","C","D"].map((k,i)=>`<div class="rg-card ${i===1?"certo":i===3?"":"dim"}" style="--c:${CORES[i]};animation-delay:${.2+i*.2}s"><i>${k}</i>${["Saturno","Júpiter","Marte","Vênus"][i]}</div>`).join("")+'</div><div class="rg-1x" style="left:5%;right:auto;top:8%">🃏</div><div class="rg-1x" style="right:5%;top:8%;animation-delay:.3s">⏭</div>'+mini("Fátima",22,2,7.5)+mini("Otto",62,2,7.5)+bub("👨‍👩‍👧 Me ajuda, Otto?",14,52,1.2)+bub("É Júpiter! +30s",56,52,2.4)},
-  {t:"VALENDO!",leg:"45 segundos por pergunta. Tem VAR também! Bora pro Show do Milhão!",id:"rg_s5",txt:"São quarenta e cinco segundos por pergunta, e o VAR continua valendo. Preparados? Então, vai começar o Show do Milhão!",
+  {t:"VALENDO!",leg:"45 segundos por pergunta. Tem VAR também! É o jogo que decide o campeão!",id:"rg_s5b",txt:"São quarenta e cinco segundos por pergunta, e o VAR continua valendo. É o último jogo, e é aqui que se decide o campeão! Preparados? Então, vai começar o Show do Milhão!",
    html:()=>'<div class="rg-rel" style="left:42%;top:18%"><span>45</span></div><div class="rg-chip" style="top:auto;bottom:8%">💰 SHOW DO MILHÃO</div>',on:(pc,me)=>relogio(pc.querySelector(".rg-rel"),45,me,90)}
  ]},
  passa:{nome:"PASSA OU REPASSA",go:"▶ SORTEAR OS TIMES",cenas:[
@@ -1599,7 +1599,7 @@ const REGRAS={
    html:()=>mini("Catharina",10,4,8)+mini("Ângela",24,4,8)+'<div class="rg-badge" style="left:12%;top:14%">+150</div><div class="rg-badge" style="left:26%;top:14%;animation-delay:.2s">+150</div>'+mini("Lucca",50,4,7)+mini("Otto",62,4,7)+mini("Fátima",74,4,7)+'<div class="rg-badge b" style="left:58%;top:22%;animation-delay:.8s">+50</div><div class="rg-badge b" style="left:72%;top:22%;animation-delay:1s">+50</div>',on:()=>setTimeout(()=>confete(100),700)},
   {t:"ERROU? É DO OUTRO TIME!",leg:"Errou? Seu time fica com zero, e os pontos vão pra dupla e pro time adversário!",id:"rg_t5",txt:"Mas se errar, seu time fica com zero, e os pontos vão todos pro time adversário! É aqui que o campeonato vira!",
    html:()=>mini("Daniella",8,4,8)+mini("Felipe",20,4,8)+bub("😬",14,70,.3)+mini("Júnior",62,4,8)+mini("Amanda",74,4,8)+'<div class="rg-badge" style="left:66%;top:14%;animation-delay:.6s">+150</div>'},
-  {t:"DUAS RODADAS",leg:"Duas rodadas de duelos, com placar dos times na tela. Que vença o melhor!",id:"rg_t6",txt:"São duas rodadas de duelos, com o placar dos times ali em cima. No final, a gente conhece o grande campeão da noite. Que vença o melhor!",
+  {t:"DUAS RODADAS",leg:"Duas rodadas de duelos, com placar dos times na tela. Que vença o melhor!",id:"rg_t6b",txt:"São duas rodadas de duelos, com o placar dos times ali em cima. No final, a gente descobre qual time venceu. E depois, o Show do Milhão decide o campeão da noite!",
    html:()=>'<div class="rg-chip" style="top:12%;font-size:2.4cqw">🦌 RENA 450 × 300 DUENDE 🧝</div><div class="rg-pod"><div class="pd p2">'+avf("Otto")+'<i>2</i></div><div class="pd p1">🏆'+avf("Amanda")+'<i>1</i></div><div class="pd p3">'+avf("Júnior")+'<i>3</i></div></div>',on:()=>setTimeout(()=>fogos(2500),800)}
  ]},
  mimica:{nome:"MÍMICA",go:"▶ COMEÇAR A MÍMICA",cenas:[
@@ -1642,7 +1642,7 @@ document.getElementById("rg-go").onclick=fechaRegras;document.getElementById("rg
 
 /* ===== TRANSIÇÃO ENTRE JOGOS: cortina de teatro ===== */
 const ICJ={familia:"👨‍👩‍👧‍👦",mimica:"🎭",milhao:"💰",passa:"🔁"};
-const TRANS={familia:["PRIMEIRO JOGO","Primeiro jogo da noite: Quiz da Família! Vamos ver quem conhece mais a família!"],mimica:["PRÓXIMO JOGO","Fim do Quiz da Família! Agora prepara o corpo, porque chegou a hora da Mímica!"],milhao:["PRÓXIMO JOGO","Fim da Mímica! Agora segura o coração, porque chegou a hora do Show do Milhão!"],passa:["O GRANDE FINAL","Atenção, família! Chegou o divisor de águas: Passa ou Repassa! Cada pergunta vale duzentos pontos!"]};
+const TRANS={familia:["PRIMEIRO JOGO","Primeiro jogo da noite: Quiz da Família! Vamos ver quem conhece mais a família!"],mimica:["PRÓXIMO JOGO","Fim do Quiz da Família! Agora prepara o corpo, porque chegou a hora da Mímica!"],passa:["PRÓXIMO JOGO","Fim da Mímica! Agora é em equipe: forma os times, porque chegou a hora do Passa ou Repassa!"],milhao:["O GRANDE FINAL","Atenção, família! Pra fechar a noite, o jogo que decide o campeão: Show do Milhão! A pergunta da maldade vale duzentos e cinquenta pontos!"]};
 async function transicao(jogo){
   const ct=document.getElementById("cortina");const me=++sessao;paraVoz();
   const TR=TRANS[jogo]||["PRÓXIMO JOGO",NOMEJ[jogo]||""];document.getElementById("ct-sub").textContent=TR[0];document.getElementById("ct-ic").textContent=ICJ[jogo]||"🎄";document.getElementById("ct-nome").textContent=NOMEJ[jogo]||"";

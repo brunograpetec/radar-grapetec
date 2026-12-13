@@ -1027,8 +1027,9 @@ function sorteiaPergunta(j){
 let FEAT=[];
 function sujeitos(q){return String(q.sobre||"").replace("Família do Bruno","Bruno, Dani, Arthur e Lucca").split(/,\s*|\s+e\s+/).map(x=>x.trim()).filter(Boolean)}
 function marcaFeat(q){sujeitos(q).forEach(n=>{if(!FEAT.includes(n))FEAT.push(n)});if(FEAT.length>=13)FEAT=[];return q}
+let QGEN=0;
 function carregaPergunta(q){
-  Q=q;PERG=q.p;ALTIDX=shuf([0,1,2,3]);
+  QGEN++;Q=q;PERG=q.p;ALTIDX=shuf([0,1,2,3]);
   A=ALTIDX.map((orig,i)=>[LET[i],q.a[orig],CORES[i]]);
   CERTA=ALTIDX.indexOf(q.c);
   USADAS.push(q.id);lsSet("natal26usadas",USADAS);
@@ -1045,7 +1046,7 @@ document.getElementById("qav").outerHTML=av("Felipe",color("Felipe")).replace('c
 document.getElementById("pav").outerHTML=av("Felipe",color("Felipe")).replace('class="av"','class="av" id="pav"');
 const tvans=document.getElementById("tvans"),pb=document.getElementById("pbtns"),res=document.getElementById("result"),pmsg=document.getElementById("pmsg"),again=document.getElementById("again"),timerEl=document.getElementById("timer");
 let tick=null,done=false,ganhou=false,respondeu=false,pendente=null,travaProx=0;
-function avancar(){if(!respondeu||Date.now()<travaProx)return;travaProx=Date.now()+2500;respondeu=false;document.getElementById("btnprox").hidden=true;
+function avancar(){if(!respondeu||Date.now()<travaProx)return;travaProx=Date.now()+2500;respondeu=false;QGEN++;paraVoz();document.getElementById("btnprox").hidden=true;
   if(JOGO==="milhao"&&MS.etapa<3){MS.etapa++;salvaJogo();res.hidden=true;msTema();return}
   if(JOGO==="milhao")MS.etapa=1;chamar()}
 /* ===== VOZ DO APRESENTADOR (IA lê a pergunta) ===== */
@@ -1061,10 +1062,13 @@ function trocaVoz(btn){try{const v=speechSynthesis.getVoices().filter(v=>/pt[-_]
 const AUDIO_BASE=ASSET+"audio/";
 const SLUG={"Bruno":"bruno","Catharina":"catharina","Daniella":"daniela","Arthur":"arthur","Lucca":"lucca","Fátima":"fatima","Júnior":"junior","Felipe":"felipe","Juliana":"juliana","Amanda":"amanda","Léo":"leo","Ângela":"angela","Otto":"otto"};
 let audioAtual=null;
-function paraVoz(){try{speechSynthesis.cancel()}catch(e){}try{if(audioAtual){audioAtual.pause();audioAtual=null}}catch(e){}}
-function falaVoz(txt,vel){return new Promise(ok=>{try{if(!window.speechSynthesis)return setTimeout(ok,txt.length*60);const u=new SpeechSynthesisUtterance(txt);u.lang="pt-BR";if(voz)u.voice=voz;u.rate=vel?1.02*vel:1.02;let fim=false;const f=()=>{if(!fim){fim=true;ok()}};u.onend=f;u.onerror=f;setTimeout(f,txt.length*110+1500);speechSynthesis.speak(u)}catch(e){setTimeout(ok,txt.length*60)}})}
+let VOZ_GEN=0;
+function paraVoz(){VOZ_GEN++;try{speechSynthesis.cancel()}catch(e){}try{if(audioAtual){const a=audioAtual;audioAtual=null;a._cancel=true;a.pause();if(a._fim)a._fim()}}catch(e){}}
+function falaVoz(txt,vel){const g0=VOZ_GEN;return new Promise(ok=>{try{if(g0!==VOZ_GEN)return ok();if(!window.speechSynthesis)return setTimeout(ok,txt.length*60);const u=new SpeechSynthesisUtterance(txt);u.lang="pt-BR";if(voz)u.voice=voz;u.rate=vel?1.02*vel:1.02;let fim=false;const f=()=>{if(!fim){fim=true;ok()}};u.onend=f;u.onerror=f;setTimeout(f,txt.length*110+1500);speechSynthesis.speak(u)}catch(e){setTimeout(ok,txt.length*60)}})}
 /* fala(texto, id): toca o áudio gravado com voz neural; se não existir, usa a voz do navegador */
-function fala(txt,id,vel){if(!id)return falaVoz(txt,vel);return new Promise(ok=>{let fim=false;const f=()=>{if(!fim){fim=true;ok()}};try{const a=new Audio(AUDIO_BASE+id+".mp3");if(vel){a.playbackRate=vel;a.preservesPitch=true}audioAtual=a;a.onended=f;a.onerror=()=>{if(!fim){fim=true;falaVoz(txt,vel).then(ok)}};const pr=a.play();if(pr&&pr.catch)pr.catch(()=>{if(!fim){fim=true;falaVoz(txt,vel).then(ok)}});setTimeout(f,30000)}catch(e){falaVoz(txt,vel).then(ok)}})}
+function fala(txt,id,vel){const g=VOZ_GEN;if(!id)return falaVoz(txt,vel);return new Promise(ok=>{let fim=false;const f=()=>{if(!fim){fim=true;ok()}};try{const a=new Audio(AUDIO_BASE+id+".mp3");if(vel){a.playbackRate=vel;a.preservesPitch=true}audioAtual=a;a._fim=f;a.onended=f;
+    const reserva=()=>{if(fim)return;if(a._cancel||g!==VOZ_GEN){f();return}fim=true;falaVoz(txt,vel).then(ok)};
+    a.onerror=reserva;const pr=a.play();if(pr&&pr.catch)pr.catch(reserva);setTimeout(f,30000)}catch(e){falaVoz(txt,vel).then(ok)}})}
 let LER_ALTS=lsGet("natal26leralts",true);
 let sessao=0;
 async function setupQ(manter){
@@ -1111,13 +1115,15 @@ function answer(i){
   if(i>=0){tv.forEach((e,j)=>{if(j!==i)e.classList.add("dim")});tv[i].classList.add("pick")}
   pmsg.textContent=i>=0?"Resposta enviada! Olha a TV 👀":"Tempo esgotado!";
   SOM.suspense();
+  const meuQ=QGEN,rLet=A[CERTA][0],rTxt=A[CERTA][1],rAud=audioAlt(CERTA),velha=()=>meuQ!==QGEN;
   setTimeout(()=>{
+    if(velha())return;
     tv.forEach((e,j)=>{e.classList.remove("pick");e.classList.toggle("dim",j!==CERTA);if(j===CERTA)e.classList.add("right")});
     const ok=i===CERTA,V=PTS(),camp=MODO==="campeonato",outro=JOGO==="passa"&&PS?(PS.vez===PS.a?PS.b:PS.a):null;respondeu=true;pendente=null;setTimeout(salvaJogo,0);RT.estado("resultado",{i,certa:CERTA,ok});res.hidden=false;res.className="result"+(ok?"":" bad");
     res.textContent=ok?(camp?(outro?"ACERTOU! +150 DUPLA · +50 TIME":(AJUDANTE?"ACERTOU! +"+(V/2)+" "+JOG.toUpperCase()+" · +"+(V/2)+" "+AJUDANTE.toUpperCase():"ACERTOU! +"+V)):"ACERTOU!"):((i<0?"TEMPO ESGOTADO!":"ERROU!")+(outro&&camp?" PONTO PRO "+TNOME[timeD(outro)]:""));
-    if(ok){SOM.acerto();confete();SOM.aplausos(2.5);setTimeout(()=>{if(camp&&AJUDANTE&&!outro)fala("Acertou! Os pontos ficam divididos meio a meio com quem ajudou!","acerto_dividido");else if(camp&&outro)fala("Acertou! Ponto pro "+TNOMEF[timeD(PS.vez)]+"!","acerto_time_"+timeD(PS.vez));else if(camp)fala("Acertou! "+EXT[V]+" pontos para "+artigo(JOG)+" "+NF(JOG)+"!","acerto"+(V===100?"":V)+"_"+SLUG[JOG]);else fala("Acertou!","acertou_livre")},900);if(outro)premia(PS.vez);else if(AJUDANTE){darPonto(JOG,V/2);darPonto(AJUDANTE,V/2)}else darPonto(JOG,V)}
-    else if(outro){SOM.erro();premia(outro);setTimeout(async()=>{if(camp)await fala("Errou! Os pontos vão pro "+TNOMEF[timeD(outro)]+"!","ps_errou_time_"+timeD(outro));await fala("A resposta certa era","resposta_certa_era2");await fala(A[CERTA][1],audioAlt(CERTA))},900)}
-    else{SOM.erro();setTimeout(async()=>{if(Q){await fala("Que pena! A resposta certa era","resposta_certa_era");await fala("Letra "+A[CERTA][0]+".","letra_"+A[CERTA][0].toLowerCase());await fala(A[CERTA][1],audioAlt(CERTA))}else fala("Que pena! A resposta certa era letra "+A[CERTA][0]+", "+A[CERTA][1]+".","exemplo_erro")},1000)}
+    if(ok){SOM.acerto();confete();SOM.aplausos(2.5);setTimeout(()=>{if(velha())return;if(camp&&AJUDANTE&&!outro)fala("Acertou! Os pontos ficam divididos meio a meio com quem ajudou!","acerto_dividido");else if(camp&&outro)fala("Acertou! Ponto pro "+TNOMEF[timeD(PS.vez)]+"!","acerto_time_"+timeD(PS.vez));else if(camp)fala("Acertou! "+EXT[V]+" pontos para "+artigo(JOG)+" "+NF(JOG)+"!","acerto"+(V===100?"":V)+"_"+SLUG[JOG]);else fala("Acertou!","acertou_livre")},900);if(outro)premia(PS.vez);else if(AJUDANTE){darPonto(JOG,V/2);darPonto(AJUDANTE,V/2)}else darPonto(JOG,V)}
+    else if(outro){SOM.erro();premia(outro);setTimeout(async()=>{if(velha())return;if(camp)await fala("Errou! Os pontos vão pro "+TNOMEF[timeD(outro)]+"!","ps_errou_time_"+timeD(outro));if(velha())return;await fala("A resposta certa era","resposta_certa_era2");if(velha())return;await fala(rTxt,rAud)},900)}
+    else{SOM.erro();setTimeout(async()=>{if(velha())return;if(Q){await fala("Que pena! A resposta certa era","resposta_certa_era");if(velha())return;await fala("Letra "+rLet+".","letra_"+rLet.toLowerCase());if(velha())return;await fala(rTxt,rAud)}else fala("Que pena! A resposta certa era letra "+rLet+", "+rTxt+".","exemplo_erro")},1000)}
     document.getElementById("btnprox").hidden=false;document.getElementById("btnprox").textContent=JOGO==="milhao"&&MS.etapa<3?"▶ Próxima pergunta":"▶ Próximo";
     if(navigator.vibrate)try{navigator.vibrate(ok?[80,40,80]:[300])}catch(e){}
     pmsg.textContent=ok?(AJUDANTE?"Acertou! +"+(V/2)+" pra você e +"+(V/2)+" pra "+AJUDANTE:"Você acertou! +"+V+" pontos"):"Não foi dessa vez!";

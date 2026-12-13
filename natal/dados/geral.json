@@ -426,7 +426,8 @@
     "TV Colosso",
     "Bom Dia & Cia"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_tv06",
@@ -608,7 +609,8 @@
     "Os Simpsons",
     "Castelo Rá-Tim-Bum"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_tv20",
@@ -686,7 +688,8 @@
     "Ciranda Cirandinha",
     "O Sapo Não Lava o Pé"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_mus06",
@@ -1780,7 +1783,8 @@
     "Marlin",
     "Gill"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_cin04",
@@ -2625,7 +2629,8 @@
     "Peixe com coco",
     "Carne com batata"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_com05",
@@ -2690,7 +2695,8 @@
     "Um bolo de fubá",
     "Um biscoito de arroz"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_com10",
@@ -2807,7 +2813,8 @@
     "Acarajé",
     "Vatapá"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_com19",
@@ -3587,7 +3594,8 @@
     "Nhonho",
     "Chiquinha"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_tv23",
@@ -3835,7 +3843,8 @@
     "Bate o Sino",
     "Então é Natal"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_mus23",
@@ -4069,7 +4078,8 @@
     "Santos",
     "Guarulhos"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_geo24",
@@ -4459,7 +4469,8 @@
     "Pedro Álvares Cabral",
     "Fernão de Magalhães"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_his34",
@@ -4524,7 +4535,8 @@
     "Neve",
     "Dinossauros"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_cie23",
@@ -5044,7 +5056,8 @@
     "Pinóquio",
     "Robô"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_nat24",
@@ -5512,7 +5525,8 @@
     "Uma cidade",
     "Um jogador"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_com25",
@@ -5525,7 +5539,8 @@
     "Cheddar",
     "Brie"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_com26",
@@ -5785,7 +5800,8 @@
     "Carro a diesel",
     "Carroça"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_esp19",

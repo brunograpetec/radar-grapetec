@@ -1063,5 +1063,27 @@
    "Juliana",
    "Catharina"
   ]
+ },
+ {
+  "id": "f92",
+  "sobre": "Bruno",
+  "lado": "bruno",
+  "nivel": 2,
+  "p": "O canal Grape Tec, do Bruno, já virou gente grande no YouTube. Há quantos anos o Grape Tec existe?",
+  "a": [
+   "10 anos",
+   "6 anos",
+   "8 anos",
+   "12 anos"
+  ],
+  "c": 0,
+  "para": [
+   "Otto",
+   "Ângela",
+   "Léo",
+   "Amanda",
+   "Juliana",
+   "Catharina"
+  ]
  }
 ]

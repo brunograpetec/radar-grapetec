@@ -1132,5 +1132,26 @@
    "Arthur",
    "Lucca"
   ]
+ },
+ {
+  "id": "f95",
+  "sobre": "Bruno",
+  "lado": "bruno",
+  "nivel": 3,
+  "p": "Verdade ou mentira? Três destas histórias do Bruno são verdadeiras e uma é pura invenção. Qual é a MENTIRA?",
+  "a": [
+   "Começou faculdade de TI e trancou",
+   "Já foi atropelado duas vezes",
+   "Já morou fora do Brasil",
+   "Foi professor numa academia"
+  ],
+  "c": 0,
+  "para": [
+   "Daniella",
+   "Amanda",
+   "Léo",
+   "Ângela",
+   "Otto"
+  ]
  }
 ]

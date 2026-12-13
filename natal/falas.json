@@ -19649,6 +19649,26 @@
   {
    "id": "q_f94_3",
    "texto": "Tem carteira de carro e de moto."
+  },
+  {
+   "id": "q_f95",
+   "texto": "Verdade ou mentira? Três destas histórias do Bruno são verdadeiras e uma é pura invenção. Qual é a mentira?"
+  },
+  {
+   "id": "q_f95_0",
+   "texto": "Começou faculdade de T.I. e trancou."
+  },
+  {
+   "id": "q_f95_1",
+   "texto": "Já foi atropelado duas vezes."
+  },
+  {
+   "id": "q_f95_2",
+   "texto": "Já morou fora do Brasil."
+  },
+  {
+   "id": "q_f95_3",
+   "texto": "Foi professor numa academia."
   }
  ],
  "tom": "+4Hz"

@@ -360,7 +360,8 @@
     "Sporting",
     "Braga"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_tv01",
@@ -1314,7 +1315,7 @@
   {
    "id": "g_his11",
    "tema": "historia",
-   "nivel": 2,
+   "nivel": 1,
    "p": "Qual muro caiu em 1989, reunificando uma cidade alemã?",
    "a": [
     "Muro de Berlim",
@@ -1387,7 +1388,8 @@
     "Império Persa",
     "Império Inca"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_his17",
@@ -1426,7 +1428,8 @@
     "Faro",
     "Braga"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_his20",
@@ -2159,7 +2162,7 @@
   {
    "id": "g_nat11",
    "tema": "natal",
-   "nivel": 2,
+   "nivel": 1,
    "p": "Qual prato de bacalhau é tradição na ceia portuguesa de Natal?",
    "a": [
     "Bacalhau cozido com batatas e couves",
@@ -2796,7 +2799,7 @@
   {
    "id": "g_com18",
    "tema": "comida",
-   "nivel": 3,
+   "nivel": 2,
    "p": "Qual é o prato típico do Pará feito com tucupi e jambu?",
    "a": [
     "Pato no tucupi",
@@ -3779,7 +3782,8 @@
     "Datena",
     "Faustão"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_tv38",
@@ -5097,7 +5101,7 @@
   {
    "id": "g_nat28",
    "tema": "natal",
-   "nivel": 2,
+   "nivel": 1,
    "p": "Qual castanha é muito comida no Natal e vem de uma árvore da Amazônia?",
    "a": [
     "Castanha-do-pará",
@@ -6158,7 +6162,8 @@
     "O Rei do Gado",
     "Terra Nostra"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_tv44",
@@ -6483,7 +6488,8 @@
     "Estado Novo",
     "Período Joanino"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_his42",
@@ -6548,7 +6554,8 @@
     "Revolução Gloriosa",
     "Revolução dos Cravos"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_his47",
@@ -6977,7 +6984,8 @@
     "Risoto de cogumelos",
     "Arroz com feijão e pato frito"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_com38",
@@ -6990,7 +6998,8 @@
     "Queijo Flamengo",
     "Queijo de Nisa"
    ],
-   "c": 0
+   "c": 0,
+   "fora": true
   },
   {
    "id": "g_com39",

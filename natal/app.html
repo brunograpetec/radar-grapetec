@@ -966,7 +966,7 @@ fetch(ASSET+"dados/familia.json?t="+Date.now()).then(r=>r.json()).then(d=>{BANCO
 let GERAL=[],TEMAS={};
 fetch(ASSET+"dados/geral.json?t="+Date.now()).then(r=>r.json()).then(d=>{GERAL=d.perguntas||[];TEMAS=d.temas||{}}).catch(()=>{});
 function sorteiaGeral(j,tema){
-  let pool=GERAL.filter(q=>(!tema||q.tema===tema)&&!CONTEST.includes(q.id));
+  let pool=GERAL.filter(q=>!q.fora&&(!tema||q.tema===tema)&&!CONTEST.includes(q.id));
   let livres=pool.filter(q=>!USADAS.includes(q.id));
   if(!livres.length&&pool.length){USADAS=USADAS.filter(id=>!pool.some(q=>q.id===id));lsSet("natal26usadas",USADAS);livres=pool}
   if(!livres.length)return null;
@@ -1076,7 +1076,8 @@ async function setupQ(manter){
   if(!manter&&JOGO==="familia"&&BANCO.length){const q=sorteiaPergunta(JOG);if(q)carregaPergunta(q)}
   else if(!manter&&(JOGO==="milhao"||JOGO==="passa")&&GERAL.length){const q=sorteiaGeral(JOG,JOGO==="milhao"?MS.tema:null);if(q)carregaPergunta(q)}
   tvans.innerHTML=A.map(([k,t,c],i)=>`<div class="ans hide" role="button" tabindex="0" data-i="${i}" style="--c:${c}"><span class="k">${k}</span>${t}</div>`).join("");
-  tvans.querySelectorAll(".ans").forEach(el=>{const go=()=>{if(!done&&performance.now()>TRAVA_TV)answer(+el.dataset.i)};el.onclick=go;el.onkeydown=ev=>{if(ev.key==="Enter"||ev.key===" ")go()}});
+  tvans.querySelectorAll(".ans").forEach(el=>{const go=ev=>{if(ev&&ev.detail>1)return;if(!done&&performance.now()>TRAVA_TV)answer(+el.dataset.i)};el.onclick=go;el.ondblclick=ev=>ev.preventDefault();el.onkeydown=ev=>{if(ev.key==="Enter"||ev.key===" ")go()}});
+  travaTV();
   pb.innerHTML=A.map(([k,t,c],i)=>`<button id="pa${i}" style="--c:${c}" data-i="${i}" disabled><span class="k">${k}</span>${t}</button>`).join("");
   pb.querySelectorAll("button").forEach(b=>b.onclick=()=>answer(+b.dataset.i));
   RT.estado("lendo");
@@ -1127,7 +1128,7 @@ again.onclick=avancar;
 document.getElementById("btnprox").onclick=avancar;
 /* ===== VAR ===== */
 const VARBOX=document.getElementById("var");
-document.getElementById("btnvar").onclick=()=>{if(JOGO!=="familia")return;paraVoz();if(!respondeu&&!done)PAUSA=true;VARBOX.hidden=false;SOM.apito();fala("Atenção! O VAR está revisando o lance.","var")};
+document.getElementById("btnvar").onclick=()=>{if(JOGO!=="familia")return;travaTV();paraVoz();if(!respondeu&&!done)PAUSA=true;VARBOX.hidden=false;SOM.apito();fala("Atenção! O VAR está revisando o lance.","var")};
 document.getElementById("var-volta").onclick=()=>{travaTV();VARBOX.hidden=true;if(respondeu)document.getElementById("btnprox").hidden=false;else PAUSA=false};
 function contesta(){if(Q&&!CONTEST.includes(Q.id)){CONTEST.push(Q.id);lsSet("natal26contest",CONTEST)}}
 document.getElementById("var-anula").onclick=async()=>{contesta();desfazPontos();VARBOX.hidden=true;await fala("Pergunta anulada! Vem uma nova.","var_anulada");setupQ()};
@@ -1136,14 +1137,14 @@ document.getElementById("var-valida").onclick=()=>{contesta();VARBOX.hidden=true
     [...tvans.children].forEach((e,j)=>{e.classList.remove("hide","pick","elim");e.classList.toggle("dim",j!==CERTA);if(j===CERTA)e.classList.add("right")})}
   RT.estado("resultado",{i:CERTA,certa:CERTA,ok:true});const V=PTS();desfazPontos();if(JOGO==="passa"&&PS)premia(PS.vez);else if(AJUDANTE){darPonto(JOG,V/2);darPonto(AJUDANTE,V/2)}else darPonto(JOG,V);res.hidden=false;res.className="result";res.textContent=MODO==="campeonato"?(AJUDANTE&&JOGO!=="passa"?"PONTO VALIDADO! +"+(V/2)+" CADA":"PONTO VALIDADO! +"+V):"PONTO VALIDADO!";SOM.acerto();confete();fala("Ponto validado pelo VAR!","var_validada");document.getElementById("btnprox").hidden=false};
 /* ===== PULAR ===== */
-async function pular(){if(done||pulosRest(JOG)<=0)return;const k=KJ(JOG);PULOS[k]=(PULOS[k]||0)+1;lsSet("natal26pulos",PULOS);done=true;clearInterval(tick);paraVoz();await fala("Pulou! Lá vem outra.","pulou");setupQ()}
+async function pular(){if(done||pulosRest(JOG)<=0)return;travaTV();const k=KJ(JOG);PULOS[k]=(PULOS[k]||0)+1;lsSet("natal26pulos",PULOS);done=true;clearInterval(tick);paraVoz();await fala("Pulou! Lá vem outra.","pulou");setupQ()}
 const PULQ=document.getElementById("pularq");
 function atualizaPularDemo(){if(!document.body.classList.contains("modo-celular")){PULQ.hidden=false;PULQ.disabled=pulosRest(JOG)<=0;PULQ.textContent=pulosRest(JOG)>0?"⏭ Pular pergunta ("+pulosRest(JOG)+")":"⏭ Sem pulos"}}
 PULQ.onclick=()=>{if(!document.body.classList.contains("modo-celular"))pular()};
 function ajudasTV(){const bp=document.getElementById("btnpula"),bc=document.getElementById("btncartas"),ba=document.getElementById("btnajuda");bp.hidden=done||pulosRest(JOG)<=0;bc.hidden=done||cartasRest(JOG)<=0||ELIM.length>0;ba.hidden=done||ajudaRest(JOG)<=0||!!AJUDANTE}
 let AJUDANTE=null,AJ_EXTRA=0,TRAVA_TV=0;const travaTV=()=>{TRAVA_TV=performance.now()+1000};
 function estadoValendo(){RT.estado("valendo",{tempo:+timerEl.textContent||TEMPO,pulos:pulosRest(JOG),cartas:cartasRest(JOG),elim:ELIM,ajudas:AJUDANTE?0:ajudaRest(JOG),ajudante:AJUDANTE})}
-function ajudaAbre(){if(done||ajudaRest(JOG)<=0||AJUDANTE)return;PAUSA=true;paraVoz();const outros=P.map(p=>p[0]).filter(n=>n!==JOG);
+function ajudaAbre(){if(done||ajudaRest(JOG)<=0||AJUDANTE)return;travaTV();PAUSA=true;paraVoz();const outros=P.map(p=>p[0]).filter(n=>n!==JOG);
   const g=document.getElementById("aj-grid");g.innerHTML=outros.map(n=>`<button class="mm-p" data-n="${n}">${av(n,color(n))}<span>${n}</span></button>`).join("");
   g.querySelectorAll(".mm-p").forEach(b=>b.onclick=()=>ajudaQuem(b.dataset.n));document.getElementById("ajbox").hidden=false;SOM.sorteio();
   RT.estado("a_escolhe",{lista:outros.map(n=>({n,foto:FOTO[n]?new URL(FOTO[n],location.href).href:""}))});
@@ -1155,7 +1156,7 @@ function ajudaQuem(n){if(document.getElementById("ajbox").hidden||n===JOG||!(n i
 document.getElementById("btnajuda").onclick=ajudaAbre;document.getElementById("aj-volta").onclick=ajudaFecha;
 document.getElementById("btnpula").onclick=()=>pular();
 document.getElementById("btncartas").onclick=()=>cartas();
-async function cartas(){if(done||cartasRest(JOG)<=0||ELIM.length)return;const k=KJ(JOG);CARTAS[k]=(CARTAS[k]||0)+1;lsSet("natal26cartas",CARTAS);
+async function cartas(){if(done||cartasRest(JOG)<=0||ELIM.length)return;travaTV();const k=KJ(JOG);CARTAS[k]=(CARTAS[k]||0)+1;lsSet("natal26cartas",CARTAS);
   const erradas=shuf([0,1,2,3].filter(i=>i!==CERTA));ELIM=erradas.slice(0,2);
   [...tvans.children].forEach((e,j)=>e.classList.toggle("elim",ELIM.includes(j)));SOM.sorteio();ajudasTV();
   estadoValendo();
@@ -1625,8 +1626,8 @@ async function psPassa(){if(!PS||PS.fase!=="decide"||PS.passes>=2)return;clearIn
   else psDecide(sessao)}
 function psResponde(forcado){if(!PS||(PS.fase!=="decide"&&PS.fase!=="forcado"))return;clearInterval(psTick);PS.fase="resp";JOG=mem(PS.vez)[0];poeNomes();document.getElementById("psbar").hidden=true;
   timerEl.classList.add("lendo");timerEl.textContent="🔊";valendo(sessao)}
-document.getElementById("ps-resp").onclick=()=>psResponde();
-document.getElementById("ps-passa").onclick=()=>psPassa();
+let PS_TRAVA=0;document.getElementById("ps-resp").onclick=ev=>{if(ev.detail>1||performance.now()<PS_TRAVA)return;PS_TRAVA=performance.now()+1000;travaTV();psResponde()};
+document.getElementById("ps-passa").onclick=ev=>{if(ev.detail>1||performance.now()<PS_TRAVA)return;PS_TRAVA=performance.now()+1000;travaTV();psPassa()};
 
 /* ===== SORTEIO DOS TIMES (Passa ou Repassa) ===== */
 function montaTimes(){

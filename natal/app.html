@@ -864,8 +864,8 @@ function sorteiaGeral(j,tema){
   if(!livres.length&&pool.length){USADAS=USADAS.filter(id=>!pool.some(q=>q.id===id));lsSet("natal26usadas",USADAS);livres=pool}
   if(!livres.length)return null;
   const acima=P.filter(p=>pts[p[0]]>pts[j]).length,fr=acima/(P.length-1);let alvo;
-  if(JOGO==="milhao")alvo=(j==="Lucca"?[1,2,2]:(j==="Arthur"||j==="Catharina")?[2,3,3]:[2,3,4])[Math.min(3,MS.etapa||1)-1];
-  else if(j==="Lucca")alvo=acima===0&&MODO==="campeonato"&&pts[j]>0?2:1;
+  if(JOGO==="milhao")alvo=(j==="Lucca"?[2,2,3]:(j==="Arthur"||j==="Catharina")?[2,3,3]:[2,3,4])[Math.min(3,MS.etapa||1)-1];
+  else if(j==="Lucca")alvo=acima===0&&MODO==="campeonato"&&pts[j]>0?3:2;
   else if(j==="Arthur"||j==="Catharina")alvo=fr<.34?3:2;
   else alvo=MODO==="livre"?3:(fr<.67?3:2);
   for(const dist of [0,1,2,3]){const c=livres.filter(q=>Math.abs(q.nivel-alvo)===dist);if(c.length)return c[Math.random()*c.length|0]}
@@ -902,6 +902,7 @@ function nivelAlvo(j){
   let alvo=fr<.34?3:fr<.67?2:1;
   if(MODO==="livre")alvo=2;
   if(j==="Lucca"&&pos!==0)alvo=Math.min(alvo,2);
+  if(j==="Lucca"||j==="Arthur"||j==="Catharina")alvo=Math.max(alvo,2);
   return alvo;
 }
 function sorteiaPergunta(j){
@@ -1303,7 +1304,7 @@ if(PROD&&!/[?&]c=/.test(location.search)){document.body.classList.add("prod");RT
 let MIMB=null,mimTick=null;const MIM={p:null,trocas:1,fase:"",s:60,premio:null,ultCat:""};const MIM_TEMPO=60;
 fetch(ASSET+"dados/mimica.json?t="+Date.now()).then(r=>r.json()).then(d=>{MIMB=d}).catch(()=>{});
 const mimbox=document.getElementById("mimbox"),mmC=document.getElementById("mm-centro"),mmB=document.getElementById("mm-bts"),mmT=document.getElementById("mm-timer");
-function mimNivel(j){if(j==="Lucca")return Math.random()<.6?1:2;if(j==="Arthur"||j==="Catharina")return Math.random()<.5?2:3;return Math.random()<.75?3:2}
+function mimNivel(j){if(j==="Lucca")return Math.random()<.8?2:3;if(j==="Arthur"||j==="Catharina")return Math.random()<.5?2:3;return Math.random()<.75?3:2}
 function mimSorteia(j,excl){
   if(!MIMB||!MIMB.palavras)return{id:"x",w:"Papai Noel",cat:"natal",nivel:1};
   const alvo=mimNivel(j);let livres=MIMB.palavras.filter(p=>USADAS.indexOf("m:"+p.id)<0&&p.id!==excl);

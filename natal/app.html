@@ -613,10 +613,6 @@ body.modo-celular .netdot{display:flex;position:fixed;top:8px;right:10px;z-index
 .cd-intro,.cd-lista{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.6cqw;background:radial-gradient(ellipse at 50% 30%,#5a2347,#0b1d16 80%);text-align:center}
 .cd-intro>small,.cd-lista>small{font:400 1.3cqw var(--display);letter-spacing:.3em;color:#f9a8d4}
 .cd-it{font:400 3.6cqw var(--display);color:var(--gold);text-shadow:0 .4cqw 0 #8a5a00}
-.cd-passos{display:flex;gap:1.6cqw}.cd-passos div{width:22cqw;display:flex;align-items:center;gap:1cqw;text-align:left;background:#00000055;border:.15cqw solid #ffffff22;border-radius:1.4cqw;padding:1.2cqw 1.4cqw;font-size:1.6cqw;animation:cdEntra .6s both}
-.cd-passos div:nth-child(2){animation-delay:.5s}.cd-passos div:nth-child(3){animation-delay:1s}
-.cd-passos i{flex:none;width:3.4cqw;height:3.4cqw;border-radius:50%;display:grid;place-items:center;font:400 1.8cqw var(--display);font-style:normal;background:var(--gold);color:#2a1a10}
-.cd-passos b{color:var(--gold)}
 @keyframes cdEntra{from{opacity:0;transform:translateY(2cqw)}}
 .cd-sorteio{display:flex;align-items:center;gap:3cqw}
 .cd-roda{width:13cqw;height:13cqw;border-radius:50%;background:#333 center/cover;border:.5cqw solid var(--gold);box-shadow:0 0 3cqw #f4c24f99}
@@ -629,6 +625,28 @@ body.modo-celular .netdot{display:flex;position:fixed;top:8px;right:10px;z-index
 .cd-lg div i{flex:none;width:3.4cqw;height:3.4cqw;border-radius:50%;background:#333 center/cover;border:.2cqw solid var(--c,#fff)}
 .cd-lg div span{font:700 1.3cqw Lexend,system-ui,sans-serif;line-height:1.15}.cd-lg div span small{display:block;font-weight:500;color:var(--muted);font-size:1.05cqw}
 .cordas .cd-bts{position:absolute;top:1.2cqw;right:1.6cqw;z-index:3}.cordas .cd-bts .big{font-size:.95cqw;padding:.5cqw 1.1cqw}
+.cd-passos{display:flex;flex-direction:column;align-items:center;gap:1cqw}
+.cdp-leg{font:400 2.4cqw var(--display);color:#fff;min-height:3.2cqw;text-shadow:0 .3cqw 0 #000;animation:cdEntra .45s both}
+.cdp-leg em{font-style:normal;color:var(--gold)}
+.cdp-palco{position:relative;width:74cqw;height:27cqw;border-radius:2cqw;background:radial-gradient(ellipse at 50% 100%,#ffffff14,transparent 70%);overflow:visible}
+.cdp-palco .boneco{transition:left 1.4s cubic-bezier(.4,0,.3,1)}
+.cdp-cxs{position:absolute;left:31%;right:2%;bottom:1.5cqw;display:flex;justify-content:space-around;align-items:flex-end}
+.cdp-cxs .cx{pointer-events:none}.cdp-cxs .cx .mini{transform:scale(1.25);transform-origin:50% 100%;margin-bottom:.6cqw}.cdp-cxs .cx .tag{font-size:1.1cqw}
+.cdp-cxs .cx.esc .mini{filter:drop-shadow(0 0 1.4cqw #ffd75e) drop-shadow(0 0 .6cqw #fff);animation:cdpSobe .6s ease-in-out infinite alternate}
+.cdp-cxs .cx.trem .mini{animation:treme .1s infinite}
+.cdp-cxs .cx.abre .cx-tp{transform:translate(3cqw,-5cqw) rotate(38deg)}
+@keyframes cdpSobe{to{transform:translateY(-.8cqw)}}
+.cdp-roda{position:absolute;left:40%;bottom:3cqw;width:13cqw;height:13cqw;border-radius:50%;background:#333 center/cover;border:.45cqw solid var(--gold);box-shadow:0 0 2.5cqw #f4c24f88;transform:translateX(-50%)}
+.cdp-fila{position:absolute;left:58%;bottom:3cqw;display:grid;gap:.4cqw}
+.cdp-fila div{display:flex;align-items:center;gap:.7cqw;font:700 1.4cqw Lexend,system-ui,sans-serif;animation:cdEntra .3s both}
+.cdp-fila div em{font:400 1.3cqw var(--display);color:var(--gold);font-style:normal}.cdp-fila div i{width:2.4cqw;height:2.4cqw;border-radius:50%;background:#333 center/cover}
+.cdp-conta{position:absolute;top:-1cqw;font:400 6cqw var(--display);color:var(--gold);text-shadow:0 .5cqw 0 #8a5a00;animation:cdpPop .9s both}
+@keyframes cdpPop{0%{transform:scale(2.2);opacity:0}25%{transform:scale(1);opacity:1}80%{opacity:1}100%{opacity:0;transform:scale(.8)}}
+.cdp-premio{position:absolute;bottom:12cqw;z-index:4;display:flex;gap:1.4cqw;align-items:flex-end;animation:cdpSurge .8s cubic-bezier(.2,1.6,.4,1) both;filter:drop-shadow(0 0 2cqw #ffd75eaa)}
+.cdp-premio svg{width:10cqw;height:12.5cqw}.cdp-premio svg.gta{width:8.5cqw;height:11.5cqw}
+@keyframes cdpSurge{from{transform:translateY(6cqw) scale(.2);opacity:0}}
+.cdp-ganhou{position:absolute;bottom:25.5cqw;z-index:4;font:400 2cqw var(--display);color:var(--gold);white-space:nowrap;text-shadow:0 .3cqw 0 #000;animation:cdEntra .5s .4s both}
+.cdp-dots{display:flex;gap:.8cqw}.cdp-dots i{width:1cqw;height:1cqw;border-radius:50%;background:#ffffff33}.cdp-dots i.on{background:var(--gold);box-shadow:0 0 .8cqw var(--gold)}
 .cd-intro[hidden],.cd-lista[hidden],.cd-sorteio[hidden],.cd-passos[hidden]{display:none!important}
 .cd-ganhou{font:400 2.4cqw var(--display);color:var(--gold);min-height:3cqw;text-shadow:0 .3cqw 0 #000}
 .cd-rev{position:absolute;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.4cqw;background:radial-gradient(ellipse at 50% 45%,color-mix(in srgb,var(--c) 35%,#0b1d16),#05100b 75%)}
@@ -736,7 +754,7 @@ body.emcordas .modotag{display:none}
           <div class="cd-bts"><button class="big alt" id="cd-volta">↩ Voltar</button><button class="big alt" id="cd-ver">📋 Quem ganhou o quê</button><button class="big alt" id="cd-zera">♻️ Recomeçar</button></div>
           <div class="cd-intro" id="cd-intro" hidden>
             <small>PRESENTE OCULTO · COMO FUNCIONA</small><b class="cd-it">🎁 Cada caixa esconde um presente!</b>
-            <div class="cd-passos" id="cd-passos"><div><i>1</i><span>A TV <b>sorteia a ordem</b> de quem escolhe</span></div><div><i>2</i><span>Na sua vez, <b>escolha uma cor</b> de caixa</span></div><div><i>3</i><span>O que tiver dentro <b>é seu</b>. Não vale trocar!</span></div></div>
+            <div class="cd-passos" id="cd-passos"><div class="cdp-leg" id="cdp-leg"></div><div class="cdp-palco" id="cdp-palco"></div><div class="cdp-dots" id="cdp-dots"><i></i><i></i><i></i><i></i></div></div>
             <div class="cd-sorteio" id="cd-sorteio" hidden><div class="cd-roda" id="cd-roda"></div><div class="cd-ordem" id="cd-ordem"></div></div>
             <button class="big mega" id="cd-sortear">🎲 SORTEAR A ORDEM</button><button class="big mega" id="cd-comeca" hidden>▶ BORA ABRIR!</button>
           </div>
@@ -1817,10 +1835,53 @@ function cdTopo(){const v=document.getElementById("cd-vez"),f=document.getElemen
   const dono=n=>Object.keys(CD_DONO).find(k=>CD_DONO[k]===n),cx=id=>CORDAS.find(c=>c.id===id);
   f.innerHTML=CD_FILA.map((p,i)=>{const id=dono(p),c=id&&cx(id);return `<div class="${id?"feito":(p===n?"agora":"")}"><i style="background-image:url(${cdFoto(p)})"><em>${i+1}º</em></i><span>${NF(p)}</span><b>${c?c.itens.map(x=>x.nome).join(" + "):""}</b></div>`}).join("")}
 function abreCordas(){paraVoz();document.body.classList.add("emcordas");document.getElementById("cordas").hidden=false;document.getElementById("cd-rev").hidden=true;document.getElementById("cd-lista").hidden=true;if(!Object.keys(CD_USO).length||CD_ORDEM.length!==CORDAS.length)cdEmbaralha();cdGrade();cdTopo();SOM.abertura();
-  if(!CD_FILA.length){cdIntro();return}
+  if(!CD_FILA.length){CD_USO={};CD_DONO={};lsSet("natal26caixas",CD_USO);lsSet("natal26caixas_dono",CD_DONO);cdEmbaralha();cdGrade();cdTopo();cdIntro();return}
   const n=cdVezDe();if(n)cdChamaVez(n);else fala("Atenção, família! Hora do Presente Oculto!","cd_abre4")}
+const CD_PS5=`<svg viewBox="0 0 90 110" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="ps5b" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9dde6"/></linearGradient></defs>
+<ellipse cx="45" cy="106" rx="30" ry="3" fill="#0006"/><rect x="31" y="98" width="28" height="6" rx="2" fill="#1b1d24"/>
+<path d="M20 6 C10 30 10 76 20 100 L36 100 L36 6 Z" fill="url(#ps5b)" stroke="#9aa3b5" stroke-width="1.2"/>
+<path d="M70 6 C80 30 80 76 70 100 L54 100 L54 6 Z" fill="url(#ps5b)" stroke="#9aa3b5" stroke-width="1.2"/>
+<rect x="36" y="4" width="18" height="96" rx="2" fill="#16181f"/><rect x="43.5" y="10" width="3" height="80" rx="1.5" fill="#3b82f6" opacity=".9"/>
+<rect x="38.5" y="88" width="13" height="2.5" rx="1" fill="#2a2d38"/></svg>`;
+const CD_GTA=`<svg class="gta" viewBox="0 0 75 100" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gtac" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4fa3"/><stop offset=".55" stop-color="#ff9a3c"/><stop offset="1" stop-color="#ffd23f"/></linearGradient></defs>
+<rect x="2" y="2" width="71" height="96" rx="4" fill="#0d47a1"/><rect x="2" y="2" width="71" height="13" rx="4" fill="#0a2f6b"/><text x="37.5" y="12" font-family="Arial,sans-serif" font-weight="700" font-size="8" fill="#fff" text-anchor="middle">PS5</text>
+<rect x="7" y="18" width="61" height="74" rx="2" fill="url(#gtac)"/><circle cx="52" cy="40" r="9" fill="#fff6c9" opacity=".85"/>
+<path d="M18 92 C20 70 22 60 26 50" stroke="#2a1030" stroke-width="3" fill="none"/><path d="M26 50 c-8 -2 -14 2 -16 6 M26 50 c-6 -7 -14 -7 -17 -4 M26 50 c3 -8 10 -10 15 -8 M26 50 c8 -3 14 1 16 5" stroke="#2a1030" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<text x="37.5" y="80" font-family="Impact,Arial Black,sans-serif" font-size="20" fill="#fff" stroke="#2a1030" stroke-width="1.5" text-anchor="middle" paint-order="stroke">GTA VI</text></svg>`;
+async function cdCena(me){const pal=document.getElementById("cdp-palco"),leg=document.getElementById("cdp-leg"),dots=[...document.querySelectorAll("#cdp-dots i")];
+  const vivo=()=>me===sessao&&!document.getElementById("cd-intro").hidden&&!document.getElementById("cd-passos").hidden;
+  const passo=(k,t)=>{dots.forEach((d,i)=>d.classList.toggle("on",i===k));leg.style.animation="none";leg.offsetWidth;leg.style.animation="";leg.innerHTML=t};
+  const gente=CD_GENTE(),cores=["vermelho","azul","verde","roxo","amarelo"].map(id=>CORDAS.find(c=>c.id===id)).filter(Boolean);
+  while(vivo()){
+    // 1) sorteio da ordem
+    passo(0,"<em>1</em> · A TV SORTEIA A ORDEM");
+    pal.innerHTML=`<div class="cdp-roda" id="cdp-roda"></div><div class="cdp-fila" id="cdp-fila"></div>`;
+    const roda=document.getElementById("cdp-roda"),fila=document.getElementById("cdp-fila"),sort=[...gente].sort(()=>Math.random()-.5).slice(0,3);
+    for(let k=0;k<3;k++){const fim=performance.now()+700;while(performance.now()<fim){if(!vivo())return;roda.style.backgroundImage=`url(${cdFoto(gente[Math.random()*gente.length|0])})`;await cdEspera(90)}
+      roda.style.backgroundImage=`url(${cdFoto(sort[k])})`;SOM.tique(1320);fila.insertAdjacentHTML("beforeend",`<div><em>${k+1}º</em><i style="background-image:url(${cdFoto(sort[k])})"></i>${NF(sort[k])}</div>`);await cdEspera(350)}
+    await cdEspera(700);if(!vivo())return;
+    // 2) na vez dele, escolhe a cor
+    passo(1,"<em>2</em> · NA SUA VEZ, <em>ESCOLHA UMA COR</em>");
+    pal.innerHTML=mini("Bruno",4,1.5,9,"aceno")+`<div class="cdp-cxs">${cores.map(c=>`<div class="cx" data-id="${c.id}"><div class="mini"><div class="cx-tp"></div><div class="cx-cx"></div></div><span class="tag">${c.cor.toUpperCase()}</span></div>`).join("")}</div>`;
+    pal.querySelectorAll(".cdp-cxs .cx").forEach(b=>cdEstilo(b,CORDAS.find(x=>x.id===b.dataset.id),1.2));
+    const bon=pal.querySelector(".boneco"),alvo=pal.querySelector('.cx[data-id="azul"]')||pal.querySelectorAll(".cdp-cxs .cx")[1];
+    await cdEspera(500);if(!vivo())return;
+    const pr=pal.getBoundingClientRect(),ar=alvo.getBoundingClientRect();bon.style.left="19%";bon.classList.remove("aceno");bon.classList.add("pulo");
+    await cdEspera(1500);if(!vivo())return;bon.classList.remove("pulo");bon.classList.add("aceno");alvo.classList.add("esc");SOM.tique(990);await cdEspera(1300);if(!vivo())return;
+    // 3) toc toc... 3 2 1
+    passo(2,"<em>3</em> · TOC TOC... <em>SUSPENSE!</em>");alvo.classList.remove("esc");alvo.classList.add("trem");
+    const meio=(ar.left-pr.left+ar.width/2)/pr.width*100;
+    for(const n of [3,2,1]){if(!vivo())return;cdToc();cdFaiscas(alvo,10);const c=document.createElement("div");c.className="cdp-conta";c.style.left=`calc(${meio}% - 2cqw)`;c.textContent=n;pal.appendChild(c);SOM.tique(n===1?1320:880);await cdEspera(800);c.remove()}
+    if(!vivo())return;
+    // 4) abriu: PS5 + GTA
+    alvo.classList.remove("trem");alvo.classList.add("abre");SOM.explosao();cdFaiscas(alvo,60);confete(90);
+    passo(3,"<em>4</em> · O QUE SAIR <em>É SEU!</em> 🎉");
+    pal.insertAdjacentHTML("beforeend",`<div class="cdp-premio" style="left:calc(${meio}% - 8.5cqw)">${CD_PS5}${CD_GTA}</div><div class="cdp-ganhou" style="left:calc(${meio}% - 13cqw)">BRUNO GANHOU UM PS5 + GTA!</div>`);
+    bon.classList.remove("aceno");bon.classList.add("doido","pulo");SOM.aplausos(2);
+    await cdEspera(3800)}}
 async function cdIntro(){const me=++sessao;const it=document.getElementById("cd-intro");it.hidden=false;
   document.getElementById("cd-passos").hidden=false;document.getElementById("cd-sorteio").hidden=true;document.getElementById("cd-sortear").hidden=false;document.getElementById("cd-comeca").hidden=true;
+  cdCena(me);
   await fala("Atenção, família! Hora do Presente Oculto!","cd_abre4");if(me!==sessao)return;
   await fala("Funciona assim: primeiro, eu sorteio a ordem. Na sua vez, você escolhe a cor de uma caixa, e o que tiver dentro é seu! E não vale trocar, hein!","cd_regra")}
 async function cdSorteiaOrdem(){const me=++sessao;paraVoz();travaTV();
@@ -1832,7 +1893,7 @@ async function cdSorteiaOrdem(){const me=++sessao;paraVoz();travaTV();
     while(performance.now()<fim){if(me!==sessao)return;roda.style.backgroundImage=`url(${cdFoto(resto[Math.random()*resto.length|0])})`;SOM.tique(700+Math.random()*300);await cdEspera(85)}
     const n=gente[k];roda.style.backgroundImage=`url(${cdFoto(n)})`;SOM.tique(1320);cdFaiscas(roda,12);
     ord.insertAdjacentHTML("beforeend",`<div><em>${k+1}º</em><i style="background-image:url(${cdFoto(n)})"></i>${NF(n)}</div>`);await cdEspera(260)}
-  if(me!==sessao)return;CD_FILA=gente;CD_DONO={};lsSet("natal26caixas_fila",CD_FILA);lsSet("natal26caixas_dono",CD_DONO);
+  if(me!==sessao)return;CD_FILA=gente;CD_DONO={};CD_USO={};lsSet("natal26caixas",CD_USO);lsSet("natal26caixas_fila",CD_FILA);lsSet("natal26caixas_dono",CD_DONO);cdEmbaralha();cdGrade();cdTopo();
   SOM.explosao();confete(120);await fala("Ordem sorteada! Bora abrir os presentes!","cd_ordem_ok");if(me!==sessao)return;document.getElementById("cd-comeca").hidden=false}
 function cdChamaVez(n){cdTopo();if(n)fala("Vez "+(CD_ART[n]||"da")+" "+NF(n)+"! Escolhe a cor da sua caixa!","cd_vez_"+SLUG[n]);
   else{const j=CORDAS.find(c=>c.bebe);if(j&&!CD_USO[j.id])fala("E agora, a última caixa: a da nenê Júlia!","cd_vez_julia")}}

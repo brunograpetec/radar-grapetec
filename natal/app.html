@@ -278,6 +278,10 @@ body.jogo-mimica #v-quiz>.qhead,body.jogo-mimica #v-quiz>.question,body.jogo-mim
 .mm-bts .hb{font-size:1.4cqw}.mm-bts .hb.go{background:var(--gold);color:#1b1305;border-color:var(--gold);font-size:1.8cqw;padding:1cqw 2.6cqw}
 .mm-quem>b{display:block;text-align:center;font:400 3cqw var(--display);color:var(--gold);margin-bottom:1.2cqw}
 .mm-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1cqw}
+.mm-p.sel{border-color:var(--gold);background:#f4c24f33;box-shadow:0 0 1.6cqw #f4c24f88;transform:scale(1.05)}
+.mm-p.sel::after{content:"✔";position:absolute;top:.3cqw;right:.6cqw;color:var(--gold);font:400 1.8cqw var(--display)}.mm-p{position:relative}
+.mm-ok{margin-top:1.4cqw}.mm-ok:disabled{opacity:.35}
+.pbtns.mim .mp.sel{border-color:#f4c24f;background:#f4c24f33}
 .mm-p{display:flex;flex-direction:column;align-items:center;gap:.4cqw;background:#ffffff10;border:.2cqw solid var(--line);border-radius:1.2cqw;padding:.8cqw 1.2cqw;color:var(--snow);font:600 1.3cqw var(--body);cursor:pointer}
 .mm-p:hover{border-color:var(--gold);transform:translateY(-.3cqw)}
 .mm-rev{text-align:center;animation:pop .6s}.mm-rev small{font:400 1.8cqw var(--display);letter-spacing:.3em;color:var(--muted)}
@@ -1341,18 +1345,20 @@ function mimTroca(){if(MIM.trocas<=0||(MIM.fase!=="palavra"&&MIM.fase!=="valendo
   if(MIM.fase==="valendo")fala("Palavra trocada! O tempo continua correndo!","mim_trocou_tempo");else fala("Palavra trocada!","mim_trocou")}
 function mimAcertou(){if(MIM.fase!=="valendo")return;MIM.fase="quem";clearInterval(mimTick);paraVoz();document.getElementById("mm-espia").hidden=true;SOM.acerto();
   const outros=P.map(p=>p[0]).filter(n=>n!==JOG);
-  mmC.innerHTML=`<div class="mm-quem"><b>QUEM ACERTOU?</b><div class="mm-grid">${outros.map(n=>`<button class="mm-p" data-n="${n}">${av(n,color(n))}<span>${n}</span></button>`).join("")}</div></div>`;
-  mmC.querySelectorAll(".mm-p").forEach(b=>b.onclick=()=>mimQuem(b.dataset.n));
+  mmC.innerHTML=`<div class="mm-quem"><b>QUEM ACERTOU? <small style="font-size:.6em;opacity:.8">(falaram juntos? marca todo mundo)</small></b><div class="mm-grid">${outros.map(n=>`<button class="mm-p" data-n="${n}">${av(n,color(n))}<span>${n}</span></button>`).join("")}</div><button class="big mm-ok" id="mm-ok" disabled>✅ CONFIRMAR</button></div>`;
+  const okb=mmC.querySelector("#mm-ok"),sels=()=>[...mmC.querySelectorAll(".mm-p.sel")].map(b=>b.dataset.n);
+  mmC.querySelectorAll(".mm-p").forEach(b=>b.onclick=()=>{b.classList.toggle("sel");SOM.clique();const n=sels().length;okb.disabled=!n;okb.textContent=n>1?`✅ CONFIRMAR (${n} PESSOAS)`:"✅ CONFIRMAR"});
+  okb.onclick=()=>{const l=sels();if(l.length)mimQuem(l.join("|"))};
   mimBotoes();mimEstado("m_quem",{lista:outros.map(n=>({n,foto:FOTO[n]?new URL(FOTO[n],location.href).href:""}))});
   fala("Acertaram! Quem foi que acertou?","mim_acertou")}
 function mimVolta(){if(MIM.fase!=="quem")return;if(MIM.s<=0){MIM.fase="valendo";mimFim();return}MIM.fase="valendo";mmC.innerHTML=MSG_VALE;mimBotoes();mimEstado("m_valendo");mimRoda()}
-async function mimQuem(n){if(MIM.fase!=="quem"||n===JOG||!(n in pts))return;MIM.fase="fim";clearInterval(mimTick);
-  if(MODO==="campeonato"){pts[JOG]+=150;pts[n]+=50;MIM.premio={m:JOG,q:n};renderPeople()}
+async function mimQuem(nn){if(MIM.fase!=="quem")return;const L=[...new Set(String(nn||"").split("|"))].filter(x=>x&&x!==JOG&&(x in pts));if(!L.length)return;MIM.fase="fim";clearInterval(mimTick);const n=L.join(" e ");
+  if(MODO==="campeonato"){pts[JOG]+=150;L.forEach(x=>pts[x]+=50);MIM.premio={m:JOG,q:L};renderPeople()}
   respondeu=true;pendente=null;setTimeout(salvaJogo,0);salvaJogo();
-  mmC.innerHTML=`<div class="mm-rev ok"><small>A PALAVRA ERA</small><b>${MIM.p.w}</b><p>${MODO==="campeonato"?`<span>+150 ${JOG}</span><span>+50 ${n}</span>`:`🎉 ${n} acertou!`}</p></div>`;
+  mmC.innerHTML=`<div class="mm-rev ok"><small>A PALAVRA ERA</small><b>${MIM.p.w}</b><p>${MODO==="campeonato"?`<span>+150 ${JOG}</span>`+L.map(x=>`<span>+50 ${x}</span>`).join(""):`🎉 ${n} ${L.length>1?"acertaram":"acertou"}!`}</p></div>`;
   mimBotoes();mimEstado("m_fim",{ok:true,quem:n});paraVoz();SOM.acerto();confete();SOM.aplausos(2.5);
   const me=sessao;await fala("A palavra era: "+MIM.p.w+".","m_"+MIM.p.id);if(me!==sessao||MIM.fase!=="fim")return;
-  if(MODO==="campeonato")fala("Cento e cinquenta pontos pro mímico e cinquenta pra quem acertou!","mim_pontos150");else fala("Boa! Mandaram bem!","mim_boa")}
+  if(MODO==="campeonato")fala(L.length>1?"Cento e cinquenta pontos pro mímico, e cinquenta pra cada um que acertou!":"Cento e cinquenta pontos pro mímico e cinquenta pra quem acertou!",L.length>1?"mim_pontos150_v":"mim_pontos150");else fala("Boa! Mandaram bem!","mim_boa")}
 async function mimElimina(){if(MIM.fase!=="valendo")return;MIM.fase="fim";clearInterval(mimTick);respondeu=true;pendente=null;setTimeout(salvaJogo,0);
   mmC.innerHTML=`<div class="mm-rev"><small>🟥 FALOU! ELIMINAD${artigo(JOG)==="a"?"A":"O"}!</small><b>${MIM.p.w}</b><p>Ninguém pontua nessa vez 😂</p></div>`;
   mimBotoes();mimEstado("m_fim",{ok:false,elim:true});paraVoz();SOM.apito();SOM.erro();
@@ -1361,7 +1367,7 @@ async function mimFim(){if(MIM.fase!=="valendo"&&MIM.fase!=="palavra")return;MIM
   mmC.innerHTML=`<div class="mm-rev"><small>A PALAVRA ERA</small><b>${MIM.p.w}</b><p>⏰ Ninguém acertou dessa vez!</p></div>`;
   mimBotoes();mimEstado("m_fim",{ok:false});paraVoz();SOM.erro();
   const me=sessao;await fala("Acabou o tempo! Ninguém acertou.","mim_tempo");if(me!==sessao||MIM.fase!=="fim")return;fala("A palavra era: "+MIM.p.w+".","m_"+MIM.p.id)}
-function mimCorrige(){if(MIM.fase!=="fim")return;if(MIM.premio){pts[MIM.premio.m]-=150;pts[MIM.premio.q]-=50;MIM.premio=null;renderPeople()}
+function mimCorrige(){if(MIM.fase!=="fim")return;if(MIM.premio){pts[MIM.premio.m]-=150;[].concat(MIM.premio.q).forEach(x=>pts[x]-=50);MIM.premio=null;renderPeople()}
   respondeu=false;pendente=JOG;paraVoz();MIM.fase="valendo";const s=MIM.s;mimAcertou();MIM.s=s}
 
 
@@ -1620,8 +1626,8 @@ const REGRAS={
    html:()=>mini("Júnior",42,4,10,"doido")+bub("🤐",54,78,.3)+'<div class="rg-proib" style="left:4%;top:8%;animation-delay:.5s">🗣️</div><div class="rg-proib" style="left:16%;top:8%;animation-delay:.8s">👄</div><div class="rg-proib" style="left:4%;top:46%;animation-delay:1.1s">🔊</div><div class="rg-proib" style="left:16%;top:46%;animation-delay:1.4s">👉</div><div class="rg-stamp a" style="top:30%">🟥 FALOU? ELIMINADO!</div>'+mini("Catharina",70,4,7.5)+bub("Entendeu, Júnior? 😂",62,66,2.6)},
   {t:"TODO MUNDO CHUTA",leg:"Sabe o que é? Grita! A categoria aparece na TV pra dar uma ajudinha.",id:"rg_m3",txt:"Todo mundo pode chutar, é só gritar a resposta! E a categoria aparece na TV pra dar uma ajudinha.",
    html:()=>'<div class="rg-chip">🎬 FILME OU DESENHO</div>'+mini("Fátima",6,4,7.5)+mini("Otto",30,4,7.5)+mini("Juliana",54,4,7.5)+mini("Felipe",78,4,7.5)+bub("Shrek?!",9,64,.3)+bub("Frozen!",33,64,.9)+bub("Rei Leão?",57,64,1.5)+bub("TITANIC!!",80,64,2.1)},
-  {t:"PONTO PRA DOIS",leg:"Acertaram? Aperta “Acertaram!” e escolhe quem foi. Mímico +150, quem acertou +50!",id:"rg_m4b",txt:"Acertaram? Aperta Acertaram no tablet e escolhe quem foi. Quem fez a mímica ganha cento e cinquenta pontos, e quem acertou ganha cinquenta!",
-   html:()=>'<div class="rg-lab" style="left:16%">MÍMICO</div><div class="rg-lab b" style="left:62%">ACERTOU</div>'+mini("Ângela",20,4,9)+mini("Arthur",64,4,9)+'<div class="rg-badge" style="left:30%;top:20%">+150</div><div class="rg-badge b" style="left:74%;top:20%;animation-delay:.6s">+50</div>'},
+  {t:"PONTO PRA TODO MUNDO",leg:"Acertaram? Escolhe quem foi. Mímico +150, quem acertou +50. Falaram juntos? Todos levam +50!",id:"rg_m4c",txt:"Acertaram? Aperta Acertaram e escolhe quem foi. Quem fez a mímica ganha cento e cinquenta pontos, e quem acertou ganha cinquenta. E se duas pessoas ou mais falarem juntas, marca todo mundo: cada um leva cinquenta!",
+   html:()=>'<div class="rg-lab" style="left:10%">MÍMICO</div><div class="rg-lab b" style="left:54%">ACERTARAM JUNTOS</div>'+mini("Ângela",12,4,9)+mini("Arthur",50,4,8.5)+mini("Léo",68,4,8.5)+bub("É a árvore!",44,64,.8)+bub("Árvore!",64,64,.9)+'<div class="rg-badge" style="left:22%;top:20%">+150</div><div class="rg-badge b" style="left:52%;top:14%;animation-delay:1.6s">+50</div><div class="rg-badge b" style="left:72%;top:14%;animation-delay:1.8s">+50</div>'},
   {t:"UMA TROCA",leg:"Palavra difícil demais? Dá pra trocar uma vez. Mas o tempo não para!",id:"rg_m5",txt:"Palavra difícil demais? Dá pra trocar uma vez na sua vez. Mas atenção: o tempo continua correndo!",
    html:()=>'<div class="rg-rel" style="left:6%;top:22%"><span>60</span></div><div class="rg-flip"><div class="f">Matrix 😵</div><div class="v">🔄 Frozen</div></div>'+mini("Juliana",80,4,8),
    on:(pc,me)=>relogio(pc.querySelector(".rg-rel"),60,me,140)},
@@ -1747,10 +1753,11 @@ document.getElementById("t-full").onclick=telaCheia;document.getElementById("fsb
     const W='<div class="mword">'+e.palavra+'</div>',TR=e.trocas>0?'<button class="mbtn" data-a="m_troca">🔄 Trocar palavra ('+e.trocas+')</button>':"";let h="";
     if(e.fase==="m_palavra"){h=W+'<button class="mbtn go" data-a="m_comeca">▶ COMEÇAR</button>'+TR;pmsg.textContent="🤫 Não deixa ninguém ver!";if(navigator.vibrate)try{navigator.vibrate([100,60,100])}catch(x){}}
     else if(e.fase==="m_valendo"){h=W+'<button class="mbtn go" data-a="m_acertou">✅ ACERTARAM!</button>'+TR+'<button class="mbtn" data-a="m_elimina">🟥 Falou! Eliminado</button>';pmsg.textContent="🤐 Valendo! Sem falar!"}
-    else if(e.fase==="m_quem"){h='<div class="mgrid">'+(e.lista||[]).map(x=>'<button class="mp" data-a="m_quem" data-n="'+x.n+'"><i style="background-image:url('+x.foto+')"></i>'+x.n+'</button>').join("")+'</div><button class="mbtn" data-a="m_volta">↩️ Ninguém ainda, voltar</button>';pmsg.textContent="Quem acertou?"}
-    else if(e.fase==="m_fim"){h='<div class="mword '+(e.ok?"ok":"nok")+'">'+e.palavra+'</div>';pmsg.textContent=e.ok?"🎉 "+e.quem+" acertou!":(e.elim?"🟥 Falou! Eliminado!":"⏰ Ninguém acertou!")}
+    else if(e.fase==="m_quem"){h='<div class="mgrid">'+(e.lista||[]).map(x=>'<button class="mp" data-p="'+x.n+'"><i style="background-image:url('+x.foto+')"></i>'+x.n+'</button>').join("")+'</div><button class="mbtn go" id="mqok" data-a="m_quem" disabled>✅ CONFIRMAR</button><button class="mbtn" data-a="m_volta">↩️ Ninguém ainda, voltar</button>';pmsg.textContent="Quem acertou? Falaram juntos? Marca todos!"}
+    else if(e.fase==="m_fim"){h='<div class="mword '+(e.ok?"ok":"nok")+'">'+e.palavra+'</div>';pmsg.textContent=e.ok?"🎉 "+e.quem+(/ e /.test(e.quem||"")?" acertaram!":" acertou!"):(e.elim?"🟥 Falou! Eliminado!":"⏰ Ninguém acertou!")}
     pb.innerHTML=h;
-    pb.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{const bs=[...pb.querySelectorAll("button")];bs.forEach(x=>x.disabled=true);setTimeout(()=>bs.forEach(x=>x.disabled=false),4000);enviar(b.dataset.n?{t:b.dataset.a,n:b.dataset.n}:{t:b.dataset.a});if(navigator.vibrate)try{navigator.vibrate(60)}catch(x){}});
+    const mq=pb.querySelector("#mqok");pb.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{b.classList.toggle("sel");const l=[...pb.querySelectorAll("[data-p].sel")].map(x=>x.dataset.p);mq.dataset.n=l.join("|");mq.disabled=!l.length;mq.textContent=l.length>1?"✅ CONFIRMAR ("+l.length+")":"✅ CONFIRMAR"});
+    pb.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{if(b.id==="mqok"&&!b.dataset.n)return;const bs=[...pb.querySelectorAll("button")];bs.forEach(x=>x.disabled=true);setTimeout(()=>bs.forEach(x=>x.disabled=false),4000);enviar(b.dataset.n?{t:b.dataset.a,n:b.dataset.n}:{t:b.dataset.a});if(navigator.vibrate)try{navigator.vibrate(60)}catch(x){}});
   }
   /* sinal de conexão + vigia: se a TV some, reconecta sozinho */
   let vivo=Date.now(),ultS=null;const dot=document.createElement("div");dot.className="netdot";dot.innerHTML="<i></i><span>conectado</span>";document.body.appendChild(dot);

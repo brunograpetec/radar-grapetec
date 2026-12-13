@@ -1176,5 +1176,29 @@
    "Fátima",
    "Léo"
   ]
+ },
+ {
+  "id": "f97",
+  "sobre": "Fátima",
+  "lado": "bruno",
+  "nivel": 3,
+  "p": "Verdade ou mentira? Três destas histórias da Fátima são verdadeiras e uma é pura invenção. Qual é a MENTIRA?",
+  "a": [
+   "Foi corretora da Júlio Bogoricin",
+   "Jogava handebol na época da escola",
+   "Veio de Portugal com 2 anos de idade",
+   "Desfilou pela Imperatriz Leopoldinense"
+  ],
+  "c": 0,
+  "para": [
+   "Amanda",
+   "Léo",
+   "Ângela",
+   "Otto",
+   "Juliana",
+   "Arthur",
+   "Catharina",
+   "Lucca"
+  ]
  }
 ]

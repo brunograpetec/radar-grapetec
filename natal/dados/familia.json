@@ -1043,5 +1043,25 @@
    "Felipe",
    "Juliana"
   ]
+ },
+ {
+  "id": "f91",
+  "sobre": "Otto",
+  "lado": "dani",
+  "nivel": 3,
+  "p": "Hora de uma curiosidade de maternidade: qual destas pessoas da família veio ao mundo de parto normal?",
+  "a": [
+   "Otto",
+   "Ângela",
+   "Dani",
+   "Fátima"
+  ],
+  "c": 0,
+  "para": [
+   "Felipe",
+   "Júnior",
+   "Juliana",
+   "Catharina"
+  ]
  }
 ]

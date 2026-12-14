@@ -19821,6 +19821,106 @@
   {
    "id": "cd_vez_otto",
    "texto": "Vez do Otto! Escolhe a cor da sua caixa!"
+  },
+  {
+   "id": "q_b36",
+   "texto": "Antes de tirar a carteira de motorista, a Juliana já tinha o próprio veículo. O que era?"
+  },
+  {
+   "id": "q_b36_0",
+   "texto": "Uma Honda Biz verde, aos quatorze."
+  },
+  {
+   "id": "q_b36_1",
+   "texto": "Um Volkswagen Fox, aos dezoito."
+  },
+  {
+   "id": "q_b36_2",
+   "texto": "Uma Yamaha Crypton, aos dezesseis."
+  },
+  {
+   "id": "q_b36_3",
+   "texto": "Uma scooter Suzuki, aos quinze."
+  },
+  {
+   "id": "q_b37",
+   "texto": "Verdade ou mentira? Três destas histórias da Juliana são verdadeiras e uma é pura invenção. Qual é a mentira?"
+  },
+  {
+   "id": "q_b37_0",
+   "texto": "Fez faculdade na U-érj."
+  },
+  {
+   "id": "q_b37_1",
+   "texto": "Já viajou para vinte países."
+  },
+  {
+   "id": "q_b37_2",
+   "texto": "Fez natação."
+  },
+  {
+   "id": "q_b37_3",
+   "texto": "Nunca levou ponto nem engessou nada."
+  },
+  {
+   "id": "q_b38",
+   "texto": "Que número a Juliana calça?"
+  },
+  {
+   "id": "q_b38_0",
+   "texto": "Trinta e quatro."
+  },
+  {
+   "id": "q_b38_1",
+   "texto": "Trinta e cinco."
+  },
+  {
+   "id": "q_b38_2",
+   "texto": "Trinta e seis."
+  },
+  {
+   "id": "q_b38_3",
+   "texto": "Trinta e sete."
+  },
+  {
+   "id": "q_b39",
+   "texto": "Antes do mundo dos eventos, a Juliana já trabalhou no comércio do Centro do Rio. Onde?"
+  },
+  {
+   "id": "q_b39_0",
+   "texto": "Balconista nas barracas da Uruguaiana."
+  },
+  {
+   "id": "q_b39_1",
+   "texto": "Vendedora numa loja do Saara."
+  },
+  {
+   "id": "q_b39_2",
+   "texto": "Atendente numa farmácia da Rio Branco."
+  },
+  {
+   "id": "q_b39_3",
+   "texto": "Caixa num camelódromo da Central."
+  },
+  {
+   "id": "q_b40",
+   "texto": "A Juliana já teve um pitbull e um vira-lata. Como eles se chamavam?"
+  },
+  {
+   "id": "q_b40_0",
+   "texto": "Zeus e Mascote."
+  },
+  {
+   "id": "q_b40_1",
+   "texto": "Thor e Pretinho."
+  },
+  {
+   "id": "q_b40_2",
+   "texto": "Zeus e Bob."
+  },
+  {
+   "id": "q_b40_3",
+   "texto": "Hulk e Mascote."
   }
  ],
  "tom": "+4Hz"

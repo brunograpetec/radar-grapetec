@@ -1327,5 +1327,135 @@
    "Ângela",
    "Otto"
   ]
+ },
+ {
+  "id": "b36",
+  "nivel": 3,
+  "p": "Antes de tirar a carteira de motorista, a Juliana já tinha o próprio veículo. O que era?",
+  "a": [
+   "Uma Honda Biz verde, aos 14",
+   "Um Volkswagen Fox, aos 18",
+   "Uma Yamaha Crypton, aos 16",
+   "Uma scooter Suzuki, aos 15"
+  ],
+  "sobre": "Juliana",
+  "lado": "bruno",
+  "c": 0,
+  "para": [
+   "Daniella",
+   "Arthur",
+   "Lucca",
+   "Catharina",
+   "Fátima",
+   "Júnior",
+   "Amanda",
+   "Léo",
+   "Ângela",
+   "Otto"
+  ]
+ },
+ {
+  "id": "b37",
+  "nivel": 3,
+  "p": "Verdade ou mentira? Três destas histórias da Juliana são verdadeiras e uma é pura invenção. Qual é a MENTIRA?",
+  "a": [
+   "Fez faculdade na UERJ",
+   "Já viajou para 20 países",
+   "Fez natação",
+   "Nunca levou ponto nem engessou nada"
+  ],
+  "sobre": "Juliana",
+  "lado": "bruno",
+  "c": 0,
+  "para": [
+   "Daniella",
+   "Arthur",
+   "Lucca",
+   "Catharina",
+   "Fátima",
+   "Júnior",
+   "Amanda",
+   "Léo",
+   "Ângela",
+   "Otto"
+  ]
+ },
+ {
+  "id": "b38",
+  "nivel": 2,
+  "p": "Que número a Juliana calça?",
+  "a": [
+   "34",
+   "35",
+   "36",
+   "37"
+  ],
+  "sobre": "Juliana",
+  "lado": "bruno",
+  "c": 0,
+  "para": [
+   "Daniella",
+   "Arthur",
+   "Lucca",
+   "Catharina",
+   "Fátima",
+   "Júnior",
+   "Amanda",
+   "Léo",
+   "Ângela",
+   "Otto"
+  ]
+ },
+ {
+  "id": "b39",
+  "nivel": 3,
+  "p": "Antes do mundo dos eventos, a Juliana já trabalhou no comércio do Centro do Rio. Onde?",
+  "a": [
+   "Balconista nas barracas da Uruguaiana",
+   "Vendedora numa loja do Saara",
+   "Atendente numa farmácia da Rio Branco",
+   "Caixa num camelódromo da Central"
+  ],
+  "sobre": "Juliana",
+  "lado": "bruno",
+  "c": 0,
+  "para": [
+   "Daniella",
+   "Arthur",
+   "Lucca",
+   "Catharina",
+   "Fátima",
+   "Júnior",
+   "Amanda",
+   "Léo",
+   "Ângela",
+   "Otto"
+  ]
+ },
+ {
+  "id": "b40",
+  "nivel": 3,
+  "p": "A Juliana já teve um pitbull e um vira-lata. Como eles se chamavam?",
+  "a": [
+   "Zeus e Mascote",
+   "Thor e Pretinho",
+   "Zeus e Bob",
+   "Hulk e Mascote"
+  ],
+  "sobre": "Juliana",
+  "lado": "bruno",
+  "c": 0,
+  "para": [
+   "Daniella",
+   "Arthur",
+   "Lucca",
+   "Catharina",
+   "Fátima",
+   "Júnior",
+   "Amanda",
+   "Léo",
+   "Ângela",
+   "Otto"
+  ]
  }
 ]

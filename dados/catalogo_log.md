@@ -185,3 +185,7 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Monitores** (1): Monitor Rise Mode 27F752K
 - **Mouses** (2): Mouse Rise Mode Bot Es, Mouse Redragon ID711
 - **Teclados** (2): Teclado Redragon K613-KBS, Teclado Redragon K718GB-R
+
+## 14/12/2026: 3 produtos novos
+- **Fontes** (1): Fonte Kalkan Maxpower 850W
+- **Teclados** (2): Teclado Redragon Elf Pro, Teclado PCYes AKBV75BBR

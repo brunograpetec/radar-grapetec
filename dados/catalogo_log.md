@@ -189,3 +189,8 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 ## 14/12/2026: 3 produtos novos
 - **Fontes** (1): Fonte Kalkan Maxpower 850W
 - **Teclados** (2): Teclado Redragon Elf Pro, Teclado PCYes AKBV75BBR
+
+## 15/12/2026: 3 produtos novos
+- **Headsets e fones** (1): Headset Philips TAT1109WT
+- **Mouses** (1): Mouse Logitech G403 Hero
+- **Teclados** (1): Teclado Machenike KT68-B68W

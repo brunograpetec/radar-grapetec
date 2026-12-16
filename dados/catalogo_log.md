@@ -194,3 +194,8 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Headsets e fones** (1): Headset Philips TAT1109WT
 - **Mouses** (1): Mouse Logitech G403 Hero
 - **Teclados** (1): Teclado Machenike KT68-B68W
+
+## 16/12/2026: 6 produtos novos
+- **Gabinetes** (1): Gabinete Spectrum Infinity
+- **Mouses** (3): Mouse Havit Houyi M4, Mouse Redragon Prism Pro, Mouse Redragon M997
+- **Teclados** (2): Teclado HyperX MKW100, Teclado Redragon K551RGB-1

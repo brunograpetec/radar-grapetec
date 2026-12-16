@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-15",
+ "ultimo": "2026-12-16",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -2880,6 +2880,47 @@
    "desde": "2026-12-15",
    "posts": 2,
    "exemplo": "Fone de ouvido sem fio TWS Philips TAT1109WT/00 na cor branca, com bluetooth, microfone, tecnologia IPX4"
+  },
+  "Mouse Havit Houyi M4": {
+   "cat": "Mouses",
+   "desde": "2026-12-16",
+   "posts": 4,
+   "exemplo": "Mouse Gamer Sem Fio Havit Houyi M4 Pro X Sensor Paw3311 22000 Dpi Com Dock De Carregamento Preto"
+  },
+  "Mouse Redragon Prism Pro": {
+   "cat": "Mouses",
+   "desde": "2026-12-16",
+   "posts": 2,
+   "exemplo": "Mouse Gamer Redragon Prism Pro, Preto, Tri Mode, 26000 DPI, 55g Corpo em Magnésio, Sensor PAW3395, USB Tipo-C, Bluetooth"
+  },
+  "Gabinete Spectrum Infinity": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-16",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Spectrum Infinity 500 ATX 7 Fans"
+  },
+  "Mouse Redragon M997": {
+   "cat": "Mouses",
+   "desde": "2026-12-16",
+   "posts": 2,
+   "exemplo": "Mouse Gamer Redragon Prism Pro 1K 26000 DPI M997"
+  },
+  "Teclado HyperX MKW100": {
+   "cat": "Teclados",
+   "desde": "2026-12-16",
+   "posts": 2,
+   "exemplo": "Teclado Mecanico Gamer Hyperx Alloy Mkw100 Rgb Switch Red Full Size Us Preto 4P5E1Aa Aba"
+  },
+  "Teclado Redragon K551RGB-1": {
+   "cat": "Teclados",
+   "desde": "2026-12-16",
+   "posts": 2,
+   "exemplo": "Teclado Gamer Redragon Mec Mitra Brown K551Rgb-1"
+  },
+  "SSD CUSU CV3500Q 256GB": {
+   "cat": "SSD",
+   "desde": "2026-12-16",
+   "igual": "SSD CUSU CV3500Q 500GB"
   }
  }
 }

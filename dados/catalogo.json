@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-17",
+ "ultimo": "2026-12-18",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -2938,6 +2938,30 @@
    "cat": "Placas-mãe",
    "desde": "2026-12-17",
    "igual": "Placa-mãe Gigabyte H810M-K"
+  },
+  "Mouse Attack Shark V6": {
+   "cat": "Mouses",
+   "desde": "2026-12-18",
+   "posts": 3,
+   "exemplo": "Mouse Gamer Sem Fio Attack Shark V6 Preto 25000 DPI RGB"
+  },
+  "Headset Akko 2000MAH": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-18",
+   "posts": 2,
+   "exemplo": "Fone de Ouvido Gamer Sem Fio AKKO Verge S9 Ultra BT/2.4G/Com Fio, Driver de 53mm, Baixa Latência, Headphone FPS para PC,"
+  },
+  "Gabinete Kalkan KLK00039": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-18",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Aquário Kalkan Midgard Preto Micro-ATX KLK00039"
+  },
+  "Headset Fortrek Win Drivers": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-18",
+   "posts": 2,
+   "exemplo": "Headset Gamer Fortrek Win Drivers 50mm P3+USB"
   }
  }
 }

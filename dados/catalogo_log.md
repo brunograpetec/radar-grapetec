@@ -203,3 +203,8 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 ## 17/12/2026: 2 produtos novos
 - **Monitores** (1): Monitor HQ HQ27IP10
 - **Teclados** (1): Teclado PCYes AKWG75BBR
+
+## 18/12/2026: 4 produtos novos
+- **Gabinetes** (1): Gabinete Kalkan KLK00039
+- **Headsets e fones** (2): Headset Akko 2000MAH, Headset Fortrek Win Drivers
+- **Mouses** (1): Mouse Attack Shark V6

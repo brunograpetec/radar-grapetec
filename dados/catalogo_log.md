@@ -208,3 +208,9 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Gabinetes** (1): Gabinete Kalkan KLK00039
 - **Headsets e fones** (2): Headset Akko 2000MAH, Headset Fortrek Win Drivers
 - **Mouses** (1): Mouse Attack Shark V6
+
+## 19/12/2026: 5 produtos novos
+- **Coolers** (1): Water cooler Husky HWT100PT 120mm
+- **Fontes** (1): Fonte Rise Mode Elektra X 500W
+- **Monitores** (1): Monitor SuperFrame SF-MN-ETP29FD1B
+- **Teclados** (2): Teclado Akko 5108S, Teclado Redragon K675

@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-19",
+ "ultimo": "2026-12-20",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -2992,6 +2992,24 @@
    "desde": "2026-12-19",
    "posts": 2,
    "exemplo": "Monitor Gamer SuperFrame Enterprise, 29 Pol, UltraWide Full HD, IPS, 1ms, 165Hz, HDR, Free-Sync, SF-MN-ETP29FD1B"
+  },
+  "Gabinete Aigo C218M": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-20",
+   "posts": 4,
+   "exemplo": "Gabinete Gamer Aigo Darkflash C218M, Mid-Tower, Lateral de Vidro, Preto, AIGOC218M-BLACK"
+  },
+  "Gabinete Husky HGN30PT": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-20",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Husky Dome 30 Micro Atx Lateral E Frontal Em Vidro Sem Fans Preto Hgn30Pt"
+  },
+  "Headset Fortrek G Black": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-20",
+   "posts": 2,
+   "exemplo": "Headset Gamer Fortrek G Black Hawk RGB 50mm"
   }
  }
 }

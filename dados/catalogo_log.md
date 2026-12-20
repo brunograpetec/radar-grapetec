@@ -214,3 +214,7 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Fontes** (1): Fonte Rise Mode Elektra X 500W
 - **Monitores** (1): Monitor SuperFrame SF-MN-ETP29FD1B
 - **Teclados** (2): Teclado Akko 5108S, Teclado Redragon K675
+
+## 20/12/2026: 3 produtos novos
+- **Gabinetes** (2): Gabinete Aigo C218M, Gabinete Husky HGN30PT
+- **Headsets e fones** (1): Headset Fortrek G Black

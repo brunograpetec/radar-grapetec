@@ -19921,6 +19921,86 @@
   {
    "id": "q_b40_3",
    "texto": "Hulk e Mascote."
+  },
+  {
+   "id": "q_l01",
+   "texto": "Verdade ou mentira? Três destas histórias do Léo são verdadeiras e uma é pura invenção. Qual é a mentira?"
+  },
+  {
+   "id": "q_l01_0",
+   "texto": "Trabalhou embarcado numa plataforma da Petrobras na Bacia de Campos."
+  },
+  {
+   "id": "q_l01_1",
+   "texto": "Fez técnico em eletrotécnica no Cefét."
+  },
+  {
+   "id": "q_l01_2",
+   "texto": "Morou quase dois anos em Recife a trabalho."
+  },
+  {
+   "id": "q_l01_3",
+   "texto": "Correu no Maracanãzinho pela equipe do colégio."
+  },
+  {
+   "id": "q_l02",
+   "texto": "O Léo jura que as entradas dele são de nascença. Com quantos anos ele já tinha as duas entradas bem marcadas?"
+  },
+  {
+   "id": "q_l02_0",
+   "texto": "Três anos."
+  },
+  {
+   "id": "q_l02_1",
+   "texto": "Treze anos."
+  },
+  {
+   "id": "q_l02_2",
+   "texto": "Dezoito anos."
+  },
+  {
+   "id": "q_l02_3",
+   "texto": "Vinte e cinco anos."
+  },
+  {
+   "id": "q_l03",
+   "texto": "Na época da inflação, o Léo criança tinha um superpoder no supermercado. Qual era?"
+  },
+  {
+   "id": "q_l03_0",
+   "texto": "Decorava os preços e sabia qual mercado estava mais barato."
+  },
+  {
+   "id": "q_l03_1",
+   "texto": "Fazia a conta de cabeça antes da calculadora do caixa."
+  },
+  {
+   "id": "q_l03_2",
+   "texto": "Sabia de cor o código de barras dos produtos."
+  },
+  {
+   "id": "q_l03_3",
+   "texto": "Achava qualquer produto na prateleira sem procurar."
+  },
+  {
+   "id": "q_l04",
+   "texto": "Entre o atletismo e o ciclismo, o Léo teve uma fase em outro esporte. Qual?"
+  },
+  {
+   "id": "q_l04_0",
+   "texto": "Tênis."
+  },
+  {
+   "id": "q_l04_1",
+   "texto": "Natação."
+  },
+  {
+   "id": "q_l04_2",
+   "texto": "Vôlei."
+  },
+  {
+   "id": "q_l04_3",
+   "texto": "Judô."
   }
  ],
  "tom": "+4Hz"

@@ -1457,5 +1457,109 @@
    "Ângela",
    "Otto"
   ]
+ },
+ {
+  "id": "l01",
+  "nivel": 3,
+  "p": "Verdade ou mentira? Três destas histórias do Léo são verdadeiras e uma é pura invenção. Qual é a MENTIRA?",
+  "a": [
+   "Trabalhou embarcado numa plataforma da Petrobras na Bacia de Campos",
+   "Fez técnico em eletrotécnica no CEFET",
+   "Morou quase 2 anos em Recife a trabalho",
+   "Correu no Maracanãzinho pela equipe do colégio"
+  ],
+  "sobre": "Léo",
+  "lado": "dani",
+  "c": 0,
+  "para": [
+   "Daniella",
+   "Arthur",
+   "Lucca",
+   "Catharina",
+   "Fátima",
+   "Júnior",
+   "Felipe",
+   "Juliana",
+   "Ângela",
+   "Otto"
+  ]
+ },
+ {
+  "id": "l02",
+  "nivel": 2,
+  "p": "O Léo jura que as entradas dele são de nascença. Com quantos anos ele já tinha as duas entradas bem marcadas?",
+  "a": [
+   "3 anos",
+   "13 anos",
+   "18 anos",
+   "25 anos"
+  ],
+  "sobre": "Léo",
+  "lado": "dani",
+  "c": 0,
+  "para": [
+   "Daniella",
+   "Arthur",
+   "Lucca",
+   "Catharina",
+   "Fátima",
+   "Júnior",
+   "Felipe",
+   "Juliana",
+   "Ângela",
+   "Otto"
+  ]
+ },
+ {
+  "id": "l03",
+  "nivel": 3,
+  "p": "Na época da inflação, o Léo criança tinha um superpoder no supermercado. Qual era?",
+  "a": [
+   "Decorava os preços e sabia qual mercado estava mais barato",
+   "Fazia a conta de cabeça antes da calculadora do caixa",
+   "Sabia de cor o código de barras dos produtos",
+   "Achava qualquer produto na prateleira sem procurar"
+  ],
+  "sobre": "Léo",
+  "lado": "dani",
+  "c": 0,
+  "para": [
+   "Daniella",
+   "Arthur",
+   "Lucca",
+   "Catharina",
+   "Fátima",
+   "Júnior",
+   "Felipe",
+   "Juliana",
+   "Ângela",
+   "Otto"
+  ]
+ },
+ {
+  "id": "l04",
+  "nivel": 2,
+  "p": "Entre o atletismo e o ciclismo, o Léo teve uma fase em outro esporte. Qual?",
+  "a": [
+   "Tênis",
+   "Natação",
+   "Vôlei",
+   "Judô"
+  ],
+  "sobre": "Léo",
+  "lado": "dani",
+  "c": 0,
+  "para": [
+   "Daniella",
+   "Arthur",
+   "Lucca",
+   "Catharina",
+   "Fátima",
+   "Júnior",
+   "Felipe",
+   "Juliana",
+   "Ângela",
+   "Otto"
+  ]
  }
 ]

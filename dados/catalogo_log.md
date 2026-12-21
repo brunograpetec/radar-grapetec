@@ -218,3 +218,7 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 ## 20/12/2026: 3 produtos novos
 - **Gabinetes** (2): Gabinete Aigo C218M, Gabinete Husky HGN30PT
 - **Headsets e fones** (1): Headset Fortrek G Black
+
+## 21/12/2026: 3 produtos novos
+- **Gabinetes** (2): Gabinete Kalkan Avalon Pro, Gabinete Spectrum ST-CS-CBE20MSB5FN
+- **Headsets e fones** (1): Headset Fortrek Cruiser 7.1

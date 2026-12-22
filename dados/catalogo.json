@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-21",
+ "ultimo": "2026-12-22",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -3028,6 +3028,24 @@
    "desde": "2026-12-21",
    "posts": 2,
    "exemplo": "Headset Gamer Fortrek Cruiser 7.1 RGB USB 50mm"
+  },
+  "Teclado Redragon K606-YL": {
+   "cat": "Teclados",
+   "desde": "2026-12-22",
+   "posts": 2,
+   "exemplo": "Teclado Mecânico Gamer Redragon Lakshmi 60 ABNT2 Switch Marrom Amarelo Branco Cinza K606-YL WT GY"
+  },
+  "Teclado Redragon K515-RGB": {
+   "cat": "Teclados",
+   "desde": "2026-12-22",
+   "posts": 2,
+   "exemplo": "Teclado Gamer Redragon Shiva 98 Membrana RGB ABNT2 com Apoio de Pulso Removível Preto K515-RGB"
+  },
+  "Placa-mãe Maxsun Challenger H810M-K": {
+   "cat": "Placas-mãe",
+   "desde": "2026-12-22",
+   "posts": 2,
+   "exemplo": "Placa Mãe Maxsun Challenger H810M-K, Chipset H810, Intel LGA 1851, mATX, DDR5"
   }
  }
 }

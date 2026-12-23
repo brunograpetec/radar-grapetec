@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-22",
+ "ultimo": "2026-12-23",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -3046,6 +3046,36 @@
    "desde": "2026-12-22",
    "posts": 2,
    "exemplo": "Placa Mãe Maxsun Challenger H810M-K, Chipset H810, Intel LGA 1851, mATX, DDR5"
+  },
+  "Placa-mãe ASRock Z890": {
+   "cat": "Placas-mãe",
+   "desde": "2026-12-23",
+   "posts": 2,
+   "exemplo": "Placa-Mãe ASRock Z890 Taichi Lite LGA 1851 ATX DDR5"
+  },
+  "Intel Core Ultra 5 250K": {
+   "cat": "Processadores",
+   "desde": "2026-12-23",
+   "posts": 2,
+   "exemplo": "Processador Intel Core Ultra 5 250K, 4.2GHz 5.3GHz Turbo , Cache 30 MB, 18 Núcleos, 18 Threads, LGA 1851, Com Vídeo Inte"
+  },
+  "Teclado PCYes Kuromori": {
+   "cat": "Teclados",
+   "desde": "2026-12-23",
+   "posts": 2,
+   "exemplo": "Teclado Mecânico PCYes Kuromori 60 Outemu Red"
+  },
+  "Air cooler NZXT F420": {
+   "cat": "Coolers",
+   "desde": "2026-12-23",
+   "posts": 2,
+   "exemplo": "Cooler para Gabinete NZXT F420 RGB Core 420mm RGB"
+  },
+  "Teclado Aula S75PRO": {
+   "cat": "Teclados",
+   "desde": "2026-12-23",
+   "posts": 2,
+   "exemplo": "Teclado Gamer AULA S75Pro 75 com Luz RGB e Tela TFT, Teclado Mecânico Hot-Swappable para Jogos e Escritório"
   }
  }
 }

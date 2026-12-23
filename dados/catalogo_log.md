@@ -226,3 +226,9 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 ## 22/12/2026: 3 produtos novos
 - **Placas-mãe** (1): Placa-mãe Maxsun Challenger H810M-K
 - **Teclados** (2): Teclado Redragon K606-YL, Teclado Redragon K515-RGB
+
+## 23/12/2026: 5 produtos novos
+- **Coolers** (1): Air cooler NZXT F420
+- **Placas-mãe** (1): Placa-mãe ASRock Z890
+- **Processadores** (1): Intel Core Ultra 5 250K
+- **Teclados** (2): Teclado PCYes Kuromori, Teclado Aula S75PRO

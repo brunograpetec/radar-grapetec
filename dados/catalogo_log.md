@@ -232,3 +232,10 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Placas-mãe** (1): Placa-mãe ASRock Z890
 - **Processadores** (1): Intel Core Ultra 5 250K
 - **Teclados** (2): Teclado PCYes Kuromori, Teclado Aula S75PRO
+
+## 24/12/2026: 7 produtos novos
+- **Fontes** (1): Fonte ASUS Rog Thor 1600W
+- **Gabinetes** (2): Gabinete Corsair 2500D, Gabinete Acegeek Ori Rainbow
+- **Monitores** (2): Monitor Ninja GN-MN-TSG21FSVFC1B, Monitor LG 32GX850A-B
+- **Mouses** (1): Mouse Razer RZ0103850100R3M1
+- **Placas-mãe** (1): Placa-mãe Gigabyte B760M-K

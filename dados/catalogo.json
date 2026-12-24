@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-23",
+ "ultimo": "2026-12-24",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -3076,6 +3076,53 @@
    "desde": "2026-12-23",
    "posts": 2,
    "exemplo": "Teclado Gamer AULA S75Pro 75 com Luz RGB e Tela TFT, Teclado Mecânico Hot-Swappable para Jogos e Escritório"
+  },
+  "Mouse Razer RZ0103850100R3M1": {
+   "cat": "Mouses",
+   "desde": "2026-12-24",
+   "posts": 2,
+   "exemplo": "Mouse Gamer Razer Deathadder Essential Led Verde 6400 Dpi 5 Botoes Preto Rz0103850100R3M1"
+  },
+  "Placa-mãe Gigabyte B760M-K": {
+   "cat": "Placas-mãe",
+   "desde": "2026-12-24",
+   "posts": 2,
+   "exemplo": "Placa Mãe Gigabyte B760M K V2 DDR4, Chipset B760, Intel LGA 1700, mATX, DDR4"
+  },
+  "Monitor Ninja GN-MN-TSG21FSVFC1B": {
+   "cat": "Monitores",
+   "desde": "2026-12-24",
+   "posts": 2,
+   "exemplo": "Monitor Gamer Ninja Tenseigan, 21.5 Pol, Full HD, 1ms, 120Hz, 98 sRGB, VGA/HDMI, GN-MN-TSG21FSVFC1B"
+  },
+  "Monitor LG 32GX850A-B": {
+   "cat": "Monitores",
+   "desde": "2026-12-24",
+   "posts": 2,
+   "exemplo": "Monitor LG UltraGear OLED Dual Mode 32\" 32GX850A-B.AWZM"
+  },
+  "Gabinete Corsair 2500D": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-24",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Corsair 2500D Airflow, Mid Tower, Vidro Temperado, MATX, Branco, Sem Fonte, Sem Fans, CC-9011264-WW"
+  },
+  "Gabinete Acegeek Ori Rainbow": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-24",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Acegeek Ori, Rainbow, Mini-Tower, Lateral e Vidro, Com 3 Fans, Preto, AG-ORI-BK-3F"
+  },
+  "Fonte ASUS Rog Thor 1600W": {
+   "cat": "Fontes",
+   "desde": "2026-12-24",
+   "posts": 2,
+   "exemplo": "Fonte ASUS ROG Thor 1600W Titanium III EVO ATX 3.1"
+  },
+  "SSD XPG SU650 960GB": {
+   "cat": "SSD",
+   "desde": "2026-12-24",
+   "igual": "SSD XPG SU650 240GB"
   }
  }
 }

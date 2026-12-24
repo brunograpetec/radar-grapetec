@@ -20001,6 +20001,114 @@
   {
    "id": "q_l04_3",
    "texto": "Judô."
+  },
+  {
+   "id": "dsp_sorte",
+   "texto": "Temos um empate! Desempate na sorte! Cada um escolhe um time, e eu sorteio o vencedor!"
+  },
+  {
+   "id": "dsp_ok",
+   "texto": "Desempate resolvido! Bora pra premiação!"
+  },
+  {
+   "id": "sorteia_rufem",
+   "texto": "Rufem os tambores!"
+  },
+  {
+   "id": "dsp_vez_catharina",
+   "texto": "Vez da Catharina! Escolhe um time!"
+  },
+  {
+   "id": "dsp_venceu_catharina",
+   "texto": "Catharina venceu o desempate!"
+  },
+  {
+   "id": "dsp_vez_daniela",
+   "texto": "Vez da Dani! Escolhe um time!"
+  },
+  {
+   "id": "dsp_venceu_daniela",
+   "texto": "Dani venceu o desempate!"
+  },
+  {
+   "id": "dsp_vez_arthur",
+   "texto": "Vez do Arthur! Escolhe um time!"
+  },
+  {
+   "id": "dsp_venceu_arthur",
+   "texto": "Arthur venceu o desempate!"
+  },
+  {
+   "id": "dsp_vez_lucca",
+   "texto": "Vez do Lucca! Escolhe um time!"
+  },
+  {
+   "id": "dsp_venceu_lucca",
+   "texto": "Lucca venceu o desempate!"
+  },
+  {
+   "id": "dsp_vez_fatima",
+   "texto": "Vez da Fátima! Escolhe um time!"
+  },
+  {
+   "id": "dsp_venceu_fatima",
+   "texto": "Fátima venceu o desempate!"
+  },
+  {
+   "id": "dsp_vez_junior",
+   "texto": "Vez do Júnior! Escolhe um time!"
+  },
+  {
+   "id": "dsp_venceu_junior",
+   "texto": "Júnior venceu o desempate!"
+  },
+  {
+   "id": "dsp_vez_felipe",
+   "texto": "Vez do Felipe! Escolhe um time!"
+  },
+  {
+   "id": "dsp_venceu_felipe",
+   "texto": "Felipe venceu o desempate!"
+  },
+  {
+   "id": "dsp_vez_juliana",
+   "texto": "Vez da Juliana! Escolhe um time!"
+  },
+  {
+   "id": "dsp_venceu_juliana",
+   "texto": "Juliana venceu o desempate!"
+  },
+  {
+   "id": "dsp_vez_amanda",
+   "texto": "Vez da Amanda! Escolhe um time!"
+  },
+  {
+   "id": "dsp_venceu_amanda",
+   "texto": "Amanda venceu o desempate!"
+  },
+  {
+   "id": "dsp_vez_leo",
+   "texto": "Vez do Léo! Escolhe um time!"
+  },
+  {
+   "id": "dsp_venceu_leo",
+   "texto": "Léo venceu o desempate!"
+  },
+  {
+   "id": "dsp_vez_angela",
+   "texto": "Vez da Ângela! Escolhe um time!"
+  },
+  {
+   "id": "dsp_venceu_angela",
+   "texto": "Ângela venceu o desempate!"
+  },
+  {
+   "id": "dsp_vez_otto",
+   "texto": "Vez do Otto! Escolhe um time!"
+  },
+  {
+   "id": "dsp_venceu_otto",
+   "texto": "Otto venceu o desempate!"
   }
  ],
  "tom": "+4Hz"

@@ -540,6 +540,35 @@ body.emcamp #t-home{display:none!important}
 .premio{position:absolute;inset:0;z-index:16;display:flex;flex-direction:column;align-items:center;padding:1.2cqw 2cqw 1cqw;background:radial-gradient(ellipse at 50% 30%,#3a2a08,#0b1d16 70%);overflow:hidden}
 .premio[hidden]{display:none!important}
 .pr-t{text-align:center;line-height:1}.pr-t small{font:400 1.3cqw var(--display);letter-spacing:.35em;color:var(--red)}.pr-t b{display:block;font:400 3.4cqw var(--display);color:var(--gold);text-shadow:0 .4cqw 0 #8a5a00}
+.desemp{position:absolute;inset:0;z-index:60;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.4cqw;text-align:center;background:radial-gradient(ellipse at 50% 25%,#1f4a2e,#07140c 75%)}
+.desemp[hidden]{display:none!important}
+.desemp>small{font:400 1.2cqw var(--display);letter-spacing:.3em;color:#86efac}
+.ds-t{font:400 4.6cqw var(--display);color:var(--gold);text-shadow:0 .5cqw 0 #7a3b00;animation:dsPulsa 1s ease-in-out infinite alternate}
+@keyframes dsPulsa{to{transform:scale(1.05)}}
+.ds-sub{font:600 1.7cqw Lexend,system-ui,sans-serif;color:#fff}
+.ds-vez{display:flex;align-items:center;gap:1cqw;font:400 2.4cqw var(--display);color:#fff;min-height:5cqw}
+.ds-vez i{width:5cqw;height:5cqw;border-radius:50%;background:#333 center/cover;border:.3cqw solid var(--gold);animation:cdPulsa 1.2s ease-in-out infinite}
+.ds-vez em{font-style:normal;color:var(--gold)}
+.ds-times{display:flex;flex-wrap:wrap;justify-content:center;gap:1.4cqw;max-width:90%}
+.ds-time{position:relative;width:13cqw;padding:1cqw .6cqw 1.2cqw;border-radius:1.6cqw;border:.3cqw solid #ffffff33;background:#ffffff10;color:#fff;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:.6cqw;transition:transform .15s,box-shadow .15s}
+.ds-time:hover:not(:disabled){transform:translateY(-.4cqw)}
+.ds-time .esc{width:7cqw;height:8cqw;clip-path:polygon(0 0,100% 0,100% 62%,50% 100%,0 62%);background:linear-gradient(90deg,var(--c1) 50%,var(--c2) 50%);display:grid;place-items:center;font:400 1.6cqw var(--display);color:var(--tx,#fff);text-shadow:0 .2cqw .3cqw #0009}
+.ds-time .nm{font:400 1.4cqw var(--display)}
+.ds-time .dono{display:flex;align-items:center;gap:.5cqw;font:700 1.2cqw Lexend,system-ui,sans-serif;min-height:3cqw}
+.ds-time .dono i{width:3cqw;height:3cqw;border-radius:50%;background:#333 center/cover;border:.2cqw solid var(--gold)}
+.ds-time:disabled{cursor:default}
+.ds-time.luz{transform:scale(1.08);border-color:var(--gold);box-shadow:0 0 2.4cqw #f4c24f}
+.ds-time.ganhou{transform:scale(1.15);border-color:#27b86a;box-shadow:0 0 3cqw #27b86a;background:#27b86a44}
+.ds-time.perdeu{opacity:.35}
+.ds-bts .big{font-size:1.6cqw}
+.pr-ordem{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.2cqw;background:radial-gradient(ellipse at 50% 20%,#2b2310,#0b0906 80%)}
+.pr-ordem[hidden]{display:none!important}
+.pr-ordem b.t{font:400 3.2cqw var(--display);color:var(--gold)}.pr-ordem small{font:600 1.3cqw Lexend,system-ui,sans-serif;color:var(--muted)}
+.pr-og{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-flow:column;grid-template-rows:repeat(4,auto);gap:.8cqw 2cqw;width:84%}
+.pr-og div{display:flex;align-items:center;gap:1cqw;background:#ffffff10;border-radius:1cqw;padding:.6cqw 1cqw;font:700 1.5cqw Lexend,system-ui,sans-serif;animation:cdEntra .35s both}
+.pr-og div em{font:400 1.7cqw var(--display);color:var(--gold);font-style:normal;width:3cqw}
+.pr-og div i{width:3.4cqw;height:3.4cqw;border-radius:50%;background:#333 center/cover}
+.pr-og div small{margin-left:auto;font-size:1.1cqw}
 .pr-podio{display:flex;align-items:flex-end;gap:1.4cqw;margin-top:auto}
 .pr-col{width:15cqw;display:flex;flex-direction:column;align-items:center}
 .pr-trof{width:6.4cqw;opacity:0;transform:translateY(-6cqw) scale(.3);transition:all .9s cubic-bezier(.3,1.6,.5,1);filter:drop-shadow(0 0 1.4cqw #ffffff66)}
@@ -552,6 +581,7 @@ body.emcamp #t-home{display:none!important}
 .pr-plateia{display:flex;justify-content:center;gap:.4cqw;width:100%;height:8.6cqw;margin-top:.4cqw;border-top:.2cqw solid #ffffff18;padding-top:.4cqw}
 .pr-plateia .pb{width:6.2cqw;position:relative}.pr-plateia .boneco{left:0;top:0;width:100%}.pr-plateia .boneco .nm{font-size:.8cqw}
 #pr-go{position:absolute;right:2cqw;top:1.4cqw;font-size:1.4cqw}
+#pr-ver{position:absolute;left:2cqw;top:1.4cqw;font-size:1.2cqw}
 
 /* ===== CHAVE CAMPEONATO / MODO LIVRE ===== */
 .hostbar{align-items:center}
@@ -768,11 +798,19 @@ body.emcordas .modotag{display:none}
             <button class="big mega" id="cd-ok" hidden>✔ PRÓXIMA CAIXA</button>
           </div>
         </div>
+        <div class="desemp" id="desemp" hidden>
+          <small>CAMPEONATO · ANTES DA PREMIAÇÃO</small><b class="ds-t">🎰 DESEMPATE NA SORTE!</b><div class="ds-sub" id="ds-sub"></div>
+          <div class="ds-vez" id="ds-vez"></div>
+          <div class="ds-times" id="ds-times"></div>
+          <div class="ds-bts"><button class="big mega" id="ds-sorteia" hidden>🎰 SORTEAR!</button><button class="big mega" id="ds-ok" hidden>✔ CONTINUAR</button></div>
+        </div>
         <div class="premio" id="premio" hidden>
           <div class="pr-t"><small>NATAL EM FAMÍLIA · EDIÇÃO 2026</small><b>🏆 PREMIAÇÃO</b></div>
           <div class="pr-podio" id="pr-podio"></div>
           <div class="pr-plateia" id="pr-plateia"></div>
           <button class="big mega" id="pr-go" hidden>🎄 FELIZ NATAL! VOLTAR AO INÍCIO</button>
+          <button class="big alt" id="pr-ver" hidden>📋 ORDEM DE TODO MUNDO</button>
+          <div class="pr-ordem" id="pr-ordem" hidden><b class="t">📋 CLASSIFICAÇÃO FINAL</b><small>A ordem pra escolher os presentes</small><div class="pr-og" id="pr-og"></div><button class="big mega" id="pr-ofecha">✔ FECHAR</button></div>
         </div>
         <div class="cortina" id="cortina" hidden><div class="ct-e"></div><div class="ct-d"></div><div class="ct-txt"><small id="ct-sub">PRÓXIMO JOGO</small><span class="ct-ic" id="ct-ic">🎭</span><b id="ct-nome">MÍMICA</b></div></div>
         <div class="festa" id="festa" hidden>
@@ -1238,7 +1276,7 @@ document.getElementById("pareia-ok").onclick=()=>{document.getElementById("parei
 function lerSave(){try{return JSON.parse(localStorage.getItem("natal26jogo")||"null")}catch(e){return null}}
 function aplicaSave(g){FEAT=g.FEAT||[];Object.assign(pts,g.pts||{});Object.keys(pts).forEach(k=>{if(!P.some(p=>p[0]===k))delete pts[k]});P.forEach(p=>{if(pts[p[0]]==null)pts[p[0]]=0});filaJog=g.filaJog||[];rodada=g.rodada||0;SNAP=g.SNAP||null;PAR=g.PAR||null;PARES=g.PARES||[];if(g.TIMES)poeTimes(g.TIMES);else{TIMES=null;TIMEDE={}}TP=g.TP||{rena:0,duende:0};MS.usados=g.TUS||{};MS.etapa=g.MSE||1;ultimo=g.ultimo||null;JOGO=g.JOGO||"familia";CAMP=g.CAMP||{ativo:!!(g.rodada||(g.filaJog||[]).length),fim:false};renderPeople()}
 function resetCamp(){["natal26jogo","natal26pulos","natal26cartas","natal26ajudas"].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});
-  Object.keys(pts).forEach(k=>pts[k]=0);filaJog=[];rodada=0;SNAP=null;ultimo=null;pendente=null;PULOS={};CARTAS={};AJUDAS={};MS.usados={};MS.cont={};lsSet("natal26temacont",{});PAR=null;PARES=[];TIMES=null;TIMEDE={};TP={rena:0,duende:0};JOGO="familia";CAMP={ativo:false,fim:false};FEAT=[];renderPeople();marcaCamp()}
+  Object.keys(pts).forEach(k=>pts[k]=0);DESEMP={};lsSet("natal26desemp",DESEMP);filaJog=[];rodada=0;SNAP=null;ultimo=null;pendente=null;PULOS={};CARTAS={};AJUDAS={};MS.usados={};MS.cont={};lsSet("natal26temacont",{});PAR=null;PARES=[];TIMES=null;TIMEDE={};TP={rena:0,duende:0};JOGO="familia";CAMP={ativo:false,fim:false};FEAT=[];renderPeople();marcaCamp()}
 function marcaCamp(){const em=MODO==="campeonato"&&CAMP.ativo&&!CAMP.fim;document.body.classList.toggle("emcamp",em);const b=document.getElementById("btncamp");if(b&&!b.classList.contains("armado"))b.textContent=CAMP.ativo&&!CAMP.fim?"▶ Continuar campeonato":(CAMP.fim?"🏆 Novo campeonato":"▶ Começar o campeonato")}
 const PAUSAS={1:{tag:"FIM DO QUIZ DA FAMÍLIA",tit:"☕ PAUSA PRO CAFEZINHO",sub:"Banheiro, bebida, petisco… e volta logo, que a festa continua!",ic:"☕",min:15,cor:"#3b2a12",prox:"🎭 Mímica e 🔁 Passa ou Repassa",
    fala:["Hora da pausa, família! Quinze minutinhos pra pegar uma bebida, um petisco e ir ao banheiro. Na volta tem Mímica e Passa ou Repassa!","pausa1"]},
@@ -1448,7 +1486,42 @@ const ART={"Daniella":"a","Catharina":"a","Fátima":"a","Juliana":"a","Amanda":"
 const artigo=n=>ART[n]||"o";
 let filaJog=[],rodada=0,ultimo=null;
 let SNAP=null;const RODADAS={familia:3,milhao:1,mimica:1,passa:2};const SEQ=["familia","mimica","passa","milhao"];const NOMEJ={familia:"QUIZ DA FAMÍLIA",mimica:"MÍMICA",milhao:"SHOW DO MILHÃO",passa:"PASSA OU REPASSA"};
-function ordem(){return P.map(p=>p[0]).sort((a,b)=>pts[b]-pts[a]||P.findIndex(p=>p[0]===a)-P.findIndex(p=>p[0]===b))}
+var DESEMP=lsGet("natal26desemp",{});
+function ordem(){return P.map(p=>p[0]).sort((a,b)=>pts[b]-pts[a]||(DESEMP[b]||0)-(DESEMP[a]||0)||P.findIndex(p=>p[0]===a)-P.findIndex(p=>p[0]===b))}
+const DS_TIMES=[["Vasco","#111","#fff","#fff"],["Flamengo","#d10a11","#111","#fff"],["Fluminense","#7a1032","#0b7a3b","#fff"],["Botafogo","#111","#fff","#fff"],["América","#c8102e","#fff","#fff"],["Bangu","#c8102e","#fff","#fff"],["Madureira","#f2c200","#1e3a8a","#111"],["Portuguesa","#0b7a3b","#c8102e","#fff"],["Olaria","#1e3a8a","#fff","#fff"],["Bonsucesso","#1e3a8a","#c8102e","#fff"],["São Cristóvão","#fff","#111","#111"],["Volta Redonda","#f2c200","#111","#111"]];
+/* qualquer empate na classificação (a ordem decide quem escolhe o presente) */
+function grupoEmpate(){const o=ordem(),k=n=>pts[n]+"|"+(DESEMP[n]||0);
+  for(let i=0;i<o.length;i++){const g=o.filter(n=>k(n)===k(o[i]));if(g.length>1)return g}return null}
+async function desempate(){let g=grupoEmpate();if(!g)return;
+  const ov=document.getElementById("desemp"),sub=document.getElementById("ds-sub"),vez=document.getElementById("ds-vez"),box=document.getElementById("ds-times"),bS=document.getElementById("ds-sorteia"),bO=document.getElementById("ds-ok");
+  ov.hidden=false;paraVoz();SOM.tambor(2.2);let primeira=true,voltas=0;
+  const clique=b=>new Promise(r=>{b.onclick=()=>{if(performance.now()<TRAVA_TV)return;travaTV();r()}});
+  while(g&&voltas<40){const base=DESEMP[g[0]]||0,pos0=ordem().indexOf(g[0])+1,grupo=[...g],ganh=[];let resto=[...g];
+   while(resto.length>1&&voltas<40){voltas++;g=resto;const pos=pos0+ganh.length;
+    sub.textContent=g.map(NF).join(" × ")+" empataram com "+pts[g[0]]+" pontos, brigando pelo "+pos+"º lugar!";
+    const mist=a=>a.sort(()=>Math.random()-.5),times=[...mist(DS_TIMES.slice(0,4)),...mist(DS_TIMES.slice(4))].slice(0,g.length).sort(()=>Math.random()-.5),dono={};
+    box.innerHTML=times.map((t,i)=>`<button class="ds-time" data-i="${i}" style="--c1:${t[1]};--c2:${t[2]};--tx:${t[3]}"><div class="esc">${t[0].slice(0,3).toUpperCase()}</div><span class="nm">${t[0].toUpperCase()}</span><span class="dono"></span></button>`).join("");
+    bS.hidden=true;bO.hidden=true;
+    if(primeira){await fala("Temos um empate! Desempate na sorte! Cada um escolhe um time, e eu sorteio o vencedor!","dsp_sorte");primeira=false}
+    const ordemEsc=[...g].sort(()=>Math.random()-.5);
+    for(const n of ordemEsc){
+      vez.innerHTML=`<i style="background-image:url(${FOTO[n]||""})"></i><span>${n===ordemEsc[ordemEsc.length-1]&&g.length>1?"E PRO":"VEZ D"+(artigo(n)==="a"?"A":"O")} <em>${NF(n).toUpperCase()}</em>${n===ordemEsc[ordemEsc.length-1]?" SOBROU…":", ESCOLHE UM TIME!"}</span>`;
+      const livres=[...box.querySelectorAll(".ds-time:not(:disabled)")];
+      if(livres.length===1){const b=livres[0];dono[b.dataset.i]=n;b.disabled=true;b.querySelector(".dono").innerHTML=`<i style="background-image:url(${FOTO[n]||""})"></i>${NF(n)}`;SOM.tique(990);await new Promise(r=>setTimeout(r,900));break}
+      fala("Vez d"+artigo(n)+" "+NF(n)+"! Escolhe um time!","dsp_vez_"+SLUG[n]);
+      await new Promise(r=>{livres.forEach(b=>b.onclick=()=>{if(performance.now()<TRAVA_TV||b.disabled)return;travaTV();dono[b.dataset.i]=n;b.disabled=true;b.querySelector(".dono").innerHTML=`<i style="background-image:url(${FOTO[n]||""})"></i>${NF(n)}`;SOM.tique(1320);livres.forEach(x=>x.onclick=null);r()})})}
+    vez.innerHTML="<span>TODO MUNDO ESCOLHEU! <em>BORA SORTEAR?</em></span>";bS.hidden=false;
+    await clique(bS);bS.hidden=true;paraVoz();vez.innerHTML="<span>🥁 RUFEM OS TAMBORES…</span>";SOM.tambor(3.5);fala("Rufem os tambores!","sorteia_rufem");
+    const cards=[...box.querySelectorAll(".ds-time")],alvo=Math.random()*cards.length|0;let atual=0,passos=cards.length*4+alvo,esp=70;
+    for(let k=0;k<=passos;k++){cards.forEach(c=>c.classList.remove("luz"));atual=k%cards.length;cards[atual].classList.add("luz");SOM.tique(700+atual*90);await new Promise(r=>setTimeout(r,esp));if(k>passos-8)esp*=1.35}
+    const w=dono[atual];cards.forEach((c,i)=>{c.classList.remove("luz");c.classList.add(i===atual?"ganhou":"perdeu")});
+    ganh.push(w);resto=resto.filter(n=>n!==w);
+    SOM.acerto();confete(110);cdFaiscas(cards[atual],40);vez.innerHTML=`<i style="background-image:url(${FOTO[w]||""})"></i><span><em>${NF(w).toUpperCase()}</em> FICA COM O ${pos}º LUGAR!</span>`;
+    await fala(NF(w)+" venceu o desempate!","dsp_venceu_"+SLUG[w]);
+    bO.hidden=false;await clique(bO);bO.hidden=true}
+   if(resto.length)ganh.push(resto[0]);
+   ganh.forEach((n,i)=>DESEMP[n]=base+(ganh.length-i)/(ganh.length+1));lsSet("natal26desemp",DESEMP);g=grupoEmpate()}
+  await fala("Desempate resolvido! Bora pra premiação!","dsp_ok");ov.hidden=true}
 function novaRodada(){SNAP={ord:ordem(),pts:{...pts}};MS.etapa=1;
   if(JOGO==="passa"){if(!TIMES)poeTimes(montaTimes());const key=d=>mem(d).sort().join("+");let melhor=null;
     for(let t=0;t<80;t++){const ra=shuf(TIMES.rena.slice()),du=shuf(TIMES.duende.slice()),da=[],db=[];for(let i=0;i<ra.length;i+=2){da.push(ra[i]+"+"+ra[i+1]);db.push(du[i]+"+"+du[i+1])}
@@ -1741,6 +1814,7 @@ function trofeu(i){const c=[["#fff1b0","#f4c24f","#a87400"],["#ffffff","#cfd6dd"
   <rect x="22" y="95" width="56" height="30" rx="4" fill="#2a1d08"/><text x="50" y="117" text-anchor="middle" font-family="Bungee,Impact,sans-serif" font-size="20" fill="${c[0]}">${i+1}º</text></svg>`}
 const bon=n=>`<div class="boneco v2 pulo" style="--d:-${(Math.random()*.9).toFixed(2)}s">${bonecoSVG(n)}<span class="nm">${n==="Daniella"?"Dani":n}</span></div>`;
 async function premiacao(){
+  await desempate();
   const me=++sessao;paraVoz();const ov=document.getElementById("premio"),ord=ordem(),top=ord.slice(0,3),resto=ord.slice(3);const espera=t=>new Promise(r=>setTimeout(r,t));
   document.getElementById("pr-podio").innerHTML=[1,0,2].map(i=>`<div class="pr-col p${i+1}" id="prc${i}"><div class="pr-trof">${trofeu(i)}</div><div class="pr-bon">${bon(top[i])}</div><div class="pr-nm">${top[i]}<small>${pts[top[i]]} pontos</small></div><div class="pr-bloco">${i+1}º</div></div>`).join("");
   document.getElementById("pr-plateia").innerHTML=resto.map(n=>`<div class="pb">${bon(n)}</div>`).join("");
@@ -1754,8 +1828,11 @@ async function premiacao(){
     else await fala((artigo(n)==="a"?"E a grande campeã":"E o grande campeão")+" do Natal em Família dois mil e vinte e seis é... "+NF(n)+"! Parabéns!","campeao_noite_"+SLUG[n]);
     if(me!==sessao)return;await espera(900)}
   await fala("Parabéns a todos! Feliz Natal, família!","feliz_natal");if(me!==sessao)return;
-  document.getElementById("pr-go").hidden=false;setTimeout(()=>{if(!ov.hidden)fogos(6000)},1500)}
-document.getElementById("pr-go").onclick=()=>{sessao++;paraVoz();document.getElementById("premio").hidden=true;CAMP.fim=true;salvaJogo();marcaCamp();filaJog=[];rodada=0;poeModo("livre");show("home")};
+  document.getElementById("pr-go").hidden=false;document.getElementById("pr-ver").hidden=false;setTimeout(()=>{if(!ov.hidden)fogos(6000)},1500);setTimeout(()=>{if(!ov.hidden&&me===sessao)prOrdem()},4500)}
+function prOrdem(){document.getElementById("pr-og").innerHTML=ordem().map((n,i)=>`<div style="animation-delay:${i*.12}s"><em>${i+1}º</em><i style="background-image:url(${FOTO[n]||""})"></i>${NF(n)}<small>${pts[n]} pts</small></div>`).join("");document.getElementById("pr-ordem").hidden=false}
+document.getElementById("pr-ver").onclick=()=>{travaTV();prOrdem()};
+document.getElementById("pr-ofecha").onclick=()=>{travaTV();document.getElementById("pr-ordem").hidden=true};
+document.getElementById("pr-go").onclick=()=>{sessao++;paraVoz();document.getElementById("premio").hidden=true;document.getElementById("pr-ordem").hidden=true;document.getElementById("pr-ver").hidden=true;CAMP.fim=true;salvaJogo();marcaCamp();filaJog=[];rodada=0;poeModo("livre");show("home")};
 
 /* ===== JOGO DAS CORDINHAS (fora do campeonato) ===== */
 const ICO=(()=>{const S='stroke="#2a1a10" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"';const w=(b)=>`<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">${b}</svg>`;return{
@@ -2052,7 +2129,7 @@ document.getElementById("t-full").onclick=telaCheia;document.getElementById("fsb
 (function(){const b=document.getElementById("t-zera");let arm=null;b.onclick=()=>{
   if(!arm){b.classList.add("armado");b.textContent="⚠️ Clique de novo pra reiniciar";arm=setTimeout(()=>{arm=null;b.classList.remove("armado");b.textContent="♻️ Reiniciar campeonato"},3500);return}
   clearTimeout(arm);arm=null;MODO="campeonato";resetCamp();CARTAS={};AJUDAS={};MS.usados={};MS.cont={};lsSet("natal26temacont",{});PAR=null;PARES=[];TIMES=null;TIMEDE={};TP={rena:0,duende:0};
-  Object.keys(pts).forEach(k=>pts[k]=0);filaJog=[];rodada=0;ultimo=null;PULOS={};poeModo("campeonato");renderPeople();
+  Object.keys(pts).forEach(k=>pts[k]=0);DESEMP={};lsSet("natal26desemp",DESEMP);filaJog=[];rodada=0;ultimo=null;PULOS={};poeModo("campeonato");renderPeople();
   b.classList.remove("armado");b.textContent="♻️ Reiniciar campeonato";document.body.classList.remove("menuaberto");paraVoz();clearInterval(tick);["festa","milhao","pareia","var"].forEach(id=>{const e=document.getElementById(id);if(e)e.hidden=true});["regras","cortina","mm-espia"].forEach(id=>document.getElementById(id).hidden=true);JOGO="familia";show("home");toast("♻️ Campeonato reiniciado! Placar zerado.")}})();
 /* ===== TELA DO CELULAR / TABLET (controle) ===== */
 (function(){

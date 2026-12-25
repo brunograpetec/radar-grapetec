@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-24",
+ "ultimo": "2026-12-25",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -3123,6 +3123,12 @@
    "cat": "SSD",
    "desde": "2026-12-24",
    "igual": "SSD XPG SU650 240GB"
+  },
+  "Intel Core Ultra 5 225": {
+   "cat": "Processadores",
+   "desde": "2026-12-25",
+   "posts": 2,
+   "exemplo": "Processador Intel Core Ultra 5 225 4.9GHz 10 Cores LGA 1851"
   }
  }
 }

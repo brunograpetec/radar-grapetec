@@ -239,3 +239,6 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Monitores** (2): Monitor Ninja GN-MN-TSG21FSVFC1B, Monitor LG 32GX850A-B
 - **Mouses** (1): Mouse Razer RZ0103850100R3M1
 - **Placas-mãe** (1): Placa-mãe Gigabyte B760M-K
+
+## 25/12/2026: 1 produtos novos
+- **Processadores** (1): Intel Core Ultra 5 225

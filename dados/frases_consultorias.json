@@ -91,7 +91,9 @@
     "Jogo e live na mesma placa é viável; só pode ser preciso <b>transmitir em Full HD</b> pra live ficar estável.",
     "Não conta com dinheiro futuro pra corrigir uma placa fraca agora: <b>nada garante</b> que vai dar pra um upgrade que valha a pena.",
     "Não adianta processador muito potente se a <b>placa de vídeo</b> continuar sendo o limitador da máquina.",
-    "Sua placa atual ainda tem <b>bom valor de revenda</b>: vendendo depois do upgrade, o dinheiro abate o PC ou vira um monitor novo."
+    "Sua placa atual ainda tem <b>bom valor de revenda</b>: vendendo depois do upgrade, o dinheiro abate o PC ou vira um monitor novo.",
+    "Se apertar no caminho, o que espera é o processador. <b>Nunca a placa de vídeo.</b>",
+    "Ultrawide tem uns 34% mais pixels que o Quad HD: aí uma placa com <b>mais folga</b> faz diferença."
   ],
   "why_mobo": [
     "Evitei placa-mãe básica demais só pra baixar o total: a base fica pronta pra um processador melhor depois.",
@@ -121,7 +123,9 @@
     "Placa-mãe é investimento: pra uma máquina sólida e com upgrade, <b>não dá pra fugir</b> de pagar um pouco mais nela.",
     "Fecha a plataforma {pl} com folga: se um dia quiser colocar um <b>processador topo</b>, ela segura sem dor de cabeça.",
     "Processador novo em placa antiga até funciona, mas fica em PCIe 3.0 e <b>limita de leve a placa de vídeo</b>.",
-    "Pagar mais em chipset só pelo PCIe 4.0 não compensa aqui: a placa de vídeo em PCIe 3.0 x16 <b>não perde desempenho</b>."
+    "Pagar mais em chipset só pelo PCIe 4.0 não compensa aqui: a placa de vídeo em PCIe 3.0 x16 <b>não perde desempenho</b>.",
+    "Tem <b>dois slots M.2</b>: seu SSD entra num e sobra outro pra quando precisar de espaço.",
+    "Antes de montar, <b>atualiza a BIOS</b> pela versão mais nova do site do fabricante."
   ],
   "why_psu": [
     "Fonte com boa margem de potência já pensando numa <b>troca de placa de vídeo</b> lá na frente.",
@@ -154,7 +158,9 @@
     "Já deixei uma fonte Gold com folga pra quando entrar a placa de vídeo dedicada você <b>não precisar trocar nada</b>.",
     "Fonte Gold de 700W: <b>não economize nisso</b>. Ter que trocar fonte lá na frente não faz sentido.",
     "Não é Gold, mas potência, eficiência e marca estão de <b>excelente tamanho</b> pra segurar essa placa de vídeo.",
-    "850W Gold com <b>PCIe 5.0 nativo</b>: você não precisa ficar adaptando cabo e ela dura anos."
+    "850W Gold com <b>PCIe 5.0 nativo</b>: você não precisa ficar adaptando cabo e ela dura anos.",
+    "Fonte no limite do recomendado pra placa nova não faz sentido: <b>não deixa a fonte no talo</b>.",
+    "Na troca de fonte, <b>não reaproveita os cabos</b> da antiga: cabo de uma marca não serve na outra, mesmo quando encaixa, e pode queimar peça."
   ],
   "why_ca_aq": [
     "Estética legal sem tirar dinheiro do conjunto processador e placa de vídeo.",
@@ -171,7 +177,8 @@
     "Gabinetão estilo aquário, lateral panorâmica, cabe water cooler 360mm de boa com bastante espaço pra airflow. Visual top.",
     "Talvez você não conheça a marca, mas esse gabinete é praticamente uma cópia fiel de um dos modelos mais elogiados que já testei, com a mesma qualidade e preço mais acessível.",
     "Chegou pra mim e é maravilhoso: pau a pau com o gabinete aquário mais elogiado da categoria, praticamente uma cópia, só que mais barato.",
-    "Não faz sentido colocar um PCzão dentro de um gabinete qualquer: esse tem <b>qualidade e airflow excelentes</b>."
+    "Não faz sentido colocar um PCzão dentro de um gabinete qualquer: esse tem <b>qualidade e airflow excelentes</b>.",
+    "Vidro na frente e na lateral pra mostrar o hardware, e cabe <b>placa de vídeo bem comprida</b> com folga."
   ],
   "abre_fps": [
     "Fala! Seu objetivo é aproveitar o monitor de taxa alta, então <b>primeiro o PC entrega mais FPS</b>, depois a gente pensa em tela.",
@@ -186,7 +193,8 @@
     "O foco vai ser jogar em Full HD com <b>FPS elevado</b>, baixa latência e uma configuração preparada pra aproveitar monitor de alta taxa de atualização.",
     "Você tá consciente da resolução e quer mais performance. Em jogos que forçam muito o processador, o X3D faz toda a diferença no FPS.",
     "Recomendo o upgrade pensando em jogos competitivos, que demandam FPS. O que deve estar te limitando hoje é o processador.",
-    "Fala! Em competitivo leve dá pra passar dos <b>240 FPS</b> tranquilo; nos jogos mais pesados, quem limita é a placa de vídeo."
+    "Fala! Em competitivo leve dá pra passar dos <b>240 FPS</b> tranquilo; nos jogos mais pesados, quem limita é a placa de vídeo.",
+    "Fala! Sua máquina não está errada: a base é boa, o que ficou pra trás foi a placa de vídeo. O dinheiro vai <b>onde o FPS aparece</b>."
   ],
   "why_cpu_x3d": [
     "Se a prioridade número 1 é FPS, faz sentido ter um <b>X3D</b> como base da máquina.",
@@ -205,7 +213,9 @@
     "É um <b>cuspidor de FPS</b>, mas em jogo pesado quem limita é a placa de vídeo, então ele brilha mais no competitivo.",
     "Entre as duas gerações de X3D a diferença real é mínima: <b>vale a que estiver mais barata</b>.",
     "Mesmo no AM4, o X3D ainda <b>briga de igual</b> com muito processador AM5 em jogo.",
-    "Apareceu abaixo do preço de referência? É <b>oportunidade de compra</b>: X3D bom de preço some rápido."
+    "Apareceu abaixo do preço de referência? É <b>oportunidade de compra</b>: X3D bom de preço some rápido.",
+    "Sair de 12 pra 8 núcleos parece downgrade no papel, mas pra jogo costuma ser o contrário: o <b>cache extra</b> vira FPS.",
+    "Os núcleos a mais de um Ryzen 9 servem pra trabalho pesado. Se o uso é só jogo, o <b>X3D</b> rende mais."
   ],
   "why_ram32": [
     "Pra quem pensa em upgrade só daqui a muitos anos, faz mais sentido já sair com 32GB do que economizar justo na memória.",
@@ -282,7 +292,8 @@
     "Saindo do AM4 pro <b>AM5</b> você ganha arquitetura mais nova, suporte a DDR5 e empilhamento de cache, com muito mais poder de processamento e sem gargalo.",
     "O X3D do AM4 tá totalmente fora de preço. O caminho mais interessante é vender memória, placa-mãe e processador e partir pra uma plataforma nova.",
     "Com esse orçamento o AM4 não vale mais a pena: seria um PC que daqui a pouco você ia querer <b>trocar quase tudo</b>.",
-    "Hoje a AMD passou a Intel em desempenho, eficiência e principalmente <b>longevidade com o soquete AM5</b>."
+    "Hoje a AMD passou a Intel em desempenho, eficiência e principalmente <b>longevidade com o soquete AM5</b>.",
+    "O soquete atual da Intel é fim de linha. O <b>AM5</b> tem suporte prometido pela AMD por mais anos, com a próxima geração no mesmo soquete."
   ],
   "why_mon_fhd": [
     "Se você está satisfeito com Full HD, não tem por que gastar mais só pra subir resolução.",
@@ -290,7 +301,8 @@
     "Se o orçamento apertou, descer o monitor de 27\" pra <b>24\"</b> é o corte mais fácil sem mexer no PC.",
     "Pra competitivo, mantém o foco em Full HD, 24 a 25 polegadas, alta taxa de atualização e baixa latência. O Full HD favorece <b>mais quadros</b>.",
     "Taxa alta transforma a experiência: <b>movimento mais suave</b> e imagem mais nítida, até pra trabalhar.",
-    "Tem monitor IPS 144Hz de marca menos famosa que entrega o mesmo que modelo caro: <b>cores vivas e resposta rápida</b>."
+    "Tem monitor IPS 144Hz de marca menos famosa que entrega o mesmo que modelo caro: <b>cores vivas e resposta rápida</b>.",
+    "Quantos Hz tem seu monitor? Se for 60 ou 75 Hz, o FPS sobra e <b>você não enxerga</b>: aí vale separar uma parte pra um monitor mais rápido."
   ],
   "am4": [
     "Sem plano de upgrade no curto prazo, o <b>AM4</b> barateia a plataforma e libera dinheiro pra uma placa de vídeo mais forte.",
@@ -323,7 +335,8 @@
     "Não compra uma plataforma, <b>compra desempenho</b>: o que importa é a máquina inteira atender o que você precisa.",
     "Pagar quase o triplo na DDR5 pelos mesmos 16GB tira dinheiro justamente da <b>placa de vídeo</b>, que é o que dá FPS.",
     "Pagar bem mais na plataforma pra ficar com <b>metade da memória</b> e a mesma placa de vídeo não fecha a conta.",
-    "Melhor um AM4 forte com a placa certa do que um AM5 caprichado segurado por uma <b>placa de vídeo fraca</b>."
+    "Melhor um AM4 forte com a placa certa do que um AM5 caprichado segurado por uma <b>placa de vídeo fraca</b>.",
+    "Pra entrar no AM5 você troca placa-mãe e memória antes de <b>ganhar um FPS</b> na placa de vídeo."
   ],
   "why_per": [
     "Periférico já resolvido? Então nenhum centavo vai pra isso agora.",
@@ -357,7 +370,8 @@
     "Montei o resto do setup em volta da sua placa de vídeo pra extrair o máximo dela <b>sem gargalo</b> e sem desperdiçar grana onde não precisa.",
     "Teu perfil é bem completo, trabalho, estudo e jogo pesado, então o foco foi equilibrar <b>força bruta, eficiência e investimento inteligente</b>.",
     "Fala! Seu perfil mistura competitivo e campanha, então o <b>Quad HD</b> é o equilíbrio certo entre imagem, FPS e longevidade.",
-    "Fala! Jogo AAA, competitivo e programação no mesmo PC: montei pensando em <b>desempenho, estabilidade e tranquilidade</b> no dia a dia."
+    "Fala! Jogo AAA, competitivo e programação no mesmo PC: montei pensando em <b>desempenho, estabilidade e tranquilidade</b> no dia a dia.",
+    "Fala! Minha estratégia foi <b>plataforma com futuro</b> e o dinheiro pesado na placa de vídeo, comprando cada peça no preço certo."
   ],
   "why_co_wc": [
     "Pelo preço que saiu, deu pra colocar 360mm sem pesar no orçamento.",
@@ -388,7 +402,9 @@
     "Se o orçamento apertar, deixa o water cooler pra depois: o processador <b>já vem com cooler box</b>.",
     "Custo-benefício muito bom e segura o processador com folga. Se trocar por estética, <b>não desça de nível</b>.",
     "Água no gabinete pede marca reconhecida: em water cooler <b>não vale ir de marca barata</b>.",
-    "Processador eficiente não precisa de water cooler caro: dá pra ir num 360mm <b>mais econômico</b> sem perder refrigeração nem estética."
+    "Processador eficiente não precisa de water cooler caro: dá pra ir num 360mm <b>mais econômico</b> sem perder refrigeração nem estética.",
+    "Esse water mostra a <b>temperatura do processador</b> num display na bomba. Confere no manual se precisa ligar no USB interno.",
+    "Já tem um water de 360 bom? Ele fica: <b>só troca a pasta térmica</b> na hora de colocar o processador novo."
   ],
   "why_mon_qhd": [
     "Não compre monitor só porque tem <b>4K</b> na caixa: olha resolução, taxa, painel, tamanho e preço juntos.",
@@ -407,7 +423,9 @@
     "Quad HD entrega visual incrível mantendo FPS alto; o 4K pediria <b>subir muito</b> o investimento na placa de vídeo.",
     "Monitor é a peça que te conecta ao jogo: <b>não vale economizar nela</b>.",
     "Uma boa é ter um <b>Quad HD pra campanha</b> e deixar o Full HD de taxa alta pros competitivos.",
-    "Vendeu a placa antiga? Esse dinheiro já paga um bom <b>monitor Quad HD de 27\"</b> em promoção."
+    "Vendeu a placa antiga? Esse dinheiro já paga um bom <b>monitor Quad HD de 27\"</b> em promoção.",
+    "Monitor entra por último: sem a placa de vídeo, ele <b>não tem o que mostrar</b>.",
+    "HDR de monitor de entrada é só selo: <b>não paga a mais</b> por isso."
   ],
   "why_cpu_8": [
     "8 núcleos fazem sentido pra quem também edita, modela e deixa vários programas abertos.",
@@ -465,7 +483,8 @@
     "Placa de vídeo é a peça que <b>mais encarece no parcelado</b>: se der, pega ela à vista e parcela o resto.",
     "Se for parcelar, foca nos <b>marketplaces grandes</b>: no cartão costumam ganhar das lojas tradicionais e têm frete grátis.",
     "Deixei uma <b>folguinha no orçamento</b> pro frete ou caso algum preço suba ou cupom saia do ar na hora da compra.",
-    "Evita comprar peça com meses de antecedência: se vier com defeito, você pode <b>perder o prazo de troca</b> antes de testar."
+    "Evita comprar peça com meses de antecedência: se vier com defeito, você pode <b>perder o prazo de troca</b> antes de testar.",
+    "Vende as peças que saíram <b>só depois de testar tudo</b>, e anuncia um pouco abaixo dos usados da região pra girar rápido."
   ],
   "why_ram16": [
     "Começar com 16GB e deixar a memória como upgrade futuro libera dinheiro pra placa de vídeo.",
@@ -483,7 +502,9 @@
     "Como você não joga competitivo que exige altíssimo FPS, 16GB já te dá bons resultados. Se quiser 2x16 é válido, mas não é totalmente necessário.",
     "Comprar um pente agora e completar depois não é o ideal: é difícil achar o mesmo chip e <b>pode dar instabilidade</b>.",
     "Os 16GB ainda seguram bem; <b>sem pressa</b> pra trocar, o impacto no desempenho não é tão grande.",
-    "Se vai fazer live jogando, o ideal é <b>32GB</b>: pintou promoção nas outras peças, já sobe direto pra essa capacidade."
+    "Se vai fazer live jogando, o ideal é <b>32GB</b>: pintou promoção nas outras peças, já sobe direto pra essa capacidade.",
+    "Placa-mãe com só 2 slots: quando for pra 32GB, troca por um kit 2x16GB e <b>vende o atual</b>. Até lá a memória pode ter baratado.",
+    "Sua memória de 3600 fica: confere se o <b>XMP está ligado</b> na BIOS, senão ela não roda na velocidade certa."
   ],
   "vis_equil": [
     "A estética entrou na conta, mas sem tirar o foco principal da máquina, que é <b>desempenho</b>.",
@@ -518,7 +539,8 @@
     "Esse Ryzen 5 <b>cospe FPS pra caramba</b> e tem preço ótimo. Eu nem mexeria no processador.",
     "Tem longevidade monstra: <b>não mexe nele tão cedo</b>. Quando pensar em upgrade, foca na placa de vídeo.",
     "Esse 6 núcleos está no patamar de um X3D da geração passada; <b>octa-core agora não é necessidade</b>.",
-    "É o <b>xodó do AM5</b>: entra forte na plataforma e deixa a troca de processador lá pra bem depois."
+    "É o <b>xodó do AM5</b>: entra forte na plataforma e deixa a troca de processador lá pra bem depois.",
+    "Pra jogo ele anda junto com processador de muito mais núcleos. Núcleo sobrando só aparece em <b>renderização e compilação pesada</b>."
   ],
   "why_co_air": [
     "Air cooler bom mantém tudo fresco em <b>jornada longa</b>, com pouco barulho e sem manutenção.",
@@ -566,6 +588,8 @@
     "Preço muda todo dia, principalmente em eventos de loja. Monto a configuração como <b>base</b>: amanhã pode aparecer um modelo parecido, melhor e mais barato.",
     "Diminuindo um pouco a placa de vídeo dá pra liberar espaço e já encaixar um monitor de alta taxa no pacote, sem perder FPS no Full HD.",
     "Sobrou um espacinho. A única evolução que eu pensaria é na placa de vídeo: com {valor} a mais dá pra mirar numa {item}, e em Quad HD quanto maior a placa, <b>maior a longevidade</b>.",
-    "Faça o upgrade em etapas: primeiro processador, placa-mãe e memória; depois, se precisar, a placa de vídeo. Os dois juntos dão um grande salto em FPS e longevidade."
+    "Faça o upgrade em etapas: primeiro processador, placa-mãe e memória; depois, se precisar, a placa de vídeo. Os dois juntos dão um grande salto em FPS e longevidade.",
+    "{item} tá acima do normal do mês hoje. Sem pressa, <b>espera ela voltar</b> pro preço de sempre.",
+    "Se {item} voltar pro normal do mês, dá pra encaixar no lugar sem sair do teto: aí é <b>pegar sem dó</b>."
   ]
 }

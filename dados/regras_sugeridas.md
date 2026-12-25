@@ -270,3 +270,29 @@ Observações tiradas das consultorias que contradizem ou não estão em regras_
 
 ### Observação sobre os dados
 - Contei só a opção recomendada (AM4): 5800X3D, Gigabyte Aorus Elite B550M, RTX 5060 Ti 16GB, Thermalright TR-CMV-360-WH-ARGB e Kalkan Asgard. Monitores citados só como "pra acompanhar" não foram contados.
+
+
+## 25/12/2026 (consultorias 256 e 257)
+
+### Processador e plataforma
+- 257 (R$ 9.000 no cartão só o PC, programação + jogos, quer durar ~10 anos, sem DDR4 em casa): foi de **AM5** com Ryzen 5 7600X + B650M com Wi-Fi + 16GB DDR5 (2x8) + RX 9060 XT 16GB. Sem memória DDR4 pra reaproveitar e com foco em longevidade, AM5 ganha nessa faixa, mesmo com DDR5 cara. Reforça a regra das consultorias anteriores: AM4 só leva vantagem até ~R$ 8 mil quando o cliente já tem DDR4.
+- 257: compra em **duas etapas** quando o limite do cartão é menor que o orçamento: base primeiro (processador com vídeo integrado, placa-mãe, memória, fonte, cooler, gabinete) e a placa de vídeo depois, no preço normal do mês. O site pode oferecer esse modo "comprar em etapas" quando o usuário informa limite menor que o orçamento.
+- 257: comparou com Intel Core Ultra 5 250K Plus e descartou pelo soquete LGA1851 sem futuro, mesmo com mais núcleos.
+- 256 (R$ 10.000 no cartão, upgrade de Ryzen 9 5900X + X570 + 16GB DDR4 3600 + water 360, só jogo competitivo em Full HD): manteve **AM4** e trocou o 5900X por **Ryzen 7 5800X3D**, mais RX 9070 e fonte 850W. O AM5 (7800X3D + B650M + DDR5) só cabia rebaixando a GPU pra RX 9060 XT. Mesmo com R$ 10 mil, quando a base AM4 é boa e o cliente não pretende fazer upgrade, ele fica no AM4.
+- 256: com prioridade em FPS em Full HD, preferiu trocar processador (5900X → 5800X3D) + RX 9070 a manter o 5900X e pôr tudo numa RX 9070 XT.
+
+### Placa de vídeo
+- Evita placa de 8GB ("já sofre em jogo novo"); RX 9060 XT 16GB é o piso pra quem quer durar.
+- Pra ultrawide 34" (3440x1440), recomenda subir pra RX 9070 se a parcela couber.
+- Regra de prioridade: "se apertar no caminho, o que espera é o processador, nunca a placa de vídeo".
+
+### Fonte
+- Usou 850W Gold (XPG Core Reactor II VE) tanto com RX 9060 XT quanto com RX 9070, pensando em upgrade de GPU. Trocou uma 650W considerada "no limite" pra RX 9070.
+
+### Monitor
+- Monitor fora do orçamento do PC quando o cliente marca só o PC; entra por último, depois da placa de vídeo. Pergunta os Hz do monitor antes de investir pesado em FPS (60/75 Hz não aproveita).
+
+### Observação sobre os dados
+- 256 e 257 estão em PDF na pasta (não Google Docs); foram lidos e processados normalmente.
+- 257: contei a Opção 1 (RX 9060 XT 16GB) e a base. Memória DDR5 sem marca definida e monitor de referência não foram contados. A placa-mãe é a variante WiFi da ASUS B650M-AYW; contei em "Placa-mãe ASUS AYW B650M", que é o nome no pcideal_data.json (a contagem já tinha uma entrada "Placa-mãe ASUS AYW B650M WiFi" de execuções anteriores, que não existe no site hoje).
+- 256: contei 5800X3D, RX 9070 e fonte XPG 850W (Opção 1). Peças reaproveitadas não contam.

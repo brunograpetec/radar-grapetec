@@ -20109,6 +20109,22 @@
   {
    "id": "dsp_venceu_otto",
    "texto": "Otto venceu o desempate!"
+  },
+  {
+   "id": "acerto250_bruno",
+   "texto": "Acertou! Duzentos e cinquenta pontos para o Bruno!"
+  },
+  {
+   "id": "dsp_venceu_bruno",
+   "texto": "Bruno venceu o desempate!"
+  },
+  {
+   "id": "dsp_vez_bruno",
+   "texto": "Vez do Bruno! Escolhe um time!"
+  },
+  {
+   "id": "qj_abre",
+   "texto": "Quem vai jogar hoje? Marquem os jogadores!"
   }
  ],
  "tom": "+4Hz"

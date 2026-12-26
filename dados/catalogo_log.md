@@ -242,3 +242,6 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 
 ## 25/12/2026: 1 produtos novos
 - **Processadores** (1): Intel Core Ultra 5 225
+
+## 26/12/2026: 1 produtos novos
+- **Teclados** (1): Teclado Redragon K502RGB

@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-28",
+ "ultimo": "2026-12-29",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -3135,6 +3135,29 @@
    "desde": "2026-12-26",
    "posts": 2,
    "exemplo": "Teclado Membrana Gamer Redragon Karura 2 RGB ABNT2 Preto - K502RGB"
+  },
+  "Mouse Havit HOUYI-M2 Pro": {
+   "cat": "Mouses",
+   "desde": "2026-12-29",
+   "posts": 4,
+   "exemplo": "Mouse Gamer Havit Houyi-M2 Pro Tri-Mode Bluetooth 2.4GHz RGB USB 6 Botões Tri-Mode"
+  },
+  "Headset Akko Verge S9": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-29",
+   "posts": 3,
+   "exemplo": "Fone de Ouvido AKKO VERGE S9 Ultra com Microfone, Som Surround Virtual 7.1, Modo Quádruplo, Acessórios para Jogos de PC "
+  },
+  "Gabinete Aigo C196M": {
+   "cat": "Gabinetes",
+   "desde": "2026-12-29",
+   "posts": 2,
+   "exemplo": "Gabinete Gamer Aigo C196M, Mini-Tower, Lateral de Vidro, Rainbow, Com 3 fans, Preto, C196M-M-ATX-PC-CASE-BLACK"
+  },
+  "Monitor LG 27GN750": {
+   "cat": "Monitores",
+   "desde": "2026-12-29",
+   "igual": "Monitor LG 27GN750-B"
   }
  }
 }

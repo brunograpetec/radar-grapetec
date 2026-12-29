@@ -245,3 +245,8 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 
 ## 26/12/2026: 1 produtos novos
 - **Teclados** (1): Teclado Redragon K502RGB
+
+## 29/12/2026: 3 produtos novos
+- **Gabinetes** (1): Gabinete Aigo C196M
+- **Headsets e fones** (1): Headset Akko Verge S9
+- **Mouses** (1): Mouse Havit HOUYI-M2 Pro

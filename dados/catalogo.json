@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-29",
+ "ultimo": "2026-12-30",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -3158,6 +3158,30 @@
    "cat": "Monitores",
    "desde": "2026-12-29",
    "igual": "Monitor LG 27GN750-B"
+  },
+  "Teclado Husky HTG800PTVR": {
+   "cat": "Teclados",
+   "desde": "2026-12-30",
+   "posts": 2,
+   "exemplo": "Teclado Sem Fio Mecanico Gamer Husky Nomadic Rgb Switch Gateron G Pro Red Bluetooth Abnt2 Preto Htg800Ptvr"
+  },
+  "Teclado Logitech Mx Keys": {
+   "cat": "Teclados",
+   "desde": "2026-12-30",
+   "posts": 2,
+   "exemplo": "Teclado sem fio Logitech MX Keys S com Clique Silencioso, Teclas Programáveis, Iluminação Inteligente, Conexão Bluetooth"
+  },
+  "Headset Razer RZ04-03240100": {
+   "cat": "Headsets e fones",
+   "desde": "2026-12-30",
+   "posts": 2,
+   "exemplo": "Headset Gamer Razer BlackShark V2 X, Drivers 50mm, Microfone Cardioide, Surround 7.1, 3.5 mm, Preto - RZ04-03240100"
+  },
+  "Fonte Rise Mode RM-PSU-ELKXW-500-B": {
+   "cat": "Fontes",
+   "desde": "2026-12-30",
+   "posts": 2,
+   "exemplo": "Fonte de Alimentação Gamer Rise Mode Elektra X, 500W, 80 Plus White, PFC Ativo, Preto, RM-PSU-ELKXW-500-B"
   }
  }
 }

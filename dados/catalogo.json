@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-30",
+ "ultimo": "2026-12-31",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -3182,6 +3182,24 @@
    "desde": "2026-12-30",
    "posts": 2,
    "exemplo": "Fonte de Alimentação Gamer Rise Mode Elektra X, 500W, 80 Plus White, PFC Ativo, Preto, RM-PSU-ELKXW-500-B"
+  },
+  "Teclado Redragon K521-RGB": {
+   "cat": "Teclados",
+   "desde": "2026-12-31",
+   "posts": 2,
+   "exemplo": "Teclado Membrana Gamer Redragon Netherbane Preto RGB K521-RGB"
+  },
+  "Teclado Redragon K512RGB": {
+   "cat": "Teclados",
+   "desde": "2026-12-31",
+   "posts": 2,
+   "exemplo": "Teclado Gamer de Membrana Redragon Shiva RGB V2, Preto, K512RGB V2"
+  },
+  "SSD Rise Mode RM-SSD-128 128GB": {
+   "cat": "SSD",
+   "desde": "2026-12-31",
+   "posts": 2,
+   "exemplo": "SSD Rise Mode Gamer Line, 128GB, SATA III, Leitura 530 MB/s, Gravação 520 MB/s, Preto - RM-SSD-128"
   }
  }
 }

@@ -255,3 +255,7 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 - **Fontes** (1): Fonte Rise Mode RM-PSU-ELKXW-500-B
 - **Headsets e fones** (1): Headset Razer RZ04-03240100
 - **Teclados** (2): Teclado Husky HTG800PTVR, Teclado Logitech Mx Keys
+
+## 31/12/2026: 3 produtos novos
+- **SSD** (1): SSD Rise Mode RM-SSD-128 128GB
+- **Teclados** (2): Teclado Redragon K521-RGB, Teclado Redragon K512RGB

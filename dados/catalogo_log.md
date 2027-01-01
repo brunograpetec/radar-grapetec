@@ -259,3 +259,6 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 ## 31/12/2026: 3 produtos novos
 - **SSD** (1): SSD Rise Mode RM-SSD-128 128GB
 - **Teclados** (2): Teclado Redragon K521-RGB, Teclado Redragon K512RGB
+
+## 01/01/2027: 1 produtos novos
+- **Teclados** (1): Teclado Husky HTO200PT

@@ -1,6 +1,6 @@
 {
  "_leia": "Produtos cadastrados sozinhos pelo radar (scripts/novos.py). Pra tirar um produto, apague a linha dele.",
- "ultimo": "2026-12-31",
+ "ultimo": "2027-01-01",
  "itens": {
   "Placa-mãe MSI PRO B840M-B": {
    "cat": "Placas-mãe",
@@ -3200,6 +3200,12 @@
    "desde": "2026-12-31",
    "posts": 2,
    "exemplo": "SSD Rise Mode Gamer Line, 128GB, SATA III, Leitura 530 MB/s, Gravação 520 MB/s, Preto - RM-SSD-128"
+  },
+  "Teclado Husky HTO200PT": {
+   "cat": "Teclados",
+   "desde": "2027-01-01",
+   "posts": 2,
+   "exemplo": "Teclado Office Husky Vero 200 Sem Fio 2.4GHz, Silencioso, Perfil Baixo, Full Size ABNT2, Preto - HTO200PT"
   }
  }
 }

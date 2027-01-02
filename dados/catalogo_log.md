@@ -262,3 +262,7 @@ Todo dia o radar procura no canal produtos que ainda não estavam cadastrados (2
 
 ## 01/01/2027: 1 produtos novos
 - **Teclados** (1): Teclado Husky HTO200PT
+
+## 02/01/2027: 3 produtos novos
+- **Headsets e fones** (1): Headset HyperX 7G8F2AA
+- **Teclados** (2): Teclado Aula HERO68HE, Teclado PCYes PTKMWG60RD
